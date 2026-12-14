@@ -1,0 +1,2321 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11001",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11001,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.0,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.78,
+    0.7933333333333334
+   ],
+   "target_A": [
+    0.725,
+    0.8125
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "In the cloth town of Loomhaven, the Mayor's arbiters weigh whether the new guildmaster won by buying journeymen's votes with ale and promises, or fairly on his plan for a new dye-house.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n8->n9"
+    ],
+    "reports_renumbered": [
+     "n15-ve",
+     "n3-ve"
+    ],
+    "gates_renumbered": [
+     "n10"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n19"
+     ],
+     "gates": [
+      "n6|n4->n5",
+      "n8|n7->n6"
+     ],
+     "links": [
+      "n11->n10",
+      "n16->n0",
+      "n16->n19",
+      "n4->n1",
+      "n8->n9"
+     ],
+     "reports": [
+      "n11-ve",
+      "n12-ve",
+      "n13-ve",
+      "n15-ve",
+      "n19-ve",
+      "n3-ve"
+     ],
+     "starting_credences": [
+      "n19"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Weavers' Guild election in Loomhaven was not carried by bought votes",
+   "description": "This is the question in dispute. The setting: In the cloth town of Loomhaven, the Mayor's arbiters weigh whether the new guildmaster won by buying journeymen's votes with ale and promises, or fairly on his plan for a new dye-house. Before anything else is revealed, it is likely to be true. Most guild elections in cloth towns of this kind were decided on the candidates' standing and plans, not on gifts to voters, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: In the cloth town of Loomhaven, the Mayor's arbiters weigh whether the new guildmaster won by buying journeymen's votes with ale and promises, or fairly on his plan for a new dye-house. Before anything else is revealed, it has a probability of 0.7867 of being true.",
+     "template": "This is the question in dispute. The setting: In the cloth town of Loomhaven, the Mayor's arbiters weigh whether the new guildmaster won by buying journeymen's votes with ale and promises, or fairly on his plan for a new dye-house. Before anything else is revealed, it is likely to be true.",
+     "fuzzy": "Most guild elections in cloth towns of this kind were decided on the candidates' standing and plans, not on gifts to voters, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The rule that voting clauses needed royal confirmation also makes the relic oath against vote-buying look unenforceable, which bears on the election question by a route the model does not have."
+     },
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The condition that the charter's voting clauses were not binding without royal confirmation clearly also weakens the relic oath's effect on the election, but the model only lets it affect the relic loan."
+     },
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is a clumsy repeated word in one report, and one link introduces a voting hall that the case never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Moneylenders in cloth towns often ended up owning riverside houses taken as pledges, and letting them out room by room for steady rent was common, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6112 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Moneylenders in cloth towns often ended up owning riverside houses taken as pledges, and letting them out room by room for steady rent was common, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the moneylender's riverside houses stand in the lanes by the meadow outside town, which the case never says."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old trade and legal terms are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Journeymen's families in cloth towns commonly took cheap rented rooms in the lanes at the town's edge, where rents ran lower, which makes this kind of move likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7648 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Journeymen's families in cloth towns commonly took cheap rented rooms in the lanes at the town's edge, where rents ran lower, which makes this kind of move likely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The claim that a pay cut keeps families from moving sits uneasily beside the case's own remark that poorer families sought cheaper rooms at the town's edge."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the moneylender's riverside houses stand in the lanes by the meadow outside town, which the case never says."
+     },
+     {
+      "id": "I15",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n1 -> n2 needs a fact neither claim states: The moneylender's houses along the river stand in the lanes beside the river meadow outside Loomhaven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Cloth guilds often agreed on new dye-works, yet building was held up by cost or quarrels over land about as often as it began, which leaves this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5822 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Cloth guilds often agreed on new dye-works, yet building was held up by cost or quarrels over land about as often as it began, which leaves this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The quarry's record of stone delivered to the meadow reads a step stronger than the moderate support the model gives it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The master weavers of Loomhaven cut the piece rates they paid journeymen by a third.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely: masters in cloth towns did trim piece rates now and then, but a cut as steep as a third was rare and sent journeymen to other shops.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.301 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely: masters in cloth towns did trim piece rates now and then, but a cut as steep as a third was rare and sent journeymen to other shops."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The claim that a pay cut keeps families from moving sits uneasily beside the case's own remark that poorer families sought cheaper rooms at the town's edge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Journeymen's brotherhoods in cloth towns commonly held their members to a common vote set in open meeting, so a binding rule of this kind is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6918 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Journeymen's brotherhoods in cloth towns commonly held their members to a common vote set in open meeting, so a binding rule of this kind is likely."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely for this kind of rate: masters in cloth towns usually agreed piece rates by private bargain at each loom, and shared guild schedules were less common.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7731 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely for this kind of rate: masters in cloth towns usually agreed piece rates by private bargain at each loom, and shared guild schedules were less common."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "It is unclear why stretching finished cloth to one width at the hall would weaken the link between mixed looms and loom-by-loom pay."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The master weavers' workshops in Loomhaven ran looms of many different widths and makes.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. A mix of looms like this is very unlikely, since cloth guilds commonly fixed one standard width so every bolt met the town measure, and masters bought from few loom-makers.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.105 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "A mix of looms like this is very unlikely, since cloth guilds commonly fixed one standard width so every bolt met the town measure, and masters bought from few loom-makers."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting reason for mixed looms borrows the standard-width idea that belongs to the sealers claim n8."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some cloth towns had sealers stretch every finished piece to a set width before sealing, and others only measured it, so this practice is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4678 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some cloth towns had sealers stretch every finished piece to a set width before sealing, and others only measured it, so this practice is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting reason for mixed looms borrows the standard-width idea that belongs to the sealers claim n8."
+     },
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "It is unclear why stretching finished cloth to one width at the hall would weaken the link between mixed looms and loom-by-loom pay."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is a roughly even chance: cloth buyers in such towns sometimes paid their own testers to check every bolt, but many checked samples themselves or bought on trust.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4353 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is a roughly even chance: cloth buyers in such towns sometimes paid their own testers to check every bolt, but many checked samples themselves or bought on trust."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate on foreign merchants reworking cloth is applied to all merchants' use of testers, which is a broader group than its reasoning covers."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Outside buyers at a town's cloth hall mostly took pieces already fulled and dyed there, and reworking bought cloth at home was the smaller trade, making this improbable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2001 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Outside buyers at a town's cloth hall mostly took pieces already fulled and dyed there, and reworking bought cloth at home was the smaller trade, making this improbable."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The sale book showing only finished cloth reads somewhat stronger against reworking than the weak effect the model gives it."
+     },
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "The wording of n10 is about reworking finished cloth, but the rest of the case treats it as buying unfinished cloth, which confuses what its report shows."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is unclear whether buyers who 're-full and re-dye' cloth would buy finished or unfinished bolts, so the sale-book report's direction is muddied."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate on foreign merchants reworking cloth is applied to all merchants' use of testers, which is a broader group than its reasoning covers."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old trade and legal terms are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Loomhaven held a trade treaty with the Hanse cities letting finished Loomhaven cloth enter free of the Hanse toll on finished goods.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. The Hanse cities guarded their tolls closely and seldom let a single cloth town's finished goods in free, so a privilege of this kind is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1985 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "The Hanse cities guarded their tolls closely and seldom let a single cloth town's finished goods in free, so a privilege of this kind is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "The wording of n10 is about reworking finished cloth, but the rest of the case treats it as buying unfinished cloth, which confuses what its report shows."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is unclear whether buyers who 're-full and re-dye' cloth would buy finished or unfinished bolts, so the sale-book report's direction is muddied."
+     },
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is a clumsy repeated word in one report, and one link introduces a voting hall that the case never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Craft guilds in cloth towns seldom let their chapel relics leave their own keeping for another house's feast, so a loan of this kind is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1214 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Craft guilds in cloth towns seldom let their chapel relics leave their own keeping for another house's feast, so a loan of this kind is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The rule that voting clauses needed royal confirmation also makes the relic oath against vote-buying look unenforceable, which bears on the election question by a route the model does not have."
+     },
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The condition that the charter's voting clauses were not binding without royal confirmation clearly also weakens the relic oath's effect on the election, but the model only lets it affect the relic loan."
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Half of the n14 gate text talks about an oath clause in exactly the case where the charter has no such clause."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text explaining why the n14 condition weakens the link takes for granted that the King never confirmed the clauses, which the condition itself does not say."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Guild charters in cloth towns seldom laid down a sworn oath on relics in the chapel as part of voting, so this kind of rule is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3593 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Guild charters in cloth towns seldom laid down a sworn oath on relics in the chapel as part of voting, so this kind of rule is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The rule that voting clauses needed royal confirmation also makes the relic oath against vote-buying look unenforceable, which bears on the election question by a route the model does not have."
+     },
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The condition that the charter's voting clauses were not binding without royal confirmation clearly also weakens the relic oath's effect on the election, but the model only lets it affect the relic loan."
+     },
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is a clumsy repeated word in one report, and one link introduces a voting hall that the case never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: guild charters in royal cloth towns commonly carried the crown's seal, and rules written into them usually counted from that sealing onward.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7054 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: guild charters in royal cloth towns commonly carried the crown's seal, and rules written into them usually counted from that sealing onward."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The rule that voting clauses needed royal confirmation also makes the relic oath against vote-buying look unenforceable, which bears on the election question by a route the model does not have."
+     },
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The condition that the charter's voting clauses were not binding without royal confirmation clearly also weakens the relic oath's effect on the election, but the model only lets it affect the relic loan."
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Half of the n14 gate text talks about an oath clause in exactly the case where the charter has no such clause."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text explaining why the n14 condition weakens the link takes for granted that the King never confirmed the clauses, which the condition itself does not say."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old trade and legal terms are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The King's chancery had ruled that ordinances of town guilds needed royal confirmation before they could bind guild members.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. The King's chancery seldom concerned itself with the inner rules of town crafts and usually left them to mayors and guild courts, which makes this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3761 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "The King's chancery seldom concerned itself with the inner rules of town crafts and usually left them to mayors and guild courts, which makes this unlikely."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A lord's bailiff in a cloth town was as likely as not to billet soldiers in craftsmen's alehouses rather than in inns, barns or the castle hall, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.583 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A lord's bailiff in a cloth town was as likely as not to billet soldiers in craftsmen's alehouses rather than in inns, barns or the castle hall, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is never said whether billeted soldiers paid for their beds, which leaves unclear whether billeting crowds out paying lodgers or creates them."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old trade and legal terms are left unexplained for a lay reader."
+     },
+     {
+      "id": "I19",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The case does not say whether billeted soldiers paid for their beds, which matters for whether billeting rules out paying lodgers."
+     },
+     {
+      "id": "I20",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The muster is never placed near the election, but the link needs it to fall in the days just before it."
+     },
+     {
+      "id": "I22",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n17 -> n16 needs a fact neither claim states: The levy's muster at Loomhaven took place in the days just before the guild election."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Earl's levy was mustered at Loomhaven before it marched north.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This starts out probable: an earl usually gathered his levy at the largest market town in his lands, and a busy cloth town often served that purpose.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8007 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This starts out probable: an earl usually gathered his levy at the largest market town in his lands, and a busy cloth town often served that purpose."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The muster is never placed near the election, but the link needs it to fall in the days just before it."
+     },
+     {
+      "id": "I21",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from the raid to a muster at Loomhaven doesn't explain why the raid would make Loomhaven the chosen town."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Raiders from beyond the northern border crossed into the Earl's lands and burned farms there.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: raids of this kind across a northern border did happen in such a realm, but most of the time the border stayed quiet and farms went unburned.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.356 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: raids of this kind across a northern border did happen in such a realm, but most of the time the border stayed quiet and farms went unburned."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "Northern farm families fleeing with their cattle reads as stronger evidence of a raid than the faint weight the model gives it."
+     },
+     {
+      "id": "I21",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from the raid to a muster at Loomhaven doesn't explain why the raid would make Loomhaven the chosen town."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Alehouse keepers in the weavers' quarter had paying lodgers in their upper rooms in the days before the election.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is highly improbable: alehouses in a cloth town's craft quarters mostly sold drink and kept their upper rooms for the keeper's household, leaving paid lodging to inns.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.077 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is highly improbable: alehouses in a cloth town's craft quarters mostly sold drink and kept their upper rooms for the keeper's household, leaving paid lodging to inns."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is never said whether billeted soldiers paid for their beds, which leaves unclear whether billeting crowds out paying lodgers or creates them."
+     },
+     {
+      "id": "I19",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The case does not say whether billeted soldiers paid for their beds, which matters for whether billeting rules out paying lodgers."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Loomhaven town reeve's burgage rent-roll, which names the holder of every house along the river, lists each one as held by its own resident householder, none by any moneylender.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The baptism register of the chapel by the river meadow enters one child of a journeyman weaver, giving the parents' dwelling as a lane beside the river meadow.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Brackmoor quarry master's cart book charges the Weavers' Guild for several cartloads of dressed stone delivered to the river meadow outside Loomhaven.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Loomhaven town auditor's sworn audit of the master weavers' wage books finds the sums paid to journeymen for each finished piece unchanged from earlier entries in the same books.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Loomhaven guildhall porter's hire book charges the journeymen's confraternity for the lower hall, booked for an open assembly of all its members before the guild election.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Loomhaven market-cross notary's register of hiring covenants enters journeymen's covenants with master weavers, each pricing a piece by a named loom in the master's shop, with differing sums between looms of one shop.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Loomhaven reed-maker's order book enters reeds ordered by the master weavers of Loomhaven cut to a dozen different widths, with fittings made to several builders' loom patterns.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "Wright Hamon Dale's bill book charges the Loomhaven cloth hall for mending two tenter frames that stand in the hall beside the sealers' bench.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "Cloth-searcher Wat Fenner's fee book bills merchants buying at the cloth hall by name for testing bolts they bought there, each bolt of every purchase entered and charged separately.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The sworn brokers' sale book of the Loomhaven cloth hall enters the foreign merchants' purchases as fully fulled cloth already dyed in finished colours, with no white or raw cloth among them.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Lübeck Hanse toll-house register enters bales of finished Loomhaven cloth with the finished-goods toll marked 'remitted under the Loomhaven compact', while finished cloth from other towns pays it.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The abbey sacristan's procession roll, which records the owner of every relic carried in the abbey's saint's-day procession, lists only relics from the abbey's own treasury and none lent by the Weavers' Guild.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Scrivener Giles Marrow's bill book charges the Weavers' Guild for writing out a fair copy of the Weavers' Guild charter clause on the guild chapel and the guild chapel relics.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Weavers' Guild wardens' ordinance book notes beside the charter's voting clauses that the guild never obtained letters patent, and enters a long run of masters seated under those clauses.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Loomhaven town clerk's copy-book of royal writs, kept to enter every writ the King's chancery sends the town, holds no chancery ruling about confirming town guild ordinances.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Loomhaven town custumal binds the weavers' quarter alehouses to give beds to soldiers of the Earl's levy whenever the Earl's bailiff issues billet tickets for them.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Loomhaven common pasture reeve's grazing ledger charges the Earl's marshal for fodder and grazing for horses of the Earl's levy kept on the town common.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The almoner's roll of Loomhaven's hospice for travellers records beds given to several farm families from the Earl's northern villages who arrived driving their cattle with them.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Loomhaven lodger-penny collector's roll enters lodger-penny sums received from weavers' quarter alehouse keepers by name for the days before the election, each with the collector's receipt mark beside it.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n4",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, journeymen squeezed by a third less pay are moderately readier to take a candidate's ale and promises of better rates in return for their votes. Should it not, journeymen still earning their old rates have less want for a free tankard or a promise, which moderately weakens any pull toward selling votes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would fall, multiplied by 0.3785; should it turn out false, they would rise, multiplied by 2.6421.",
+     "template": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, journeymen squeezed by a third less pay are moderately readier to take a candidate's ale and promises of better rates in return for their votes. Should it not, journeymen still earning their old rates have less want for a free tankard or a promise, which moderately weakens any pull toward selling votes."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, journeymen tied to a bloc vote settled in open assembly gain little from selling their votes one by one, which substantially narrows a buyer's chances. Should it not, journeymen free to vote as each one chooses can each be won over with a tankard or a promise, which considerably widens the opening for bought votes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise, multiplied by 4.723; should it turn out false, they would fall, multiplied by 0.2117.",
+     "template": "Taking “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, journeymen tied to a bloc vote settled in open assembly gain little from selling their votes one by one, which substantially narrows a buyer's chances. Should it not, journeymen free to vote as each one chooses can each be won over with a tankard or a promise, which considerably widens the opening for bought votes."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a relic oath sworn at the chapel before each vote makes journeymen think hard before taking ale or promises, which substantially narrows the room for buying votes. Should it not, voting in the hall with no oath to break leaves journeymen free to take gifts at no cost to their souls, which considerably widens the opening for bought votes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise, multiplied by 4.5254; should it turn out false, they would fall, multiplied by 0.221.",
+     "template": "Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a relic oath sworn at the chapel before each vote makes journeymen think hard before taking ale or promises, which substantially narrows the room for buying votes. Should it not, voting in the hall with no oath to break leaves journeymen free to take gifts at no cost to their souls, which considerably widens the opening for bought votes."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The rule that voting clauses needed royal confirmation also makes the relic oath against vote-buying look unenforceable, which bears on the election question by a route the model does not have."
+     },
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The condition that the charter's voting clauses were not binding without royal confirmation clearly also weakens the relic oath's effect on the election, but the model only lets it affect the relic loan."
+     },
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is a clumsy repeated word in one report, and one link introduces a voting hall that the case never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, levy soldiers drinking and sleeping in the weavers' quarter alehouses under the bailiff's eye leave a candidate no quiet room to treat journeymen, substantially cutting the scope for bought votes. Should it not, alehouses left free to journeymen give a candidate ready places to pour ale and make promises to voters, considerably widening the opening for bought votes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise, multiplied by 4.6202; should it turn out false, they would fall, multiplied by 0.2164.",
+     "template": "Taking “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election”: should it turn out true, the odds of “The Weavers' Guild election in Loomhaven was not carried by bought votes” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, levy soldiers drinking and sleeping in the weavers' quarter alehouses under the bailiff's eye leave a candidate no quiet room to treat journeymen, substantially cutting the scope for bought votes. Should it not, alehouses left free to journeymen give a candidate ready places to pour ale and make promises to voters, considerably widening the opening for bought votes."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, riverside shopkeepers and householders lose trade when journeymen earn a third less, and their defaults moderately add to the forfeited pledged houses a moneylender holds and can let cheaply. Should it not, with journeymen's pay unchanged, riverside shopkeepers and householders keep their trade and repay their loans, so moderately fewer pledged houses fall to a moneylender to let cheaply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river” would rise, multiplied by 3.1522; should it turn out false, they would fall, multiplied by 0.3172.",
+     "template": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, riverside shopkeepers and householders lose trade when journeymen earn a third less, and their defaults moderately add to the forfeited pledged houses a moneylender holds and can let cheaply. Should it not, with journeymen's pay unchanged, riverside shopkeepers and householders keep their trade and repay their loans, so moderately fewer pledged houses fall to a moneylender to let cheaply."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, cheap rooms let out along the river put low-rent beds within reach of journeymen's families, which substantially draws them into the riverside lanes. Should it not, without a landlord offering cheap riverside rooms, families find few beds they can afford by the meadow, which considerably cuts the pull to move there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would rise, multiplied by 3.4804; should it turn out false, they would fall, multiplied by 0.2873.",
+     "template": "Taking “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, cheap rooms let out along the river put low-rent beds within reach of journeymen's families, which substantially draws them into the riverside lanes. Should it not, without a landlord offering cheap riverside rooms, families find few beds they can afford by the meadow, which considerably cuts the pull to move there."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the moneylender's riverside houses stand in the lanes by the meadow outside town, which the case never says."
+     },
+     {
+      "id": "I15",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n1 -> n2 needs a fact neither claim states: The moneylender's houses along the river stand in the lanes beside the river meadow outside Loomhaven."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a dye-house going up on the meadow brings building and dyeing work close by, which moderately draws workers' families to rent in the lanes beside it. Should it not, with no works rising on the meadow, the riverside lanes offer no nearby work, so families have moderately less reason to move there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would rise, multiplied by 3.162; should it turn out false, they would fall, multiplied by 0.3163.",
+     "template": "Taking “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a dye-house going up on the meadow brings building and dyeing work close by, which moderately draws workers' families to rent in the lanes beside it. Should it not, with no works rising on the meadow, the riverside lanes offer no nearby work, so families have moderately less reason to move there."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a household earning a third less struggles to find the coin for a move and a fresh rent, which moderately keeps families where they already live. Should it not, journeymen still paid their old rates can afford the cost of moving and new rent, which moderately frees families to take rooms elsewhere.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would fall, multiplied by 0.2957; should it turn out false, they would rise, multiplied by 3.3815.",
+     "template": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a household earning a third less struggles to find the coin for a move and a fresh rent, which moderately keeps families where they already live. Should it not, journeymen still paid their old rates can afford the cost of moving and new rent, which moderately frees families to take rooms elsewhere."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The claim that a pay cut keeps families from moving sits uneasily beside the case's own remark that poorer families sought cheaper rooms at the town's edge."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Weavers' Guild election in Loomhaven was not carried by bought votes”: should it turn out true, the odds of “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a guildmaster who won the vote on his dye-house plan has members behind that plan and the guild chest to spend, moderately speeding a start on building. Should it not, a guildmaster who won with ale and promises owes his spending to those promises, and members are less behind the plan, which moderately holds back any building.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Weavers' Guild election in Loomhaven was not carried by bought votes”: should it turn out true, the odds of “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven” would rise, multiplied by 2.3728; should it turn out false, they would fall, multiplied by 0.4215.",
+     "template": "Taking “The Weavers' Guild election in Loomhaven was not carried by bought votes”: should it turn out true, the odds of “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a guildmaster who won the vote on his dye-house plan has members behind that plan and the guild chest to spend, moderately speeding a start on building. Should it not, a guildmaster who won with ale and promises owes his spending to those promises, and members are less behind the plan, which moderately holds back any building."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cut that hit every journeyman alike gives their confraternity a shared grievance, moderately pushing it to bind members to vote together as its assembly decides. Should it not, with pay left as it was, journeymen have less shared grievance to vote on, so the confraternity has moderately less cause to bind their votes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” would rise, multiplied by 2.9238; should it turn out false, they would fall, multiplied by 0.342.",
+     "template": "Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cut that hit every journeyman alike gives their confraternity a shared grievance, moderately pushing it to bind members to vote together as its assembly decides. Should it not, with pay left as it was, journeymen have less shared grievance to vote on, so the confraternity has moderately less cause to bind their votes."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n5",
+   "kind": "causal",
+   "description": "While “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” holds, the link is weakened. Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” holds, should “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third” hold, with rates set loom by loom, the cut is felt as each journeyman's own bargain with his master, so it mildly pushes the confraternity to bind members' votes. Should it not, pay left as it was removes a grievance that would have been felt loom by loom anyway, so the confraternity has mildly less cause to bind members' votes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” holds, the link is weakened. Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” would rise, multiplied by 1.554; should it turn out false, they would fall, multiplied by 0.6435.",
+     "template": "While “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” holds, the link is weakened. Taking “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third”: should it turn out true, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” holds, should “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third” hold, with rates set loom by loom, the cut is felt as each journeyman's own bargain with his master, so it mildly pushes the confraternity to bind members' votes. Should it not, pay left as it was removes a grievance that would have been felt loom by loom anyway, so the confraternity has mildly less cause to bind members' votes."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The master weavers' workshops in Loomhaven ran looms of many different widths and makes”: should it turn out true, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, looms of differing widths and makes turn out cloth at differing speeds, so masters have substantial cause to price each loom's work on its own. Should it not, looms of one width and make do the same work at the same pace, which considerably weakens any call to rate each loom on its own.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The master weavers' workshops in Loomhaven ran looms of many different widths and makes”: should it turn out true, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” would rise, multiplied by 4.9687; should it turn out false, they would fall, multiplied by 0.2013.",
+     "template": "Taking “The master weavers' workshops in Loomhaven ran looms of many different widths and makes”: should it turn out true, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, looms of differing widths and makes turn out cloth at differing speeds, so masters have substantial cause to price each loom's work on its own. Should it not, looms of one width and make do the same work at the same pace, which considerably weakens any call to rate each loom on its own."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds, the link is weakened. Taking “The master weavers' workshops in Loomhaven ran looms of many different widths and makes”: should it turn out true, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds, should “The master weavers' workshops in Loomhaven ran looms of many different widths and makes” hold, the mixed looms give masters a mild push toward rating each loom apart, though every piece leaves the cloth hall at one width whatever loom made it. Should it not, uniform looms remove that mild push toward separate loom rates, a smaller loss because the mixed looms' cloth would have been stretched to one width anyway.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds, the link is weakened. Taking “The master weavers' workshops in Loomhaven ran looms of many different widths and makes”: should it turn out true, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” would rise, multiplied by 2.0213; should it turn out false, they would fall, multiplied by 0.4947.",
+     "template": "While “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds, the link is weakened. Taking “The master weavers' workshops in Loomhaven ran looms of many different widths and makes”: should it turn out true, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds, should “The master weavers' workshops in Loomhaven ran looms of many different widths and makes” hold, the mixed looms give masters a mild push toward rating each loom apart, though every piece leaves the cloth hall at one width whatever loom made it. Should it not, uniform looms remove that mild push toward separate loom rates, a smaller loss because the mixed looms' cloth would have been stretched to one width anyway."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "It is unclear why stretching finished cloth to one width at the hall would weaken the link between mixed looms and loom-by-loom pay."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it”: should it turn out true, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” would fall by a moderate factor; should it turn out false, they would be unchanged. Should the cause hold, a seal put on only after each cloth is stretched to one standard width gives merchants a bolt of known measure, which moderately cuts their need to pay testers of their own. Should it not, the merchants' choice to hire private testers stays where it otherwise stood, with neither more nor less pull toward checking bolts themselves.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it”: should it turn out true, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” would fall, multiplied by 0.35; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it”: should it turn out true, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” would fall by a moderate factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, a seal put on only after each cloth is stretched to one standard width gives merchants a bolt of known measure, which moderately cuts their need to pay testers of their own. Should it not, the merchants' choice to hire private testers stays where it otherwise stood, with neither more nor less pull toward checking bolts themselves."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "causal",
+   "description": "While “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” holds, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” are unchanged whether or not “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds. While “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” holds, should “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” hold, the standard width behind the seal gives these buyers no useful assurance, since re-fulling at home changes each bolt's width, so the odds of merchants hiring private testers stay where they are. Should it not, unstretched cloth makes no difference to buyers who will re-full and re-dye it at home anyway, so the odds of merchants hiring private testers stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” holds, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” are unchanged, multiplied by 1, whether or not “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds.",
+     "template": "While “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” holds, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” are unchanged whether or not “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” holds.",
+     "fuzzy": "While “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” holds, should “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” hold, the standard width behind the seal gives these buyers no useful assurance, since re-fulling at home changes each bolt's width, so the odds of merchants hiring private testers stay where they are. Should it not, unstretched cloth makes no difference to buyers who will re-full and re-dye it at home anyway, so the odds of merchants hiring private testers stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate on foreign merchants reworking cloth is applied to all merchants' use of testers, which is a broader group than its reasoning covers."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “Loomhaven held a trade treaty with the Hanse cities letting finished Loomhaven cloth enter free of the Hanse toll on finished goods”: should it turn out true, the odds of “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, finished cloth that crosses into Hanse towns toll-free can be sold there as it leaves Loomhaven, which moderately cuts any reason to re-full and re-dye it abroad. Should it not, without the treaty, finished cloth pays the Hanse toll, so merchants moderately favour buying bolts short of final finish, entering toll-free as unfinished, to re-full and re-dye at home.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Loomhaven held a trade treaty with the Hanse cities letting finished Loomhaven cloth enter free of the Hanse toll on finished goods”: should it turn out true, the odds of “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” would fall, multiplied by 0.3818; should it turn out false, they would rise, multiplied by 2.6189.",
+     "template": "Taking “Loomhaven held a trade treaty with the Hanse cities letting finished Loomhaven cloth enter free of the Hanse toll on finished goods”: should it turn out true, the odds of “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, finished cloth that crosses into Hanse towns toll-free can be sold there as it leaves Loomhaven, which moderately cuts any reason to re-full and re-dye it abroad. Should it not, without the treaty, finished cloth pays the Hanse toll, so merchants moderately favour buying bolts short of final finish, entering toll-free as unfinished, to re-full and re-dye at home."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "The wording of n10 is about reworking finished cloth, but the rest of the case treats it as buying unfinished cloth, which confuses what its report shows."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is unclear whether buyers who 're-full and re-dye' cloth would buy finished or unfinished bolts, so the sale-book report's direction is muddied."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a charter that needs the relics in the chapel for every election oath gives the guild officers a moderate reason to keep them at home rather than send them out. Should it not, relics that serve no part in the voting are simply chapel ornaments, so guild officers feel moderately freer to lend them to the abbey for a procession.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” would fall, multiplied by 0.4263; should it turn out false, they would rise, multiplied by 2.3459.",
+     "template": "Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a charter that needs the relics in the chapel for every election oath gives the guild officers a moderate reason to keep them at home rather than send them out. Should it not, relics that serve no part in the voting are simply chapel ornaments, so guild officers feel moderately freer to lend them to the abbey for a procession."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The rule that voting clauses needed royal confirmation also makes the relic oath against vote-buying look unenforceable, which bears on the election question by a route the model does not have."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n12",
+   "kind": "causal",
+   "description": "While “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” holds, the link is weakened. Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” would fall by a faint factor; should it turn out false, they would rise by a faint factor. While “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” holds, should “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift” hold, the relic oath has no binding force until the King's letters patent confirm it, so guild officers have a slight reason to keep the relics home rather than lend them. Should it not, the relics are freed slightly for the abbey's procession, because an unconfirmed oath clause had given officers little reason to hold them in the chapel anyway.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” holds, the link is weakened. Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” would fall, multiplied by 0.8416; should it turn out false, they would rise, multiplied by 1.1881.",
+     "template": "While “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” holds, the link is weakened. Taking “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift”: should it turn out true, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” would fall by a faint factor; should it turn out false, they would rise by a faint factor.",
+     "fuzzy": "While “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” holds, should “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift” hold, the relic oath has no binding force until the King's letters patent confirm it, so guild officers have a slight reason to keep the relics home rather than lend them. Should it not, the relics are freed slightly for the abbey's procession, because an unconfirmed oath clause had given officers little reason to hold them in the chapel anyway."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The condition that the charter's voting clauses were not binding without royal confirmation clearly also weakens the relic oath's effect on the election, but the model only lets it affect the relic loan."
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Half of the n14 gate text talks about an oath clause in exactly the case where the charter has no such clause."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text explaining why the n14 condition weakens the link takes for granted that the King never confirmed the clauses, which the condition itself does not say."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The King's chancery had ruled that ordinances of town guilds needed royal confirmation before they could bind guild members”: should it turn out true, the odds of “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a chancery ruling that town guild ordinances bind members only after royal confirmation moderately pushes the weavers' voting clauses to wait on the King's letters patent before taking force. Should it not, with no such chancery ruling, guild ordinances can bind members as soon as the guild adopts them, which moderately loosens the hold of letters patent over the voting clauses.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The King's chancery had ruled that ordinances of town guilds needed royal confirmation before they could bind guild members”: should it turn out true, the odds of “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” would rise, multiplied by 2.42; should it turn out false, they would fall, multiplied by 0.4132.",
+     "template": "Taking “The King's chancery had ruled that ordinances of town guilds needed royal confirmation before they could bind guild members”: should it turn out true, the odds of “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a chancery ruling that town guild ordinances bind members only after royal confirmation moderately pushes the weavers' voting clauses to wait on the King's letters patent before taking force. Should it not, with no such chancery ruling, guild ordinances can bind members as soon as the guild adopts them, which moderately loosens the hold of letters patent over the voting clauses."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Earl's levy was mustered at Loomhaven before it marched north”: should it turn out true, the odds of “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a levy gathering inside Loomhaven needs beds in the town itself, which moderately pushes the bailiff to put soldiers up in the weavers' quarter alehouses. Should it not, a levy mustered away from Loomhaven has no men in town needing lodging, which moderately reduces any call to quarter soldiers in the quarter's alehouses.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Earl's levy was mustered at Loomhaven before it marched north”: should it turn out true, the odds of “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election” would rise, multiplied by 2.6596; should it turn out false, they would fall, multiplied by 0.376.",
+     "template": "Taking “The Earl's levy was mustered at Loomhaven before it marched north”: should it turn out true, the odds of “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a levy gathering inside Loomhaven needs beds in the town itself, which moderately pushes the bailiff to put soldiers up in the weavers' quarter alehouses. Should it not, a levy mustered away from Loomhaven has no men in town needing lodging, which moderately reduces any call to quarter soldiers in the quarter's alehouses."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The muster is never placed near the election, but the link needs it to fall in the days just before it."
+     },
+     {
+      "id": "I22",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n17 -> n16 needs a fact neither claim states: The levy's muster at Loomhaven took place in the days just before the guild election."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Raiders from beyond the northern border crossed into the Earl's lands and burned farms there”: should it turn out true, the odds of “The Earl's levy was mustered at Loomhaven before it marched north” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, raiders burning the Earl's farms push him to call out his levy in haste at whichever of his towns can feed and lodge it, substantially favouring a muster at Loomhaven before marching north. Should it not, with no raid on the Earl's lands, there is considerably less call to gather his levy in haste at a town like Loomhaven and march it north.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Raiders from beyond the northern border crossed into the Earl's lands and burned farms there”: should it turn out true, the odds of “The Earl's levy was mustered at Loomhaven before it marched north” would rise, multiplied by 4.4281; should it turn out false, they would fall, multiplied by 0.2258.",
+     "template": "Taking “Raiders from beyond the northern border crossed into the Earl's lands and burned farms there”: should it turn out true, the odds of “The Earl's levy was mustered at Loomhaven before it marched north” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, raiders burning the Earl's farms push him to call out his levy in haste at whichever of his towns can feed and lodge it, substantially favouring a muster at Loomhaven before marching north. Should it not, with no raid on the Earl's lands, there is considerably less call to gather his levy in haste at a town like Loomhaven and march it north."
+    },
+    "issues": [
+     {
+      "id": "I21",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from the raid to a muster at Loomhaven doesn't explain why the raid would make Loomhaven the chosen town."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election”: should it turn out true, the odds of “Alehouse keepers in the weavers' quarter had paying lodgers in their upper rooms in the days before the election” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, billeted soldiers fill the upper rooms on the bailiff's order, leaving keepers little space to let to paying guests, which substantially cuts the chance of paying lodgers. Should it not, with no soldiers taking the beds, keepers have their upper rooms free to let for coin, which considerably improves the chance they have paying lodgers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election”: should it turn out true, the odds of “Alehouse keepers in the weavers' quarter had paying lodgers in their upper rooms in the days before the election” would fall, multiplied by 0.2629; should it turn out false, they would rise, multiplied by 3.8044.",
+     "template": "Taking “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election”: should it turn out true, the odds of “Alehouse keepers in the weavers' quarter had paying lodgers in their upper rooms in the days before the election” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, billeted soldiers fill the upper rooms on the bailiff's order, leaving keepers little space to let to paying guests, which substantially cuts the chance of paying lodgers. Should it not, with no soldiers taking the beds, keepers have their upper rooms free to let for coin, which considerably improves the chance they have paying lodgers."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is never said whether billeted soldiers paid for their beds, which leaves unclear whether billeting crowds out paying lodgers or creates them."
+     },
+     {
+      "id": "I19",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The case does not say whether billeted soldiers paid for their beds, which matters for whether billeting rules out paying lodgers."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river” fall by a overwhelming factor. Given this, a full roll of riverside holders that names no moneylender as owner of any house there leaves almost no room for one letting rooms in his own houses, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “A Loomhaven moneylender began letting out cheap rooms in houses he owned along the river” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a full roll of riverside holders that names no moneylender as owner of any house there leaves almost no room for one letting rooms in his own houses, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old trade and legal terms are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” rise by a faint factor. Given this, the entry raises the claim's odds only faintly, since one family's address says nothing of renting and could reflect a household long settled there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” rise, multiplied by 1.202.",
+     "template": "Given the report on file, the odds of “Journeymen's families took up rented rooms in the lanes beside the river meadow outside Loomhaven” rise by a faint factor.",
+     "fuzzy": "Given this, the entry raises the claim's odds only faintly, since one family's address says nothing of renting and could reflect a household long settled there."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven” rise by a moderate factor. Given this, the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven” rise, multiplied by 3.1064.",
+     "template": "Given the report on file, the odds of “The Weavers' Guild began building a new dye-house on the river meadow outside Loomhaven” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The quarry's record of stone delivered to the meadow reads a step stronger than the moderate support the model gives it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third” fall by a overwhelming factor. Given this, a sworn check of the masters' own wage books leaves little room for a cut of a third to go unrecorded, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The master weavers of Loomhaven cut the piece rates they paid journeymen by a third” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn check of the masters' own wage books leaves little room for a cut of a third to go unrecorded, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” rise by a faint factor. Given this, an open assembly called before the vote fits members being bound by its decision, but they could as easily meet just to discuss candidates, so the odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” rise, multiplied by 1.3002.",
+     "template": "Given the report on file, the odds of “The journeymen's confraternity bound its members to cast their guild election votes as the confraternity's open assembly decided” rise by a faint factor.",
+     "fuzzy": "Given this, an open assembly called before the vote fits members being bound by its decision, but they could as easily meet just to discuss candidates, so the odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” rise by a substantial factor. Given this, a notary's register is careful and covenants tied loom by loom fit separate rates well, though personal bargaining could explain some differences, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” rise, multiplied by 4.8858.",
+     "template": "Given the report on file, the odds of “Loomhaven's master weavers set journeymen's piece rates separately for each loom rather than by one common schedule” rise by a substantial factor.",
+     "fuzzy": "Given this, a notary's register is careful and covenants tied loom by loom fit separate rates well, though personal bargaining could explain some differences, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The master weavers' workshops in Loomhaven ran looms of many different widths and makes” rise by a dramatic factor. Given this, a reed-maker cuts each reed and fitting to suit the loom it will serve, so such varied orders from working shops raise the claim's odds very strongly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The master weavers' workshops in Loomhaven ran looms of many different widths and makes” rise, multiplied by 9.8061.",
+     "template": "Given the report on file, the odds of “The master weavers' workshops in Loomhaven ran looms of many different widths and makes” rise by a dramatic factor.",
+     "fuzzy": "Given this, a reed-maker cuts each reed and fitting to suit the loom it will serve, so such varied orders from working shops raise the claim's odds very strongly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” rise by a faint factor. Given this, tenter frames near the sealers' bench show some cloth may have been stretched there, but they could serve drying or occasional use, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” rise, multiplied by 1.1948.",
+     "template": "Given the report on file, the odds of “Loomhaven's cloth sealers stretched all finished cloth to one standard width at the cloth hall before sealing it” rise by a faint factor.",
+     "fuzzy": "Given this, tenter frames near the sealers' bench show some cloth may have been stretched there, but they could serve drying or occasional use, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” rise by a powerful factor. Given this, a hired tester's own fee book records the private hiring itself, bolt by bolt, and little else would produce such entries, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” rise, multiplied by 7.7707.",
+     "template": "Given the report on file, the odds of “Merchants buying cloth at the Loomhaven cloth hall hired private testers to inspect each bolt they bought” rise by a powerful factor.",
+     "fuzzy": "Given this, a hired tester's own fee book records the private hiring itself, bolt by bolt, and little else would produce such entries, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” fall by a weak factor. Given this, merchants planning to re-full and re-dye would more likely buy white cloth, though finished cloth can still be reworked, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” fall, multiplied by 0.6935.",
+     "template": "Given the report on file, the odds of “Foreign merchants trading at the Loomhaven cloth hall bought cloth to re-full and re-dye in their own towns” fall by a weak factor.",
+     "fuzzy": "Given this, merchants planning to re-full and re-dye would more likely buy white cloth, though finished cloth can still be reworked, so the claim's odds fall weakly."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The sale book showing only finished cloth reads somewhat stronger against reworking than the weak effect the model gives it."
+     },
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "The wording of n10 is about reworking finished cloth, but the rest of the case treats it as buying unfinished cloth, which confuses what its report shows."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is unclear whether buyers who 're-full and re-dye' cloth would buy finished or unfinished bolts, so the sale-book report's direction is muddied."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Loomhaven held a trade treaty with the Hanse cities letting finished Loomhaven cloth enter free of the Hanse toll on finished goods” rise by a overwhelming factor. Given this, this raises the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Loomhaven held a trade treaty with the Hanse cities letting finished Loomhaven cloth enter free of the Hanse toll on finished goods” rise, multiplied by 27.5166.",
+     "template": "Given the report on file, the odds of “Loomhaven held a trade treaty with the Hanse cities letting finished Loomhaven cloth enter free of the Hanse toll on finished goods” rise by a overwhelming factor.",
+     "fuzzy": "Given this, this raises the claim's odds overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is a clumsy repeated word in one report, and one link introduces a voting hall that the case never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” fall by a overwhelming factor. Given this, the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Weavers' Guild lent its chapel relics to the abbey to be carried in the abbey's saint's-day procession” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift” rise by a weak factor. Given this, a charter clause joining the guild chapel and its relics fits a rule for sworn voting there, but it could cover only their upkeep, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift” rise, multiplied by 1.4768.",
+     "template": "Given the report on file, the odds of “The Weavers' Guild charter had journeymen cast their election votes in the guild chapel after swearing on its relics that they had taken no gift” rise by a weak factor.",
+     "fuzzy": "Given this, a charter clause joining the guild chapel and its relics fits a rule for sworn voting there, but it could cover only their upkeep, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” fall by a overwhelming factor. Given this, the guild's own wardens kept and applied the clauses for many masterships with no letters patent ever held, which is very hard to square with the claim, so its odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Clauses on voting in the Weavers' Guild charter took binding force only once the King's letters patent confirmed them” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the guild's own wardens kept and applied the clauses for many masterships with no letters patent ever held, which is very hard to square with the claim, so its odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The rule that voting clauses needed royal confirmation also makes the relic oath against vote-buying look unenforceable, which bears on the election question by a route the model does not have."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The King's chancery had ruled that ordinances of town guilds needed royal confirmation before they could bind guild members” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The King's chancery had ruled that ordinances of town guilds needed royal confirmation before they could bind guild members” fall, multiplied by 0.3276.",
+     "template": "Given the report on file, the odds of “The King's chancery had ruled that ordinances of town guilds needed royal confirmation before they could bind guild members” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election” rise by a weak factor. Given this, a standing duty to house the levy makes the alehouses the bailiff's ready choice for billets, but it shows no billeting at any given time, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election” rise, multiplied by 1.407.",
+     "template": "Given the report on file, the odds of “The Earl's bailiff quartered soldiers of the levy in the alehouses of the weavers' quarter in the days before the election” rise by a weak factor.",
+     "fuzzy": "Given this, a standing duty to house the levy makes the alehouses the bailiff's ready choice for billets, but it shows no billeting at any given time, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old trade and legal terms are left unexplained for a lay reader."
+     },
+     {
+      "id": "I19",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The case does not say whether billeted soldiers paid for their beds, which matters for whether billeting rules out paying lodgers."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Earl's levy was mustered at Loomhaven before it marched north” rise by a weak factor. Given this, the charge fits the levy gathering at the town, but horses resting while passing through or sent on ahead would leave the same entry, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Earl's levy was mustered at Loomhaven before it marched north” rise, multiplied by 1.5188.",
+     "template": "Given the report on file, the odds of “The Earl's levy was mustered at Loomhaven before it marched north” rise by a weak factor.",
+     "fuzzy": "Given this, the charge fits the levy gathering at the town, but horses resting while passing through or sent on ahead would leave the same entry, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Raiders from beyond the northern border crossed into the Earl's lands and burned farms there” rise by a faint factor. Given this, farm families coming south with their stock fits flight from raiders, but debt, a failed harvest or a market journey could bring them too, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Raiders from beyond the northern border crossed into the Earl's lands and burned farms there” rise, multiplied by 1.2267.",
+     "template": "Given the report on file, the odds of “Raiders from beyond the northern border crossed into the Earl's lands and burned farms there” rise by a faint factor.",
+     "fuzzy": "Given this, farm families coming south with their stock fits flight from raiders, but debt, a failed harvest or a market journey could bring them too, so the claim's odds rise faintly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "Northern farm families fleeing with their cattle reads as stronger evidence of a raid than the faint weight the model gives it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Alehouse keepers in the weavers' quarter had paying lodgers in their upper rooms in the days before the election” rise by a dramatic factor. Given this, the lodger penny falls on keepers who let beds for money; receipted payments from these keepers for those days are hard to explain otherwise, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Alehouse keepers in the weavers' quarter had paying lodgers in their upper rooms in the days before the election” rise, multiplied by 8.9349.",
+     "template": "Given the report on file, the odds of “Alehouse keepers in the weavers' quarter had paying lodgers in their upper rooms in the days before the election” rise by a dramatic factor.",
+     "fuzzy": "Given this, the lodger penny falls on keepers who let beds for money; receipted payments from these keepers for those days are hard to explain otherwise, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is never said whether billeted soldiers paid for their beds, which leaves unclear whether billeting crowds out paying lodgers or creates them."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n5",
+     "n13",
+     "n16"
+    ],
+    "baseline": 0.08979712709132638,
+    "weights": {
+     "n4": -2.803320979146655,
+     "n5": 4.479430071803149,
+     "n13": 4.356119476412793,
+     "n16": 4.41594020710888
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4"
+    ],
+    "baseline": 0.33277243419059543,
+    "weights": {
+     "n4": 3.312741929309206
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n4"
+    ],
+    "baseline": 0.4997812034567171,
+    "weights": {
+     "n1": 3.5985059523457243,
+     "n3": 3.3216986928662617,
+     "n4": -3.5153458026384032
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.3700026919719791,
+    "weights": {
+     "n0": 2.4931293352531476
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6990265480344192,
+     0.3009734519655808
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n6"
+    ],
+    "baseline": 0.43427713817974195,
+    "weights": {
+     "n4": 3.095719319127831,
+     "n6": 0.0
+    },
+    "gates": [
+     {
+      "source": "n6",
+      "modulates": "n4",
+      "weight_when_gated": 1.2720509149581054
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7",
+     "n8"
+    ],
+    "baseline": 0.4067335854022476,
+    "weights": {
+     "n7": 4.625757050773155,
+     "n8": 0.0
+    },
+    "gates": [
+     {
+      "source": "n8",
+      "modulates": "n7",
+      "weight_when_gated": 2.030609071902206
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8950167990076249,
+     0.1049832009923751
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.532155498169735,
+     0.46784450183026505
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8",
+     "n10"
+    ],
+    "baseline": 0.43530447423219154,
+    "weights": {
+     "n8": -1.5145441232847372,
+     "n10": 0.0
+    },
+    "gates": [
+     {
+      "source": "n10",
+      "modulates": "n8",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.395855224730148,
+    "weights": {
+     "n11": -2.7779280722876485
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8014708801735785,
+     0.19852911982642155
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13",
+     "n14"
+    ],
+    "baseline": 0.24477353280364256,
+    "weights": {
+     "n13": -2.460249702227692,
+     "n14": 0.0
+    },
+    "gates": [
+     {
+      "source": "n14",
+      "modulates": "n13",
+      "weight_when_gated": -0.497420750951336
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6406803830558967,
+     0.3593196169441033
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n15"
+    ],
+    "baseline": 0.4973926667480042,
+    "weights": {
+     "n15": 2.5500491236418292
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6239107836725266,
+     0.3760892163274734
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.344538758940147,
+    "weights": {
+     "n17": 2.82240677175438
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18"
+    ],
+    "baseline": 0.47564661399177527,
+    "weights": {
+     "n18": 4.293397354975796
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6439795574896957,
+     0.3560204425103043
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.240908860646748,
+    "weights": {
+     "n16": -3.855330950400017
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9350064424154746,
+      0.0649935575845254
+     ],
+     [
+      0.9987001288483095,
+      0.0012998711516905082
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7624307276323481,
+      0.23756927236765196
+     ],
+     [
+      0.7144343014143983,
+      0.28556569858560166
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9302137757439994,
+      0.0697862242560006
+     ],
+     [
+      0.7832153218676439,
+      0.21678467813235616
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.7631495011167228,
+      0.23685049888327725
+     ],
+     [
+      0.9952629900223344,
+      0.004737009977665546
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8761254727114952,
+      0.12387452728850476
+     ],
+     [
+      0.8389327410873486,
+      0.16106725891265136
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7973720898786933,
+      0.20262791012130668
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8990424807550698,
+      0.1009575192449302
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.8219339769606797,
+      0.17806602303932031
+     ],
+     [
+      0.7872476391610401,
+      0.21275236083895993
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8725989335665343,
+      0.12740106643346574
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8519523192036595,
+      0.14804768079634048
+     ],
+     [
+      0.89732772406758,
+      0.10267227593242005
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9640217620375169,
+      0.03597823796248309
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9442183968538805,
+      0.055781603146119435
+     ],
+     [
+      0.9988843679370776,
+      0.001115632062922389
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9359062117233593,
+      0.06409378827664067
+     ],
+     [
+      0.9053458699546079,
+      0.09465413004539217
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.7529123442921457,
+      0.24708765570785432
+     ],
+     [
+      0.9950582468858429,
+      0.0049417531141570875
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.7846361094600557,
+      0.21536389053994429
+     ],
+     [
+      0.9294367515427622,
+      0.07056324845723788
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9533135847127936,
+      0.046686415287206406
+     ],
+     [
+      0.9343108454467368,
+      0.06568915455326314
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9597098817275406,
+      0.04029011827245948
+     ],
+     [
+      0.938806497443363,
+      0.061193502556637004
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9110189151170491,
+      0.08898108488295092
+     ],
+     [
+      0.8908459125844536,
+      0.1091540874155464
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8891981719048659,
+      0.11080182809513402
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

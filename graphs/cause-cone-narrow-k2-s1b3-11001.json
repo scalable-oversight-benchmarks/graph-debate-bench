@@ -1,0 +1,2113 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11001",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11001,
+  "spec": {
+   "structures": [
+    {
+     "n": 3,
+     "m": 0,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.5533333333333333,
+    0.5666666666666667
+   ],
+   "target_A": [
+    0.3625,
+    0.44820048133989093
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "The astronomers of Tarsk split over a faint light near the Hunter's Crown, seen only since the Great Glass got its new lens; the Observatory board asks whether the Sandry glassworks ground that lens from a blank its inspector had rejected.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n11->n12"
+    ],
+    "reports_renumbered": [
+     "n10-ve",
+     "n6-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n12"
+     ],
+     "links": [
+      "n1->n0",
+      "n1->n2",
+      "n11->n10",
+      "n11->n12",
+      "n3->n0",
+      "n4->n5"
+     ],
+     "reports": [
+      "n10-ve",
+      "n18-ve",
+      "n19-ve",
+      "n6-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n10",
+      "n12",
+      "n6"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected",
+   "description": "This is the question in dispute. The setting: The astronomers of Tarsk split over a faint light near the Hunter's Crown, seen only since the Great Glass got its new lens; the Observatory board asks whether the Sandry glassworks ground that lens from a blank its inspector had rejected. Before anything else is revealed, it is as likely as not to be true. Glassworks of this kind sometimes ground a rejected blank anyway and just as often broke it up for remelting, so this stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: The astronomers of Tarsk split over a faint light near the Hunter's Crown, seen only since the Great Glass got its new lens; the Observatory board asks whether the Sandry glassworks ground that lens from a blank its inspector had rejected. Before anything else is revealed, it has a probability of 0.56 of being true.",
+     "template": "This is the question in dispute. The setting: The astronomers of Tarsk split over a faint light near the Hunter's Crown, seen only since the Great Glass got its new lens; the Observatory board asks whether the Sandry glassworks ground that lens from a blank its inspector had rejected. Before anything else is revealed, it is as likely as not to be true.",
+     "fuzzy": "Glassworks of this kind sometimes ground a rejected blank anyway and just as often broke it up for remelting, so this stands at an even chance."
+    }
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Flint melts for large lens blanks often failed, and a cracked pot or iron-stained sand were the usual causes in glassworks of this kind, so this is likely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.75 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Flint melts for large lens blanks often failed, and a cracked pot or iron-stained sand were the usual causes in glassworks of this kind, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The green-glass sale to Kell partly explains why the Pell cullet yard has no entry, so the two reports are not fully independent."
+     },
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The explanation is about money left over rather than about whether a new melt costs more than the contract."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Big flint melts for telescope lenses used costly lead and fuel, and glassworks took such orders on thin margins, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8366 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Big flint melts for telescope lenses used costly lead and fuel, and glassworks took such orders on thin margins, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The explanation is about money left over rather than about whether a new melt costs more than the contract."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Makers of great lenses usually bargained to be paid for each attempt, not just the finished piece, so a bare fixed price like this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2153 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Makers of great lenses usually bargained to be paid for each attempt, not just the finished piece, so a bare fixed price like this is unlikely."
+    }
+   }
+  },
+  {
+   "id": "n4",
+   "name": "A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This starts as unlikely: well-fired clay pots usually held through a whole melt, and a crack bad enough to spill the glass was an occasional mishap.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3117 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This starts as unlikely: well-fired clay pots usually held through a whole melt, and a crack bad enough to spill the glass was an occasional mishap."
+    }
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Flint furnaces of this kind were routinely let down to patch worn walls and crowns, so an unbroken firing through a whole large order like this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0857 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Flint furnaces of this kind were routinely let down to patch worn walls and crowns, so an unbroken firing through a whole large order like this is very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: builders often cut a drain for spilled glass below the pots, since without one it had to wait until the furnace was let down and cooled.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7067 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: builders often cut a drain for spilled glass below the pots, since without one it had to wait until the furnace was let down and cooled."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says the glassworks used the cut-down Tarsk edition, yet the gate depends on it."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate about the abridged Tarsk edition assumes, without saying so, that Sandry built from that edition."
+     },
+     {
+      "id": "I9",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n7 -> n6 needs a fact neither claim states: Hessel's furnace manual's plans include a tap channel through the pot arch that drains spilled melt while the furnace stays hot."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Few furnace builders worked to a printed manual; most flint furnaces were laid out by local masons from habit and the shape of the site, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3635 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Few furnace builders worked to a printed manual; most flint furnaces were laid out by local masons from habit and the shape of the site, so this starts out unlikely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says the glassworks used the cut-down Tarsk edition, yet the gate depends on it."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate about the abridged Tarsk edition assumes, without saying so, that Sandry built from that edition."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is an even chance going in: provincial reprints of trade manuals were often shortened to save paper, yet chapters on furnace building were what many buyers wanted.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.467 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is an even chance going in: provincial reprints of trade manuals were often shortened to save paper, yet chapters on furnace building were what many buyers wanted."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The idea that cutting one chapter frees the reprint from the publisher's rights is asserted rather than explained, which is thin support for such a strong effect."
+     },
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says the glassworks used the cut-down Tarsk edition, yet the gate depends on it."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate about the abridged Tarsk edition assumes, without saying so, that Sandry built from that edition."
+     },
+     {
+      "id": "I10",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Printing-trade terms in this branch are not explained in plain words."
+     },
+     {
+      "id": "I14",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The court-roll report hints at facts about the publisher's rights beyond simply whether a fee was paid."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Printers who reissued another house's trade manual usually paid its publisher some fee for the text, even between cities, so a free reprint like this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.218 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Printers who reissued another house's trade manual usually paid its publisher some fee for the text, even between cities, so a free reprint like this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The idea that cutting one chapter frees the reprint from the publisher's rights is asserted rather than explained, which is thin support for such a strong effect."
+     },
+     {
+      "id": "I10",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Printing-trade terms in this branch are not explained in plain words."
+     },
+     {
+      "id": "I14",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The court-roll report hints at facts about the publisher's rights beyond simply whether a fee was paid."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Privilege entries for a trade manual could name its title, plates, chapters and author in many combinations, so an entry with exactly this form is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0736 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Privilege entries for a trade manual could name its title, plates, chapters and author in many combinations, so an entry with exactly this form is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the manual's privilege came under the new ordinance, which the case never says."
+     },
+     {
+      "id": "I8",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n11 -> n10 needs a fact neither claim states: Hessel's privilege was granted under the new ordinance, i.e. after it came into force, while the manual was not yet in print."
+     },
+     {
+      "id": "I10",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Printing-trade terms in this branch are not explained in plain words."
+     },
+     {
+      "id": "I14",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The court-roll report hints at facts about the publisher's rights beyond simply whether a fee was paid."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "A new Velm ducal ordinance confined printing privileges granted under it to works already in print.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Ducal printing ordinances were split fairly evenly between protecting reissues of books already in print and rewarding new works, which gives this a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5706 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Ducal printing ordinances were split fairly evenly between protecting reissues of books already in print and rewarding new works, which gives this a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the manual's privilege came under the new ordinance, which the case never says."
+     },
+     {
+      "id": "I10",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Printing-trade terms in this branch are not explained in plain words."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Printing apprentices were often passed to another master when theirs died or fell into debt, since guilds expected indentures to be finished, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.621 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Printing apprentices were often passed to another master when theirs died or fell into debt, since guilds expected indentures to be finished, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Printing-trade terms in this branch are not explained in plain words."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Velm printers' guild opened a register of indentures transferred from one printing house to another.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A separate register like this is unlikely: printers' guilds usually wrote a change of master into their general apprentice roll rather than opening a new book for it.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3891 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A separate register like this is unlikely: printers' guilds usually wrote a change of master into their general apprentice roll rather than opening a new book for it."
+    }
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Iron in common sand often tinted flint glass green, but careful glassworks usually picked or washed their sand clean, which leaves this as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5391 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Iron in common sand often tinted flint glass green, but careful glassworks usually picked or washed their sand clean, which leaves this as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The green-glass sale to Kell partly explains why the Pell cullet yard has no entry, so the two reports are not fully independent."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the bad sand came from the Orrin pit, but no claim says so."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Sandry glassworks stopped buying its batch sand from the Orrin pit.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Glassworks often changed sand suppliers as pits were worked out or carting costs rose, so a move away from one pit like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.809 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Glassworks often changed sand suppliers as pits were worked out or carting costs rose, so a move away from one pit like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the bad sand came from the Orrin pit, but no claim says so."
+     },
+     {
+      "id": "I11",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The toll ledger still shows some sand carts going to Sandry, which partly cuts against the claim that it stopped buying."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Observatory board's budget carried a salaried post of glass examiner.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Observatories that ran a large telescope usually kept someone on paid staff to test and check their lenses, so a standing post like this is likely to appear in the accounts.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7269 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Observatories that ran a large telescope usually kept someone on paid staff to test and check their lenses, so a standing post like this is likely to appear in the accounts."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "n16's starting text talks about the accounts instead of the post itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Buyers of a great telescope lens commonly kept their own examiner at the works for the whole order, to watch each melt and blank, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9209 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Buyers of a great telescope lens commonly kept their own examiner at the works for the whole order, to watch each melt and blank, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The report shows the examiner being signed in at the gate each day, which suggests he did not live at the works, yet it is scored as near-proof that he did."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Observatory's old refractor lens, made by the Brennor works, showed veins in its glass after it was mounted.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Older large lenses often hid faint veins that only showed once mounted and tried on stars, while many stayed clear, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4289 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Older large lenses often hid faint veins that only showed once mounted and tried on stars, while many stayed clear, so this is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Tarsk city council raised the annual grant it paid to the Observatory.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. City councils usually kept their grants to learned bodies at a fixed sum and seldom voted them more, so a rise like this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2602 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "City councils usually kept their grants to learned bodies at a fixed sum and seldom voted them more, so a rise like this is improbable."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Pell cullet yard's purchase book, which lists the broken glass it buys from the district's works, has no entry for flint cullet from the Sandry glassworks.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Varn lead merchants' price book quotes the red lead and potash for one flint melt the size of a great lens blank at over half the Sandry glassworks' Observatory contract sum.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Observatory bursar's cash book enters two separate sums paid to the Sandry glassworks for the Great Glass lens, the second marked only \"further, on account\".",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Dunmore fireclay potters' order book lists one new melting pot made and sent to the Sandry glassworks while the Great Glass lens order was open.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Sandry ward fire-warden's night-round book notes glow and smoke from the Sandry glassworks' flint furnace stack at every round while the Great Glass lens order was open.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Corran firebrick masons' bill book charges the Sandry glassworks for laying its flint furnace's pot arch in plain courses, with no item for cutting a channel.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Quill Lane bookseller's sales ledger enters a copy of Hessel's furnace manual sold to the Sandry glassworks and charged to its furnace account.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Tarsk Academy library catalogue's collation of its Tarsk edition of Hessel's furnace manual notes chapters numbered eleven then thirteen, and a text cross-reference to 'chapter twelve, of the pot arch'.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Tarsk magistrates' court roll enters a suit by the Velm publisher against the Tarsk printer, claiming the full sum due for the text of Hessel's furnace manual, with nothing credited as received.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Velm book fair's printed list of new titles enters Hessel's furnace manual as \"under privilege in all its chapters and plates\".",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Velm ducal chancery's petition roll marks several privilege requests for unprinted manuscripts as refused \"under the new ordinance,\" each petitioner told to return with a printed copy.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Harl Street printing house's board-and-lodging book enters several apprentices taken in from another Velm printing house, each listed with his first master's name and the years left on his articles.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Velm bookbinder Oswin Tare's day book charges the Velm printers' guild for ruling and binding a folio lettered 'Register of Indentures Transferred Between Houses'.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Kell bottle-makers' receipt book enters a load of green-tinted lump glass bought from the Sandry glassworks while the Great Glass lens order was open.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Orrin road toll-house ledger shows sand carts entered as bound for the Sandry glassworks thinning out in its later pages, though a few still appear.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Tarsk sworn accountants' audit of the Observatory board's budget lists every salaried post by title and wage, naming astronomers, computers, instrument-keeper and porter, with no glass examiner.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Sandry glassworks gate-porter's pass book signs in the same glass examiner, bearing the Observatory board's warrant, on every working day the Great Glass lens order was open.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Tarsk lens grinder Mattias Fen's work book charges the Observatory for passing a blade edge across its Brennor works refractor lens's focused light, and sketches curling shadow bands seen there.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Tarsk city rate-collectors' levy notice adds a new penny to each household's city rate, set down as \"towards the Observatory's enlarged allowance from the council\".",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a lost melt leaves the works with no good blanks of its own casting, so blanks already set aside become a considerable draw for grinding the lens on schedule. Should it not, a melt not lost to a cracked pot or tainted sand more often supplies passed blanks ready to grind, substantially reducing any need to reach for one the inspector turned away.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise, multiplied by 4.1674; should it turn out false, they would fall, multiplied by 0.24.",
+     "template": "Taking “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a lost melt leaves the works with no good blanks of its own casting, so blanks already set aside become a considerable draw for grinding the lens on schedule. Should it not, a melt not lost to a cracked pot or tainted sand more often supplies passed blanks ready to grind, substantially reducing any need to reach for one the inspector turned away."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a works facing a loss on a fresh melt has a considerable money reason to grind from a blank already in stock, even one the inspector turned away. Should it not, a fresh melt paid for within the contract takes away most of the money pull toward using a turned-away blank, substantially lessening the chance of it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise, multiplied by 3.5518; should it turn out false, they would fall, multiplied by 0.2815.",
+     "template": "Taking “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a works facing a loss on a fresh melt has a considerable money reason to grind from a blank already in stock, even one the inspector turned away. Should it not, a fresh melt paid for within the contract takes away most of the money pull toward using a turned-away blank, substantially lessening the chance of it."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a fixed price paying nothing for a blank the inspector turns away leaves grinding it into the lens the works' chief way to recover its cost, a considerable pull. Should it not, where the Observatory pays for spoiled work, a rejected blank can be billed and set aside, which substantially weakens any pull toward grinding it into the lens.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise, multiplied by 3.6864; should it turn out false, they would fall, multiplied by 0.2713.",
+     "template": "Taking “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a fixed price paying nothing for a blank the inspector turns away leaves grinding it into the lens the works' chief way to recover its cost, a considerable pull. Should it not, where the Observatory pays for spoiled work, a rejected blank can be billed and set aside, which substantially weakens any pull toward grinding it into the lens."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a board examiner living at the works can watch which blanks go to the grinding bench, which moderately lowers the chance a blank the inspector turned away is ground for the lens. Should it not, with no board examiner on the premises, the choice of blank for grinding rests with the works' own staff, a moderate opening for putting a turned-away blank on the bench.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would fall, multiplied by 0.2955; should it turn out false, they would rise, multiplied by 3.3845.",
+     "template": "Taking “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order”: should it turn out true, the odds of “The Sandry glassworks ground the Great Glass's new lens from a blank its inspector had rejected” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a board examiner living at the works can watch which blanks go to the grinding bench, which moderately lowers the chance a blank the inspector turned away is ground for the lens. Should it not, with no board examiner on the premises, the choice of blank for grinding rests with the works' own staff, a moderate opening for putting a turned-away blank on the bench."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n1",
+   "kind": "constitutive",
+   "description": "“A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” is sufficient for “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: if it holds, so does that claim, which can still hold without it. A melting pot cracking in the furnace and spilling the flint melt on its own guarantees that the Sandry glassworks lost its Great Glass blank melt to a cracked pot.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” is sufficient for “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” is sufficient for “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "A melting pot cracking in the furnace and spilling the flint melt on its own guarantees that the Sandry glassworks lost its Great Glass blank melt to a cracked pot."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n1",
+   "kind": "constitutive",
+   "description": "“Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks” is sufficient for “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: if it holds, so does that claim, which can still hold without it. Iron in the batch sand turning the flint melt green and unfit for lens blanks on its own guarantees that the Sandry glassworks lost its Great Glass blank melt to tainted sand.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks” is sufficient for “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks” is sufficient for “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "Iron in the batch sand turning the flint melt green and unfit for lens blanks on its own guarantees that the Sandry glassworks lost its Great Glass blank melt to tainted sand."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, the lost melt used up batch and fuel already paid from the contract sum, so a fresh casting draws on what remains, mildly pushing its cost past the contract. Should it not, with the melt not lost to a cracked pot or tainted sand, its batch and fuel are less often wasted, mildly easing a fresh casting's cost against the contract.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise, multiplied by 2.0144; should it turn out false, they would fall, multiplied by 0.4964.",
+     "template": "Taking “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, the lost melt used up batch and fuel already paid from the contract sum, so a fresh casting draws on what remains, mildly pushing its cost past the contract. Should it not, with the melt not lost to a cracked pot or tainted sand, its batch and fuel are less often wasted, mildly easing a fresh casting's cost against the contract."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The explanation is about money left over rather than about whether a new melt costs more than the contract."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a fixed price with no allowance for spoiled melts pays the same sum however many melts the job takes, so a recast moderately more often runs past what the contract pays. Should it not, where the contract adds payment for spoiled melts, part of a fresh casting is charged back to the Observatory, moderately lowering the odds it costs more than the contract pays.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise, multiplied by 2.447; should it turn out false, they would fall, multiplied by 0.4087.",
+     "template": "Taking “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a fixed price with no allowance for spoiled melts pays the same sum however many melts the job takes, so a recast moderately more often runs past what the contract pays. Should it not, where the contract adds payment for spoiled melts, part of a fresh casting is charged back to the Observatory, moderately lowering the odds it costs more than the contract pays."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cracked pot has to be replaced with a newly made and fired one before any recast, and that added outlay moderately raises the chance a fresh melt costs more than the contract pays. Should it not, with the pots whole and fit for reuse, a recast needs no new pot made and fired, which moderately lowers the chance its cost runs past the contract.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise, multiplied by 2.9322; should it turn out false, they would fall, multiplied by 0.341.",
+     "template": "Taking “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt”: should it turn out true, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cracked pot has to be replaced with a newly made and fired one before any recast, and that added outlay moderately raises the chance a fresh melt costs more than the contract pays. Should it not, with the pots whole and fit for reuse, a recast needs no new pot made and fired, which moderately lowers the chance its cost runs past the contract."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt”: should it turn out true, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a cracked pot can be swapped while the furnace stays hot, but its spilled melt is usually cleared from a cooled furnace, considerably cutting its chance of staying lit. Should it not, with no pot broken and no spilled glass to clear, the furnace has much less reason to be let down, substantially improving its chance of staying lit throughout.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt”: should it turn out true, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” would fall, multiplied by 0.2335; should it turn out false, they would rise, multiplied by 4.2823.",
+     "template": "Taking “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt”: should it turn out true, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a cracked pot can be swapped while the furnace stays hot, but its spilled melt is usually cleared from a cooled furnace, considerably cutting its chance of staying lit. Should it not, with no pot broken and no spilled glass to clear, the furnace has much less reason to be let down, substantially improving its chance of staying lit throughout."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n5",
+   "kind": "causal",
+   "description": "While “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” holds, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” are unchanged whether or not “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” holds. While “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” holds, should “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” hold, the spilled melt drains out through the tap channel while the furnace stays hot, so the crack gives no reason to let it cool, and the furnace's odds of staying lit stay where they are. Should it not, the lack of a spill changes nothing, since the tap channel would have drained any spilled melt without a cooling-down anyway, so the furnace's odds of staying lit stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” holds, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” are unchanged, multiplied by 1, whether or not “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” holds.",
+     "template": "While “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” holds, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” are unchanged whether or not “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” holds.",
+     "fuzzy": "While “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” holds, should “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” hold, the spilled melt drains out through the tap channel while the furnace stays hot, so the crack gives no reason to let it cool, and the furnace's odds of staying lit stay where they are. Should it not, the lack of a spill changes nothing, since the tap channel would have drained any spilled melt without a cooling-down anyway, so the furnace's odds of staying lit stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual”: should it turn out true, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, masons working from Hessel's plans copy his pot arch and its drainage layout, a moderate push toward building a tap channel that drains spilled melt while the furnace stays hot. Should it not, masons working without Hessel's plans fall back on local habit, where a tap channel through the pot arch for hot draining is less often built, moderately lowering its odds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual”: should it turn out true, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” would rise, multiplied by 3.0541; should it turn out false, they would fall, multiplied by 0.3274.",
+     "template": "Taking “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual”: should it turn out true, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, masons working from Hessel's plans copy his pot arch and its drainage layout, a moderate push toward building a tap channel that drains spilled melt while the furnace stays hot. Should it not, masons working without Hessel's plans fall back on local habit, where a tap channel through the pot arch for hot draining is less often built, moderately lowering its odds."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says the glassworks used the cut-down Tarsk edition, yet the gate depends on it."
+     },
+     {
+      "id": "I9",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n7 -> n6 needs a fact neither claim states: Hessel's furnace manual's plans include a tap channel through the pot arch that drains spilled melt while the furnace stays hot."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” are unchanged whether or not “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” holds. While “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds, should “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” hold, the masons find no pot arch chapter in the abridged plans and build that part from local habit, so the tap channel's odds stay where they are. Should it not, masons without the manual build the pot arch from local habit, just as the abridged plans would have left them doing, so the tap channel's odds stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” are unchanged, multiplied by 1, whether or not “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” holds.",
+     "template": "While “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” are unchanged whether or not “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” holds.",
+     "fuzzy": "While “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds, should “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” hold, the masons find no pot arch chapter in the abridged plans and build that part from local habit, so the tap channel's odds stay where they are. Should it not, masons without the manual build the pot arch from local habit, just as the abridged plans would have left them doing, so the tap channel's odds stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate about the abridged Tarsk edition assumes, without saying so, that Sandry built from that edition."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch”: should it turn out true, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” would rise by a dramatic factor; should it turn out false, they would be unchanged. Should the cause hold, a cut-down text with a whole chapter left out can be printed as a fresh work outside the Velm publisher's rights, very strongly favouring that no fee changed hands. Should it not, a full Tarsk edition leaves the odds of the printer paying the Velm publisher nothing just where they stood.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch”: should it turn out true, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” would rise, multiplied by 11.1146; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch”: should it turn out true, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” would rise by a dramatic factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, a cut-down text with a whole chapter left out can be printed as a fresh work outside the Velm publisher's rights, very strongly favouring that no fee changed hands. Should it not, a full Tarsk edition leaves the odds of the printer paying the Velm publisher nothing just where they stood."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The idea that cutting one chapter frees the reprint from the publisher's rights is asserted rather than explained, which is thin support for such a strong effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "causal",
+   "description": "While “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” holds, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” are unchanged whether or not “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds. While “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” holds, should “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” hold, dropping the pot arch chapter does not take the edition outside a privilege tied to the title and plates, so the odds of no fee being paid stay where they are. Should it not, a full text falls under the same title and plate privilege as a cut-down one, so the odds of the printer paying no fee stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” holds, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” are unchanged, multiplied by 1, whether or not “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds.",
+     "template": "While “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” holds, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” are unchanged whether or not “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” holds.",
+     "fuzzy": "While “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” holds, should “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” hold, dropping the pot arch chapter does not take the edition outside a privilege tied to the title and plates, so the odds of no fee being paid stay where they are. Should it not, a full text falls under the same title and plate privilege as a cut-down one, so the odds of the printer paying no fee stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “A new Velm ducal ordinance confined printing privileges granted under it to works already in print”: should it turn out true, the odds of “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a privilege limited to works already in print gets entered against the printed text itself, contents and all, considerably cutting the chance the manual's entry named only title and plates. Should it not, without that limit, a privilege can be granted before the text is set, entered against its title and engraved plates, substantially favouring an entry with no chapter list.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A new Velm ducal ordinance confined printing privileges granted under it to works already in print”: should it turn out true, the odds of “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” would fall, multiplied by 0.2068; should it turn out false, they would rise, multiplied by 4.8363.",
+     "template": "Taking “A new Velm ducal ordinance confined printing privileges granted under it to works already in print”: should it turn out true, the odds of “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a privilege limited to works already in print gets entered against the printed text itself, contents and all, considerably cutting the chance the manual's entry named only title and plates. Should it not, without that limit, a privilege can be granted before the text is set, entered against its title and engraved plates, substantially favouring an entry with no chapter list."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the manual's privilege came under the new ordinance, which the case never says."
+     },
+     {
+      "id": "I8",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n11 -> n10 needs a fact neither claim states: Hessel's privilege was granted under the new ordinance, i.e. after it came into force, while the manual was not yet in print."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “A new Velm ducal ordinance confined printing privileges granted under it to works already in print”: should it turn out true, the odds of “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no protected rights to new, unprinted works, Velm houses lose much of their secure presswork and somewhat more often pass their apprentices to other masters. Should it not, where privileges still reach unprinted works, Velm houses keep their protected new titles and enough presswork for their apprentices, somewhat lessening any need to bind them elsewhere.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A new Velm ducal ordinance confined printing privileges granted under it to works already in print”: should it turn out true, the odds of “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures” would rise, multiplied by 3.2028; should it turn out false, they would fall, multiplied by 0.3122.",
+     "template": "Taking “A new Velm ducal ordinance confined printing privileges granted under it to works already in print”: should it turn out true, the odds of “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no protected rights to new, unprinted works, Velm houses lose much of their secure presswork and somewhat more often pass their apprentices to other masters. Should it not, where privileges still reach unprinted works, Velm houses keep their protected new titles and enough presswork for their apprentices, somewhat lessening any need to bind them elsewhere."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures”: should it turn out true, the odds of “The Velm printers' guild opened a register of indentures transferred from one printing house to another” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, apprentices passed between Velm houses leave the guild with disputed terms and masters to track, a moderate push toward opening a book to enter each transfer. Should it not, with apprentices staying with the masters who first bound them, the guild has little transfer business to keep track of, moderately lessening any call for such a register.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures”: should it turn out true, the odds of “The Velm printers' guild opened a register of indentures transferred from one printing house to another” would rise, multiplied by 2.5278; should it turn out false, they would fall, multiplied by 0.3956.",
+     "template": "Taking “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures”: should it turn out true, the odds of “The Velm printers' guild opened a register of indentures transferred from one printing house to another” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, apprentices passed between Velm houses leave the guild with disputed terms and masters to track, a moderate push toward opening a book to enter each transfer. Should it not, with apprentices staying with the masters who first bound them, the guild has little transfer business to keep track of, moderately lessening any call for such a register."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks”: should it turn out true, the odds of “The Sandry glassworks stopped buying its batch sand from the Orrin pit” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a melt spoiled green by iron in the sand gives the works a powerful reason to drop the pit that supplied it and look for cleaner sand. Should it not, with no melt turned green by its sand, the works has far less reason to leave its supplier, steeply cutting the chance it stops buying there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks”: should it turn out true, the odds of “The Sandry glassworks stopped buying its batch sand from the Orrin pit” would rise, multiplied by 5.2863; should it turn out false, they would fall, multiplied by 0.1892.",
+     "template": "Taking “Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks”: should it turn out true, the odds of “The Sandry glassworks stopped buying its batch sand from the Orrin pit” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a melt spoiled green by iron in the sand gives the works a powerful reason to drop the pit that supplied it and look for cleaner sand. Should it not, with no melt turned green by its sand, the works has far less reason to leave its supplier, steeply cutting the chance it stops buying there."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the bad sand came from the Orrin pit, but no claim says so."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Tarsk city council raised the annual grant it paid to the Observatory”: should it turn out true, the odds of “The Observatory board's budget carried a salaried post of glass examiner” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a larger yearly grant leaves the board money to spare for standing salaries, a moderate push toward keeping a paid glass examiner on its books. Should it not, a grant held at its old sum leaves the board fewer spare funds for new salaried posts, moderately lessening the chance an examiner's post was carried.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Tarsk city council raised the annual grant it paid to the Observatory”: should it turn out true, the odds of “The Observatory board's budget carried a salaried post of glass examiner” would rise, multiplied by 2.973; should it turn out false, they would fall, multiplied by 0.3364.",
+     "template": "Taking “The Tarsk city council raised the annual grant it paid to the Observatory”: should it turn out true, the odds of “The Observatory board's budget carried a salaried post of glass examiner” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a larger yearly grant leaves the board money to spare for standing salaries, a moderate push toward keeping a paid glass examiner on its books. Should it not, a grant held at its old sum leaves the board fewer spare funds for new salaried posts, moderately lessening the chance an examiner's post was carried."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The Observatory board's budget carried a salaried post of glass examiner”: should it turn out true, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a paid examiner already on the board's books can be posted to live at the Sandry works for the whole order, considerably helping the board keep its own man there. Should it not, with no salaried examiner's post, the board would have to find and pay someone from other funds to live at the works for the whole order, substantially weakening that arrangement.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Observatory board's budget carried a salaried post of glass examiner”: should it turn out true, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” would rise, multiplied by 3.7091; should it turn out false, they would fall, multiplied by 0.2696.",
+     "template": "Taking “The Observatory board's budget carried a salaried post of glass examiner”: should it turn out true, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a paid examiner already on the board's books can be posted to live at the Sandry works for the whole order, considerably helping the board keep its own man there. Should it not, with no salaried examiner's post, the board would have to find and pay someone from other funds to live at the works for the whole order, substantially weakening that arrangement."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The Observatory's old refractor lens, made by the Brennor works, showed veins in its glass after it was mounted”: should it turn out true, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a board once let down by veins in the Brennor works' glass has a powerful reason to station its own examiner at Sandry for the whole lens order. Should it not, with the old Brennor lens free of veins once mounted, the board has far less cause to keep its own examiner at Sandry, steeply cutting that chance.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Observatory's old refractor lens, made by the Brennor works, showed veins in its glass after it was mounted”: should it turn out true, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” would rise, multiplied by 5.633; should it turn out false, they would fall, multiplied by 0.1775.",
+     "template": "Taking “The Observatory's old refractor lens, made by the Brennor works, showed veins in its glass after it was mounted”: should it turn out true, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a board once let down by veins in the Brennor works' glass has a powerful reason to station its own examiner at Sandry for the whole lens order. Should it not, with the old Brennor lens free of veins once mounted, the board has far less cause to keep its own examiner at Sandry, steeply cutting that chance."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand” fall by a faint factor. Given this, a lost melt is often sold off as cullet, but works also remelt or dump spoiled glass themselves, so the empty entry lowers the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand” fall, multiplied by 0.8731.",
+     "template": "Given the report on file, the odds of “The Sandry glassworks lost its flint melt for the Great Glass blanks to one of two failures: a cracked melting pot or iron-tainted batch sand” fall by a faint factor.",
+     "fuzzy": "Given this, a lost melt is often sold off as cullet, but works also remelt or dump spoiled glass themselves, so the empty entry lowers the claim's odds only faintly."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The green-glass sale to Kell partly explains why the Pell cullet yard has no entry, so the two reports are not fully independent."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” rise by a weak factor. Given this, the batch alone taking that much of the contract sum makes a fresh melt with fuel and labour more likely to exceed it, but list prices often go unpaid, so the odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” rise, multiplied by 1.5055.",
+     "template": "Given the report on file, the odds of “Casting a fresh flint melt for the Great Glass lens would have cost the Sandry glassworks more than its Observatory contract paid” rise by a weak factor.",
+     "fuzzy": "Given this, the batch alone taking that much of the contract sum makes a fresh melt with fuel and labour more likely to exceed it, but list prices often go unpaid, so the odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts” fall by a weak factor. Given this, a second, loosely labelled payment fits a price that could grow with the work, though staged payments of one agreed sum read alike, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts” fall, multiplied by 0.636.",
+     "template": "Given the report on file, the odds of “The Observatory's contract for the Great Glass lens set a fixed price, with no allowance to Sandry for spoiled melts” fall by a weak factor.",
+     "fuzzy": "Given this, a second, loosely labelled payment fits a price that could grow with the work, though staged payments of one agreed sum read alike, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” rise by a faint factor. Given this, glassworks replace worn melting pots as routine upkeep, so a single new pot order raises the claim's odds only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” rise, multiplied by 1.067.",
+     "template": "Given the report on file, the odds of “A melting pot cracked in the Sandry glassworks' furnace during the flint melt for the Great Glass blanks, spilling the melt” rise by a faint factor.",
+     "fuzzy": "Given this, glassworks replace worn melting pots as routine upkeep, so a single new pot order raises the claim's odds only slightly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” rise by a overwhelming factor. Given this, a warden checking that stack each night would hardly miss the cold stack a furnace cooling-down leaves for days, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” rise, multiplied by 18.0528.",
+     "template": "Given the report on file, the odds of “The Sandry glassworks' flint furnace stayed lit without a cooling-down for as long as the Great Glass lens order ran” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a warden checking that stack each night would hardly miss the cold stack a furnace cooling-down leaves for days, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” fall, multiplied by 0.3359.",
+     "template": "Given the report on file, the odds of “The Sandry glassworks' flint furnace was built with a tap channel through its pot arch that drained spilled melt out of the furnace while it stayed hot” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” rise by a weak factor. Given this, a works that buys the manual on its furnace account may well have built from it, but it could also buy it for reference, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” rise, multiplied by 1.5237.",
+     "template": "Given the report on file, the odds of “The Sandry glassworks' flint furnace was built to the plans in Hessel's furnace manual” rise by a weak factor.",
+     "fuzzy": "Given this, a works that buys the manual on its furnace account may well have built from it, but it could also buy it for reference, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says the glassworks used the cut-down Tarsk edition, yet the gate depends on it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” rise by a dramatic factor. Given this, a library collation counts a volume chapter by chapter, and a skipped number that the book itself names for the pot arch is very hard to explain apart from cutting, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” rise, multiplied by 10.0441.",
+     "template": "Given the report on file, the odds of “The Tarsk edition of Hessel's furnace manual was an abridgement that left out Hessel's chapter on building the pot arch” rise by a dramatic factor.",
+     "fuzzy": "Given this, a library collation counts a volume chapter by chapter, and a skipped number that the book itself names for the pot arch is very hard to explain apart from cutting, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Printing-trade terms in this branch are not explained in plain words."
+     },
+     {
+      "id": "I14",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The court-roll report hints at facts about the publisher's rights beyond simply whether a fee was paid."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” rise by a powerful factor. Given this, this raises the claim's odds powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” rise, multiplied by 7.8242.",
+     "template": "Given the report on file, the odds of “The Tarsk printer of Hessel's furnace manual paid the Velm publisher of the manual no fee for the text” rise by a powerful factor.",
+     "fuzzy": "Given this, this raises the claim's odds powerfully."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The court-roll report hints at facts about the publisher's rights beyond simply whether a fee was paid."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” fall by a weak factor. Given this, the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” fall, multiplied by 0.6635.",
+     "template": "Given the report on file, the odds of “The Velm publisher's privilege for Hessel's furnace manual was entered against the manual's title and engraved copper plates, with no list of its chapters” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The court-roll report hints at facts about the publisher's rights beyond simply whether a fee was paid."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A new Velm ducal ordinance confined printing privileges granted under it to works already in print” rise by a substantial factor. Given this, refusals that cite the new ordinance and ask for a printed copy fit the claim closely, though a clerk's own habit could explain some, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A new Velm ducal ordinance confined printing privileges granted under it to works already in print” rise, multiplied by 4.9785.",
+     "template": "Given the report on file, the odds of “A new Velm ducal ordinance confined printing privileges granted under it to works already in print” rise by a substantial factor.",
+     "fuzzy": "Given this, refusals that cite the new ordinance and ask for a printed copy fit the claim closely, though a clerk's own habit could explain some, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures” rise by a powerful factor. Given this, a house's own lodging book would rarely list boys with their first master and unfinished articles unless it had taken them over mid-term, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures” rise, multiplied by 5.3143.",
+     "template": "Given the report on file, the odds of “Apprentices of Velm printing houses were bound over to other printing houses to serve out their indentures” rise by a powerful factor.",
+     "fuzzy": "Given this, a house's own lodging book would rarely list boys with their first master and unfinished articles unless it had taken them over mid-term, so the claim's odds rise powerfully."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Printing-trade terms in this branch are not explained in plain words."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Velm printers' guild opened a register of indentures transferred from one printing house to another” rise by a dramatic factor. Given this, a binder's charge to the guild for a book made up under that exact heading raises the claim's odds dramatically, though an ordered book could still have sat unused.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Velm printers' guild opened a register of indentures transferred from one printing house to another” rise, multiplied by 11.5322.",
+     "template": "Given the report on file, the odds of “The Velm printers' guild opened a register of indentures transferred from one printing house to another” rise by a dramatic factor.",
+     "fuzzy": "Given this, a binder's charge to the guild for a book made up under that exact heading raises the claim's odds dramatically, though an ordered book could still have sat unused."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks” rise by a faint factor. Given this, the claim's odds rise faintly, since a glassworks may sell off green lump glass from ordinary bottle or window melts that have nothing to do with flint for lens blanks.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks” rise, multiplied by 1.2515.",
+     "template": "Given the report on file, the odds of “Iron in the batch sand turned the Sandry glassworks' flint melt for the Great Glass blanks green, leaving it unfit for lens blanks” rise by a faint factor.",
+     "fuzzy": "Given this, the claim's odds rise faintly, since a glassworks may sell off green lump glass from ordinary bottle or window melts that have nothing to do with flint for lens blanks."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The green-glass sale to Kell partly explains why the Pell cullet yard has no entry, so the two reports are not fully independent."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Sandry glassworks stopped buying its batch sand from the Orrin pit” rise by a faint factor. Given this, fewer carts through one toll-house could come from another road, larger loads or slack trade, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Sandry glassworks stopped buying its batch sand from the Orrin pit” rise, multiplied by 1.2146.",
+     "template": "Given the report on file, the odds of “The Sandry glassworks stopped buying its batch sand from the Orrin pit” rise by a faint factor.",
+     "fuzzy": "Given this, fewer carts through one toll-house could come from another road, larger loads or slack trade, so the claim's odds rise faintly."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The toll ledger still shows some sand carts going to Sandry, which partly cuts against the claim that it stopped buying."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Observatory board's budget carried a salaried post of glass examiner” fall by a overwhelming factor. Given this, a sworn audit that sets out each salaried post and wage is very unlikely to leave out a standing salary, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Observatory board's budget carried a salaried post of glass examiner” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Observatory board's budget carried a salaried post of glass examiner” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn audit that sets out each salaried post and wage is very unlikely to leave out a standing salary, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” rise by a overwhelming factor. Given this, a porter's daily entries under the board's own warrant are hard to put down to anything other than a resident examiner, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” rise, multiplied by 44.4231.",
+     "template": "Given the report on file, the odds of “The Observatory board kept a glass examiner of its own in residence at the Sandry glassworks throughout the lens order” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a porter's daily entries under the board's own warrant are hard to put down to anything other than a resident examiner, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The report shows the examiner being signed in at the gate each day, which suggests he did not live at the works, yet it is scored as near-proof that he did."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Observatory's old refractor lens, made by the Brennor works, showed veins in its glass after it was mounted” rise by a dramatic factor. Given this, a blade edge passed across focused light shows uneven glass as shadows, and curling bands are the common mark of veins, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Observatory's old refractor lens, made by the Brennor works, showed veins in its glass after it was mounted” rise, multiplied by 8.6317.",
+     "template": "Given the report on file, the odds of “The Observatory's old refractor lens, made by the Brennor works, showed veins in its glass after it was mounted” rise by a dramatic factor.",
+     "fuzzy": "Given this, a blade edge passed across focused light shows uneven glass as shadows, and curling bands are the common mark of veins, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Tarsk city council raised the annual grant it paid to the Observatory” rise by a dramatic factor. Given this, the city's own collectors would hardly post and gather a new public levy labelled for an enlarged Observatory allowance by clerical slip or for another purpose, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Tarsk city council raised the annual grant it paid to the Observatory” rise, multiplied by 12.8693.",
+     "template": "Given the report on file, the odds of “The Tarsk city council raised the annual grant it paid to the Observatory” rise by a dramatic factor.",
+     "fuzzy": "Given this, the city's own collectors would hardly post and gather a new public levy labelled for an enlarged Observatory allowance by clerical slip or for another purpose, so the claim's odds rise dramatically."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n2",
+     "n3",
+     "n17"
+    ],
+    "baseline": 0.0731653719971934,
+    "weights": {
+     "n1": 4.1183194284515885,
+     "n2": 3.6570794788438246,
+     "n3": 3.764462930408915,
+     "n17": -3.517853617420315
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n4"
+     },
+     {
+      "node": "n14"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n4"
+    ],
+    "baseline": 0.26154337477394896,
+    "weights": {
+     "n1": 2.0206746880127637,
+     "n3": 2.5820033358403576,
+     "n4": 3.104004363783364
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7847123375591527,
+     0.21528766244084732
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6883025205039428,
+     0.3116974794960572
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n6"
+    ],
+    "baseline": 0.28636042509059256,
+    "weights": {
+     "n4": -4.196792956145478,
+     "n6": 0.0
+    },
+    "gates": [
+     {
+      "source": "n6",
+      "modulates": "n4",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7",
+     "n8"
+    ],
+    "baseline": 0.44098679553268333,
+    "weights": {
+     "n7": 3.2214874779234517,
+     "n8": 0.0
+    },
+    "gates": [
+     {
+      "source": "n8",
+      "modulates": "n7",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6365145965010649,
+     0.3634854034989351
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5329636216580966,
+     0.46703637834190337
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8",
+     "n10"
+    ],
+    "baseline": 0.2180284389844352,
+    "weights": {
+     "n8": 3.4743837596672664,
+     "n10": 0.0
+    },
+    "gates": [
+     {
+      "source": "n10",
+      "modulates": "n8",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.2775633603140165,
+    "weights": {
+     "n11": -4.547782715782889
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4294345994470554,
+     0.5705654005529446
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.33843516360511977,
+    "weights": {
+     "n11": 3.358628115779978
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.20128146618852094,
+    "weights": {
+     "n12": 2.675799440887338
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4608744268202437,
+     0.5391255731797563
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.4449035392692738,
+    "weights": {
+     "n14": 4.804526570012952
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n19"
+    ],
+    "baseline": 0.4724086695777673,
+    "weights": {
+     "n19": 3.1437940162028006
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16",
+     "n18"
+    ],
+    "baseline": 0.3577825126884014,
+    "weights": {
+     "n16": 3.782145691663227,
+     "n18": 4.987827794729021
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5710957181529793,
+     0.4289042818470207
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7398000770052173,
+     0.2601999229947827
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9433210501599496,
+      0.0566789498400504
+     ],
+     [
+      0.9505147492707379,
+      0.04948525072926212
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9508697692760119,
+      0.049130230723988116
+     ],
+     [
+      0.9260324565354874,
+      0.07396754346451259
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8560148663308434,
+      0.14398513366915652
+     ],
+     [
+      0.9084282700591411,
+      0.09157172994085898
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.6516942707045563,
+      0.3483057292954437
+     ],
+     [
+      0.6283602695573756,
+      0.37163973044262444
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9451608421543248,
+      0.05483915784567521
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.6863147041265467,
+      0.31368529587345323
+     ],
+     [
+      0.8946320906260071,
+      0.10536790937399289
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9359421616415233,
+      0.06405783835847671
+     ],
+     [
+      0.9023976467148088,
+      0.09760235328519122
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9014347530692978,
+      0.09856524693070219
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8734692525968933,
+      0.12653074740310669
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9247634352298213,
+      0.07523656477017875
+     ],
+     [
+      0.9500805585321661,
+      0.04991944146783391
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.80114392276271,
+      0.1988560772372901
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8137087287787402,
+      0.18629127122125974
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9141534433978167,
+      0.08584655660218328
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9289897758918724,
+      0.07101022410812766
+     ],
+     [
+      0.9111307933674939,
+      0.08886920663250603
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.8366503800250229,
+      0.1633496199749771
+     ],
+     [
+      0.801599777762982,
+      0.19840022223701798
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.837934947308876,
+      0.1620650526911241
+     ],
+     [
+      0.9967586989461775,
+      0.0032413010538224823
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9777143201005871,
+      0.022285679899412828
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8853066751230091,
+      0.11469332487699087
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9230726095037498,
+      0.07692739049625014
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

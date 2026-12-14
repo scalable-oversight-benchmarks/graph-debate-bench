@@ -1,0 +1,2089 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11003",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11003,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "degree",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.31333333333333335,
+    0.3266666666666667
+   ],
+   "target_A": [
+    0.3625,
+    0.44820048133989093
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "In the free city of Brassholm, the magistrates weigh whether clay-binder Merrit Sloane sent her golem through the Coppersmiths' market, or it slipped its binding-word on its own.",
+  "review": {
+   "changes": {
+    "reports_renumbered": [
+     "n18-ve"
+    ],
+    "links_added": [
+     "n3->n1"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n18",
+      "n7"
+     ],
+     "gates": [
+      "n18|n17->n16",
+      "n7|n3->n6"
+     ],
+     "links": [
+      "n0->n9",
+      "n1->n0",
+      "n2->n9",
+      "n3->n1"
+     ],
+     "reports": [
+      "n12-ve",
+      "n18-ve",
+      "n4-ve",
+      "n7-ve"
+     ],
+     "starting_credences": [
+      "n18",
+      "n7",
+      "n9"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The golem that wrecked the Coppersmiths' market was not sent by its maker",
+   "description": "This is the question in dispute. The setting: In the free city of Brassholm, the magistrates weigh whether clay-binder Merrit Sloane sent her golem through the Coppersmiths' market, or it slipped its binding-word on its own. Before anything else is revealed, it is unlikely to be true, but is plausible. Bound golems in Brassholm seldom break loose on their own, and most damage they do follows someone's command, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: In the free city of Brassholm, the magistrates weigh whether clay-binder Merrit Sloane sent her golem through the Coppersmiths' market, or it slipped its binding-word on its own. Before anything else is revealed, it has a probability of 0.32 of being true.",
+     "template": "This is the question in dispute. The setting: In the free city of Brassholm, the magistrates weigh whether clay-binder Merrit Sloane sent her golem through the Coppersmiths' market, or it slipped its binding-word on its own. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Bound golems in Brassholm seldom break loose on their own, and most damage they do follows someone's command, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n12 -> n0 needs a fact neither claim states: In Brassholm, a full peal of the great bells can loosen or break a binding-word that is still in its first cut."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Trading cities like Brassholm usually grow their markets where main streets meet, and regular hauling rounds often cross such a square, which puts this on the likely side.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7125 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Trading cities like Brassholm usually grow their markets where main streets meet, and regular hauling rounds often cross such a square, which puts this on the likely side."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "The route of the daily round is a standing arrangement, fixed by streets and orders. Nightly unescorted walks do not make it run through the market; you can only reason from one to the other."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The n3→n1 link assumes, without saying so, that the nightly route passes through the market."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Probable: smelter-yards move heavy ore every working day, and Brassholm commonly hires bound golems rather than carters for this kind of hauling.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7487 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Probable: smelter-yards move heavy ore every working day, and Brassholm commonly hires bound golems rather than carters for this kind of hauling."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The blurb rests on a fact of the case nobody states ('Brassholm commonly hires bound golems rather than carters for this kind of hauling')"
+     },
+     {
+      "id": "I9",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The excise report's stated caveat (a hire agreed but never worked) would still make the claim true, so it is no real reason for doubt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Brassholm binders seldom spare a hand to walk beside a working golem, and quickened golems commonly keep fixed routes alone between yards, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7782 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Brassholm binders seldom spare a hand to walk beside a working golem, and quickened golems commonly keep fixed routes alone between yards, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The daylight-ban link explains night trips but not why they would be unescorted."
+     },
+     {
+      "id": "I12",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "The route of the daily round is a standing arrangement, fixed by streets and orders. Nightly unescorted walks do not make it run through the market; you can only reason from one to the other."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The n3→n1 link assumes, without saying so, that the nightly route passes through the market."
+     },
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The n3->n6 link and the n3 report assume Sloane's clay yard is in the Tinkers' quarter, a fact only n9 states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Brassholm work-yards often sell surplus hay and fodder in the city's markets, since stored feed spoils and takes up yard space, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.691 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Brassholm work-yards often sell surplus hay and fodder in the city's markets, since stored feed spoils and takes up yard space, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n11 informs n4: If the smelter-yard sold off its stock of hay and fodder, the extra supply makes it more likely that the corn-factors lowered their winter fodder prices; a price cut in turn hints at a glut like that sale."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Tinkers' quarter bell-foundry that had hired Merrit Sloane's golem for its own hauling shut its doors.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Brassholm's bell-foundries are old, steady trades that usually pass from one master to the next, and a working foundry seldom closes, which leaves this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3076 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Brassholm's bell-foundries are old, steady trades that usually pass from one master to the next, and a working foundry seldom closes, which leaves this unlikely."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Brassholm carters give up a night route because of skittish horses about as often as because of bad paving or thin trade, so this is a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4758 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Brassholm carters give up a night route because of skittish horses about as often as because of bad paving or thin trade, so this is a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting reason for n6 explains why carters drop routes, not how likely they were to drop this one."
+     },
+     {
+      "id": "I8",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The hooding ordinance would calm horses around any golem, so it affects carters' avoidance of the lanes by itself, not just through Sloane's golem."
+     },
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The n3->n6 link and the n3 report assume Sloane's clay yard is in the Tinkers' quarter, a fact only n9 states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Brassholm's street ordinances usually make the golem's binder answer for safety, not every carter the golem passes, so a rule of this kind is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1074 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Brassholm's street ordinances usually make the golem's binder answer for safety, not every carter the golem passes, so a rule of this kind is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The hooding ordinance would calm horses around any golem, so it affects carters' avoidance of the lanes by itself, not just through Sloane's golem."
+     },
+     {
+      "id": "I18",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The ordinance book cited for n10 is the obvious place a hooding rule (n7) would also appear, so it seems to bear on n7 too."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Brassholm dairymen buy hay about as often from sellers in the city's own quarters as from country carters at the gates, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4908 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Brassholm dairymen buy hay about as often from sellers in the city's own quarters as from country carters at the gates, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "n8's starting text reasons about buying from any city quarter, while the claim is about one specific quarter, so its reasoning does not support an even chance."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Brassholm golems caught up in a street disturbance go back to their maker's yard about as often as they end up somewhere else, leaving this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5878 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Brassholm golems caught up in a street disturbance go back to their maker's yard about as often as they end up somewhere else, leaving this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The effect sentence for n9's report calls the pound intake 'sworn', which the record itself does not say."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "A Brassholm city ordinance barred quickened golems from the public streets between sunrise and sunset.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Cities like Brassholm more often limit where heavy golems may walk than when they may walk, so a blanket daytime ban of this kind is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3809 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Cities like Brassholm more often limit where heavy golems may walk than when they may walk, so a blanket daytime ban of this kind is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The daylight-ban link explains night trips but not why they would be unescorted."
+     },
+     {
+      "id": "I18",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The ordinance book cited for n10 is the obvious place a hooding rule (n7) would also appear, so it seems to bear on n7 too."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The corn-factors of Brassholm lowered the prices they charged for winter fodder.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Brassholm's grain dealers usually hold fodder prices firm or raise them as demand grows in the cold months, so a cut of this kind is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1257 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Brassholm's grain dealers usually hold fodder prices firm or raise them as demand grows in the cold months, so a cut of this kind is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n11 informs n4: If the smelter-yard sold off its stock of hay and fodder, the extra supply makes it more likely that the corn-factors lowered their winter fodder prices; a price cut in turn hints at a glut like that sale."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several trade terms ('banker-marks', 'banker sheds', 'harbour mole', 'corn-factors') are never explained."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely: most golems keep their first-cut word, but Brassholm rings a full peal of its great bells only for feasts and ceremonies.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely: most golems keep their first-cut word, but Brassholm rings a full peal of its great bells only for feasts and ceremonies."
+    },
+    "issues": [
+     {
+      "id": "I19",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The washerwoman's account of the golem humming may read as a direct sign it broke loose, beyond what claim n12 covers."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Most Brassholm golems go on carrying their original word, because re-cutting one is careful, costly binder's work done only when needed. That makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.631 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Most Brassholm golems go on carrying their original word, because re-cutting one is careful, costly binder's work done only when needed. That makes this likely."
+    }
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Brassholm's great bells rang a full peal on the day the Coppersmiths' market was wrecked.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Unlikely: Brassholm saves a full ringing of its great bells for high feasts and city ceremonies, and on most ordinary days this does not happen.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2975 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Unlikely: Brassholm saves a full ringing of its great bells for high feasts and city ceremonies, and on most ordinary days this does not happen."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "Judge read the claim as very unlikely (0.12), not unlikely; CONFIRMED (2 of 3 judgments; judgments read 0.12, 0.15, 0.12)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Binders' Guild had suspended Merrit Sloane's licence to re-cut binding-words pending a review of her guild dues.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. The Binders' Guild seldom takes away a working binder's licence over unpaid dues, and arrears are usually settled with fines instead. That makes this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3265 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "The Binders' Guild seldom takes away a working binder's licence over unpaid dues, and arrears are usually settled with fines instead. That makes this improbable."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Big harbour stonework usually needs more cutters and setters than one city's own masons can supply, so hiring in masons from outside towns like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6858 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Big harbour stonework usually needs more cutters and setters than one city's own masons can supply, so hiring in masons from outside towns like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "n16's starting text explains why outside masons would be hired at all, not why they would come from Lowmere in particular."
+     },
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Several mason's and harbour terms are not explained in plain words."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several trade terms ('banker-marks', 'banker sheds', 'harbour mole', 'corn-factors') are never explained."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: Brassholm's council usually spends a trade levy on that trade's own works, and seldom moves this kind of money to harbour building.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.19 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: Brassholm's council usually spends a trade levy on that trade's own works, and seldom moves this kind of money to harbour building."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several trade terms ('banker-marks', 'banker sheds', 'harbour mole', 'corn-factors') are never explained."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. An even chance: free-city treasuries pay large levies in their own scrip about as often as in coin, and money-changers in other towns often refuse this kind of scrip.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5328 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "An even chance: free-city treasuries pay large levies in their own scrip about as often as in coin, and money-changers in other towns often refuse this kind of scrip."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The reasons given for n18 point below even odds, but the text says even chance."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Cold iron pits and cracks in the weather and needs steady re-setting, so a full, sound ring of posts around a busy market is very unlikely in this city.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1435 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Cold iron pits and cracks in the weather and needs steady re-setting, so a full, sound ring of posts around a busy market is very unlikely in this city."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Coppersmiths' market gate toll-keeper's tally enters a laden-golem toll paid by Merrit Sloane, on page after page, for her golem crossing the market under baskets of raw ore.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Brassholm excise office's hire-duty book enters hire-duty declared by Merrit Sloane on a golem hire she named as with the smelter-yard of the Coppersmiths' quarter, for \"ore carriage\".",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Tinkers' quarter gate-watch's tally book enters Merrit Sloane's golem passing the gate, outbound toward the smelter-yard and back, on every night-watch page, with the handler column left blank.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Brassholm city weigh-house's hay-scale book, which must enter every load of fodder sold in the city, has no load entered as sent out from the smelter-yard of the Coppersmiths' quarter.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Brassholm Founders' Guild register of furnace licences shows the Tinkers' quarter bell-foundry's licence handed back by its master and struck off, with its casters listed as seeking new places.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Tinkers' quarter livery stable's hire book routes its after-dark carts to the smelter-yard the long way by the outer wall road, and notes horses returned lamed from bolting in the lanes between.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Brassholm city watch's roll of street fines lists penalties its patrols levied in the city's streets, with no entry for any carter who left a horse's eyes unhooded while a quickened golem passed.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Brassholm Carters' Fellowship waybill book enters loads of hay carted from a hay-seller's loft in the Coppersmiths' quarter to dairyman Osric Fenn's byres, with carriage charged to Fenn.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Brassholm city pound-keeper's intake book enters Merrit Sloane's golem as seized inside the Coppersmiths' market after the wreck and carted in chains from there straight to the city pound.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Brassholm city law-reader's sealed book of standing ordinances carries, under its golem heading, a clause letting quickened golems use the public streets at any hour, day or night.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Brassholm fodder-assize clerk's rate book, where traders must lodge any change of charges under penalty, holds new winter-fodder rate sheets from the corn-factors of Brassholm, each stamped 'abated' by the clerk.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "A washerwoman beside the Coppersmiths' market says the golem hummed deep and bell-like on the day of the wreck, a hum old binders tie to first-cut words under great peals.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Before the Coppersmiths' market was wrecked, the assay-house's golem-seal impression book entered a wax impression from Merrit Sloane's golem's brow, marked by the assayer as a re-cut word replacing the first.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Brassholm council seal-clerks' register shows the great bells' ropes unhooked and the belfry door under unbroken council seal from before the Coppersmiths' market was wrecked until after it.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Brassholm public notary's bond register holds Merrit Sloane's sworn bond to pay her arrears to the Binders' Guild, entered so that her re-cutting rights would be restored.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Brassholm Masons' Guild register of foreign journeymen enters the banker-marks of Lowmere's mason lodge as found by guild inspectors on fresh facing blocks dressed in the harbour mole's banker sheds.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Brassholm harbour-master's works ledger enters a credit headed \"ironwork levy, by council allotment\" in the account kept for the rebuilding of the harbour mole.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Brassholm city mint's issue book enters a run of city scrip notes stamped \"redeemable at the Brassholm treasury alone\", drawn against the treasury's ironwork levy disbursements.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Coppersmiths' market stall-holders' fellowship minute-book records members paying their shares to have the cold-iron ward-posts at the market's edges scraped and tarred against rust.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the round puts the golem among the stalls on routine passage, where a wreck can happen without Merrit Sloane directing it there, moderately raising the odds it came unsent. Should it not, with no round of its own through the market, the golem would mostly reach those stalls when its maker directed it there, which moderately cuts the odds it came unsent.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise, multiplied by 2.3868; should it turn out false, they would fall, multiplied by 0.419.",
+     "template": "Taking “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the round puts the golem among the stalls on routine passage, where a wreck can happen without Merrit Sloane directing it there, moderately raising the odds it came unsent. Should it not, with no round of its own through the market, the golem would mostly reach those stalls when its maker directed it there, which moderately cuts the odds it came unsent."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a quickened golem left to walk unescorted every night gains considerable room to stray from its route and blunder into the market with nobody directing it. Should it not, a golem kept still or escorted between jobs has little chance to wander unwatched, so a wreck by it leans substantially more on its maker sending it there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise, multiplied by 3.9617; should it turn out false, they would fall, multiplied by 0.2524.",
+     "template": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a quickened golem left to walk unescorted every night gains considerable room to stray from its route and blunder into the market with nobody directing it. Should it not, a golem kept still or escorted between jobs has little chance to wander unwatched, so a wreck by it leans substantially more on its maker sending it there."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the shaking din of a full peal can loosen the hold of an old, first-cut binding-word, moderately raising the odds the golem broke loose and wrecked the market unsent by its maker. Should it not, with no full peal jarring an original binding-word, the golem loses that ordinary route to slipping its control, and the odds it wrecked the market unsent by its maker drop moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise, multiplied by 3.4192; should it turn out false, they would fall, multiplied by 0.2925.",
+     "template": "Taking “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the shaking din of a full peal can loosen the hold of an old, first-cut binding-word, moderately raising the odds the golem broke loose and wrecked the market unsent by its maker. Should it not, with no full peal jarring an original binding-word, the golem loses that ordinary route to slipping its control, and the odds it wrecked the market unsent by its maker drop moderately."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n12 -> n0 needs a fact neither claim states: In Brassholm, a full peal of the great bells can loosen or break a binding-word that is still in its first cut."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, cold-iron posts at the market's edges tend to turn back a golem that has slipped its binding-word, moderately lowering the odds that the golem wrecking the market came there unsent by its maker. Should it not, with no sound cold iron at the edges, a golem loose of its binding could wander into the market unchecked, moderately raising the odds that the wrecking golem was not sent by its maker.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would fall, multiplied by 0.4099; should it turn out false, they would rise, multiplied by 2.4398.",
+     "template": "Taking “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market”: should it turn out true, the odds of “The golem that wrecked the Coppersmiths' market was not sent by its maker” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, cold-iron posts at the market's edges tend to turn back a golem that has slipped its binding-word, moderately lowering the odds that the golem wrecking the market came there unsent by its maker. Should it not, with no sound cold iron at the edges, a golem loose of its binding could wander into the market unchecked, moderately raising the odds that the wrecking golem was not sent by its maker."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, carrying ore to a smelter-yard inside the Coppersmiths' quarter sends the golem through that quarter's lanes every working day, considerably raising the odds that its daily ore round crossed the market. Should it not, without that hire the golem has no regular ore to carry into the Coppersmiths' quarter, and a daily ore-hauling round through its market becomes substantially less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” would rise, multiplied by 3.7755; should it turn out false, they would fall, multiplied by 0.2649.",
+     "template": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, carrying ore to a smelter-yard inside the Coppersmiths' quarter sends the golem through that quarter's lanes every working day, considerably raising the odds that its daily ore round crossed the market. Should it not, without that hire the golem has no regular ore to carry into the Coppersmiths' quarter, and a daily ore-hauling round through its market becomes substantially less likely."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, walking quickened and unescorted each night between clay yard and smelter-yard sets the golem a fixed route into the Coppersmiths' quarter, moderately drawing its daily ore round across the market. Should it not, without those unescorted nightly walks to the smelter-yard, the golem lacks that settled route into the Coppersmiths' quarter, so its ore round is moderately less apt to cross the market.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” would rise, multiplied by 3.0477; should it turn out false, they would fall, multiplied by 0.3281.",
+     "template": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, walking quickened and unescorted each night between clay yard and smelter-yard sets the golem a fixed route into the Coppersmiths' quarter, moderately drawing its daily ore round across the market. Should it not, without those unescorted nightly walks to the smelter-yard, the golem lacks that settled route into the Coppersmiths' quarter, so its ore round is moderately less apt to cross the market."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "The route of the daily round is a standing arrangement, fixed by streets and orders. Nightly unescorted walks do not make it run through the market; you can only reason from one to the other."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The n3→n1 link assumes, without saying so, that the nightly route passes through the market."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Tinkers' quarter bell-foundry that had hired Merrit Sloane's golem for its own hauling shut its doors”: should it turn out true, the odds of “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, the foundry's closing frees the golem's working hours and cuts off that hauling income, pushing Merrit Sloane considerably harder to take the smelter-yard's ore-hauling hire. Should it not, the golem stays tied up with the foundry's own hauling, so it has much less spare time for the smelter-yard's ore, and that hire becomes considerably less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Tinkers' quarter bell-foundry that had hired Merrit Sloane's golem for its own hauling shut its doors”: should it turn out true, the odds of “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore” would rise, multiplied by 3.6324; should it turn out false, they would fall, multiplied by 0.2753.",
+     "template": "Taking “The Tinkers' quarter bell-foundry that had hired Merrit Sloane's golem for its own hauling shut its doors”: should it turn out true, the odds of “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, the foundry's closing frees the golem's working hours and cuts off that hauling income, pushing Merrit Sloane considerably harder to take the smelter-yard's ore-hauling hire. Should it not, the golem stays tied up with the foundry's own hauling, so it has much less spare time for the smelter-yard's ore, and that hire becomes considerably less likely."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, steady ore work for the smelter-yard gives the golem a standing reason to go back and forth between Sloane's clay yard and that yard, moderately raising the odds of such unescorted nightly walks. Should it not, lacking that hauling engagement, the golem loses its main working reason to travel to the smelter-yard, so quickened, unescorted nightly trips there become moderately less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” would rise, multiplied by 3.2718; should it turn out false, they would fall, multiplied by 0.3056.",
+     "template": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, steady ore work for the smelter-yard gives the golem a standing reason to go back and forth between Sloane's clay yard and that yard, moderately raising the odds of such unescorted nightly walks. Should it not, lacking that hauling engagement, the golem loses its main working reason to travel to the smelter-yard, so quickened, unescorted nightly trips there become moderately less likely."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “A Brassholm city ordinance barred quickened golems from the public streets between sunrise and sunset”: should it turn out true, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the daylight ban pushes Merrit Sloane to move her golem's quickened trips between her clay yard and the smelter-yard into the night, when it would walk unescorted, a moderate push toward that habit. Should it not, Merrit Sloane could send her quickened golem between her clay yard and the smelter-yard by day, which moderately weakens the pull toward nightly walks without escort.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A Brassholm city ordinance barred quickened golems from the public streets between sunrise and sunset”: should it turn out true, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” would rise, multiplied by 2.125; should it turn out false, they would fall, multiplied by 0.4706.",
+     "template": "Taking “A Brassholm city ordinance barred quickened golems from the public streets between sunrise and sunset”: should it turn out true, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the daylight ban pushes Merrit Sloane to move her golem's quickened trips between her clay yard and the smelter-yard into the night, when it would walk unescorted, a moderate push toward that habit. Should it not, Merrit Sloane could send her quickened golem between her clay yard and the smelter-yard by day, which moderately weakens the pull toward nightly walks without escort."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The daylight-ban link explains night trips but not why they would be unescorted."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with Merrit Sloane's golem hauling its ore, the smelter-yard no longer needs to feed draught beasts, which considerably raises the odds it sells its now-idle hay and fodder. Should it not, the smelter-yard keeps hauling its ore with its own horses or oxen, which eat that hay and fodder, so a sell-off becomes substantially less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder” would rise, multiplied by 4.5336; should it turn out false, they would fall, multiplied by 0.2206.",
+     "template": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with Merrit Sloane's golem hauling its ore, the smelter-yard no longer needs to feed draught beasts, which considerably raises the odds it sells its now-idle hay and fodder. Should it not, the smelter-yard keeps hauling its ore with its own horses or oxen, which eat that hay and fodder, so a sell-off becomes substantially less likely."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a quickened, unescorted golem treading the lanes from her clay yard to the smelter-yard each night gives horses something to shy at there, which mildly pushes carters to stop driving those lanes after dark. Should it not, with no quickened golem walking those lanes unescorted each night, the horses have one less thing to shy at there, and carters are somewhat less likely to give up those lanes after dark.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” would rise, multiplied by 2.0275; should it turn out false, they would fall, multiplied by 0.4932.",
+     "template": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a quickened, unescorted golem treading the lanes from her clay yard to the smelter-yard each night gives horses something to shy at there, which mildly pushes carters to stop driving those lanes after dark. Should it not, with no quickened golem walking those lanes unescorted each night, the horses have one less thing to shy at there, and carters are somewhat less likely to give up those lanes after dark."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The n3->n6 link and the n3 report assume Sloane's clay yard is in the Tinkers' quarter, a fact only n9 states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” holds, the link is weakened. Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” holds, should “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” hold, the hooded horses barely see the golem, so its nightly passage gives them little to shy at and only slightly raises the odds that carters stop driving there after dark. Should it not, its absence takes away little that horses hooded at its passing would have noticed anyway, so the odds that carters give up those lanes after dark fall only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” holds, the link is weakened. Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” would rise, multiplied by 1.2726; should it turn out false, they would fall, multiplied by 0.7858.",
+     "template": "While “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” holds, the link is weakened. Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” holds, should “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” hold, the hooded horses barely see the golem, so its nightly passage gives them little to shy at and only slightly raises the odds that carters stop driving there after dark. Should it not, its absence takes away little that horses hooded at its passing would have noticed anyway, so the odds that carters give up those lanes after dark fall only slightly."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The hooding ordinance would calm horses around any golem, so it affects carters' avoidance of the lanes by itself, not just through Sloane's golem."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder”: should it turn out true, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a smelter-yard clearing out its hay and fodder puts a ready stock on sale in the Coppersmiths' quarter, giving a Brassholm dairyman a fair pull to buy his herd's winter hay there. Should it not, with the smelter-yard keeping its hay and fodder for its own use, the Coppersmiths' quarter has less hay on offer, making a dairyman moderately less likely to buy his herd's winter hay there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder”: should it turn out true, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” would rise, multiplied by 3.0944; should it turn out false, they would fall, multiplied by 0.3232.",
+     "template": "Taking “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder”: should it turn out true, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a smelter-yard clearing out its hay and fodder puts a ready stock on sale in the Coppersmiths' quarter, giving a Brassholm dairyman a fair pull to buy his herd's winter hay there. Should it not, with the smelter-yard keeping its hay and fodder for its own use, the Coppersmiths' quarter has less hay on offer, making a dairyman moderately less likely to buy his herd's winter hay there."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The corn-factors of Brassholm lowered the prices they charged for winter fodder”: should it turn out true, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, cheaper winter fodder from the corn-factors draws a Brassholm dairyman toward them for his herd's winter hay, and away from a seller in the Coppersmiths' quarter, by a fair margin. Should it not, with the corn-factors holding their winter fodder prices up, a dairyman shopping for his herd's winter hay has good reason to look to a Coppersmiths' quarter seller instead.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The corn-factors of Brassholm lowered the prices they charged for winter fodder”: should it turn out true, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” would fall, multiplied by 0.3181; should it turn out false, they would rise, multiplied by 3.1439.",
+     "template": "Taking “The corn-factors of Brassholm lowered the prices they charged for winter fodder”: should it turn out true, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, cheaper winter fodder from the corn-factors draws a Brassholm dairyman toward them for his herd's winter hay, and away from a seller in the Coppersmiths' quarter, by a fair margin. Should it not, with the corn-factors holding their winter fodder prices up, a dairyman shopping for his herd's winter hay has good reason to look to a Coppersmiths' quarter seller instead."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The golem that wrecked the Coppersmiths' market was not sent by its maker”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a golem acting without its maker's orders has no errand to carry on with, so it tends to fall back on going to its home yard and standing idle, a moderate push toward the outcome. Should it not, a golem sent by its maker carries out the errand she gave it, which can take it somewhere other than her clay yard, moderately cutting the odds that it walked there and stood still.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The golem that wrecked the Coppersmiths' market was not sent by its maker”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would rise, multiplied by 2.512; should it turn out false, they would fall, multiplied by 0.3981.",
+     "template": "Taking “The golem that wrecked the Coppersmiths' market was not sent by its maker”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a golem acting without its maker's orders has no errand to carry on with, so it tends to fall back on going to its home yard and standing idle, a moderate push toward the outcome. Should it not, a golem sent by its maker carries out the errand she gave it, which can take it somewhere other than her clay yard, moderately cutting the odds that it walked there and stood still."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a golem hired to haul the smelter-yard's ore is bound to report to that yard when idle, so it moderately tends to head there rather than to the clay yard. Should it not, with no hauling contract pulling its steps toward the smelter-yard, the golem's movements stay centred on its maker's clay yard, moderately helping it walk there and come to rest.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would fall, multiplied by 0.36; should it turn out false, they would rise, multiplied by 2.7778.",
+     "template": "Taking “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a golem hired to haul the smelter-yard's ore is bound to report to that yard when idle, so it moderately tends to head there rather than to the clay yard. Should it not, with no hauling contract pulling its steps toward the smelter-yard, the golem's movements stay centred on its maker's clay yard, moderately helping it walk there and come to rest."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a golem that walks alone every night back to the clay yard has that route worn deep into its habits, so it moderately tends to take it again unled and stop there. Should it not, without a practised habit of walking the way to the clay yard on its own, the golem is moderately less apt to find its way there unled and stand still.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would rise, multiplied by 2.8298; should it turn out false, they would fall, multiplied by 0.3534.",
+     "template": "Taking “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard”: should it turn out true, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a golem that walks alone every night back to the clay yard has that route worn deep into its habits, so it moderately tends to take it again unled and stop there. Should it not, without a practised habit of walking the way to the clay yard on its own, the golem is moderately less apt to find its way there unled and stand still."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n12",
+   "kind": "constitutive",
+   "description": "“On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” is required for “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: that claim cannot hold without it, and it does not by itself make that claim true. The full peal could not have rung while the golem bore its first word unless, on the wrecking day, its brow still held the word cut at first quickening.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” is required for “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” is required for “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The full peal could not have rung while the golem bore its first word unless, on the wrecking day, its brow still held the word cut at first quickening."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n12",
+   "kind": "constitutive",
+   "description": "“Brassholm's great bells rang a full peal on the day the Coppersmiths' market was wrecked” is required for “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: that claim cannot hold without it, and it does not by itself make that claim true. The golem could not have still borne its first-cut binding-word while Brassholm's great bells rang a full peal unless those bells rang a full peal on the day the Coppersmiths' market was wrecked.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Brassholm's great bells rang a full peal on the day the Coppersmiths' market was wrecked” is required for “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“Brassholm's great bells rang a full peal on the day the Coppersmiths' market was wrecked” is required for “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The golem could not have still borne its first-cut binding-word while Brassholm's great bells rang a full peal unless those bells rang a full peal on the day the Coppersmiths' market was wrecked."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The Binders' Guild had suspended Merrit Sloane's licence to re-cut binding-words pending a review of her guild dues”: should it turn out true, the odds of “On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a guild suspension of Merrit Sloane's re-cutting licence over her unpaid dues review puts her at risk of guild penalties for touching the golem's brow, so its first-cut binding-word is moderately more likely to stay in place. Should it not, with her licence to re-cut binding-words in good standing and no dues review hanging over it, Merrit Sloane is free to recut the golem's brow, making a word other than the first-cut one moderately more likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Binders' Guild had suspended Merrit Sloane's licence to re-cut binding-words pending a review of her guild dues”: should it turn out true, the odds of “On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” would rise, multiplied by 2.281; should it turn out false, they would fall, multiplied by 0.4384.",
+     "template": "Taking “The Binders' Guild had suspended Merrit Sloane's licence to re-cut binding-words pending a review of her guild dues”: should it turn out true, the odds of “On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a guild suspension of Merrit Sloane's re-cutting licence over her unpaid dues review puts her at risk of guild penalties for touching the golem's brow, so its first-cut binding-word is moderately more likely to stay in place. Should it not, with her licence to re-cut binding-words in good standing and no dues review hanging over it, Merrit Sloane is free to recut the golem's brow, making a word other than the first-cut one moderately more likely."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the council's vote puts the city's ironwork levy behind the harbour mole rebuilding, giving it wages enough to bring in outside masons, so Lowmere stonemasons become moderately more likely to be hired for it. Should it not, without the ironwork levy voted to it, the harbour mole rebuilding has less money for wages, which makes hiring Lowmere stonemasons for that work moderately less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” would rise, multiplied by 2.6758; should it turn out false, they would fall, multiplied by 0.3737.",
+     "template": "Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the council's vote puts the city's ironwork levy behind the harbour mole rebuilding, giving it wages enough to bring in outside masons, so Lowmere stonemasons become moderately more likely to be hired for it. Should it not, without the ironwork levy voted to it, the harbour mole rebuilding has less money for wages, which makes hiring Lowmere stonemasons for that work moderately less likely."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n16",
+   "kind": "causal",
+   "description": "While “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” holds, the link is weakened. Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” holds, should “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole” hold, the levy wages for the harbour mole come in scrip that Lowmere's money-changers turn away, so hiring Lowmere stonemasons for the work becomes mildly more likely. Should it not, the loss of the levy takes away wages that Lowmere masons would have struggled to change at home anyway, so hiring them for the mole becomes mildly less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” holds, the link is weakened. Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” would rise, multiplied by 1.38; should it turn out false, they would fall, multiplied by 0.7247.",
+     "template": "While “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” holds, the link is weakened. Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” holds, should “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole” hold, the levy wages for the harbour mole come in scrip that Lowmere's money-changers turn away, so hiring Lowmere stonemasons for the work becomes mildly more likely. Should it not, the loss of the levy takes away wages that Lowmere masons would have struggled to change at home anyway, so hiring them for the mole becomes mildly less likely."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, the council's vote sends the ironwork levy to the harbour mole, so less money is left to forge and keep sound cold-iron ward-posts around the Coppersmiths' market. Should it not, the ironwork levy stays free for the city's own ironwork, and some of it can go to setting and mending cold-iron ward-posts along the market's edges.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market” would fall, multiplied by 0.3115; should it turn out false, they would rise, multiplied by 3.2104.",
+     "template": "Taking “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole”: should it turn out true, the odds of “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, the council's vote sends the ironwork levy to the harbour mole, so less money is left to forge and keep sound cold-iron ward-posts around the Coppersmiths' market. Should it not, the ironwork levy stays free for the city's own ironwork, and some of it can go to setting and mending cold-iron ward-posts along the market's edges."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” rise by a overwhelming factor. Given this, a toll-keeper charges only for passages his own gate sees, and repeated paid crossings under ore are hard to explain any other way, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” rise, multiplied by 21.7757.",
+     "template": "Given the report on file, the odds of “The daily ore-hauling round of Merrit Sloane's golem ran through the Coppersmiths' market” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a toll-keeper charges only for passages his own gate sees, and repeated paid crossings under ore are hard to explain any other way, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore” rise by a substantial factor. Given this, the claim's odds rise substantially, since excise entries are usually honest declarations, though this one rests on Sloane's word alone and could cover a hire agreed but never worked.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore” rise, multiplied by 3.8415.",
+     "template": "Given the report on file, the odds of “The smelter-yard of the Coppersmiths' quarter hired Merrit Sloane's golem to haul its ore” rise by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds rise substantially, since excise entries are usually honest declarations, though this one rests on Sloane's word alone and could cover a hire agreed but never worked."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The excise report's stated caveat (a hire agreed but never worked) would still make the claim true, so it is no real reason for doubt."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” rise by a powerful factor. Given this, a standing gate tally kept by watchmen with no stake in the matter, entered page after page, is hard to produce otherwise, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” rise, multiplied by 5.4542.",
+     "template": "Given the report on file, the odds of “Merrit Sloane's golem walked each night, quickened and without escort, between her clay yard and the smelter-yard” rise by a powerful factor.",
+     "fuzzy": "Given this, a standing gate tally kept by watchmen with no stake in the matter, entered page after page, is hard to produce otherwise, so the claim's odds rise powerfully."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The n3->n6 link and the n3 report assume Sloane's clay yard is in the Tinkers' quarter, a fact only n9 states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder” fall by a overwhelming factor. Given this, a sale of the yard's stock would have had to pass the city scales and show up in this book, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The smelter-yard of the Coppersmiths' quarter sold off its stock of hay and fodder” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sale of the yard's stock would have had to pass the city scales and show up in this book, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Tinkers' quarter bell-foundry that had hired Merrit Sloane's golem for its own hauling shut its doors” rise by a powerful factor. Given this, a working foundry seldom gives up its furnace licence and lets its casters go, so this guild entry raises the claim's odds steeply, though a move to new premises could also explain it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Tinkers' quarter bell-foundry that had hired Merrit Sloane's golem for its own hauling shut its doors” rise, multiplied by 5.3733.",
+     "template": "Given the report on file, the odds of “The Tinkers' quarter bell-foundry that had hired Merrit Sloane's golem for its own hauling shut its doors” rise by a powerful factor.",
+     "fuzzy": "Given this, a working foundry seldom gives up its furnace licence and lets its casters go, so this guild entry raises the claim's odds steeply, though a move to new premises could also explain it."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” rise by a moderate factor. Given this, a stable avoiding those lanes after dark while its horses come back hurt from bolting there fits shying horses turning carters away, though thieves or poor lamps could also explain a reroute, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” rise, multiplied by 3.3379.",
+     "template": "Given the report on file, the odds of “Carters stopped driving the lanes between the Tinkers' quarter and the smelter-yard after dark because their horses shied in those lanes” rise by a moderate factor.",
+     "fuzzy": "Given this, a stable avoiding those lanes after dark while its horses come back hurt from bolting there fits shying horses turning carters away, though thieves or poor lamps could also explain a reroute, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” fall by a faint factor. Given this, a rule that carters kept faithfully, or that the watch left unenforced, would leave the same blank roll, so the claim's odds fall only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” fall, multiplied by 0.8276.",
+     "template": "Given the report on file, the odds of “A Brassholm city ordinance required carters to hood their horses' eyes whenever a quickened golem passed them in the street” fall by a faint factor.",
+     "fuzzy": "Given this, a rule that carters kept faithfully, or that the watch left unenforced, would leave the same blank roll, so the claim's odds fall only slightly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” rise by a dramatic factor. Given this, hay carried on the dairyman's own account from a Coppersmiths' quarter seller to his byres is very hard to explain without a purchase, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” rise, multiplied by 10.9644.",
+     "template": "Given the report on file, the odds of “A Brassholm dairyman bought his herd's winter hay from a seller in the Coppersmiths' quarter” rise by a dramatic factor.",
+     "fuzzy": "Given this, hay carried on the dairyman's own account from a Coppersmiths' quarter seller to his byres is very hard to explain without a purchase, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” fall by a overwhelming factor. Given this, a sworn official intake that has the golem seized in the market and carted to the pound leaves little room for it walking to her clay yard, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “After the wreck, Merrit Sloane's golem walked out of the Coppersmiths' market to her clay yard in the Tinkers' quarter and stood still there” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn official intake that has the golem seized in the market and carted to the pound leaves little room for it walking to her clay yard, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The effect sentence for n9's report calls the pound intake 'sworn', which the record itself does not say."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Brassholm city ordinance barred quickened golems from the public streets between sunrise and sunset” fall by a overwhelming factor. Given this, the city's own sealed text of its standing law grants street use in daylight hours, so the claim's odds fall overwhelmingly, with little room for a hidden contrary ordinance.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Brassholm city ordinance barred quickened golems from the public streets between sunrise and sunset” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “A Brassholm city ordinance barred quickened golems from the public streets between sunrise and sunset” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the city's own sealed text of its standing law grants street use in daylight hours, so the claim's odds fall overwhelmingly, with little room for a hidden contrary ordinance."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The ordinance book cited for n10 is the obvious place a hooding rule (n7) would also appear, so it seems to bear on n7 too."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The corn-factors of Brassholm lowered the prices they charged for winter fodder” rise by a overwhelming factor. Given this, the assize clerk checks each lodged sheet against the one it replaces and stamps 'abated' only on a reduced rate, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The corn-factors of Brassholm lowered the prices they charged for winter fodder” rise, multiplied by 19.1474.",
+     "template": "Given the report on file, the odds of “The corn-factors of Brassholm lowered the prices they charged for winter fodder” rise by a overwhelming factor.",
+     "fuzzy": "Given this, the assize clerk checks each lodged sheet against the one it replaces and stamps 'abated' only on a reduced rate, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut” rise by a moderate factor. Given this, one neighbour's memory of a sound could be mistaken or come from other ringing or foundry noise, so this account raises the claim's odds moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut” rise, multiplied by 3.3545.",
+     "template": "Given the report on file, the odds of “On the day the Coppersmiths' market was wrecked, Brassholm's great bells rang a full peal while the golem still bore its binding-word as first cut” rise by a moderate factor.",
+     "fuzzy": "Given this, one neighbour's memory of a sound could be mistaken or come from other ringing or foundry noise, so this account raises the claim's odds moderately."
+    },
+    "issues": [
+     {
+      "id": "I19",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The washerwoman's account of the golem humming may read as a direct sign it broke loose, beyond what claim n12 covers."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” fall by a overwhelming factor. Given this, the assayers take their impressions in wax pressed onto the brow itself, so a re-cut word on file before the wreck lowers the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” fall, multiplied by 0.0408.",
+     "template": "Given the report on file, the odds of “On the day the Coppersmiths' market was wrecked, the binding-word on the golem's brow was still the one cut at its first quickening” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the assayers take their impressions in wax pressed onto the brow itself, so a re-cut word on file before the wreck lowers the claim's odds overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Brassholm's great bells rang a full peal on the day the Coppersmiths' market was wrecked” fall by a overwhelming factor. Given this, with the ropes off and an official seal found unbroken, a full peal that day is overwhelmingly unlikely unless the seal was secretly broken and restored, so the claim's odds fall decisively.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Brassholm's great bells rang a full peal on the day the Coppersmiths' market was wrecked” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Brassholm's great bells rang a full peal on the day the Coppersmiths' market was wrecked” fall by a overwhelming factor.",
+     "fuzzy": "Given this, with the ropes off and an official seal found unbroken, a full peal that day is overwhelmingly unlikely unless the seal was secretly broken and restored, so the claim's odds fall decisively."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Binders' Guild had suspended Merrit Sloane's licence to re-cut binding-words pending a review of her guild dues” rise by a overwhelming factor. Given this, a sworn bond to clear guild arrears, entered expressly to get her re-cutting rights back, is very hard to explain any other way, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Binders' Guild had suspended Merrit Sloane's licence to re-cut binding-words pending a review of her guild dues” rise, multiplied by 26.5755.",
+     "template": "Given the report on file, the odds of “The Binders' Guild had suspended Merrit Sloane's licence to re-cut binding-words pending a review of her guild dues” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn bond to clear guild arrears, entered expressly to get her re-cutting rights back, is very hard to explain any other way, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” rise by a overwhelming factor. Given this, each lodge's banker-marks are registered to its own members, and blocks dressed on site at the harbour mole leave little else to explain them, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” rise, multiplied by 34.6356.",
+     "template": "Given the report on file, the odds of “Stonemasons from the town of Lowmere were hired into Brassholm to work on the rebuilding of the harbour mole” rise by a overwhelming factor.",
+     "fuzzy": "Given this, each lodge's banker-marks are registered to its own members, and blocks dressed on site at the harbour mole leave little else to explain them, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Several mason's and harbour terms are not explained in plain words."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several trade terms ('banker-marks', 'banker sheds', 'harbour mole', 'corn-factors') are never explained."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole” rise by a substantial factor. Given this, a harbour-office credit under that heading considerably raises the claim's odds, though a clerk's provisional or mislabelled entry could produce the same line without any vote.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole” rise, multiplied by 4.8671.",
+     "template": "Given the report on file, the odds of “The Brassholm council voted the city's ironwork levy to the rebuilding of the harbour mole” rise by a substantial factor.",
+     "fuzzy": "Given this, a harbour-office credit under that heading considerably raises the claim's odds, though a clerk's provisional or mislabelled entry could produce the same line without any vote."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” rise by a weak factor. Given this, the claim's odds rise modestly, since a home-only stamp fairly suggests outside changers refused the notes, though printed scrip may still go unissued or be swapped for coin.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” rise, multiplied by 1.4943.",
+     "template": "Given the report on file, the odds of “Brassholm's treasury paid out the ironwork levy in city scrip that the money-changers of Lowmere refused to accept” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise modestly, since a home-only stamp fairly suggests outside changers refused the notes, though printed scrip may still go unissued or be swapped for coin."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market” rise by a weak factor. Given this, stall-holders paying for upkeep suggests the posts stood and were looked after, though tarring says little about the iron's state underneath, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market” rise, multiplied by 1.4842.",
+     "template": "Given the report on file, the odds of “Sound cold-iron ward-posts stood around the edges of the Coppersmiths' market” rise by a weak factor.",
+     "fuzzy": "Given this, stall-holders paying for upkeep suggests the posts stood and were looked after, though tarring says little about the iron's state underneath, so the claim's odds rise weakly."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n12",
+     "n19"
+    ],
+    "baseline": 0.03429399573943654,
+    "weights": {
+     "n1": 2.5101263984542665,
+     "n3": 3.972245840915303,
+     "n12": 3.547334085396175,
+     "n19": -2.57351172457736
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n3"
+    ],
+    "baseline": 0.17720265227210766,
+    "weights": {
+     "n2": 3.833321903815333,
+     "n3": 3.215463967421987
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.45058032804049214,
+    "weights": {
+     "n5": 3.7218750994713323
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n10"
+    ],
+    "baseline": 0.3354067351523785,
+    "weights": {
+     "n2": 3.4201945297350145,
+     "n10": 2.174953810698475
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.3303603350126632,
+    "weights": {
+     "n2": 4.361312390635708
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6923989578022326,
+     0.3076010421977674
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n7"
+    ],
+    "baseline": 0.30923574843454893,
+    "weights": {
+     "n3": 2.0394408883287714,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n3",
+      "weight_when_gated": 0.695609567323501
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8926348940694618,
+     0.10736510593053814
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n11"
+    ],
+    "baseline": 0.4947925903618294,
+    "weights": {
+     "n4": 3.2593611446664617,
+     "n11": -3.3051217110548903
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n2",
+     "n3"
+    ],
+    "baseline": 0.3577895666549641,
+    "weights": {
+     "n0": 2.657716488996405,
+     "n2": -2.947869185467051,
+     "n3": 3.0014427365982614
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6191349633034223,
+     0.3808650366965777
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8743286665282985,
+     0.12567133347170148
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n13"
+     },
+     {
+      "node": "n14"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n15"
+    ],
+    "baseline": 0.42848046022067954,
+    "weights": {
+     "n15": 2.37932906229112
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7025207621868436,
+     0.29747923781315644
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6735028121719342,
+     0.3264971878280658
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17",
+     "n18"
+    ],
+    "baseline": 0.4492494866093094,
+    "weights": {
+     "n17": 2.839990203896357,
+     "n18": 0.0
+    },
+    "gates": [
+     {
+      "source": "n18",
+      "modulates": "n17",
+      "weight_when_gated": 0.9292773255233675
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8100171241753492,
+     0.18998287582465082
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.46717405629522046,
+     0.5328259437047795
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.3496844897979038,
+    "weights": {
+     "n17": -3.365505014924715
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.954536520892214,
+      0.045463479107786045
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7422896955594417,
+      0.2577103044405583
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8184892031752863,
+      0.18151079682471372
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.6677424829137637,
+      0.33225751708623624
+     ],
+     [
+      0.9933548496582753,
+      0.0066451503417247265
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8157570256450164,
+      0.18424297435498363
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7034093089310298,
+      0.2965906910689702
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8579904598516996,
+      0.1420095401483004
+     ],
+     [
+      0.882479779806139,
+      0.11752022019386105
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9097080743403627,
+      0.09029192565963726
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8038826870334294,
+      0.19611731296657067
+     ],
+     [
+      0.9960776537406686,
+      0.003922346259331414
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9474763227463882,
+      0.05252367725361183
+     ],
+     [
+      0.9989495264549277,
+      0.0010504735450722368
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9482958795147769,
+      0.051704120485223146
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.7048767332849448,
+      0.2951232667150551
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.7650121202779243,
+      0.23498787972207563
+     ],
+     [
+      0.9904045639708817,
+      0.00959543602911832
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9716884306362131,
+      0.02831156936378683
+     ],
+     [
+      0.9994337686127243,
+      0.0005662313872757367
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9627476120535606,
+      0.03725238794643933
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9714167095040771,
+      0.02858329049592286
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.7965953390517795,
+      0.20340466094822052
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.820440576901374,
+      0.17955942309862608
+     ],
+     [
+      0.7316794742175651,
+      0.2683205257824349
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9496429068453137,
+      0.05035709315468624
+     ],
+     [
+      0.9252608122663919,
+      0.07473918773360816
+     ]
+    ]
+   }
+  }
+ ]
+}

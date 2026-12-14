@@ -1,0 +1,2316 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11093",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11093,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 2,
+     "size": 13
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "degree",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.75,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.18000000000000002,
+    0.19333333333333336
+   ],
+   "target_A": [
+    0.5517995186601091,
+    0.6375
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "In the island republic of Coriss, the Senate's prize court weighs whether Garrick and Daughters' cargo of pickling brine was embargoed salt smuggled past the harbour chain.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n1->n6",
+     "n11->n6",
+     "n15->n0"
+    ],
+    "reports_renumbered": [
+     "n10-ve",
+     "n13-ve",
+     "n18-ve",
+     "n2-ve"
+    ],
+    "gates_renumbered": [
+     "n12"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n2",
+      "n8"
+     ],
+     "gates": [
+      "n12|n11->n6"
+     ],
+     "links": [
+      "n1->n6",
+      "n11->n6",
+      "n15->n0",
+      "n3->n9"
+     ],
+     "parts": [
+      "n4->n2",
+      "n8->n4"
+     ],
+     "reports": [
+      "n10-ve",
+      "n13-ve",
+      "n17-ve",
+      "n18-ve",
+      "n2-ve",
+      "n20-ve",
+      "n6-ve",
+      "n7-ve",
+      "n8-ve"
+     ],
+     "starting_credences": [
+      "n15",
+      "n2",
+      "n6",
+      "n8"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain",
+   "description": "This is the question in dispute. The setting: In the island republic of Coriss, the Senate's prize court weighs whether Garrick and Daughters' cargo of pickling brine was embargoed salt smuggled past the harbour chain. Before anything else is revealed, it is unlikely to be true, but is plausible. Most established trading houses in Coriss kept their cargoes within the law, and few ever ran goods past the chain, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: In the island republic of Coriss, the Senate's prize court weighs whether Garrick and Daughters' cargo of pickling brine was embargoed salt smuggled past the harbour chain. Before anything else is revealed, it has a probability of 0.1867 of being true.",
+     "template": "This is the question in dispute. The setting: In the island republic of Coriss, the Senate's prize court weighs whether Garrick and Daughters' cargo of pickling brine was embargoed salt smuggled past the harbour chain. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Most established trading houses in Coriss kept their cargoes within the law, and few ever ran goods past the chain, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from tanning method to smuggling depends on an unexplained claim about salt use in tanning, too thin to support a moderate effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Fish-curers in island ports usually fixed gutting pay by long custom, and gutting crews had little power to bargain, so a raise like this was very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0575 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Fish-curers in island ports usually fixed gutting pay by long custom, and gutting crews had little power to bargain, so a raise like this was very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This pairing is improbable: gutting crews seldom won pay rises from curers, and waterside sheds in a busy port rarely sat empty at less than berth rent.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This pairing is improbable: gutting crews seldom won pay rises from curers, and waterside sheds in a busy port rarely sat empty at less than berth rent."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A vague rent-relief plea that names no cause is given a moderate push toward the claim, with nothing explaining how the pay rise or the vacant shed would burden berth tenants."
+     },
+     {
+      "id": "I8",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "Both say the Harbour Board's Gull Point boat-shed stood vacant below quay-berth rent during the season the Coriss crews' piece-rate was settled or raised."
+     },
+     {
+      "id": "I14",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The shed claims n4 and n8 are dated by the gutting crews' pay settlement, which assumes that event happened and loosely ties two unrelated stories together."
+     },
+     {
+      "id": "I15",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The text for the shed part of n2 names the other part (the pay rise) and sounds as if the rise depended on the shed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Curers in island fishing ports often raised barrel prices but seldom passed any of the gain on to gutting crews, so having both at once makes this improbable.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Curers in island fishing ports often raised barrel prices but seldom passed any of the gain on to gutting crews, so having both at once makes this improbable."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The curers' minute-book heading in n3-ve could equally describe paying the boats more for herring (claim n7), so it may lend n7 support the model doesn't contain."
+     },
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link n3→n9 says buyers care about the cause of dearer barrels rather than the price itself, which is a weak basis for a substantial effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Sheds on the water in a busy trading port rarely stood empty, and harbour boards seldom let them for less than a quay berth, so this is improbable.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Sheds on the water in a busy trading port rarely stood empty, and harbour boards seldom let them for less than a quay berth, so this is improbable."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "With its own claim settled, true or false, the observation still bears on claim n8"
+     },
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n4→n10 text says the shed's privacy drew Garrick to it, which hints at the smuggling itself rather than at the vacancy and low rent the cause actually states."
+     },
+     {
+      "id": "I8",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "Both say the Harbour Board's Gull Point boat-shed stood vacant below quay-berth rent during the season the Coriss crews' piece-rate was settled or raised."
+     },
+     {
+      "id": "I9",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "During the piece-rate settlement, the boat-shed at the harbour end of the Gull Point cut had no tenant, i.e. it stood vacant."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The low-rent claim gives no time, but the claim it helps make up needs the low rent during one particular season."
+     },
+     {
+      "id": "I14",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The shed claims n4 and n8 are dated by the gutting crews' pay settlement, which assumes that event happened and loosely ties two unrelated stories together."
+     },
+     {
+      "id": "I15",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The text for the shed part of n2 names the other part (the pay rise) and sounds as if the rise depended on the shed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Senate salt stores laid off porters from their yards.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Public stores took on yard porters as casual hands and let them go whenever work slackened, so a layoff of this kind was common and likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6505 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Public stores took on yard porters as casual hands and let them go whenever work slackened, so a layoff of this kind was common and likely."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The fish-curers of Coriss raised the price they charged for a barrel of pickled herring.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Curers in island fishing ports saw their costs creep upward, so their barrel prices more often went up than down, and a rise of this kind is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8986 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Curers in island fishing ports saw their costs creep upward, so their barrel prices more often went up than down, and a rise of this kind is very likely."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Herring catches varied from one landing to the next, and curers competing for the same boats often bid up the quay price, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7575 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Herring catches varied from one landing to the next, and curers competing for the same boats often bid up the quay price, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n8",
+   "name": "No tenant, the Gull Point rope-walk included, held a tenancy on the boat-shed at the harbour end of the Gull Point cut while the Coriss gutting crews' piece-rate was being settled.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Boat-sheds at the end of a working cut were let to rope-makers and boatmen off and on, and sat empty between lets about as often, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4024 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Boat-sheds at the end of a working cut were let to rope-makers and boatmen off and on, and sat empty between lets about as often, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "During the piece-rate settlement, the boat-shed at the harbour end of the Gull Point cut had no tenant, i.e. it stood vacant."
+     },
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The notary's lease-form entry hints that someone was about to lease the shed, which says something about other claims as well as the rent."
+     },
+     {
+      "id": "I14",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The shed claims n4 and n8 are dated by the gutting crews' pay settlement, which assumes that event happened and loosely ties two unrelated stories together."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The Tarrow fish factors moved their pickled-herring orders from the Coriss curers to the Fennick curers.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Fish factors in these waters had few lasting ties to any one port's curers and moved their orders between rival curing towns readily, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6677 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Fish factors in these waters had few lasting ties to any one port's curers and moved their orders between rival curing towns readily, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link n3→n9 says buyers care about the cause of dearer barrels rather than the price itself, which is a weak basis for a substantial effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely from the start: island trading houses that moved bulk goods commonly leased a shed by the water to store and handle their cargo.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7759 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely from the start: island trading houses that moved bulk goods commonly leased a shed by the water to store and handle their cargo."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The reason for the starting likelihood is about leasing sheds in general, not about leasing this specific shed."
+     },
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n4→n10 text says the shed's privacy drew Garrick to it, which hints at the smuggling itself rather than at the vacancy and low rent the cause actually states."
+     },
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The notary's lease-form entry hints that someone was about to lease the shed, which says something about other claims as well as the rent."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Island governments usually sold salt from public stores cheaply, because fishermen and picklers depended on it, so a heavy duty like this was improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3502 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Island governments usually sold salt from public stores cheaply, because fishermen and picklers depended on it, so a heavy duty like this was improbable."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Guild charters in a trading republic seldom limited the Senate's power to tax, and a price guarantee of this kind for buyers was rarely granted, which leaves it unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3554 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Guild charters in a trading republic seldom limited the Senate's power to tax, and a price guarantee of this kind for buyers was rarely granted, which leaves it unlikely."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Harbour Board's asking rent for the boat-shed at the harbour end of the Gull Point cut was set lower than its quay-berth rent.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: harbour boards usually charged more for covered storage than for open berthing, since a shed kept goods dry as well as reaching the water, and this ran the other way.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1839 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: harbour boards usually charged more for covered storage than for open berthing, since a shed kept goods dry as well as reaching the water, and this ran the other way."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The low-rent claim gives no time, but the claim it helps make up needs the low rent during one particular season."
+     },
+     {
+      "id": "I11",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The notary's fee entry reads as close to direct proof of the low rent, but it is scored only as moderate evidence."
+     },
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The notary's lease-form entry hints that someone was about to lease the shed, which says something about other claims as well as the rent."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A forest's bark carts seldom carried exactly the kind of bark that one island's tanners used, so a match like this is unlikely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A forest's bark carts seldom carried exactly the kind of bark that one island's tanners used, so a match like this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The explanation for the weighhouse entry relies on a duty rate the case never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The tanneries of Coriss cured their hides with oak bark.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Island tanners often cured hides with alum or other tanning stuffs rather than bark, which makes this improbable for a trading republic like Coriss.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3973 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Island tanners often cured hides with alum or other tanning stuffs rather than bark, which makes this improbable for a trading republic like Coriss."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from tanning method to smuggling depends on an unexplained claim about salt use in tanning, too thin to support a moderate effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Most tanning bark in this trade was peeled from trunks already cut for timber, because stripping thin coppice poles gave less bark for the labour, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7725 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Most tanning bark in this trade was peeled from trunks already cut for timber, because stripping thin coppice poles gave less bark for the labour, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The new holders of the Ashby forest leases felled the old oak stands in the Ashby forest.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. It is unlikely going in: new leaseholders usually cut young growth first and kept old oak standing for its lasting value, and clearing like this was uncommon.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3557 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "It is unlikely going in: new leaseholders usually cut young growth first and kept old oak standing for its lasting value, and clearing like this was uncommon."
+    }
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Island harbour authorities usually relied on the closed chain and a watch on shore, and rarely kept a crewed boat at the boom without a break, so this is probably not so.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3809 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Island harbour authorities usually relied on the closed chain and a watch on shore, and rarely kept a crewed boat at the boom without a break, so this is probably not so."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n19 says the harbour oarsmen lived at Fort Tamsin, while n20 says the galley's oarsmen came from the Lantern Battery instead, so the two clash about who crewed the galley."
+     },
+     {
+      "id": "I13",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The chandlery record of supplies drawn only on scattered nights reads as stronger evidence against a nightly watch than the model's moderate effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Crowded harbour barracks on low island ground saw swamp fever fairly often, yet many stayed free of it, which leaves this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4091 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Crowded harbour barracks on low island ground saw swamp fever fairly often, yet many stayed free of it, which leaves this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n19 says the harbour oarsmen lived at Fort Tamsin, while n20 says the galley's oarsmen came from the Lantern Battery instead, so the two clash about who crewed the galley."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n20",
+   "name": "The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Island navies crewed harbour boats from whichever garrison could spare men, and a shore battery served as often as a fort, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.44 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Island navies crewed harbour boats from whichever garrison could spare men, and a shore battery served as often as a fort, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n19 says the harbour oarsmen lived at Fort Tamsin, while n20 says the galley's oarsmen came from the Lantern Battery instead, so the two clash about who crewed the galley."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n21",
+   "name": "The anchorage dues charged on foreign hulls in Coriss harbour, which were assigned to the Admiralty's harbour squadron, ran high.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. A trading republic depended on visiting ships and usually kept the dues on foreign hulls modest to draw them in, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1275 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "A trading republic depended on visiting ships and usually kept the dues on foreign hulls modest to draw them in, so this is very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Quay Gutters' Burial Club contribution book, which takes a fixed share of each member's per-barrel gutting pay, enters that per-barrel levy at its old figure in every entry.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Coriss quay-berth tenants' society petition copy book holds one plea to the Harbour Board for berth-rent relief, asking for relief for that one season only, on the ground that two pressures on quay-berth tenants had come at the same time and would not last.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Coriss Fish-Curers' Hall minute book records the members approving the warden's season accounts under the heading 'quay outlay recovered from buyers', with no dissent entered.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Coriss quay scrivener's letter book copies several merchants' written requests to the Harbour Board to view the Gull Point cut boat-shed while the Coriss gutting crews' piece-rate was being settled.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Harbour Porters' Brotherhood relief roll, which pays out-of-work benefit to members turned off by their employers, enters no claims from porters of the Senate salt stores' yards.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The purser's book of the Kestrel, a merchant ship that regularly bought herring barrels at Coriss, enters each barrel bought from the Coriss fish-curers at its old price.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Herring Fishers' Chapel tithe ledger takes a fixed share of what each boat is paid per basket-measure of herring at the quay, and enters that tithe on Coriss fish-curers' purchases above its old figure throughout.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Gull Point hemp chandler's delivery book enters hemp bales carted into the Gull Point cut boat-shed on the Gull Point rope-walk's account while the Coriss gutting crews' piece-rate was being settled, each signed for by the rope-walk's storeman.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Fennick harbour customs house export register enters regular consignments of pickled herring from Fennick curers addressed to the Tarrow fish factors, where its older pages list none for Tarrow.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "Garrick and Daughters' counting-house cash book enters payments to the Harbour Board under the heading 'lease rent, Gull Point cut boat-shed', each marked paid by the house's clerk.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Saint Orrin almshouse kitchen accounts show the steward cutting the salt-meat days and noting beside each Senate salt stores purchase 'dear by the Senate's new charge'.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Mallory Lane print shop's job book records an order from the Fishery Guild for buyers' barrel-rate cards under the Guild seal, with a printed clause headed 'season rate, duties notwithstanding'.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Coriss harbour notary's fee book charges for a blank lease form on the Gull Point cut boat-shed at the lower stamp fee, which is scaled to rents below the quay-berth bracket.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Coriss market weighhouse ledger enters the loads brought in on the Ashby forest bark carts under its tanners' bark heading, not under its firewood or kindling heading.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Coriss Tanners' Guild purchase book lists every member yard's curing stock as alum and ground sumac leaf, with no bark of any kind entered against any yard.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Ashby road toll-house tally book enters every load on the Ashby forest bark carts as thick, broad slab bark, with no thin rolled coppice-pole bark entered.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Coriss shipwrights' yard timber book enters no oak logs bought from the present holders of the Ashby forest leases, listing all its oak as shipped in from mainland mills.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Admiralty chandlery's issue book lists lantern oil and crew rations drawn for the chain-boom watch on scattered nights, with unmarked gaps between the entries.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Harbour Street apothecary's dispensing book records repeated large orders of fever draughts and sweating powders sent up to the Fort Tamsin barracks, far beyond its usual orders for there.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n20-ve",
+   "name": "The Lantern Battery paymaster's pay roll enters a list of named Lantern Battery marines under the posting 'oar crew, Admiralty guard galley at the boom', struck off battery gun duty.",
+   "observed": true,
+   "evidence_for": "n20",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  },
+  {
+   "id": "n21-ve",
+   "name": "The Veyle shipping house voyage accounts show its masters told to lie off outside Coriss harbour and pay lightermen to bring cargo ashore, entered under 'to spare the anchorage dues'.",
+   "observed": true,
+   "evidence_for": "n21",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n10",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a leased shed at the harbour end of a side cut gives the house a private place to land and unload boats away from the open quays, a mild aid to running salt. Should it not, boats kept at an ordinary quay berth unload in view of neighbours and quay hands, which mildly hampers landing a hidden cargo of salt.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would rise, multiplied by 2.0917; should it turn out false, they would fall, multiplied by 0.4781.",
+     "template": "Taking “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a leased shed at the harbour end of a side cut gives the house a private place to land and unload boats away from the open quays, a mild aid to running salt. Should it not, boats kept at an ordinary quay berth unload in view of neighbours and quay hands, which mildly hampers landing a hidden cargo of salt."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a heavy excise on lawful store salt widens the price gap that embargoed salt can undercut, a moderate spur for a trading house to run it past the chain. Should it not, untaxed salt from the Senate stores sells cheap enough to leave little margin in contraband, which moderately weakens any motive to smuggle embargoed salt.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would rise, multiplied by 2.2853; should it turn out false, they would fall, multiplied by 0.4376.",
+     "template": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a heavy excise on lawful store salt widens the price gap that embargoed salt can undercut, a moderate spur for a trading house to run it past the chain. Should it not, untaxed salt from the Senate stores sells cheap enough to leave little margin in contraband, which moderately weakens any motive to smuggle embargoed salt."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The tanneries of Coriss cured their hides with oak bark”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, bark curing uses little salt, so tannery demand adds little to the island's salt market, a moderate check on Garrick and Daughters running embargoed salt past the Coriss chain. Should it not, tanneries not using oak bark lean more on alum-and-salt curing, raising salt demand and giving Garrick and Daughters a moderate incentive to run embargoed salt past the Coriss chain.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The tanneries of Coriss cured their hides with oak bark”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would fall, multiplied by 0.3447; should it turn out false, they would rise, multiplied by 2.9012.",
+     "template": "Taking “The tanneries of Coriss cured their hides with oak bark”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, bark curing uses little salt, so tannery demand adds little to the island's salt market, a moderate check on Garrick and Daughters running embargoed salt past the Coriss chain. Should it not, tanneries not using oak bark lean more on alum-and-salt curing, raising salt demand and giving Garrick and Daughters a moderate incentive to run embargoed salt past the Coriss chain."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from tanning method to smuggling depends on an unexplained claim about salt use in tanning, too thin to support a moderate effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a crewed galley at the boom every night can hail and board craft slipping past the chain, which moderately cuts the chance a salt run gets through. Should it not, nights with no crew aboard the guard galley leave gaps when a laden boat can pass the boom unchallenged, a moderate opening for smuggling salt.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would fall, multiplied by 0.4388; should it turn out false, they would rise, multiplied by 2.279.",
+     "template": "Taking “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night”: should it turn out true, the odds of “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a crewed galley at the boom every night can hail and board craft slipping past the chain, which moderately cuts the chance a salt run gets through. Should it not, nights with no crew aboard the guard galley leave gaps when a laden boat can pass the boom unchallenged, a moderate opening for smuggling salt."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Senate salt stores laid off porters from their yards”: should it turn out true, the odds of “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, porters turned out of the salt yards drift to the quays looking for gutting work, and the crowded labour pool considerably weakens the crews' hold over the curers. Should it not, with the salt-yard porters kept on, no surplus hands compete for quay work, leaving the gutting crews considerably better placed to press the curers for more.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Senate salt stores laid off porters from their yards”: should it turn out true, the odds of “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” would fall, multiplied by 0.2059; should it turn out false, they would rise, multiplied by 4.8576.",
+     "template": "Taking “The Senate salt stores laid off porters from their yards”: should it turn out true, the odds of “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, porters turned out of the salt yards drift to the quays looking for gutting work, and the crowded labour pool considerably weakens the crews' hold over the curers. Should it not, with the salt-yard porters kept on, no surplus hands compete for quay work, leaving the gutting crews considerably better placed to press the curers for more."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "constitutive",
+   "description": "“The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” is required for “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true. The Coriss gutting crews' piece-rate rise could not have fallen in any season unless the gutting crews on the Coriss quays had won a higher piece-rate from the fish-curers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” is required for “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” is required for “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Coriss gutting crews' piece-rate rise could not have fallen in any season unless the gutting crews on the Coriss quays had won a higher piece-rate from the fish-curers."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n2",
+   "kind": "constitutive",
+   "description": "“Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” is required for “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true. The crews' piece-rate rise could not have fallen unless the Harbour Board's boat-shed at the Gull Point cut's harbour end stood vacant for lease below quay-berth rent through its season.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” is required for “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” is required for “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The crews' piece-rate rise could not have fallen unless the Harbour Board's boat-shed at the Gull Point cut's harbour end stood vacant for lease below quay-berth rent through its season."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "Both say the Harbour Board's Gull Point boat-shed stood vacant below quay-berth rent during the season the Coriss crews' piece-rate was settled or raised."
+     },
+     {
+      "id": "I15",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The text for the shed part of n2 names the other part (the pay rise) and sounds as if the rise depended on the shed."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” is required for “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: that claim cannot hold without it, and it does not by itself make that claim true. The Coriss fish-curers could not have been paying their quay gutting crews a raised piece-rate unless those crews had won a higher piece-rate from them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” is required for “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” is required for “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Coriss fish-curers could not have been paying their quay gutting crews a raised piece-rate unless those crews had won a higher piece-rate from them."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” is required for “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: that claim cannot hold without it, and it does not by itself make that claim true. The Coriss fish-curers could not have sold pickled herring at a raised barrel price unless they had raised the price they charged for a barrel of it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” is required for “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” is required for “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Coriss fish-curers could not have sold pickled herring at a raised barrel price unless they had raised the price they charged for a barrel of it."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n4",
+   "kind": "constitutive",
+   "description": "“No tenant, the Gull Point rope-walk included, held a tenancy on the boat-shed at the harbour end of the Gull Point cut while the Coriss gutting crews' piece-rate was being settled” is required for “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true. The boat-shed at the Gull Point cut's harbour end could not have stood vacant while the gutting crews' piece-rate was settled unless no tenant, the rope-walk included, held it then.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“No tenant, the Gull Point rope-walk included, held a tenancy on the boat-shed at the harbour end of the Gull Point cut while the Coriss gutting crews' piece-rate was being settled” is required for “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“No tenant, the Gull Point rope-walk included, held a tenancy on the boat-shed at the harbour end of the Gull Point cut while the Coriss gutting crews' piece-rate was being settled” is required for “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The boat-shed at the Gull Point cut's harbour end could not have stood vacant while the gutting crews' piece-rate was settled unless no tenant, the rope-walk included, held it then."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "During the piece-rate settlement, the boat-shed at the harbour end of the Gull Point cut had no tenant, i.e. it stood vacant."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n4",
+   "kind": "constitutive",
+   "description": "“The Harbour Board's asking rent for the boat-shed at the harbour end of the Gull Point cut was set lower than its quay-berth rent” is required for “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true. The boat-shed at the harbour end of the Gull Point cut could not have stood for lease below quay-berth rent unless the Harbour Board's asking rent was set lower than its quay-berth rent.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The Harbour Board's asking rent for the boat-shed at the harbour end of the Gull Point cut was set lower than its quay-berth rent” is required for “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The Harbour Board's asking rent for the boat-shed at the harbour end of the Gull Point cut was set lower than its quay-berth rent” is required for “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The boat-shed at the harbour end of the Gull Point cut could not have stood for lease below quay-berth rent unless the Harbour Board's asking rent was set lower than its quay-berth rent."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain”: should it turn out true, the odds of “The Senate salt stores laid off porters from their yards” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, contraband salt landed past the chain takes buyers away from the Senate stores, so fewer sacks move through the yards, a moderate push toward cutting porters. Should it not, with no smuggled salt competing, buyers keep drawing on the Senate stores and the yards stay busy, which moderately eases the pressure to lay porters off.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain”: should it turn out true, the odds of “The Senate salt stores laid off porters from their yards” would rise, multiplied by 2.4618; should it turn out false, they would fall, multiplied by 0.4062.",
+     "template": "Taking “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain”: should it turn out true, the odds of “The Senate salt stores laid off porters from their yards” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, contraband salt landed past the chain takes buyers away from the Senate stores, so fewer sacks move through the yards, a moderate push toward cutting porters. Should it not, with no smuggled salt competing, buyers keep drawing on the Senate stores and the yards stay busy, which moderately eases the pressure to lay porters off."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The Senate salt stores laid off porters from their yards” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a heavy excise raises the price of store salt so buyers draw smaller lots, and the thinner trade moderately encourages the stores to shed yard hands. Should it not, store salt sold without a heavy excise keeps its customers buying in bulk, which moderately lessens any reason to cut the yard porters.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The Senate salt stores laid off porters from their yards” would rise, multiplied by 2.7201; should it turn out false, they would fall, multiplied by 0.3676.",
+     "template": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The Senate salt stores laid off porters from their yards” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a heavy excise raises the price of store salt so buyers draw smaller lots, and the thinner trade moderately encourages the stores to shed yard hands. Should it not, store salt sold without a heavy excise keeps its customers buying in bulk, which moderately lessens any reason to cut the yard porters."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a higher piece-rate for gutting adds to the labour cost of every barrel, and curers pass that on, a moderate push toward a higher barrel price. Should it not, with gutting wages held at the old rate, the curers' labour cost per barrel stays flat, a moderate drop in the pressure to charge more.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise, multiplied by 3.2399; should it turn out false, they would fall, multiplied by 0.3087.",
+     "template": "Taking “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a higher piece-rate for gutting adds to the labour cost of every barrel, and curers pass that on, a moderate push toward a higher barrel price. Should it not, with gutting wages held at the old rate, the curers' labour cost per barrel stays flat, a moderate drop in the pressure to charge more."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a heavy excise makes the store salt that goes into the brine dearer, a large added cost that curers recover through the barrel price. Should it not, store salt free of a heavy excise keeps the brine cheap to make, which greatly eases any need to lift the barrel price.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise, multiplied by 5.0378; should it turn out false, they would fall, multiplied by 0.1985.",
+     "template": "Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a heavy excise makes the store salt that goes into the brine dearer, a large added cost that curers recover through the barrel price. Should it not, store salt free of a heavy excise keeps the brine cheap to make, which greatly eases any need to lift the barrel price."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” holds, the link is weakened. Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” holds, should “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores” hold, the dearer store salt lifts the odds of a higher barrel price only mildly, since curers can still pass the excise to buyers outside the Guild's charter. Should it not, cheaper untaxed brine lowers the odds of a higher barrel price only mildly, since the saving would bear only on barrels sold to buyers outside the Guild's charter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” holds, the link is weakened. Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise, multiplied by 2.0614; should it turn out false, they would fall, multiplied by 0.4851.",
+     "template": "While “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” holds, the link is weakened. Taking “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores”: should it turn out true, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” holds, should “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores” hold, the dearer store salt lifts the odds of a higher barrel price only mildly, since curers can still pass the excise to buyers outside the Guild's charter. Should it not, cheaper untaxed brine lowers the odds of a higher barrel price only mildly, since the saving would bear only on barrels sold to buyers outside the Guild's charter."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain”: should it turn out true, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, cheap contraband salt lets curers fill more brine vats, and their competing demand for fish moderately pushes up what they bid the boats. Should it not, without a cheap salt supply curers keep their vats at the usual number, which moderately eases the competition to bid up fresh herring.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain”: should it turn out true, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” would rise, multiplied by 2.1747; should it turn out false, they would fall, multiplied by 0.4598.",
+     "template": "Taking “The trading house of Garrick and Daughters smuggled embargoed salt past the Coriss chain”: should it turn out true, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, cheap contraband salt lets curers fill more brine vats, and their competing demand for fish moderately pushes up what they bid the boats. Should it not, without a cheap salt supply curers keep their vats at the usual number, which moderately eases the competition to bid up fresh herring."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring”: should it turn out true, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a dearer barrel leaves curers with more money per fish, and boat crews who know it press for a share, a moderate push toward a higher landing price. Should it not, with the barrel price unchanged, curers have no extra margin to hand on, which moderately weakens the boats' case for being paid more.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring”: should it turn out true, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” would rise, multiplied by 3.3488; should it turn out false, they would fall, multiplied by 0.2986.",
+     "template": "Taking “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring”: should it turn out true, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a dearer barrel leaves curers with more money per fish, and boat crews who know it press for a share, a moderate push toward a higher landing price. Should it not, with the barrel price unchanged, curers have no extra margin to hand on, which moderately weakens the boats' case for being paid more."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: should it turn out true, the odds of “The Tarrow fish factors moved their pickled-herring orders from the Coriss curers to the Fennick curers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a barrel price raised alongside a raised gutting rate rests on a standing wage cost, keeping Coriss barrels dear and considerably pushing the Tarrow factors toward the Fennick curers. Should it not, without that pairing, any dearness in Coriss barrels has no lasting wage cost behind it, considerably weakening the Tarrow factors' reason to shift orders to the Fennick curers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: should it turn out true, the odds of “The Tarrow fish factors moved their pickled-herring orders from the Coriss curers to the Fennick curers” would rise, multiplied by 4.8899; should it turn out false, they would fall, multiplied by 0.2045.",
+     "template": "Taking “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate”: should it turn out true, the odds of “The Tarrow fish factors moved their pickled-herring orders from the Coriss curers to the Fennick curers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a barrel price raised alongside a raised gutting rate rests on a standing wage cost, keeping Coriss barrels dear and considerably pushing the Tarrow factors toward the Fennick curers. Should it not, without that pairing, any dearness in Coriss barrels has no lasting wage cost behind it, considerably weakening the Tarrow factors' reason to shift orders to the Fennick curers."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link n3→n9 says buyers care about the cause of dearer barrels rather than the price itself, which is a weak basis for a substantial effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: should it turn out true, the odds of “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, an empty shed offered below quay-berth rent puts a cheaper, more private landing within Garrick and Daughters' reach, a powerful draw for the house to take the lease. Should it not, a shed already held by a tenant, or asking quay-berth rent or more, is either not on offer or saves the house nothing, a steep check on Garrick and Daughters leasing it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: should it turn out true, the odds of “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut” would rise, multiplied by 5.0847; should it turn out false, they would fall, multiplied by 0.1967.",
+     "template": "Taking “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent”: should it turn out true, the odds of “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, an empty shed offered below quay-berth rent puts a cheaper, more private landing within Garrick and Daughters' reach, a powerful draw for the house to take the lease. Should it not, a shed already held by a tenant, or asking quay-berth rent or more, is either not on offer or saves the house nothing, a steep check on Garrick and Daughters leasing it."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n4→n10 text says the shed's privacy drew Garrick to it, which hints at the smuggling itself rather than at the vacancy and low rent the cause actually states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "constitutive",
+   "description": "“The tanneries of Coriss cured their hides with oak bark” is required for “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with”: that claim cannot hold without it, and it does not by itself make that claim true. The Ashby forest bark carts could not have hauled felled-trunk bark of the very kind the Coriss tanneries used unless those tanneries cured their hides with oak bark.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The tanneries of Coriss cured their hides with oak bark” is required for “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The tanneries of Coriss cured their hides with oak bark” is required for “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Ashby forest bark carts could not have hauled felled-trunk bark of the very kind the Coriss tanneries used unless those tanneries cured their hides with oak bark."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n14",
+   "kind": "constitutive",
+   "description": "“The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” is required for “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with”: that claim cannot hold without it, and it does not by itself make that claim true. The Ashby forest bark carts could not have hauled felled-trunk bark of the tanneries' kind unless they hauled oak bark stripped from felled trunks rather than from standing coppice.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” is required for “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” is required for “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Ashby forest bark carts could not have hauled felled-trunk bark of the tanneries' kind unless they hauled oak bark stripped from felled trunks rather than from standing coppice."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The new holders of the Ashby forest leases felled the old oak stands in the Ashby forest”: should it turn out true, the odds of “The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, the new leaseholders' felling of the old oak stands leaves a large stock of downed trunks for bark-strippers to peel, and the carts are loaded from those trunks far more readily. Should it not, with the new leaseholders leaving the old oak stands standing, bark-strippers fall back on cutting the coppice, a steep drop in felled-trunk bark reaching the carts.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The new holders of the Ashby forest leases felled the old oak stands in the Ashby forest”: should it turn out true, the odds of “The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” would rise, multiplied by 5.5721; should it turn out false, they would fall, multiplied by 0.1795.",
+     "template": "Taking “The new holders of the Ashby forest leases felled the old oak stands in the Ashby forest”: should it turn out true, the odds of “The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, the new leaseholders' felling of the old oak stands leaves a large stock of downed trunks for bark-strippers to peel, and the carts are loaded from those trunks far more readily. Should it not, with the new leaseholders leaving the old oak stands standing, bark-strippers fall back on cutting the coppice, a steep drop in felled-trunk bark reaching the carts."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered”: should it turn out true, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor. Should the cause hold, fever laying low the oarsmen quartered at Fort Tamsin strips the Admiralty of fit hands to crew the boom galley, a powerful break in any nightly watch. Should it not, with the Fort Tamsin oarsmen kept healthy, the Admiralty has a full roster to rotate onto the galley each night, making a steady watch far more likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered”: should it turn out true, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” would fall, multiplied by 0.1836; should it turn out false, they would rise, multiplied by 5.4458.",
+     "template": "Taking “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered”: should it turn out true, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor.",
+     "fuzzy": "Should the cause hold, fever laying low the oarsmen quartered at Fort Tamsin strips the Admiralty of fit hands to crew the boom galley, a powerful break in any nightly watch. Should it not, with the Fort Tamsin oarsmen kept healthy, the Admiralty has a full roster to rotate onto the galley each night, making a steady watch far more likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n19 says the harbour oarsmen lived at Fort Tamsin, while n20 says the galley's oarsmen came from the Lantern Battery instead, so the two clash about who crewed the galley."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n18",
+   "kind": "causal",
+   "description": "While “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” holds, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” are unchanged whether or not “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” holds. While “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” holds, should “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” hold, the fever in the Fort Tamsin barracks takes no hands from the galley, since its crew comes from the Lantern Battery marines, so the odds of a nightly watch stay where they are. Should it not, healthy Fort Tamsin barracks add no hands to the galley, which is crewed from the Lantern Battery marines, so the odds of a nightly watch stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” holds, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” are unchanged, multiplied by 1, whether or not “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” holds.",
+     "template": "While “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” holds, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” are unchanged whether or not “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” holds.",
+     "fuzzy": "While “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” holds, should “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” hold, the fever in the Fort Tamsin barracks takes no hands from the galley, since its crew comes from the Lantern Battery marines, so the odds of a nightly watch stay where they are. Should it not, healthy Fort Tamsin barracks add no hands to the galley, which is crewed from the Lantern Battery marines, so the odds of a nightly watch stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The anchorage dues charged on foreign hulls in Coriss harbour, which were assigned to the Admiralty's harbour squadron, ran high”: should it turn out true, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a full purse from foreign anchorage dues pays oarsmen's wages, rations and galley upkeep, which considerably improves the Admiralty's ability to keep the boom galley crewed every night. Should it not, thin anchorage dues leave the squadron short of money for wages and repairs, so nights go uncovered and an unbroken nightly watch at the boom becomes considerably less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The anchorage dues charged on foreign hulls in Coriss harbour, which were assigned to the Admiralty's harbour squadron, ran high”: should it turn out true, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” would rise, multiplied by 3.9913; should it turn out false, they would fall, multiplied by 0.2505.",
+     "template": "Taking “The anchorage dues charged on foreign hulls in Coriss harbour, which were assigned to the Admiralty's harbour squadron, ran high”: should it turn out true, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a full purse from foreign anchorage dues pays oarsmen's wages, rations and galley upkeep, which considerably improves the Admiralty's ability to keep the boom galley crewed every night. Should it not, thin anchorage dues leave the squadron short of money for wages and repairs, so nights go uncovered and an unbroken nightly watch at the boom becomes considerably less likely."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” fall by a substantial factor. Given this, a levy tied directly to the per-barrel pay would be expected to go up with any rise, so the claim's odds fall considerably, though the club's clerks may have been slow to change their figure.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” fall, multiplied by 0.2165.",
+     "template": "Given the report on file, the odds of “The gutting crews on the Coriss quays won a higher piece-rate from the fish-curers” fall by a substantial factor.",
+     "fuzzy": "Given this, a levy tied directly to the per-barrel pay would be expected to go up with any rise, so the claim's odds fall considerably, though the club's clerks may have been slow to change their figure."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” rise by a moderate factor. Given this, tenants seeking relief may overstate hardship and the plea names neither pressure, but a one-season plea fits both falling together, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” rise, multiplied by 3.1765.",
+     "template": "Given the report on file, the odds of “The Coriss gutting crews' piece-rate rise fell in a season when the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” rise by a moderate factor.",
+     "fuzzy": "Given this, tenants seeking relief may overstate hardship and the plea names neither pressure, but a one-season plea fits both falling together, so the claim's odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A vague rent-relief plea that names no cause is given a moderate push toward the claim, with nothing explaining how the pay rise or the vacant shed would burden berth tenants."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate” rise by a substantial factor. Given this, such a heading fits a season when the curers both paid more out and charged more in, though other cost shifts could earn it, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate” rise, multiplied by 3.8456.",
+     "template": "Given the report on file, the odds of “Coriss fish-curers sold pickled herring at a raised barrel price while paying their quay gutting crews a raised piece-rate” rise by a substantial factor.",
+     "fuzzy": "Given this, such a heading fits a season when the curers both paid more out and charged more in, though other cost shifts could earn it, so the claim's odds rise substantially."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The curers' minute-book heading in n3-ve could equally describe paying the boats more for herring (claim n7), so it may lend n7 support the model doesn't contain."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” rise by a moderate factor. Given this, a run of traders asking to view the shed fits it being offered cheaply and untaken, so the claim's odds rise moderately, though curiosity or an expected sub-letting could also prompt such letters.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” rise, multiplied by 2.4769.",
+     "template": "Given the report on file, the odds of “Through the season the Coriss gutting crews' piece-rate was settled, the Harbour Board's boat-shed at the harbour end of the Gull Point cut stood vacant for lease below quay-berth rent” rise by a moderate factor.",
+     "fuzzy": "Given this, a run of traders asking to view the shed fits it being offered cheaply and untaken, so the claim's odds rise moderately, though curiosity or an expected sub-letting could also prompt such letters."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "With its own claim settled, true or false, the observation still bears on claim n8"
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Senate salt stores laid off porters from their yards” fall by a moderate factor. Given this, the absence of such claims lowers the claim's odds moderately, though laid-off yard porters might not belong to the Brotherhood or might not have applied for benefit.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Senate salt stores laid off porters from their yards” fall, multiplied by 0.4645.",
+     "template": "Given the report on file, the odds of “The Senate salt stores laid off porters from their yards” fall by a moderate factor.",
+     "fuzzy": "Given this, the absence of such claims lowers the claim's odds moderately, though laid-off yard porters might not belong to the Brotherhood or might not have applied for benefit."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” fall by a moderate factor. Given this, a regular buyer still paying the old figure points to an unchanged barrel price, though one ship may have held an older bargain, so the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” fall, multiplied by 0.3342.",
+     "template": "Given the report on file, the odds of “The fish-curers of Coriss raised the price they charged for a barrel of pickled herring” fall by a moderate factor.",
+     "fuzzy": "Given this, a regular buyer still paying the old figure points to an unchanged barrel price, though one ship may have held an older bargain, so the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” rise by a dramatic factor. Given this, a fixed-share tithe that climbs per basket-measure is very hard to explain except by the curers paying the boats more, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” rise, multiplied by 13.9196.",
+     "template": "Given the report on file, the odds of “The fish-curers of Coriss paid the herring boats a higher price for fresh herring landed on the quay” rise by a dramatic factor.",
+     "fuzzy": "Given this, a fixed-share tithe that climbs per basket-measure is very hard to explain except by the curers paying the boats more, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “No tenant, the Gull Point rope-walk included, held a tenancy on the boat-shed at the harbour end of the Gull Point cut while the Coriss gutting crews' piece-rate was being settled” fall by a powerful factor. Given this, a rope-walk storeman signing for its own hemp at the shed in that period points to the rope-walk keeping the shed as its store, so the claim's odds fall steeply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “No tenant, the Gull Point rope-walk included, held a tenancy on the boat-shed at the harbour end of the Gull Point cut while the Coriss gutting crews' piece-rate was being settled” fall, multiplied by 0.1899.",
+     "template": "Given the report on file, the odds of “No tenant, the Gull Point rope-walk included, held a tenancy on the boat-shed at the harbour end of the Gull Point cut while the Coriss gutting crews' piece-rate was being settled” fall by a powerful factor.",
+     "fuzzy": "Given this, a rope-walk storeman signing for its own hemp at the shed in that period points to the rope-walk keeping the shed as its store, so the claim's odds fall steeply."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The notary's lease-form entry hints that someone was about to lease the shed, which says something about other claims as well as the rent."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Tarrow fish factors moved their pickled-herring orders from the Coriss curers to the Fennick curers” rise by a moderate factor. Given this, the register raises the claim's odds moderately, since new Fennick shipments fit a shift of orders, though the Tarrow factors might have added Fennick barrels while still buying from Coriss.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Tarrow fish factors moved their pickled-herring orders from the Coriss curers to the Fennick curers” rise, multiplied by 3.016.",
+     "template": "Given the report on file, the odds of “The Tarrow fish factors moved their pickled-herring orders from the Coriss curers to the Fennick curers” rise by a moderate factor.",
+     "fuzzy": "Given this, the register raises the claim's odds moderately, since new Fennick shipments fit a shift of orders, though the Tarrow factors might have added Fennick barrels while still buying from Coriss."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut” rise by a powerful factor. Given this, the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut” rise, multiplied by 6.3756.",
+     "template": "Given the report on file, the odds of “Garrick and Daughters took a lease on the boat-shed at the harbour end of the Gull Point cut” rise by a powerful factor.",
+     "fuzzy": "Given this, the claim's odds rise powerfully."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The notary's lease-form entry hints that someone was about to lease the shed, which says something about other claims as well as the rent."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores” rise by a powerful factor. Given this, a kitchen steward has no stake in how salt is taxed, and a sharp cost rise blamed on the Senate fits a heavy excise better than a plain price change, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores” rise, multiplied by 6.6851.",
+     "template": "Given the report on file, the odds of “The Senate of Coriss laid a heavy excise on salt drawn from the Senate stores” rise by a powerful factor.",
+     "fuzzy": "Given this, a kitchen steward has no stake in how salt is taxed, and a sharp cost rise blamed on the Senate fits a heavy excise better than a plain price change, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” rise by a moderate factor. Given this, the Guild's own sealed cards point to a binding term in the Fishery Guild's charter, though such a clause could be trade custom, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” rise, multiplied by 3.4258.",
+     "template": "Given the report on file, the odds of “The Fishery Guild's charter held the barrel rate its herring buyers paid Coriss fish-curers fixed against any new Senate duty until the season's close” rise by a moderate factor.",
+     "fuzzy": "Given this, the Guild's own sealed cards point to a binding term in the Fishery Guild's charter, though such a clause could be trade custom, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Harbour Board's asking rent for the boat-shed at the harbour end of the Gull Point cut was set lower than its quay-berth rent” rise by a moderate factor. Given this, the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Harbour Board's asking rent for the boat-shed at the harbour end of the Gull Point cut was set lower than its quay-berth rent” rise, multiplied by 2.9688.",
+     "template": "Given the report on file, the odds of “The Harbour Board's asking rent for the boat-shed at the harbour end of the Gull Point cut was set lower than its quay-berth rent” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The notary's fee entry reads as close to direct proof of the low rent, but it is scored only as moderate evidence."
+     },
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The notary's lease-form entry hints that someone was about to lease the shed, which says something about other claims as well as the rent."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with” rise by a weak factor. Given this, the weighhouse clerks may put any bark under the tanners' heading out of habit or for the duty rate, so the entry raises the claim's odds only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with” rise, multiplied by 1.4278.",
+     "template": "Given the report on file, the odds of “The Ashby forest bark carts hauled felled-trunk bark of the very kind the Coriss tanneries cured their hides with” rise by a weak factor.",
+     "fuzzy": "Given this, the weighhouse clerks may put any bark under the tanners' heading out of habit or for the duty rate, so the entry raises the claim's odds only weakly."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The explanation for the weighhouse entry relies on a duty rate the case never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The tanneries of Coriss cured their hides with oak bark” fall by a powerful factor. Given this, a guild book that logs each yard's curing stock would hardly leave out bark in steady use, so the claim's odds fall steeply, though unrecorded private buying stays possible.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The tanneries of Coriss cured their hides with oak bark” fall, multiplied by 0.1805.",
+     "template": "Given the report on file, the odds of “The tanneries of Coriss cured their hides with oak bark” fall by a powerful factor.",
+     "fuzzy": "Given this, a guild book that logs each yard's curing stock would hardly leave out bark in steady use, so the claim's odds fall steeply, though unrecorded private buying stays possible."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” rise by a substantial factor. Given this, thick slab bark comes off full-grown trunks, while coppice poles give thin rolled bark, so the claim's odds rise substantially, though tollmen may label loads loosely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” rise, multiplied by 4.135.",
+     "template": "Given the report on file, the odds of “The Ashby forest bark carts hauled oak bark stripped from felled trunks rather than from standing coppice” rise by a substantial factor.",
+     "fuzzy": "Given this, thick slab bark comes off full-grown trunks, while coppice poles give thin rolled bark, so the claim's odds rise substantially, though tollmen may label loads loosely."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The new holders of the Ashby forest leases felled the old oak stands in the Ashby forest” fall by a moderate factor. Given this, this moderately lowers the claim's odds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The new holders of the Ashby forest leases felled the old oak stands in the Ashby forest” fall, multiplied by 0.3397.",
+     "template": "Given the report on file, the odds of “The new holders of the Ashby forest leases felled the old oak stands in the Ashby forest” fall by a moderate factor.",
+     "fuzzy": "Given this, this moderately lowers the claim's odds."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” fall, multiplied by 0.3353.",
+     "template": "Given the report on file, the odds of “The Coriss Admiralty kept a manned guard galley at the boom of the harbour chain every night” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The chandlery record of supplies drawn only on scattered nights reads as stronger evidence against a nightly watch than the model's moderate effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” rise by a moderate factor. Given this, the claim's odds rise moderately, since a run of fever remedies fits an outbreak, though other fevers or a quartermaster stocking up could produce the same orders.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” rise, multiplied by 3.2756.",
+     "template": "Given the report on file, the odds of “Swamp fever broke out in the Fort Tamsin barracks, where the Admiralty's harbour oarsmen were quartered” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately, since a run of fever remedies fits an outbreak, though other fevers or a quartermaster stocking up could produce the same orders."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n20-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” rise by a powerful factor. Given this, a paymaster's roll posting the Battery's own marines to that galley's oars points firmly to them crewing it, with unserved paper postings the chief other reading, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” rise, multiplied by 5.6928.",
+     "template": "Given the report on file, the odds of “The Admiralty's guard galley at the boom of the harbour chain drew its oarsmen from marines quartered at the Lantern Battery rather than from Fort Tamsin” rise by a powerful factor.",
+     "fuzzy": "Given this, a paymaster's roll posting the Battery's own marines to that galley's oars points firmly to them crewing it, with unserved paper postings the chief other reading, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n21-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The anchorage dues charged on foreign hulls in Coriss harbour, which were assigned to the Admiralty's harbour squadron, ran high” rise by a powerful factor. Given this, a shipping house pays extra lighterage and loses time only when anchoring costs it more, and its own expense books have little reason to misstate this, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The anchorage dues charged on foreign hulls in Coriss harbour, which were assigned to the Admiralty's harbour squadron, ran high” rise, multiplied by 6.1751.",
+     "template": "Given the report on file, the odds of “The anchorage dues charged on foreign hulls in Coriss harbour, which were assigned to the Admiralty's harbour squadron, ran high” rise by a powerful factor.",
+     "fuzzy": "Given this, a shipping house pays extra lighterage and loses time only when anchoring costs it more, and its own expense books have little reason to misstate this, so the claim's odds rise powerfully."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10",
+     "n11",
+     "n15",
+     "n18"
+    ],
+    "baseline": 0.24095781731155413,
+    "weights": {
+     "n10": 2.129386129970573,
+     "n11": 2.384816116221344,
+     "n15": -3.073307294454176,
+     "n18": -2.376857541697318
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.22859120758243645,
+    "weights": {
+     "n5": -4.560491604403083
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n1"
+     },
+     {
+      "node": "n4"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n1"
+     },
+     {
+      "node": "n6"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n8"
+     },
+     {
+      "node": "n13"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n11"
+    ],
+    "baseline": 0.21748490417027483,
+    "weights": {
+     "n0": 2.5994118251960137,
+     "n11": 2.8872671330847473
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n11",
+     "n12"
+    ],
+    "baseline": 0.3519151930314004,
+    "weights": {
+     "n1": 3.3918747173426955,
+     "n11": 4.665613799615832,
+     "n12": 0.0
+    },
+    "gates": [
+     {
+      "source": "n12",
+      "modulates": "n11",
+      "weight_when_gated": 2.0872664774538237
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n6"
+    ],
+    "baseline": 0.3001723467491674,
+    "weights": {
+     "n0": 2.2416740926970293,
+     "n6": 3.4873165745745607
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5976480700097534,
+     0.4023519299902466
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.29123926247431164,
+    "weights": {
+     "n3": 4.579627574614873
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4"
+    ],
+    "baseline": 0.40508884850835436,
+    "weights": {
+     "n4": 4.6923230866000765
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6498375879566394,
+     0.3501624120433606
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6445630730464048,
+     0.3554369269535952
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8160754753318495,
+     0.18392452466815049
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n15"
+     },
+     {
+      "node": "n16"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6027110269219267,
+     0.3972889730780733
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.3787068535873144,
+    "weights": {
+     "n17": 4.9564358559494925
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6443207502784078,
+     0.35567924972159215
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n19",
+     "n20",
+     "n21"
+    ],
+    "baseline": 0.4563875064283881,
+    "weights": {
+     "n19": -4.890277206233808,
+     "n20": 0.0,
+     "n21": 3.99373368902279
+    },
+    "gates": [
+     {
+      "source": "n20",
+      "modulates": "n19",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5909267629635843,
+     0.40907323703641574
+    ]
+   }
+  },
+  {
+   "variable": "n20",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5600119904246685,
+     0.43998800957533146
+    ]
+   }
+  },
+  {
+   "variable": "n21",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8725041528968996,
+     0.12749584710310033
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.7335147659646143,
+      0.2664852340353857
+     ],
+     [
+      0.9422957280199379,
+      0.0577042719800621
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9090877031235349,
+      0.09091229687646506
+     ],
+     [
+      0.7112202909918801,
+      0.2887797090081199
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9780608422913315,
+      0.021939157708668503
+     ],
+     [
+      0.9156307339400472,
+      0.08436926605995278
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.8537841837101484,
+      0.1462158162898516
+     ],
+     [
+      0.6378364366556319,
+      0.3621635633443681
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8780028074712483,
+      0.12199719252875176
+     ],
+     [
+      0.9433305305301636,
+      0.05666946946983639
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9093483940002081,
+      0.09065160599979197
+     ],
+     [
+      0.9697037052120878,
+      0.030296294787912192
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.928877012044508,
+      0.07112298795549199
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9264986141932768,
+      0.07350138580672315
+     ],
+     [
+      0.9860400302398692,
+      0.013959969760130784
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.819003582098346,
+      0.18099641790165397
+     ],
+     [
+      0.4541156350276274,
+      0.5458843649723726
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8447206672721682,
+      0.15527933272783181
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9386289181453458,
+      0.061371081854654286
+     ],
+     [
+      0.5897286059125397,
+      0.41027139408746033
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.7110139678237752,
+      0.2889860321762247
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.916313780580438,
+      0.083686219419562
+     ],
+     [
+      0.7515512323371406,
+      0.24844876766285942
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9281138480662525,
+      0.07188615193374753
+     ],
+     [
+      0.897363481652166,
+      0.10263651834783409
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.7959551248461015,
+      0.20404487515389844
+     ],
+     [
+      0.9631673569664723,
+      0.03683264303352779
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.899363237194247,
+      0.10063676280575297
+     ],
+     [
+      0.5838629559910049,
+      0.41613704400899504
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8144412828436258,
+      0.1855587171563742
+     ],
+     [
+      0.9369679671715077,
+      0.0630320328284923
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9269037795642587,
+      0.07309622043574121
+     ],
+     [
+      0.975488879014236,
+      0.02451112098576399
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9162169295428749,
+      0.08378307045712505
+     ],
+     [
+      0.7255567604607309,
+      0.27444323953926913
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n20-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n20"
+    ],
+    "rows": [
+     [
+      0.9473476392222896,
+      0.05265236077771042
+     ],
+     [
+      0.700258203566027,
+      0.29974179643397303
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n21-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n21"
+    ],
+    "rows": [
+     [
+      0.9656034686810082,
+      0.03439653131899175
+     ],
+     [
+      0.7875983684425405,
+      0.21240163155745947
+     ]
+    ]
+   }
+  }
+ ]
+}

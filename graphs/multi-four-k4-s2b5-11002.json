@@ -1,0 +1,2226 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11002",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11002,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 0,
+     "size": 5
+    },
+    {
+     "n": 0,
+     "m": 2,
+     "size": 5
+    },
+    {
+     "n": 1,
+     "m": 1,
+     "size": 5
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 5
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.7266666666666667,
+    0.74
+   ],
+   "target_A": [
+    0.6375,
+    0.725
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "During the ropemakers' strike in the port of Haddow, the Admiralty's inquiry asks whether the strikers burned the long ropewalk, or the owners' own lamp-boy knocked over a lantern.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n1->n0",
+     "n16->n18",
+     "n4->n3",
+     "n8->n9"
+    ],
+    "reports_renumbered": [
+     "n14-ve",
+     "n8-ve"
+    ],
+    "gates_renumbered": [
+     "n19",
+     "n5"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n9"
+     ],
+     "links": [
+      "n0->n11",
+      "n1->n0",
+      "n12->n13",
+      "n13->n0",
+      "n13->n14",
+      "n16->n18",
+      "n4->n0",
+      "n4->n3",
+      "n8->n9"
+     ],
+     "reports": [
+      "n14-ve",
+      "n18-ve",
+      "n2-ve",
+      "n20-ve",
+      "n8-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n9"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The fire at the Haddow ropewalk was not set by the striking ropemakers",
+   "description": "This is the question in dispute. The setting: During the ropemakers' strike in the port of Haddow, the Admiralty's inquiry asks whether the strikers burned the long ropewalk, or the owners' own lamp-boy knocked over a lantern. Before anything else is revealed, it is likely to be true. Ropewalks full of dry hemp caught fire by accident far more often than striking hands set them alight, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: During the ropemakers' strike in the port of Haddow, the Admiralty's inquiry asks whether the strikers burned the long ropewalk, or the owners' own lamp-boy knocked over a lantern. Before anything else is revealed, it has a probability of 0.7333 of being true.",
+     "template": "This is the question in dispute. The setting: During the ropemakers' strike in the port of Haddow, the Admiralty's inquiry asks whether the strikers burned the long ropewalk, or the owners' own lamp-boy knocked over a lantern. Before anything else is revealed, it is likely to be true.",
+     "fuzzy": "Ropewalks full of dry hemp caught fire by accident far more often than striking hands set them alight, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n17 says troops were billeted right opposite the ropewalk gates, which by itself suggests a guard against arson, but the model only connects it to the fire question through the parlour-drinking claim n20."
+     },
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n13 state"
+     },
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "A gas cut-off suggests more lantern use and so a lantern accident, but the model only lets the cut-off reach the fire through the coal grate."
+     },
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n10 bundles the payment with the policy's terms and leaves open whether strikers' arson counts as riot."
+     },
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text treats a gas ring as having no open flame, which it does."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The insurance link assumes arson by strikers falls under a riot exclusion without explaining why."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from the fire question to the workhouse guardians' decision depends on night work and workhouse boys at the ropewalk, neither of which the case states."
+     },
+     {
+      "id": "I17",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The town gas cut-off suggests effects on the fire that the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Tar-boilers in ropewalks often kept to the old coal fire they were used to, even where a gas ring had been fitted, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6149 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Tar-boilers in ropewalks often kept to the old coal fire they were used to, even where a gas ring had been fitted, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text treats a gas ring as having no open flame, which it does."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gas cut-off is never tied to the night of the fire, yet the link to the tar-boiler's grate relies on that."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Town gasworks of this kind ran several retorts at once and could usually keep supply going when one cracked, so a full cut-off like this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3539 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Town gasworks of this kind ran several retorts at once and could usually keep supply going when one cracked, so a full cut-off like this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "A gas cut-off suggests more lantern use and so a lantern accident, but the model only lets the cut-off reach the fire through the coal grate."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gas cut-off is never tied to the night of the fire, yet the link to the tar-boiler's grate relies on that."
+     },
+     {
+      "id": "I17",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The town gas cut-off suggests effects on the fire that the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Harbour boards in port towns often put off regattas and quay lighting when a strike unsettled the waterfront, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8167 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Harbour boards in port towns often put off regattas and quay lighting when a strike unsettled the waterfront, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Strike committees in port towns sometimes took a harbour chairman as arbitrator and sometimes refused him as the owners' man, so this stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5108 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Strike committees in port towns sometimes took a harbour chairman as arbitrator and sometimes refused him as the owners' man, so this stands at an even chance."
+    }
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Harbour boards' standing orders mostly covered meetings, dues and moorings, and seldom said who stood in at public ceremonies, so a provision like this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3098 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Harbour boards' standing orders mostly covered meetings, dues and moorings, and seldom said who stood in at public ceremonies, so a provision like this is improbable."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Works owners in port towns who lost timber sheds to fire commonly put up brick when they rebuilt, to guard against a second blaze, which puts this on the likely side.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7367 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Works owners in port towns who lost timber sheds to fire commonly put up brick when they rebuilt, to guard against a second blaze, which puts this on the likely side."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n10 combines whether the insurer paid with what the policy excluded, so it is unclear what the claim being false means for the rebuilding link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "Staffordshire brick sold at the Haddow builders' yards for well below its former price.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Staffordshire brickworks kept raising their output and undercutting one another, and builders' yards passed on such cuts, so a price fall of this kind is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7842 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Staffordshire brickworks kept raising their output and undercutting one another, and builders' yards passed on such cuts, so a price fall of this kind is likely."
+    }
+   }
+  },
+  {
+   "id": "n8",
+   "name": "A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Even chance: some middling ports had a branch off the nearest trunk line, while others still relied on coasters and road carriers, so this could go either way.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4574 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Even chance: some middling ports had a branch off the nearest trunk line, while others still relied on coasters and road carriers, so this could go either way."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The railway claim describes a Midlands branch line reaching a port that the other place names put in Cornwall, which is geographically odd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Rope-masters near a burned works commonly tightened their own fire precautions, and a wire guard on a lantern was a cheap, familiar step, so this is probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6835 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Rope-masters near a burned works commonly tightened their own fire precautions, and a wire guard on a lantern was a cheap, familiar step, so this is probable."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "With n0, n8 known either way, n9 informs n13: Guarding night-round lanterns after the fire suggests that an unguarded lantern on night watch was blamed for it, which makes it more likely the lamp-boy was keeping night watch beside the hemp loft. Likewise, his being there makes a lantern accident, and so the other ropewalks' precaution, more likely."
+     },
+     {
+      "id": "I15",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n9 needs a fact neither claim states: The branch line carried the wire guards, or news of the fire's cause, to the other ropewalks along the coast."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Fire offices paid out on most burned works they insured, and many of their standard policies carried a riot exclusion clause, so a payment like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8136 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Fire offices paid out on most burned works they insured, and many of their standard policies carried a riot exclusion clause, so a payment like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n10 bundles the payment with the policy's terms and leaves open whether strikers' arson counts as riot."
+     },
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n10 combines whether the insurer paid with what the policy excluded, so it is unclear what the claim being false means for the rebuilding link."
+     },
+     {
+      "id": "I7",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Claim n10 joins two facts (that the claim was paid and what the policy excluded), and its report speaks only to the first."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The insurance link assumes arson by strikers falls under a riot exclusion without explaining why."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Haddow workhouse guardians stopped hiring out their boys to port employers for night work.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Workhouse guardians often changed or dropped the terms on which they hired out pauper boys, and night work was usually the first kind they cut, so this is probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8393 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Workhouse guardians often changed or dropped the terms on which they hired out pauper boys, and night work was usually the first kind they cut, so this is probable."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n13 state"
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from the fire question to the workhouse guardians' decision depends on night work and workhouse boys at the ropewalk, neither of which the case states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Haddow workhouse barred its gates to returning inmates from nightfall until morning.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Most workhouses kept a porter on the gate through the night to let in casual paupers and late returners, which makes a rule like this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3862 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Most workhouses kept a porter on the gate through the night to let in casual paupers and late returners, which makes a rule like this improbable."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The explanation of why barred workhouse gates would make the owners post their lamp-boy by the hemp loft is too thin to follow without guessing."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is a roughly even chance: in labour trouble, ropewalk owners hired a grown night watchman for their hemp stores about as often as they had a boy sleep beside them.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.457 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is a roughly even chance: in labour trouble, ropewalk owners hired a grown night watchman for their hemp stores about as often as they had a boy sleep beside them."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "With n0, n8 known either way, n9 informs n13: Guarding night-round lanterns after the fire suggests that an unguarded lantern on night watch was blamed for it, which makes it more likely the lamp-boy was keeping night watch beside the hemp loft. Likewise, his being there makes a lantern accident, and so the other ropewalks' precaution, more likely."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link to the schoolmaster's visit assumes the lamp-boy attended ragged-school evening classes, which the case never says."
+     },
+     {
+      "id": "I17",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The town gas cut-off suggests effects on the fire that the model does not include."
+     },
+     {
+      "id": "I18",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The explanation of why barred workhouse gates would make the owners post their lamp-boy by the hemp loft is too thin to follow without guessing."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Masters of ragged schools in port towns often called on employers to ask after the boys they had sent out to work, so a visit like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7092 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Masters of ragged schools in port towns often called on employers to ask after the boys they had sent out to work, so a visit like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link to the schoolmaster's visit assumes the lamp-boy attended ragged-school evening classes, which the case never says."
+     },
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n13 -> n14 needs a fact neither claim states: The lamp-boy was a pupil at (or otherwise known to) the Haddow ragged school, and stopped attending or was missed there after being made to sleep at the ropewalk."
+     },
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The second half of the Sunday-classes gate text is unclear about what the boy's 'round' is."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Haddow ragged school held its classes for working boys on Sunday afternoons.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely going in: most ragged schools left Sunday teaching to the church and chapel schools and taught working boys after the day's work instead.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2225 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely going in: most ragged schools left Sunday teaching to the church and chapel schools and taught working boys after the day's work instead."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The second half of the Sunday-classes gate text is unclear about what the boy's 'round' is."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. The War Office mostly kept barracks rooms for the men quartered there and seldom handed most of them to a stores depot, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2208 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "The War Office mostly kept barracks rooms for the men quartered there and seldom handed most of them to a stores depot, so this is unlikely."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Magistrates in port towns usually put the larger inns and taverns on their billeting lists, so a tavern near the waterfront appearing on this kind of list is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7375 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Magistrates in port towns usually put the larger inns and taverns on their billeting lists, so a tavern near the waterfront appearing on this kind of list is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n17 says troops were billeted right opposite the ropewalk gates, which by itself suggests a guard against arson, but the model only connects it to the fire question through the parlour-drinking claim n20."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: bakers in port towns changed the price of the quartern loaf often, as the cost of flour rose and fell with harvests and cargoes.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.655 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: bakers in port towns changed the price of the quartern loaf often, as the cost of flour rose and fell with harvests and cargoes."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Army bread for outlying barracks was usually bought from local contract bakers, not carried from one central bakery across a whole district, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "3.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2948 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Army bread for outlying barracks was usually bought from local contract bakers, not carried from one central bakery across a whole district, so this starts out unlikely."
+    }
+   }
+  },
+  {
+   "id": "n20",
+   "name": "Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Soldiers sent to port towns in strikes drank in waterfront taverns on some nights and stayed in quarters on others, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5636 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Soldiers sent to port towns in strikes drank in waterfront taverns on some nights and stayed in quarters on others, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n17 says troops were billeted right opposite the ropewalk gates, which by itself suggests a guard against arson, but the model only connects it to the fire question through the parlour-drinking claim n20."
+     },
+     {
+      "id": "I17",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The town gas cut-off suggests effects on the fire that the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "Josiah Penhale's coal yard delivery book enters a hundredweight of household coal carted to the ropewalk's tar-house, signed for by the tar-boiler.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Bodmin fireclay works' order ledger enters a single fireclay retort cast to the pattern of the Haddow Gas Company's works and marked for urgent dispatch by carrier.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Falmouth rowing club's minute book records that its gig crews were stood down from the journey to Haddow for the harbour regatta.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "Ezra Trelawny's stationer's order book charges the ropemakers' strike committee for a fair copy of their wage list, addressed to the chairman of the Haddow Harbour Commissioners.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Truro printers Hosking and Son's file copy of the Haddow Harbour Commissioners' standing orders limits the vice-chairman to the harbour dues committee and contains no clause for deputising.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "John Opie's sales book, kept at his Haddow lime kiln, enters several cartloads of burnt mortar lime delivered to the owners at the burned Haddow ropewalk.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Haddow Wesleyan chapel trustees' building account book enters Staffordshire brick bought from a Haddow builders' yard at a much lower charge per thousand than its earlier brick entries.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "William Kitto's consignment book, kept at his Haddow fish cellar, enters casks of salted pilchards booked at a Haddow goods station through to Birmingham during the ropemakers' strike.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "Peter Rosewarne's order book, kept at his Penzance wireworking shop, enters wire lantern guards made for fishing luggers but none for any ropewalk on the Haddow coast.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Haddow and Cornwall Bank's customer ledger credits the ropewalk owners' account with a draft drawn on the Phoenix Fire Office by its London cashier.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "Henry Pengelly's wage book, kept at his Haddow boatbuilding yard, names no boys from the Haddow workhouse among the hands paid for night caulking on his slipway.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "Nicholas Jago's job book, kept at his Haddow locksmith's shop, charges the Haddow workhouse for a heavy padlock, chain and hasp fitted to its outer gate.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Ann Couch's bedding shop daybook charges the ropewalk owners for one narrow straw mattress and a blanket, delivered to the ropewalk premises.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Haddow town missionary's visiting journal notes that the master of the Haddow ragged school asked him for directions to the ropewalk office, saying he wanted news of the ropewalk's lamp-boy.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Haddow parish church sexton's key book enters the church hall key lent to the Haddow ragged school every Sunday after midday service, returned at dusk, marked 'benches for the working lads'.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "Abel Rowe's carrier's waybook enters several wagonloads of sealed Ordnance crates carted to Haddow barracks, consigned to an Ordnance department storekeeper there.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "Silas Tremayne's ironmonger's daybook charges the landlord of the Anchor tavern for six plain iron bedsteads and straw palliasses delivered to the tavern.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Grace Nancarrow's household account book, kept at her Haddow cottage, has one entry for a quartern loaf a halfpenny dearer than her earlier entries for the same loaf.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "Thomas Pascoe's contract book, kept at his Haddow bakehouse, holds a standing Commissariat contract for him to bake and deliver the daily bread ration to Haddow barracks.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "3.0"
+   }
+  },
+  {
+   "id": "n20-ve",
+   "name": "The Anchor tavern's slate book, kept behind its bar, chalks no drink to any soldier on the night the ropewalk burned.",
+   "observed": true,
+   "evidence_for": "n20",
+   "metadata": {
+    "cluster": "3"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, an open coal grate under a kettle of hot tar gives the building a live flame source of its own, a moderate push toward a fire nobody set on purpose. Should it not, a kettle kept on the gas ring leaves the tar-house without a loose open flame, which moderately tilts the odds back toward a fire somebody started.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise, multiplied by 3.0322; should it turn out false, they would fall, multiplied by 0.3298.",
+     "template": "Taking “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, an open coal grate under a kettle of hot tar gives the building a live flame source of its own, a moderate push toward a fire nobody set on purpose. Should it not, a kettle kept on the gas ring leaves the tar-house without a loose open flame, which moderately tilts the odds back toward a fire somebody started."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text treats a gas ring as having no open flame, which it does."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, strikers waiting on an arbitrator's award stand to lose it through any violence charged against them, which considerably curbs any pull toward burning the owners' ropewalk. Should it not, a strike committee that had not accepted the Harbour chairman as arbitrator had no award from him pending to protect, leaving hotter heads considerably freer to attack the ropewalk.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise, multiplied by 4.62; should it turn out false, they would fall, multiplied by 0.2165.",
+     "template": "Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, strikers waiting on an arbitrator's award stand to lose it through any violence charged against them, which considerably curbs any pull toward burning the owners' ropewalk. Should it not, a strike committee that had not accepted the Harbour chairman as arbitrator had no award from him pending to protect, leaving hotter heads considerably freer to attack the ropewalk."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a boy sleeping against the hemp loft wall could wake and shout at any stranger carrying fire in, which moderately discourages strikers from trying it. Should it not, a loft without the lamp-boy's own watch kept at its wall is less closely guarded, which moderately eases the path for strikers to fire it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise, multiplied by 3.2161; should it turn out false, they would fall, multiplied by 0.3109.",
+     "template": "Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a boy sleeping against the hemp loft wall could wake and shout at any stranger carrying fire in, which moderately discourages strikers from trying it. Should it not, a loft without the lamp-boy's own watch kept at its wall is less closely guarded, which moderately eases the path for strikers to fire it."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, off-duty troops sitting at windows that face the ropewalk gates put soldiers within sight of anyone carrying fire in, which considerably deters strikers from trying it. Should it not, with no soldiers in the Anchor's front parlour, the gates stood unwatched by any troops across the lane, leaving strikers considerably freer to slip in and fire the walk.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise, multiplied by 3.5351; should it turn out false, they would fall, multiplied by 0.2829.",
+     "template": "Taking “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned”: should it turn out true, the odds of “The fire at the Haddow ropewalk was not set by the striking ropemakers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, off-duty troops sitting at windows that face the ropewalk gates put soldiers within sight of anyone carrying fire in, which considerably deters strikers from trying it. Should it not, with no soldiers in the Anchor's front parlour, the gates stood unwatched by any troops across the lane, leaving strikers considerably freer to slip in and fire the walk."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n17 says troops were billeted right opposite the ropewalk gates, which by itself suggests a guard against arson, but the model only connects it to the fire question through the parlour-drinking claim n20."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike”: should it turn out true, the odds of “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no gas reaching the tar-house ring, a tar-boiler who still had to keep his kettle hot would turn to the coal grate, a moderate push toward it. Should it not, a gas ring that still drew gas left the tar-boiler little reason to light the grate, which moderately weakens the case for open coal heating.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike”: should it turn out true, the odds of “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring” would rise, multiplied by 2.1208; should it turn out false, they would fall, multiplied by 0.4715.",
+     "template": "Taking “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike”: should it turn out true, the odds of “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no gas reaching the tar-house ring, a tar-boiler who still had to keep his kettle hot would turn to the coal grate, a moderate push toward it. Should it not, a gas ring that still drew gas left the tar-boiler little reason to light the grate, which moderately weakens the case for open coal heating."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gas cut-off is never tied to the night of the fire, yet the link to the tar-boiler's grate relies on that."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, with no gas reaching the town, the quay lamps for the regatta evening could not be lit, a powerful push for the commissioners to put the regatta back. Should it not, gas still flowing to the quay let the illuminations go ahead as planned, which steeply cuts any reason for the commissioners to postpone the regatta.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise, multiplied by 5.31; should it turn out false, they would fall, multiplied by 0.1883.",
+     "template": "Taking “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, with no gas reaching the town, the quay lamps for the regatta evening could not be lit, a powerful push for the commissioners to put the regatta back. Should it not, gas still flowing to the quay let the illuminations go ahead as planned, which steeply cuts any reason for the commissioners to postpone the regatta."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a chairman busy with arbitration hearings has less time to preside over a regatta, a weak push for his board to move the event back. Should it not, a chairman with no arbitrator's duties stays free to run the regatta, which weakly eases the pressure on his board to postpone it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise, multiplied by 1.5283; should it turn out false, they would fall, multiplied by 0.6543.",
+     "template": "Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a chairman busy with arbitration hearings has less time to preside over a regatta, a weak push for his board to move the event back. Should it not, a chairman with no arbitrator's duties stays free to run the regatta, which weakly eases the pressure on his board to postpone it."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n3",
+   "kind": "causal",
+   "description": "While “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” holds, the link is weakened. Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” holds, should “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute” hold, the chairman's arbitration hearings add only a slight push toward postponement, since the vice-chairman could preside at the regatta and the event need not wait on him. Should it not, a chairman free of arbitration duties eases the pressure to postpone only slightly, because the vice-chairman could already stand in for him at the regatta.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” holds, the link is weakened. Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise, multiplied by 1.0628; should it turn out false, they would fall, multiplied by 0.9409.",
+     "template": "While “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” holds, the link is weakened. Taking “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute”: should it turn out true, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” holds, should “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute” hold, the chairman's arbitration hearings add only a slight push toward postponement, since the vice-chairman could preside at the regatta and the event need not wait on him. Should it not, a chairman free of arbitration duties eases the pressure to postpone only slightly, because the vice-chairman could already stand in for him at the regatta."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Staffordshire brick sold at the Haddow builders' yards for well below its former price”: should it turn out true, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, cheap brick in the yards narrows the cost gap between brick walls and timber sheds, a moderate push for the owners to build the new walk in brick. Should it not, brick still sold at its old dear price keeps timber the cheaper way to roof over a long walk, which moderately pulls the owners back toward wood.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Staffordshire brick sold at the Haddow builders' yards for well below its former price”: should it turn out true, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” would rise, multiplied by 3.2387; should it turn out false, they would fall, multiplied by 0.3088.",
+     "template": "Taking “Staffordshire brick sold at the Haddow builders' yards for well below its former price”: should it turn out true, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, cheap brick in the yards narrows the cost gap between brick walls and timber sheds, a moderate push for the owners to build the new walk in brick. Should it not, brick still sold at its old dear price keeps timber the cheaper way to roof over a long walk, which moderately pulls the owners back toward wood."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters”: should it turn out true, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a paid claim puts a lump of ready money in the owners' hands to spend on dearer, sounder building, a moderate spur toward brick walls. Should it not, owners left to rebuild from their own pockets after an unpaid claim tend to put up whatever goes up quickest and cheapest, which moderately weakens the case for brick.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters”: should it turn out true, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” would rise, multiplied by 2.8312; should it turn out false, they would fall, multiplied by 0.3532.",
+     "template": "Taking “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters”: should it turn out true, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a paid claim puts a lump of ready money in the owners' hands to spend on dearer, sounder building, a moderate spur toward brick walls. Should it not, owners left to rebuild from their own pockets after an unpaid claim tend to put up whatever goes up quickest and cheapest, which moderately weakens the case for brick."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n10 combines whether the insurer paid with what the policy excluded, so it is unclear what the claim being false means for the rebuilding link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike”: should it turn out true, the odds of “Staffordshire brick sold at the Haddow builders' yards for well below its former price” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a branch line lets Staffordshire brick come straight from the kilns by rail wagon, which cuts its carriage cost to the coast and gives a powerful push toward cheaper brick in the yards. Should it not, with no rail link, Staffordshire brick still came by canal and coaster at the old freight charges, which steeply cuts the chance of any large fall in its yard price.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike”: should it turn out true, the odds of “Staffordshire brick sold at the Haddow builders' yards for well below its former price” would rise, multiplied by 5.1679; should it turn out false, they would fall, multiplied by 0.1935.",
+     "template": "Taking “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike”: should it turn out true, the odds of “Staffordshire brick sold at the Haddow builders' yards for well below its former price” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a branch line lets Staffordshire brick come straight from the kilns by rail wagon, which cuts its carriage cost to the coast and gives a powerful push toward cheaper brick in the yards. Should it not, with no rail link, Staffordshire brick still came by canal and coaster at the old freight charges, which steeply cuts the chance of any large fall in its yard price."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a ropewalk lost to some cause other than strikers leaves neighbouring rope-masters looking hard at their own open lanterns among dry hemp, a moderate spur to guard them. Should it not, a ropewalk burned by strikers turns neighbouring masters toward locks and watchmen rather than their own lamps, which moderately weakens the push to fit lantern guards.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” would rise, multiplied by 3.034; should it turn out false, they would fall, multiplied by 0.3296.",
+     "template": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a ropewalk lost to some cause other than strikers leaves neighbouring rope-masters looking hard at their own open lanterns among dry hemp, a moderate spur to guard them. Should it not, a ropewalk burned by strikers turns neighbouring masters toward locks and watchmen rather than their own lamps, which moderately weakens the push to fit lantern guards."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike”: should it turn out true, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a branch line brings factory-made wire lantern guards from Midlands works cheaply and quickly to the coast, a weak push for the other ropewalks to buy and fit them. Should it not, without a railway, wire guards come slowly by carrier or coaster at higher cost, which weakly holds back the other ropewalks from fitting them to their night lanterns.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike”: should it turn out true, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” would rise, multiplied by 1.4542; should it turn out false, they would fall, multiplied by 0.6877.",
+     "template": "Taking “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike”: should it turn out true, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a branch line brings factory-made wire lantern guards from Midlands works cheaply and quickly to the coast, a weak push for the other ropewalks to buy and fit them. Should it not, without a railway, wire guards come slowly by carrier or coaster at higher cost, which weakly holds back the other ropewalks from fitting them to their night lanterns."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n9 needs a fact neither claim states: The branch line carried the wire guards, or news of the fire's cause, to the other ropewalks along the coast."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a fire started by some other hand than the strikers falls outside the rioters' exclusion, which considerably strengthens the owners' claim for the office to pay. Should it not, a fire set by striking ropemakers gives the office a rioters' exclusion to invoke against the claim, which considerably weakens the owners' chance of being paid.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters” would rise, multiplied by 4.4296; should it turn out false, they would fall, multiplied by 0.2258.",
+     "template": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a fire started by some other hand than the strikers falls outside the rioters' exclusion, which considerably strengthens the owners' claim for the office to pay. Should it not, a fire set by striking ropemakers gives the office a rioters' exclusion to invoke against the claim, which considerably weakens the owners' chance of being paid."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n10 bundles the payment with the policy's terms and leaves open whether strikers' arson counts as riot."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The insurance link assumes arson by strikers falls under a riot exclusion without explaining why."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a fire that broke out by accident during night work at the ropewalk puts the fire hazards of night work in port premises before the guardians, a moderate push for them to keep their lads off night hire. Should it not, a fire set by the striking ropemakers puts no new hazard of night work itself before the guardians, which moderately weakens their reason to withdraw their boys from such work.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” would rise, multiplied by 2.903; should it turn out false, they would fall, multiplied by 0.3445.",
+     "template": "Taking “The fire at the Haddow ropewalk was not set by the striking ropemakers”: should it turn out true, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a fire that broke out by accident during night work at the ropewalk puts the fire hazards of night work in port premises before the guardians, a moderate push for them to keep their lads off night hire. Should it not, a fire set by the striking ropemakers puts no new hazard of night work itself before the guardians, which moderately weakens their reason to withdraw their boys from such work."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n13 state"
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from the fire question to the workhouse guardians' decision depends on night work and workhouse boys at the ropewalk, neither of which the case states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The Haddow workhouse barred its gates to returning inmates from nightfall until morning”: should it turn out true, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, boys working after dark could not get back through gates barred at nightfall, which moderately pushes the guardians to keep them off night hire altogether. Should it not, gates open through the night let hired-out boys come back after their shifts, which moderately weakens the guardians' reason to end night work for them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Haddow workhouse barred its gates to returning inmates from nightfall until morning”: should it turn out true, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” would rise, multiplied by 3.4005; should it turn out false, they would fall, multiplied by 0.2941.",
+     "template": "Taking “The Haddow workhouse barred its gates to returning inmates from nightfall until morning”: should it turn out true, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, boys working after dark could not get back through gates barred at nightfall, which moderately pushes the guardians to keep them off night hire altogether. Should it not, gates open through the night let hired-out boys come back after their shifts, which moderately weakens the guardians' reason to end night work for them."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The Haddow workhouse barred its gates to returning inmates from nightfall until morning”: should it turn out true, the odds of “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, gates barred from nightfall leave more homeless people about the waterfront after dark, giving the owners moderately more reason to keep their lamp-boy, the nearest hand, sleeping by the loft. Should it not, inmates let in after dark have beds rather than roaming the waterfront, which moderately lessens the owners' need to set their lamp-boy sleeping beside the loft against loiterers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Haddow workhouse barred its gates to returning inmates from nightfall until morning”: should it turn out true, the odds of “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” would rise, multiplied by 2.4083; should it turn out false, they would fall, multiplied by 0.4152.",
+     "template": "Taking “The Haddow workhouse barred its gates to returning inmates from nightfall until morning”: should it turn out true, the odds of “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, gates barred from nightfall leave more homeless people about the waterfront after dark, giving the owners moderately more reason to keep their lamp-boy, the nearest hand, sleeping by the loft. Should it not, inmates let in after dark have beds rather than roaming the waterfront, which moderately lessens the owners' need to set their lamp-boy sleeping beside the loft against loiterers."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The explanation of why barred workhouse gates would make the owners post their lamp-boy by the hemp loft is too thin to follow without guessing."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a lamp-boy guarding the loft from nightfall is kept from evening classes for working boys, a moderate spur for the ragged school master to call asking after him. Should it not, a lamp-boy not kept on watch by the hemp loft at night stays free for evening classes, which moderately lessens the ragged school master's cause to call asking after him.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” would rise, multiplied by 3.4275; should it turn out false, they would fall, multiplied by 0.2918.",
+     "template": "Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a lamp-boy guarding the loft from nightfall is kept from evening classes for working boys, a moderate spur for the ragged school master to call asking after him. Should it not, a lamp-boy not kept on watch by the hemp loft at night stays free for evening classes, which moderately lessens the ragged school master's cause to call asking after him."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link to the schoolmaster's visit assumes the lamp-boy attended ragged-school evening classes, which the case never says."
+     },
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n13 -> n14 needs a fact neither claim states: The lamp-boy was a pupil at (or otherwise known to) the Haddow ragged school, and stopped attending or was missed there after being made to sleep at the ropewalk."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "While “The Haddow ragged school held its classes for working boys on Sunday afternoons” holds, the link is weakened. Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The Haddow ragged school held its classes for working boys on Sunday afternoons” holds, should “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” hold, a boy kept at the lean-to by night can still attend afternoon classes, so he is missed less and his schoolmaster has a weak spur to call at the office. Should it not, a lamp-boy sleeping away from the ropewalk keeps his round, but with classes held by day his night lodging counts for little, which mildly lessens any call to come asking.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Haddow ragged school held its classes for working boys on Sunday afternoons” holds, the link is weakened. Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” would rise, multiplied by 1.565; should it turn out false, they would fall, multiplied by 0.639.",
+     "template": "While “The Haddow ragged school held its classes for working boys on Sunday afternoons” holds, the link is weakened. Taking “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft”: should it turn out true, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The Haddow ragged school held its classes for working boys on Sunday afternoons” holds, should “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” hold, a boy kept at the lean-to by night can still attend afternoon classes, so he is missed less and his schoolmaster has a weak spur to call at the office. Should it not, a lamp-boy sleeping away from the ropewalk keeps his round, but with classes held by day his night lodging counts for little, which mildly lessens any call to come asking."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The second half of the Sunday-classes gate text is unclear about what the boy's 'round' is."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a barracks with half its rooms filled by stores can lodge far fewer men, a moderate push for the magistrates to list nearby taverns like the Anchor as billets. Should it not, a barracks keeping every room for its garrison can house more of the troops itself, which moderately lessens the magistrates' need to billet soldiers at the Anchor.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold” would rise, multiplied by 2.9325; should it turn out false, they would fall, multiplied by 0.341.",
+     "template": "Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a barracks with half its rooms filled by stores can lodge far fewer men, a moderate push for the magistrates to list nearby taverns like the Anchor as billets. Should it not, a barracks keeping every room for its garrison can house more of the troops itself, which moderately lessens the magistrates' need to billet soldiers at the Anchor."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a stores depot brings its own staff and storemen to be fed, and their commissariat buys flour from the same town mills the bakers depend on, a weak push toward dearer loaves. Should it not, a barracks with no depot adds no new buyer of flour in town, which weakly eases the pressure on bakers to charge more for the quartern loaf.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” would rise, multiplied by 1.5431; should it turn out false, they would fall, multiplied by 0.6481.",
+     "template": "Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a stores depot brings its own staff and storemen to be fed, and their commissariat buys flour from the same town mills the bakers depend on, a weak push toward dearer loaves. Should it not, a barracks with no depot adds no new buyer of flour in town, which weakly eases the pressure on bakers to charge more for the quartern loaf."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "While “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” holds, the link is weakened. Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” holds, should “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike” hold, the depot's men would eat mostly Plymouth bread, not town flour, so they add little demand at Haddow's mills and push the loaf price up very slightly. Should it not, the barracks bread comes from Plymouth either way, so the lack of a depot spares the town mills little and eases the pressure on loaf prices only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” holds, the link is weakened. Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” would rise, multiplied by 1.0324; should it turn out false, they would fall, multiplied by 0.9686.",
+     "template": "While “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” holds, the link is weakened. Taking “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike”: should it turn out true, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” holds, should “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike” hold, the depot's men would eat mostly Plymouth bread, not town flour, so they add little demand at Haddow's mills and push the loaf price up very slightly. Should it not, the barracks bread comes from Plymouth either way, so the lack of a depot spares the town mills little and eases the pressure on loaf prices only slightly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n20",
+   "kind": "causal",
+   "description": "Taking “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold”: should it turn out true, the odds of “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with overflow troops billeted at the Anchor on the magistrates' list, off-duty soldiers lodging under its roof drift into its front parlour, a moderate boost to their drinking there. Should it not, the Anchor, left off the magistrates' billeting list, lodges no troops, so off-duty soldiers would have to come from elsewhere to drink in its front parlour, a moderate drag on their presence.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold”: should it turn out true, the odds of “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned” would rise, multiplied by 2.2489; should it turn out false, they would fall, multiplied by 0.4447.",
+     "template": "Taking “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold”: should it turn out true, the odds of “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with overflow troops billeted at the Anchor on the magistrates' list, off-duty soldiers lodging under its roof drift into its front parlour, a moderate boost to their drinking there. Should it not, the Anchor, left off the magistrates' billeting list, lodges no troops, so off-duty soldiers would have to come from elsewhere to drink in its front parlour, a moderate drag on their presence."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n17 says troops were billeted right opposite the ropewalk gates, which by itself suggests a guard against arson, but the model only connects it to the fire question through the parlour-drinking claim n20."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring” rise by a faint factor. Given this, coal signed for at the tar-house fits a grate in use there, though it could have been burned on another night or for warmth, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring” rise, multiplied by 1.1742.",
+     "template": "Given the report on file, the odds of “On the night of the fire, the ropewalk's tar-boiler heated his tar kettle on an open coal grate in the tar-house instead of its gas ring” rise by a faint factor.",
+     "fuzzy": "Given this, coal signed for at the tar-house fits a grate in use there, though it could have been burned on another night or for warmth, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike” rise, multiplied by 1.4233.",
+     "template": "Given the report on file, the odds of “A cracked retort at the Haddow Gas Company's works cut off the town's gas supply during the ropemakers' strike” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” rise by a faint factor. Given this, the club's crews could have been stood down for cost, sickness or their own choice, so the minute raises the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” rise, multiplied by 1.3228.",
+     "template": "Given the report on file, the odds of “The Haddow Harbour Commissioners postponed the harbour regatta with its evening gas illuminations along the quay” rise by a faint factor.",
+     "fuzzy": "Given this, the club's crews could have been stood down for cost, sickness or their own choice, so the minute raises the claim's odds only faintly."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute” rise by a weak factor. Given this, a committee could send its wage list to the chairman simply to petition or publicise its case, so the record raises the claim's odds weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute” rise, multiplied by 1.5281.",
+     "template": "Given the report on file, the odds of “Before the fire, the ropemakers' strike committee had accepted the chairman of the Haddow Harbour Commissioners as arbitrator of their wage dispute” rise by a weak factor.",
+     "fuzzy": "Given this, a committee could send its wage list to the chairman simply to petition or publicise its case, so the record raises the claim's odds weakly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” fall by a overwhelming factor. Given this, a printer's file copy of the standing orders is a close reading of the rules themselves, so the claim's odds fall overwhelmingly, with only an unprinted later amendment left to explain it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Haddow Harbour Commissioners' standing orders allowed their vice-chairman to preside at the harbour regatta in the chairman's place” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a printer's file copy of the standing orders is a close reading of the rules themselves, so the claim's odds fall overwhelmingly, with only an unprinted later amendment left to explain it."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” rise by a faint factor. Given this, mortar lime at the site fits new brick walls, but lime also serves for footings, whitewash or patching, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” rise, multiplied by 1.3666.",
+     "template": "Given the report on file, the odds of “The owners rebuilt the burned Haddow ropewalk with brick walls in place of its old timber sheds” rise by a faint factor.",
+     "fuzzy": "Given this, mortar lime at the site fits new brick walls, but lime also serves for footings, whitewash or patching, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Staffordshire brick sold at the Haddow builders' yards for well below its former price” rise by a powerful factor. Given this, a buyer's own paid accounts give a direct record of what the yards charged, and few other things produce such entries, so the claim's odds rise steeply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Staffordshire brick sold at the Haddow builders' yards for well below its former price” rise, multiplied by 5.508.",
+     "template": "Given the report on file, the odds of “Staffordshire brick sold at the Haddow builders' yards for well below its former price” rise by a powerful factor.",
+     "fuzzy": "Given this, a buyer's own paid accounts give a direct record of what the yards charged, and few other things produce such entries, so the claim's odds rise steeply."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike” rise by a overwhelming factor. Given this, the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike” rise, multiplied by 25.1946.",
+     "template": "Given the report on file, the odds of “A railway branch line from the Midlands main line had reached Haddow by the time of the ropemakers' strike” rise by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” fall by a weak factor. Given this, the claim's odds fall weakly, since the other ropewalks might have bought their guards from another tradesman or had their own hands make them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” fall, multiplied by 0.7131.",
+     "template": "Given the report on file, the odds of “After the fire, the other ropewalks along the Haddow coast fitted wire guards to the lanterns carried on their night rounds” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly, since the other ropewalks might have bought their guards from another tradesman or had their own hands make them."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters” rise by a faint factor. Given this, a Phoenix draft fits a paid claim, but it could settle other business and shows nothing of the policy's terms, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters” rise, multiplied by 1.3591.",
+     "template": "Given the report on file, the odds of “The Phoenix Fire Office paid the owners' claim on the burned Haddow ropewalk under a policy that excluded damage done by rioters” rise by a faint factor.",
+     "fuzzy": "Given this, a Phoenix draft fits a paid claim, but it could settle other business and shows nothing of the policy's terms, so the claim's odds rise only faintly."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Claim n10 joins two facts (that the claim was paid and what the policy excluded), and its report speaks only to the first."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” rise by a faint factor. Given this, one yard taking on no workhouse boys at night could just as well come from its own hiring habits, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” rise, multiplied by 1.0644.",
+     "template": "Given the report on file, the odds of “The Haddow workhouse guardians stopped hiring out their boys to port employers for night work” rise by a faint factor.",
+     "fuzzy": "Given this, one yard taking on no workhouse boys at night could just as well come from its own hiring habits, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Haddow workhouse barred its gates to returning inmates from nightfall until morning” rise by a faint factor. Given this, a padlocked outer gate fits a house that shuts out late comers, but a workhouse might lock its gate at any hour or only against thieves, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Haddow workhouse barred its gates to returning inmates from nightfall until morning” rise, multiplied by 1.1627.",
+     "template": "Given the report on file, the odds of “The Haddow workhouse barred its gates to returning inmates from nightfall until morning” rise by a faint factor.",
+     "fuzzy": "Given this, a padlocked outer gate fits a house that shuts out late comers, but a workhouse might lock its gate at any hour or only against thieves, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” rise by a faint factor. Given this, bedding sent to the ropewalk suggests someone was sleeping on the premises, but any watchman or hand could have used it, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” rise, multiplied by 1.2173.",
+     "template": "Given the report on file, the odds of “During the strike, the ropewalk owners had their lamp-boy sleep in the lean-to beside the hemp loft to keep night loiterers out of the loft” rise by a faint factor.",
+     "fuzzy": "Given this, bedding sent to the ropewalk suggests someone was sleeping on the premises, but any watchman or hand could have used it, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” rise by a moderate factor. Given this, the journal raises the claim's odds moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” rise, multiplied by 2.9799.",
+     "template": "Given the report on file, the odds of “The master of the Haddow ragged school called at the ropewalk office to ask after the ropewalk's lamp-boy” rise by a moderate factor.",
+     "fuzzy": "Given this, the journal raises the claim's odds moderately."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Haddow ragged school held its classes for working boys on Sunday afternoons” rise by a dramatic factor. Given this, a standing Sunday loan of the hall, ending at dusk and set out for working lads, fits the claim closely, though the room might serve other uses, so its odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Haddow ragged school held its classes for working boys on Sunday afternoons” rise, multiplied by 10.9511.",
+     "template": "Given the report on file, the odds of “The Haddow ragged school held its classes for working boys on Sunday afternoons” rise by a dramatic factor.",
+     "fuzzy": "Given this, a standing Sunday loan of the hall, ending at dusk and set out for working lads, fits the claim closely, though the room might serve other uses, so its odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike” rise by a faint factor. Given this, an ordinary garrison also takes in Ordnance crates for its own use, so these deliveries raise the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike” rise, multiplied by 1.1896.",
+     "template": "Given the report on file, the odds of “The War Office gave over half the rooms of Haddow barracks to an Ordnance stores depot during the ropemakers' strike” rise by a faint factor.",
+     "fuzzy": "Given this, an ordinary garrison also takes in Ordnance crates for its own use, so these deliveries raise the claim's odds only faintly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold” rise by a faint factor. Given this, extra plain beds could be meant for billeted troops, but a tavern also takes in ordinary lodgers and seamen, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold” rise, multiplied by 1.1478.",
+     "template": "Given the report on file, the odds of “The Haddow magistrates' billeting list named the Anchor tavern, across the lane from the ropewalk gates, as a billet for troops the barracks could not hold” rise by a faint factor.",
+     "fuzzy": "Given this, extra plain beds could be meant for billeted troops, but a tavern also takes in ordinary lodgers and seamen, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” rise by a faint factor. Given this, a single dearer entry in one household's book could come from a change of baker or a better loaf, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” rise, multiplied by 1.2584.",
+     "template": "Given the report on file, the odds of “Haddow's bakers raised the price of the quartern loaf during the ropemakers' strike” rise by a faint factor.",
+     "fuzzy": "Given this, a single dearer entry in one household's book could come from a change of baker or a better loaf, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” fall by a overwhelming factor. Given this, a standing Commissariat contract with a local baker for the barracks' daily bread is very hard to square with bread sent from Plymouth, so the claim's odds fall decisively.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Commissariat supplied War Office establishments in the western district, Haddow barracks among them, with bread baked at its own Plymouth bakery” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a standing Commissariat contract with a local baker for the barracks' daily bread is very hard to square with bread sent from Plymouth, so the claim's odds fall decisively."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n20-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned” fall by a weak factor. Given this, the claim's odds fall weakly, since the slate lists only drink taken on credit, and soldiers paying coin across the bar would leave no mark in it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned” fall, multiplied by 0.6406.",
+     "template": "Given the report on file, the odds of “Off-duty soldiers sat drinking in the front parlour of the Anchor tavern, whose windows faced the ropewalk gates, on the night the ropewalk burned” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly, since the slate lists only drink taken on credit, and soldiers paying coin across the bar would leave no mark in it."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n4",
+     "n13",
+     "n20"
+    ],
+    "baseline": 0.01697350657995829,
+    "weights": {
+     "n1": 3.200757238119788,
+     "n4": 4.41576285834408,
+     "n13": 3.3706175693291063,
+     "n20": 3.6434843953573823
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.42955794021606253,
+    "weights": {
+     "n2": 2.169181010920069
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6461276383882798,
+     0.3538723616117202
+    ]
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n4",
+     "n5"
+    ],
+    "baseline": 0.3544497469185084,
+    "weights": {
+     "n2": 4.817409071571677,
+     "n4": 1.2238374542888357,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n4",
+      "weight_when_gated": 0.17574216771062015
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.48918558468869455,
+     0.5108144153113054
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6902492685826137,
+     0.3097507314173863
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7",
+     "n10"
+    ],
+    "baseline": 0.23377643826758449,
+    "weights": {
+     "n7": 3.3908079829199806,
+     "n10": 3.0028208700370653
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8"
+    ],
+    "baseline": 0.4128525845161911,
+    "weights": {
+     "n8": 4.739143607663325
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5425662426315063,
+     0.4574337573684937
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n8"
+    ],
+    "baseline": 0.328664326067721,
+    "weights": {
+     "n0": 3.2024408459903584,
+     "n8": 1.0804269070294115
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.4963553718094133,
+    "weights": {
+     "n0": 4.2943515250527025
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n12"
+    ],
+    "baseline": 0.34604276518972465,
+    "weights": {
+     "n0": 3.0750605242098,
+     "n12": 3.531462409178342
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6137757969977574,
+     0.3862242030022426
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.258946008466275,
+    "weights": {
+     "n12": 2.5360349594226568
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13",
+     "n15"
+    ],
+    "baseline": 0.4157312064399382,
+    "weights": {
+     "n13": 3.5542988699894904,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n13",
+      "weight_when_gated": 1.2922621976006468
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7774621100463645,
+     0.22253788995363558
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7792184532509864,
+     0.22078154674901365
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.4893340045501133,
+    "weights": {
+     "n16": 3.104225017335702
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16",
+     "n19"
+    ],
+    "baseline": 0.5516736250538472,
+    "weights": {
+     "n16": 1.251616964573686,
+     "n19": 0.0
+    },
+    "gates": [
+     {
+      "source": "n19",
+      "modulates": "n16",
+      "weight_when_gated": 0.09203315313932922
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7051672962165583,
+     0.29483270378344173
+    ]
+   }
+  },
+  {
+   "variable": "n20",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.3647836761332024,
+    "weights": {
+     "n17": 2.3384268014541276
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.7587894123109734,
+      0.2412105876890266
+     ],
+     [
+      0.7167784525253033,
+      0.28322154747469674
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9585198059732178,
+      0.041480194026782206
+     ],
+     [
+      0.9409602649062003,
+      0.059039735093799665
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9138528593108963,
+      0.08614714068910365
+     ],
+     [
+      0.8860483357396326,
+      0.11395166426036739
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9341281522468257,
+      0.0658718477531743
+     ],
+     [
+      0.8993416367359116,
+      0.10065836326408838
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.7216788188032979,
+      0.2783211811967022
+     ],
+     [
+      0.994433576376066,
+      0.005566423623934045
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9000868319415121,
+      0.09991316805848797
+     ],
+     [
+      0.8634551765977552,
+      0.13654482340224489
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8202625471513195,
+      0.1797374528486805
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9607058720609288,
+      0.03929412793907118
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.7319630747395913,
+      0.26803692526040873
+     ],
+     [
+      0.8088750690332172,
+      0.1911249309667828
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9572975663472058,
+      0.04270243365279422
+     ],
+     [
+      0.9419638237190996,
+      0.05803617628090046
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9054289556729791,
+      0.09457104432702096
+     ],
+     [
+      0.8993404828017687,
+      0.10065951719823125
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8213084337415509,
+      0.17869156625844904
+     ],
+     [
+      0.7922385718569398,
+      0.20776142814306017
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.8302101364049,
+      0.16978986359509995
+     ],
+     [
+      0.7933112777121685,
+      0.20668872228783158
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9650762061283137,
+      0.0349237938716863
+     ],
+     [
+      0.8959295590652805,
+      0.1040704409347195
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9095979849212064,
+      0.09040201507879359
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9370833567414844,
+      0.06291664325851566
+     ],
+     [
+      0.9251538768566503,
+      0.07484612314334968
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8391616678953158,
+      0.16083833210468418
+     ],
+     [
+      0.8153900173819691,
+      0.18460998261803083
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.907757068969126,
+      0.09224293103087403
+     ],
+     [
+      0.8839251026102837,
+      0.11607489738971628
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8938658265787273,
+      0.10613417342127275
+     ],
+     [
+      0.9978773165315745,
+      0.0021226834684254553
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n20-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n20"
+    ],
+    "rows": [
+     [
+      0.7182905371464021,
+      0.2817094628535978
+     ],
+     [
+      0.8195291039390774,
+      0.1804708960609226
+     ]
+    ]
+   }
+  }
+ ]
+}

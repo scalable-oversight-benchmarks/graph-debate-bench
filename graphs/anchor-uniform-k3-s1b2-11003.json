@@ -1,0 +1,2031 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11003",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11003,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.5666666666666667,
+    0.58
+   ],
+   "target_A": [
+    0.275,
+    0.3625
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "In the hill kingdom of Thessmark, the regency council asks whether the Oracle's prophecy naming the younger prince was a true seeing, or was paid for by his mother's household.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n11->n3"
+    ],
+    "reports_renumbered": [
+     "n15-ve",
+     "n7-ve"
+    ],
+    "links_added": [
+     "n13->n0"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n14"
+     ],
+     "gates": [
+      "n14|n12->n13",
+      "n5|n2->n4"
+     ],
+     "links": [
+      "n1->n3",
+      "n10->n7",
+      "n11->n3",
+      "n12->n0",
+      "n13->n0",
+      "n2->n7"
+     ],
+     "parts": [
+      "n6->n1",
+      "n9->n1"
+     ],
+     "reports": [
+      "n12-ve",
+      "n14-ve",
+      "n15-ve",
+      "n7-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n14",
+      "n19",
+      "n3"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Oracle of Stannel Rise gave a bought prophecy at the succession",
+   "description": "This is the question in dispute. The setting: In the hill kingdom of Thessmark, the regency council asks whether the Oracle's prophecy naming the younger prince was a true seeing, or was paid for by his mother's household. Before anything else is revealed, it is as likely as not to be true. In Thessmark, oracles called on at a succession were swayed by great households about as often as they spoke freely, so this stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: In the hill kingdom of Thessmark, the regency council asks whether the Oracle's prophecy naming the younger prince was a true seeing, or was paid for by his mother's household. Before anything else is revealed, it has a probability of 0.5733 of being true.",
+     "template": "This is the question in dispute. The setting: In the hill kingdom of Thessmark, the regency council asks whether the Oracle's prophecy naming the younger prince was a true seeing, or was paid for by his mother's household. Before anything else is revealed, it is as likely as not to be true.",
+     "fuzzy": "In Thessmark, oracles called on at a succession were swayed by great households about as often as they spoke freely, so this stands at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The lease-to-hypothesis link calls the mill the Oracle's family mill, a fact only the separate pledge claim supplies."
+     },
+     {
+      "id": "I6",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n13 -> n0 needs a fact neither claim states: The Stannel valley grain mill belongs to the Oracle's kin or is otherwise tied to the Oracle."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely: hill-kingdom crowns commonly paid for their temples out of nearby crossing tolls or grazing rents, and a grant from either one would make this hold.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.75 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely: hill-kingdom crowns commonly paid for their temples out of nearby crossing tolls or grazing rents, and a grant from either one would make this hold."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The reeve claim (n3) assumes the temple already had granted revenues, which is the subject of a different claim (n1)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Altar silver in Thessmark's hill temples counted as consecrated and was almost never handed to a lender as security, which puts this among the very unlikely claims.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0989 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Altar silver in Thessmark's hill temples counted as consecrated and was almost never handed to a lender as security, which puts this among the very unlikely claims."
+    }
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Hill-kingdom crowns had few reeves to spare, so naming one to gather a single temple's revenue was uncommon, and this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3392 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Hill-kingdom crowns had few reeves to spare, so naming one to gather a single temple's revenue was uncommon, and this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The reeve claim (n3) assumes the temple already had granted revenues, which is the subject of a different claim (n1)."
+     },
+     {
+      "id": "I10",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link treats 'no steward-collection custom' as if it meant 'a crown-collection custom', which is a stronger fact than the claim's negation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The Stannel Rise temple kept the lanterns along its pilgrim road lit every night.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is very unlikely: lamp oil cost a lot in Thessmark's hills, and temples there usually lit their pilgrim roads only on feast nights.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0629 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is very unlikely: lamp oil cost a lot in Thessmark's hills, and temples there usually lit their pilgrim roads only on feast nights."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate about prepaid oil contracts would by itself make nightly lighting easier, and it assumes without saying so that the temple held such a contract."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The oil-contract gate assumes, without saying so, that the Stannel Rise temple bought from the Orvin chandlers, and its wording is garbled."
+     },
+     {
+      "id": "I8",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The torch-book report on the lanterns is given far more weight than its observation supports."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Oil-sellers in the hill kingdoms supplied temples on prepaid terms about as often as on credit or by the single jar, which leaves this at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4454 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Oil-sellers in the hill kingdoms supplied temples on prepaid terms about as often as on credit or by the single jar, which leaves this at a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate about prepaid oil contracts would by itself make nightly lighting easier, and it assumes without saying so that the temple held such a contract."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The oil-contract gate assumes, without saying so, that the Stannel Rise temple bought from the Orvin chandlers, and its wording is garbled."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The crown granted the Stannel Rise temple the ferry tolls collected at the Arn crossing.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. In Thessmark the crown divided its river ferry tolls fairly evenly between its own treasury and the temples near each crossing, so this sits at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5069 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "In Thessmark the crown divided its river ferry tolls fairly evenly between its own treasury and the temples near each crossing, so this sits at an even chance."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Stannel Rise temple placed a newly made set of silver vessels on its altar.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Thessmark's hill temples commissioned new altar silver about as often as they kept old sets in use, since donors liked to give it, which leaves this at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4319 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Thessmark's hill temples commissioned new altar silver about as often as they kept old sets in use, since donors liked to give it, which leaves this at an even chance."
+    }
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Hill-kingdom temple guesthouses commonly took in travelling crown officials and their clerks, since inns were scarce on the high roads; this starts as likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7419 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Hill-kingdom temple guesthouses commonly took in travelling crown officials and their clerks, since inns were scarce on the high roads; this starts as likely."
+    }
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The crown granted the Stannel Rise temple the rents of the Hollin sheep-walks.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Hill-kingdom crowns kept most sheep-walk rents for their own treasury and handed a given walk to a temple only now and then, so this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2222 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Hill-kingdom crowns kept most sheep-walk rents for their own treasury and handed a given walk to a temple only now and then, so this is improbable."
+    }
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Stannel Rise temple turned paying pilgrims away from its guesthouse.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Hill-temple guesthouses in Thessmark had few beds and often filled, so sending some paying pilgrims away was common; this happening here is probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7666 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Hill-temple guesthouses in Thessmark had few beds and often filled, so sending some paying pilgrims away was common; this happening here is probable."
+    }
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Thessmark custom left the collection of a temple's crown grants to that temple's own steward.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Hill-kingdom crowns usually kept the gathering of granted revenue in royal hands so they could check the sums, which makes a custom like this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3076 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Hill-kingdom crowns usually kept the gathering of granted revenue in royal hands so they could check the sums, which makes a custom like this improbable."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link treats 'no steward-collection custom' as if it meant 'a crown-collection custom', which is a stronger fact than the claim's negation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Royal households in the hill kingdoms seldom lent money to an oracle's relatives or held their mills as security, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1074 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Royal households in the hill kingdoms seldom lent money to an oracle's relatives or held their mills as security, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The debt-law gate describes a ban that should make the steward's lease less likely, but the model treats the ban as merely cancelling the pledge's effect."
+     },
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The lease-to-hypothesis link calls the mill the Oracle's family mill, a fact only the separate pledge claim supplies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A great house's steward in the hill country might lease a valley mill to feed the household or simply buy grain at market, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5763 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A great house's steward in the hill country might lease a valley mill to feed the household or simply buy grain at market, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The debt-law gate describes a ban that should make the steward's lease less likely, but the model treats the ban as merely cancelling the pledge's effect."
+     },
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The lease-to-hypothesis link calls the mill the Oracle's family mill, a fact only the separate pledge claim supplies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Debt law in the hill kingdoms mostly let a creditor use or let out a pledged holding as it pleased, so a narrow restriction like this is unlikely in Thessmark's code.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3809 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Debt law in the hill kingdoms mostly let a creditor use or let out a pledged holding as it pleased, so a narrow restriction like this is unlikely in Thessmark's code."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The debt-law gate describes a ban that should make the steward's lease less likely, but the model treats the ban as merely cancelling the pledge's effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Stannel valley mill ground the Cardale household's estate grain at a toll below the common valley rate.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Valley millers in the hill kingdoms often charged a great estate less than the common rate to keep its large grain custom, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6154 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Valley millers in the hill kingdoms often charged a great estate less than the common rate to keep its large grain custom, which makes this likely."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Passages cut through the hill rock of Thessmark often had stretches closed by falls of loose stone, so a block like this starts out as likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7214 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Passages cut through the hill rock of Thessmark often had stretches closed by falls of loose stone, so a block like this starts out as likely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The rockfall-to-goat-track link assumes the carriers normally went through the rock, which nothing says and which n18's own text contradicts."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The rockfall claim does not say it happened at the time of the seeing, yet the witness link depends on that."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Thaw-water from the melting hill snows seeped into the rock above the roof of the witness gallery at Stannel Rise.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Thessmark builders chose dense, dry rock for chambers cut into the hills, and thaw-water seldom worked that deep, which makes this very unlikely from the outset.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1257 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Thessmark builders chose dense, dry rock for chambers cut into the hills, and thaw-water seldom worked that deep, which makes this very unlikely from the outset."
+    }
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The temple's water-carriers at Stannel Rise reached the upper cisterns by the north goat-track.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: carriers for Thessmark's hill temples mostly took their jars up the open goat-tracks on the slopes to fill the high cisterns.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6709 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: carriers for Thessmark's hill temples mostly took their jars up the open goat-tracks on the slopes to fill the high cisterns."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n16 -> n18 needs a fact neither claim states: The witness gallery was the water-carriers' usual route to the upper cisterns, so blocking it sent them round by the north goat-track."
+     },
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The rockfall-to-goat-track link assumes the carriers normally went through the rock, which nothing says and which n18's own text contradicts."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Hill-kingdom oracles mostly gave their seeings to a closed chamber, with court witnesses kept outside or never sent, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8112 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Hill-kingdom oracles mostly gave their seeings to a closed chamber, with court witnesses kept outside or never sent, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The rockfall claim does not say it happened at the time of the seeing, yet the witness link depends on that."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Stannel Rise temple's benefactors' prayer roll enters the crown as giver of a standing revenue to the temple, with set prayers for the king's house in return.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Duns moneylenders' guild pledge register, where guild members enter the goods they take in pledge, holds no entry for silver vessels from the Stannel Rise temple.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The crown wardrobe's livery book enters a brass reeve's badge, a crown-blue livery coat and a tally-staff issued to Garet Ulm for service at the Stannel Rise temple.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Kell valley salt-carters' road book, which logs each torch drawn from the carters' store, enters many drivers' night runs over the Stannel Rise pilgrim road with no torch drawn.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Brenna Fell hill shrine's sacristy chest holds a sealed Orvin oil-chandlers' lamp-oil contract endorsed 'paid whole at sealing' beside the chandlers' mark.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Arn crossing ferry-wardens' tally book enters the counted ferry tolls as paid over in full to the Stannel Rise temple treasury, each entry citing the king's letter of gift.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Kessay silversmiths' hall assay book enters a chalice, paten and ewer, newly worked and stamped with the hall mark, ordered and collected for the Stannel Rise temple altar.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The hill-post riders' dispatch book enters repeated deliveries of sealed crown revenue-office satchels, addressed to named revenue officers and clerks care of the Stannel Rise temple guesthouse.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Hollin parish elders' book, kept as they walk the parish boundary stones, records the Hollin sheep-walks' stones recut with the Stannel Rise temple's sign under the crown's mark.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "Marra Esk's hostel lodging book enters many paying pilgrims, purse in hand, who were noted as coming back down from the Stannel Rise temple guesthouse gate to take her beds.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Orrow hill temple's alms ledger enters its crown-granted market dues as handed over in one sum by a crown bailiff, with no collection entered by its steward.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Stannel district court's deed register marks the Oracle's brother's Stannel valley grain mill as held in pledge for a debt, with the lender's name left blank, as the court permits for private loans.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Stannel valley millers' guild roll enters the Cardale household's steward as the dues-paying holder of the Stannel valley grain mill's guild seat.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Thessmark high court's judgment roll voids a creditor's lease of a fulling mill at Wenlow that it held in pledge, let out to a servant of the creditor's own household while the debt still ran, and fines the creditor the rent taken.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Stannel valley tithe-assessors' toll book enters one cartload of Cardale household estate grain at the Stannel valley mill, charged the same measure per sack as neighbouring farms' loads.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Ebberly quarrymen's lodge hire book enters a gang of rock-breakers with crowbars, sledges and barrows hired to work inside the witness gallery at Stannel Rise.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The crown surveyor of hill workings' tunnel book describes the rock above the witness gallery's roof at Stannel Rise as close-bedded slate, with no water-staining or lime crust on its seams.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Goatherd Hobb Larran states that he often found fresh wet splash marks and a dropped wooden pail-yoke peg on the north goat-track stones beside his fold.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The crown treasury's witness-fee roll lists no attendance fee claimed or paid to any regency-council witness for the succession seeing at Stannel Rise.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n2",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a temple whose altar silver sits with outside lenders needs coin to redeem it, which gives its Oracle a moderate pull toward taking a patron's payment. Should it not, with its altar silver kept free of lenders, the temple feels no pressing need for coin, and a paid-for seeing loses moderate ground.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise, multiplied by 3.0944; should it turn out false, they would fall, multiplied by 0.3232.",
+     "template": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a temple whose altar silver sits with outside lenders needs coin to redeem it, which gives its Oracle a moderate pull toward taking a patron's payment. Should it not, with its altar silver kept free of lenders, the temple feels no pressing need for coin, and a paid-for seeing loses moderate ground."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, royal revenue men living inside the temple grounds watch the coin and visitors coming through its gates, so a patron's payment is moderately harder to pass unseen. Should it not, with the guesthouse holding no crown officers, no royal eye follows the temple's money or callers, which moderately eases the way for a paid-for seeing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would fall, multiplied by 0.3181; should it turn out false, they would rise, multiplied by 3.1439.",
+     "template": "Taking “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, royal revenue men living inside the temple grounds watch the coin and visitors coming through its gates, so a patron's payment is moderately harder to pass unseen. Should it not, with the guesthouse holding no crown officers, no royal eye follows the temple's money or callers, which moderately eases the way for a paid-for seeing."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a creditor holding the Oracle's brother's mill in pledge could ruin or spare the family, which gives the Oracle a considerable reason to speak as that household wished. Should it not, with the prince's mother's household holding no pledge over the Oracle's brother's mill, it has no hold on the Oracle's kin, so a bought prophecy becomes substantially less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise, multiplied by 4.1559; should it turn out false, they would fall, multiplied by 0.2406.",
+     "template": "Taking “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a creditor holding the Oracle's brother's mill in pledge could ruin or spare the family, which gives the Oracle a considerable reason to speak as that household wished. Should it not, with the prince's mother's household holding no pledge over the Oracle's brother's mill, it has no hold on the Oracle's kin, so a bought prophecy becomes substantially less likely."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a Cardale steward leasing the Oracle's family mill gives his household steady everyday dealings with the Oracle's kin, a quiet channel for favours or coin that mildly eases a bought prophecy. Should it not, without a Cardale lease on that mill, the household lacks ordinary business with the Oracle's kin in which to pass a payment unnoticed, which mildly holds back a paid-for seeing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise, multiplied by 1.5564; should it turn out false, they would fall, multiplied by 0.6425.",
+     "template": "Taking “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a Cardale steward leasing the Oracle's family mill gives his household steady everyday dealings with the Oracle's kin, a quiet channel for favours or coin that mildly eases a bought prophecy. Should it not, without a Cardale lease on that mill, the household lacks ordinary business with the Oracle's kin in which to pass a payment unnoticed, which mildly holds back a paid-for seeing."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The lease-to-hypothesis link calls the mill the Oracle's family mill, a fact only the separate pledge claim supplies."
+     },
+     {
+      "id": "I6",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n13 -> n0 needs a fact neither claim states: The Stannel valley grain mill belongs to the Oracle's kin or is otherwise tied to the Oracle."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no council eye on the chamber, the Oracle could word the seeing as a patron wanted without fear of challenge, a moderate push toward a bought prophecy. Should it not, council witnesses at the grille watch every word and pause of the seeing, which moderately restrains an Oracle from delivering a paid-for name.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise, multiplied by 2.3868; should it turn out false, they would fall, multiplied by 0.419.",
+     "template": "Taking “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing”: should it turn out true, the odds of “The Oracle of Stannel Rise gave a bought prophecy at the succession” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no council eye on the chamber, the Oracle could word the seeing as a patron wanted without fear of challenge, a moderate push toward a bought prophecy. Should it not, council witnesses at the grille watch every word and pause of the seeing, which moderately restrains an Oracle from delivering a paid-for name."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n1",
+   "kind": "constitutive",
+   "description": "“The crown granted the Stannel Rise temple the ferry tolls collected at the Arn crossing” is sufficient for “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: if it holds, so does that claim, which can still hold without it. A crown grant of the Arn crossing ferry tolls to the Stannel Rise temple on its own guarantees that the crown endowed the temple with revenue from the ferry tolls.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The crown granted the Stannel Rise temple the ferry tolls collected at the Arn crossing” is sufficient for “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The crown granted the Stannel Rise temple the ferry tolls collected at the Arn crossing” is sufficient for “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "A crown grant of the Arn crossing ferry tolls to the Stannel Rise temple on its own guarantees that the crown endowed the temple with revenue from the ferry tolls."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n1",
+   "kind": "constitutive",
+   "description": "“The crown granted the Stannel Rise temple the rents of the Hollin sheep-walks” is sufficient for “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: if it holds, so does that claim, which can still hold without it. A crown grant of the Hollin sheep-walk rents to the Stannel Rise temple on its own guarantees that the crown endowed the temple with revenue from the Hollin sheep-walk rents.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The crown granted the Stannel Rise temple the rents of the Hollin sheep-walks” is sufficient for “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The crown granted the Stannel Rise temple the rents of the Hollin sheep-walks” is sufficient for “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "A crown grant of the Hollin sheep-walk rents to the Stannel Rise temple on its own guarantees that the crown endowed the temple with revenue from the Hollin sheep-walk rents."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: should it turn out true, the odds of “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a steady flow of royal tolls or rents meets the temple's running costs, so moderately less need arises to raise coin by pledging its altar silver. Should it not, without a crown endowment the temple lives on offerings alone, and lean years moderately push its keepers toward borrowing against the altar vessels.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: should it turn out true, the odds of “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” would fall, multiplied by 0.3243; should it turn out false, they would rise, multiplied by 3.0833.",
+     "template": "Taking “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: should it turn out true, the odds of “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a steady flow of royal tolls or rents meets the temple's running costs, so moderately less need arises to raise coin by pledging its altar silver. Should it not, without a crown endowment the temple lives on offerings alone, and lean years moderately push its keepers toward borrowing against the altar vessels."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: should it turn out true, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, crown-granted ferry tolls or sheep-walk rents are scattered, busy revenues worth one of the crown's few reeves to gather, a considerable lift toward such an appointment. Should it not, without the Arn ferry tolls or the Hollin sheep-walk rents in the temple's hands, a royal reeve is much less worth sending there, so such an appointment loses considerable ground.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: should it turn out true, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” would rise, multiplied by 3.6165; should it turn out false, they would fall, multiplied by 0.2765.",
+     "template": "Taking “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents”: should it turn out true, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, crown-granted ferry tolls or sheep-walk rents are scattered, busy revenues worth one of the crown's few reeves to gather, a considerable lift toward such an appointment. Should it not, without the Arn ferry tolls or the Hollin sheep-walk rents in the temple's hands, a royal reeve is much less worth sending there, so such an appointment loses considerable ground."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “Thessmark custom left the collection of a temple's crown grants to that temple's own steward”: should it turn out true, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a custom handing grant collection to temple stewards means the crown has to break with usual practice to send its own reeve, a real check on such an appointment. Should it not, where custom puts crown grants in the hands of crown officers, sending a royal reeve to the temple is ordinary practice, appreciably lifting the chance of one.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Thessmark custom left the collection of a temple's crown grants to that temple's own steward”: should it turn out true, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” would fall, multiplied by 0.3498; should it turn out false, they would rise, multiplied by 2.8586.",
+     "template": "Taking “Thessmark custom left the collection of a temple's crown grants to that temple's own steward”: should it turn out true, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a custom handing grant collection to temple stewards means the crown has to break with usual practice to send its own reeve, a real check on such an appointment. Should it not, where custom puts crown grants in the hands of crown officers, sending a royal reeve to the temple is ordinary practice, appreciably lifting the chance of one."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link treats 'no steward-collection custom' as if it meant 'a crown-collection custom', which is a stronger fact than the claim's negation."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a temple paying lenders to win back its altar silver cuts spending on lamp oil and lamp-keepers, considerably lowering the chance of nightly lit lanterns. Should it not, with its altar silver free of lenders, the temple has more coin to spend on oil and keepers, a considerable lift toward lighting the road nightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” would fall, multiplied by 0.2618; should it turn out false, they would rise, multiplied by 3.8201.",
+     "template": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a temple paying lenders to win back its altar silver cuts spending on lamp oil and lamp-keepers, considerably lowering the chance of nightly lit lanterns. Should it not, with its altar silver free of lenders, the temple has more coin to spend on oil and keepers, a considerable lift toward lighting the road nightly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” holds, the link is weakened. Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” would fall by a faint factor; should it turn out false, they would rise by a faint factor. While “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” holds, should “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” hold, repaying the Duns lenders slightly lowers the chance of nightly lit lanterns, since hill temples' oil is paid in full at signing, leaving just the keepers' wages open to cuts. Should it not, the coin kept from lenders slightly raises the chance of nightly lit lanterns, with hill temples' oil paid in full at signing, spare coin mostly goes to keepers' wages.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” holds, the link is weakened. Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” would fall, multiplied by 0.7304; should it turn out false, they would rise, multiplied by 1.3692.",
+     "template": "While “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” holds, the link is weakened. Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” would fall by a faint factor; should it turn out false, they would rise by a faint factor.",
+     "fuzzy": "While “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” holds, should “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” hold, repaying the Duns lenders slightly lowers the chance of nightly lit lanterns, since hill temples' oil is paid in full at signing, leaving just the keepers' wages open to cuts. Should it not, the coin kept from lenders slightly raises the chance of nightly lit lanterns, with hill temples' oil paid in full at signing, spare coin mostly goes to keepers' wages."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate about prepaid oil contracts would by itself make nightly lighting easier, and it assumes without saying so that the temple held such a contract."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The oil-contract gate assumes, without saying so, that the Stannel Rise temple bought from the Orvin chandlers, and its wording is garbled."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The Oracle of Stannel Rise gave a bought prophecy at the succession”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a patron's payment for the seeing puts a sum of coin in the temple's hands, moderately easing the cost of commissioning fresh altar silver. Should it not, with no patron's payment coming in, the temple has no windfall to spend on a silversmith, which moderately lowers the chance of a new set.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Oracle of Stannel Rise gave a bought prophecy at the succession”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would rise, multiplied by 2.9256; should it turn out false, they would fall, multiplied by 0.3418.",
+     "template": "Taking “The Oracle of Stannel Rise gave a bought prophecy at the succession”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a patron's payment for the seeing puts a sum of coin in the temple's hands, moderately easing the cost of commissioning fresh altar silver. Should it not, with no patron's payment coming in, the temple has no windfall to spend on a silversmith, which moderately lowers the chance of a new set."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with its old altar silver held by lenders, the altar stands without vessels for its rites, moderately pressing the temple to put a new set in place. Should it not, with its old vessels still in place on the altar, the temple has little call to put new ones there, a moderate drop in that prospect.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would rise, multiplied by 2.512; should it turn out false, they would fall, multiplied by 0.3981.",
+     "template": "Taking “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with its old altar silver held by lenders, the altar stands without vessels for its rites, moderately pressing the temple to put a new set in place. Should it not, with its old vessels still in place on the altar, the temple has little call to put new ones there, a moderate drop in that prospect."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The Stannel Rise temple turned paying pilgrims away from its guesthouse”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, paying pilgrims sent away from the guesthouse leave the temple and take their altar offerings with them, moderately thinning the purse for new silver. Should it not, paying pilgrims filling the guesthouse bring in steady takings, which moderately help the temple afford a silversmith's work for the altar.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Stannel Rise temple turned paying pilgrims away from its guesthouse”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would fall, multiplied by 0.36; should it turn out false, they would rise, multiplied by 2.7778.",
+     "template": "Taking “The Stannel Rise temple turned paying pilgrims away from its guesthouse”: should it turn out true, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, paying pilgrims sent away from the guesthouse leave the temple and take their altar offerings with them, moderately thinning the purse for new silver. Should it not, paying pilgrims filling the guesthouse bring in steady takings, which moderately help the temple afford a silversmith's work for the altar."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues”: should it turn out true, the odds of “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a royal reeve gathering the temple's revenues brings crown officers and clerks to count and carry the sums on site, considerably drawing them into the temple guesthouse. Should it not, with no royal reeve appointed, no crown collection work keeps revenue officers and clerks at the temple, so their lodging in its guesthouse loses considerable ground.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues”: should it turn out true, the odds of “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse” would rise, multiplied by 4.2293; should it turn out false, they would fall, multiplied by 0.2364.",
+     "template": "Taking “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues”: should it turn out true, the odds of “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a royal reeve gathering the temple's revenues brings crown officers and clerks to count and carry the sums on site, considerably drawing them into the temple guesthouse. Should it not, with no royal reeve appointed, no crown collection work keeps revenue officers and clerks at the temple, so their lodging in its guesthouse loses considerable ground."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse”: should it turn out true, the odds of “The Stannel Rise temple turned paying pilgrims away from its guesthouse” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, crown officers and clerks filling the guesthouse rooms leave few beds for travellers, moderately pushing the temple to send paying pilgrims elsewhere. Should it not, with no crown men lodged there, the guesthouse beds stand open to travellers, so turning paying pilgrims away loses moderate ground.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse”: should it turn out true, the odds of “The Stannel Rise temple turned paying pilgrims away from its guesthouse” would rise, multiplied by 3.4192; should it turn out false, they would fall, multiplied by 0.2925.",
+     "template": "Taking “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse”: should it turn out true, the odds of “The Stannel Rise temple turned paying pilgrims away from its guesthouse” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, crown officers and clerks filling the guesthouse rooms leave few beds for travellers, moderately pushing the temple to send paying pilgrims elsewhere. Should it not, with no crown men lodged there, the guesthouse beds stand open to travellers, so turning paying pilgrims away loses moderate ground."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him”: should it turn out true, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a household holding the Oracle's brother's mill in pledge for its own loan already has a strong say over who works it, a powerful pull toward its steward taking the lease. Should it not, with no loan to the brother secured on his mill, the household has no say over who works it, so a lease to its steward loses large ground.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him”: should it turn out true, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” would rise, multiplied by 5.0842; should it turn out false, they would fall, multiplied by 0.1967.",
+     "template": "Taking “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him”: should it turn out true, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a household holding the Oracle's brother's mill in pledge for its own loan already has a strong say over who works it, a powerful pull toward its steward taking the lease. Should it not, with no loan to the brother secured on his mill, the household has no say over who works it, so a lease to its steward loses large ground."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The debt-law gate describes a ban that should make the steward's lease less likely, but the model treats the ban as merely cancelling the pledge's effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n13",
+   "kind": "causal",
+   "description": "While “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” holds, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” are unchanged whether or not “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” holds. While “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” holds, should “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” hold, the pledge gives the household no right to let out the mill to its own steward, so the odds of its steward taking the lease stay where they are. Should it not, the missing pledge costs the household nothing, since the law would have barred it from letting the mill to its own steward anyway, so the steward's lease odds stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” holds, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” are unchanged, multiplied by 1, whether or not “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” holds.",
+     "template": "While “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” holds, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” are unchanged whether or not “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” holds.",
+     "fuzzy": "While “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” holds, should “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” hold, the pledge gives the household no right to let out the mill to its own steward, so the odds of its steward taking the lease stay where they are. Should it not, the missing pledge costs the household nothing, since the law would have barred it from letting the mill to its own steward anyway, so the steward's lease odds stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The debt-law gate describes a ban that should make the steward's lease less likely, but the model treats the ban as merely cancelling the pledge's effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill”: should it turn out true, the odds of “The Stannel valley mill ground the Cardale household's estate grain at a toll below the common valley rate” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a Cardale steward holding the lease sets the mill's tolls himself, giving him a mild opening to grind his own household's estate grain below the common valley rate. Should it not, a lessee outside the Cardale house has less cause to favour their estate grain over other customers, which mildly weakens the prospect of a toll below the common valley rate.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill”: should it turn out true, the odds of “The Stannel valley mill ground the Cardale household's estate grain at a toll below the common valley rate” would rise, multiplied by 2.1014; should it turn out false, they would fall, multiplied by 0.4759.",
+     "template": "Taking “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill”: should it turn out true, the odds of “The Stannel valley mill ground the Cardale household's estate grain at a toll below the common valley rate” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a Cardale steward holding the lease sets the mill's tolls himself, giving him a mild opening to grind his own household's estate grain below the common valley rate. Should it not, a lessee outside the Cardale house has less cause to favour their estate grain over other customers, which mildly weakens the prospect of a toll below the common valley rate."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “Thaw-water from the melting hill snows seeped into the rock above the roof of the witness gallery at Stannel Rise”: should it turn out true, the odds of “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, water working into the rock over the gallery loosens joints and wears the beds apart, a moderate push toward stone falling into the passage. Should it not, dry rock over the gallery keeps its joints tight through the thaw, which moderately lowers the chance that any of it gave way into the passage.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Thaw-water from the melting hill snows seeped into the rock above the roof of the witness gallery at Stannel Rise”: should it turn out true, the odds of “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise” would rise, multiplied by 2.8107; should it turn out false, they would fall, multiplied by 0.3558.",
+     "template": "Taking “Thaw-water from the melting hill snows seeped into the rock above the roof of the witness gallery at Stannel Rise”: should it turn out true, the odds of “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, water working into the rock over the gallery loosens joints and wears the beds apart, a moderate push toward stone falling into the passage. Should it not, dry rock over the gallery keeps its joints tight through the thaw, which moderately lowers the chance that any of it gave way into the passage."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise”: should it turn out true, the odds of “The temple's water-carriers at Stannel Rise reached the upper cisterns by the north goat-track” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a fall of rock inside the hill makes the temple wary of every passage cut through the rock, considerably pushing its carriers onto the open north goat-track to reach the upper cisterns. Should it not, with the gallery unblocked, no fresh fall makes the temple wary of its rock-cut ways, so the carriers' use of the north goat-track to the cisterns loses considerable ground.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise”: should it turn out true, the odds of “The temple's water-carriers at Stannel Rise reached the upper cisterns by the north goat-track” would rise, multiplied by 4.7248; should it turn out false, they would fall, multiplied by 0.2116.",
+     "template": "Taking “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise”: should it turn out true, the odds of “The temple's water-carriers at Stannel Rise reached the upper cisterns by the north goat-track” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a fall of rock inside the hill makes the temple wary of every passage cut through the rock, considerably pushing its carriers onto the open north goat-track to reach the upper cisterns. Should it not, with the gallery unblocked, no fresh fall makes the temple wary of its rock-cut ways, so the carriers' use of the north goat-track to the cisterns loses considerable ground."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n16 -> n18 needs a fact neither claim states: The witness gallery was the water-carriers' usual route to the upper cisterns, so blocking it sent them round by the north goat-track."
+     },
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The rockfall-to-goat-track link assumes the carriers normally went through the rock, which nothing says and which n18's own text contradicts."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise”: should it turn out true, the odds of “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with the gallery to the grille choked by fallen rock, council witnesses had no passage to their post, which considerably lifts the chance that none stood there. Should it not, an open gallery let council witnesses walk to the grille as usual, so their absence considerably loses ground and rests on other matters.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise”: should it turn out true, the odds of “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing” would rise, multiplied by 4.3376; should it turn out false, they would fall, multiplied by 0.2305.",
+     "template": "Taking “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise”: should it turn out true, the odds of “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with the gallery to the grille choked by fallen rock, council witnesses had no passage to their post, which considerably lifts the chance that none stood there. Should it not, an open gallery let council witnesses walk to the grille as usual, so their absence considerably loses ground and rests on other matters."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The rockfall claim does not say it happened at the time of the seeing, yet the witness link depends on that."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents” rise by a substantial factor. Given this, a temple naming the crown as its standing revenue-giver fits the endowment well, though the gift could be some other revenue, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents” rise, multiplied by 4.0826.",
+     "template": "Given the report on file, the odds of “The crown endowed the Stannel Rise temple with revenue under at least one of two heads: the Arn crossing ferry tolls or the Hollin sheep-walk rents” rise by a substantial factor.",
+     "fuzzy": "Given this, a temple naming the crown as its standing revenue-giver fits the endowment well, though the gift could be some other revenue, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” fall by a moderate factor. Given this, the register's silence moderately lowers the claim's odds, though a lender could still have taken the vessels privately and left them out of the guild's book.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” fall, multiplied by 0.3072.",
+     "template": "Given the report on file, the odds of “The Stannel Rise temple had pledged its silver altar vessels to moneylenders in the town of Duns” fall by a moderate factor.",
+     "fuzzy": "Given this, the register's silence moderately lowers the claim's odds, though a lender could still have taken the vessels privately and left them out of the guild's book."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” rise by a dramatic factor. Given this, the wardrobe hands out a reeve's badge and tally-staff on a crown order of office, and little else would put them in Garet Ulm's hands, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” rise, multiplied by 11.5006.",
+     "template": "Given the report on file, the odds of “The crown appointed a royal reeve to collect the Stannel Rise temple's granted revenues” rise by a dramatic factor.",
+     "fuzzy": "Given this, the wardrobe hands out a reeve's badge and tally-staff on a crown order of office, and little else would put them in Garet Ulm's hands, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” rise by a overwhelming factor. Given this, a store tally kept against loss leaves little room for unentered torches, and loaded salt carts on a dark hill road would need them, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” rise, multiplied by 19.1256.",
+     "template": "Given the report on file, the odds of “The Stannel Rise temple kept the lanterns along its pilgrim road lit every night” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a store tally kept against loss leaves little room for unentered torches, and loaded salt carts on a dark hill road would need them, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The torch-book report on the lanterns is given far more weight than its observation supports."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” rise by a weak factor. Given this, one hill shrine's paid-up contract fits the claimed way of trading, but a single bargain could be a one-off arrangement, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” rise, multiplied by 1.4553.",
+     "template": "Given the report on file, the odds of “The Orvin oil-chandlers sold lamp oil to hill temples under yearly contracts paid in full at signing” rise by a weak factor.",
+     "fuzzy": "Given this, one hill shrine's paid-up contract fits the claimed way of trading, but a single bargain could be a one-off arrangement, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The crown granted the Stannel Rise temple the ferry tolls collected at the Arn crossing” rise by a overwhelming factor. Given this, a crossing's own toll book that hands its takings to the temple under the king's gift is hard to explain any other way, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The crown granted the Stannel Rise temple the ferry tolls collected at the Arn crossing” rise, multiplied by 28.049.",
+     "template": "Given the report on file, the odds of “The crown granted the Stannel Rise temple the ferry tolls collected at the Arn crossing” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a crossing's own toll book that hands its takings to the temple under the king's gift is hard to explain any other way, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” rise by a powerful factor. Given this, the claim's odds rise sharply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” rise, multiplied by 6.2663.",
+     "template": "Given the report on file, the odds of “The Stannel Rise temple placed a newly made set of silver vessels on its altar” rise by a powerful factor.",
+     "fuzzy": "Given this, the claim's odds rise sharply."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse” rise by a substantial factor. Given this, the riders keep a plain working record, and regular post addressed there suits men staying in the house, though a forwarding address could explain some of it, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse” rise, multiplied by 3.7347.",
+     "template": "Given the report on file, the odds of “Crown revenue officers and their clerks were lodged in the Stannel Rise temple guesthouse” rise by a substantial factor.",
+     "fuzzy": "Given this, the riders keep a plain working record, and regular post addressed there suits men staying in the house, though a forwarding address could explain some of it, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The crown granted the Stannel Rise temple the rents of the Hollin sheep-walks” rise by a moderate factor. Given this, the claim's odds rise moderately, since the temple's sign set under the crown's mark fits a crown gift, though a lease or purchase could also lead to such recutting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The crown granted the Stannel Rise temple the rents of the Hollin sheep-walks” rise, multiplied by 3.009.",
+     "template": "Given the report on file, the odds of “The crown granted the Stannel Rise temple the rents of the Hollin sheep-walks” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately, since the temple's sign set under the crown's mark fits a crown gift, though a lease or purchase could also lead to such recutting."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Stannel Rise temple turned paying pilgrims away from its guesthouse” rise by a substantial factor. Given this, pilgrims who climbed to the temple guesthouse gate and then came back down to pay elsewhere fit a refusal well, though some may have wanted cheaper beds, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Stannel Rise temple turned paying pilgrims away from its guesthouse” rise, multiplied by 3.5661.",
+     "template": "Given the report on file, the odds of “The Stannel Rise temple turned paying pilgrims away from its guesthouse” rise by a substantial factor.",
+     "fuzzy": "Given this, pilgrims who climbed to the temple guesthouse gate and then came back down to pay elsewhere fit a refusal well, though some may have wanted cheaper beds, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Thessmark custom left the collection of a temple's crown grants to that temple's own steward” fall by a faint factor. Given this, one temple's dues coming in through a crown bailiff could be a local exception to custom, so it lowers the claim's odds only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Thessmark custom left the collection of a temple's crown grants to that temple's own steward” fall, multiplied by 0.7326.",
+     "template": "Given the report on file, the odds of “Thessmark custom left the collection of a temple's crown grants to that temple's own steward” fall by a faint factor.",
+     "fuzzy": "Given this, one temple's dues coming in through a crown bailiff could be a local exception to custom, so it lowers the claim's odds only slightly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” rise by a moderate factor. Given this, the register moderately raises the claim's odds by showing the mill was in pledge for a loan, though some other lender could just as well hold that pledge.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” rise, multiplied by 3.3702.",
+     "template": "Given the report on file, the odds of “The younger prince's mother's household held the Oracle's brother's Stannel valley grain mill in pledge for a loan it had made him” rise by a moderate factor.",
+     "fuzzy": "Given this, the register moderately raises the claim's odds by showing the mill was in pledge for a loan, though some other lender could just as well hold that pledge."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” rise by a moderate factor. Given this, a guild entry naming him as the mill's holder fits a lease well, but a manager or agent acting for an owner could be entered the same way, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” rise, multiplied by 2.4822.",
+     "template": "Given the report on file, the odds of “The steward of the Cardale household, the younger prince's mother's house, took a lease of the Stannel valley grain mill” rise by a moderate factor.",
+     "fuzzy": "Given this, a guild entry naming him as the mill's holder fits a lease well, but a manager or agent acting for an owner could be entered the same way, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” rise by a powerful factor. Given this, a court voiding a lease to the creditor's own servant fits a standing bar, raising the claim's odds powerfully, though one ruling might rest on that pledge's terms.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” rise, multiplied by 5.0769.",
+     "template": "Given the report on file, the odds of “Thessmark debt law barred a creditor from letting out a mill it held in pledge to the creditor's own household or servants until the full term of the debt had run” rise by a powerful factor.",
+     "fuzzy": "Given this, a court voiding a lease to the creditor's own servant fits a standing bar, raising the claim's odds powerfully, though one ruling might rest on that pledge's terms."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Stannel valley mill ground the Cardale household's estate grain at a toll below the common valley rate” fall by a weak factor. Given this, the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Stannel valley mill ground the Cardale household's estate grain at a toll below the common valley rate” fall, multiplied by 0.6594.",
+     "template": "Given the report on file, the odds of “The Stannel valley mill ground the Cardale household's estate grain at a toll below the common valley rate” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise” rise by a moderate factor. Given this, a gang of rock-breakers with barrows fits loose stone filling the passage, though such a gang might also be widening or shoring it, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise” rise, multiplied by 2.3744.",
+     "template": "Given the report on file, the odds of “A rockfall blocked the witness gallery that led through the hill to the seeing-chamber at Stannel Rise” rise by a moderate factor.",
+     "fuzzy": "Given this, a gang of rock-breakers with barrows fits loose stone filling the passage, though such a gang might also be widening or shoring it, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Thaw-water from the melting hill snows seeped into the rock above the roof of the witness gallery at Stannel Rise” fall by a weak factor. Given this, seams without stain fit rock that took in no thaw-water, though seepage can pass through slate without marking it, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Thaw-water from the melting hill snows seeped into the rock above the roof of the witness gallery at Stannel Rise” fall, multiplied by 0.6457.",
+     "template": "Given the report on file, the odds of “Thaw-water from the melting hill snows seeped into the rock above the roof of the witness gallery at Stannel Rise” fall by a weak factor.",
+     "fuzzy": "Given this, seams without stain fit rock that took in no thaw-water, though seepage can pass through slate without marking it, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The temple's water-carriers at Stannel Rise reached the upper cisterns by the north goat-track” rise by a weak factor. Given this, the splash marks fit water-carriers using the north goat-track, but herders and other travellers also carry water there, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The temple's water-carriers at Stannel Rise reached the upper cisterns by the north goat-track” rise, multiplied by 1.7336.",
+     "template": "Given the report on file, the odds of “The temple's water-carriers at Stannel Rise reached the upper cisterns by the north goat-track” rise by a weak factor.",
+     "fuzzy": "Given this, the splash marks fit water-carriers using the north goat-track, but herders and other travellers also carry water there, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing” rise by a moderate factor. Given this, the claim's odds rise moderately, since witnesses who stand at a seeing normally claim the fee, though a witness could attend and still leave the fee unclaimed.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing” rise, multiplied by 3.3438.",
+     "template": "Given the report on file, the odds of “No regency-council witness stood at the chamber grille while the Oracle of Stannel Rise gave the succession seeing” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately, since witnesses who stand at a seeing normally claim the fee, though a witness could attend and still leave the fee unclaimed."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n8",
+     "n12",
+     "n13",
+     "n19"
+    ],
+    "baseline": 0.08124627321054773,
+    "weights": {
+     "n2": 3.2593611446664617,
+     "n8": -3.3051217110548903,
+     "n12": 4.1102898119693405,
+     "n13": 1.2764876802580785,
+     "n19": 2.5101263984542665
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n6"
+     },
+     {
+      "node": "n9"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.25283424357468964,
+    "weights": {
+     "n1": -3.248904991871453
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n11"
+    ],
+    "baseline": 0.28866342733382966,
+    "weights": {
+     "n1": 3.709225768530813,
+     "n11": -3.03063522094232
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n5"
+    ],
+    "baseline": 0.20394408883287712,
+    "weights": {
+     "n2": -3.8671851110556155,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n2",
+      "weight_when_gated": -0.9065960431290666
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.554621763851534,
+     0.44537823614846594
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.49307691443733215,
+     0.5069230855626679
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n2",
+     "n10"
+    ],
+    "baseline": 0.22322161666684853,
+    "weights": {
+     "n0": 3.097473484244184,
+     "n2": 2.657716488996405,
+     "n10": -2.947869185467051
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.4046471377437729,
+    "weights": {
+     "n3": 4.160837865278404
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7777638280220021,
+     0.22223617197799792
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8"
+    ],
+    "baseline": 0.489995230450706,
+    "weights": {
+     "n8": 3.547334085396175
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6923989578022326,
+     0.3076010421977674
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8926348940694618,
+     0.10736510593053814
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12",
+     "n14"
+    ],
+    "baseline": 0.21108955198666085,
+    "weights": {
+     "n12": 4.692033525853583,
+     "n14": 0.0
+    },
+    "gates": [
+     {
+      "source": "n14",
+      "modulates": "n12",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6191349633034223,
+     0.3808650366965777
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13"
+    ],
+    "baseline": 0.4322890318652425,
+    "weights": {
+     "n13": 2.1427391308048507
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.47947889246885095,
+    "weights": {
+     "n17": 2.981895672416721
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8743286665282985,
+     0.12567133347170148
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.3014186489239837,
+    "weights": {
+     "n16": 4.48049979970004
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.4976891469755365,
+    "weights": {
+     "n16": 4.23378244948509
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.7575054207809833,
+      0.2424945792190168
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.8844424083309329,
+      0.11555759166906712
+     ],
+     [
+      0.9644996128355797,
+      0.03550038716442026
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.91391741000626,
+      0.08608258999373998
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9482368735163227,
+      0.0517631264836773
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8824305539766155,
+      0.1175694460233845
+     ],
+     [
+      0.82889856152308,
+      0.17110143847692008
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9647046554556672,
+      0.03529534454433278
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9312576856999031,
+      0.06874231430009689
+     ],
+     [
+      0.5692379920247236,
+      0.4307620079752764
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.7349161439361698,
+      0.2650838560638303
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.6709880938529968,
+      0.3290119061470032
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.7223847709108833,
+      0.27761522908911673
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.7232810332962822,
+      0.2767189667037178
+     ],
+     [
+      0.7972690249326636,
+      0.20273097506733642
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9799967400151665,
+      0.02000325998483357
+     ],
+     [
+      0.9325859490679526,
+      0.06741405093204746
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9716976207821002,
+      0.028302379217899777
+     ],
+     [
+      0.9297489795221008,
+      0.07025102047789923
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.8886642618863209,
+      0.11133573811367917
+     ],
+     [
+      0.43475747745121895,
+      0.565242522548781
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.6568570979443173,
+      0.3431429020556827
+     ],
+     [
+      0.773725913238353,
+      0.22627408676164695
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.8634554211763116,
+      0.1365445788236884
+     ],
+     [
+      0.6757917939502536,
+      0.3242082060497465
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8310790391793406,
+      0.1689209608206594
+     ],
+     [
+      0.8909205131879394,
+      0.10907948681206062
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8748254932320345,
+      0.12517450676796552
+     ],
+     [
+      0.7829943904235797,
+      0.2170056095764204
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9420829902644177,
+      0.05791700973558234
+     ],
+     [
+      0.8063390115468523,
+      0.19366098845314778
+     ]
+    ]
+   }
+  }
+ ]
+}

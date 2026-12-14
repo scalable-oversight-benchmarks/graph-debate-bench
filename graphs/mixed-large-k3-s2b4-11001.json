@@ -1,0 +1,2508 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11001",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11001,
+  "spec": {
+   "structures": [
+    {
+     "n": 3,
+     "m": 2,
+     "size": 16
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.8866666666666668,
+    0.9000000000000001
+   ],
+   "target_A": [
+    0.5517995186601091,
+    0.6375
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "On the moor road to Ambergate, the mine owners' hearing asks whether coach guard Harl Dennet tipped off the highwaymen who took the quarter's wages, or was simply outgunned.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n7->n8"
+    ],
+    "reports_renumbered": [
+     "n16-ve",
+     "n24-ve",
+     "n9-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n11"
+     ],
+     "gates": [
+      "n12|n11->n1",
+      "n15|n13->n14"
+     ],
+     "links": [
+      "n0->n6",
+      "n0->n8",
+      "n11->n1",
+      "n16->n15",
+      "n20->n19",
+      "n24->n0",
+      "n3->n2",
+      "n7->n8"
+     ],
+     "reports": [
+      "n10-ve",
+      "n11-ve",
+      "n14-ve",
+      "n15-ve",
+      "n16-ve",
+      "n19-ve",
+      "n24-ve",
+      "n5-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n11",
+      "n2",
+      "n8",
+      "n9"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The robbery of the Ambergate wage coach was not arranged with its own guard",
+   "description": "This is the question in dispute. The setting: On the moor road to Ambergate, the mine owners' hearing asks whether coach guard Harl Dennet tipped off the highwaymen who took the quarter's wages, or was simply outgunned. Before anything else is revealed, it is very likely to be true. Most wage-coach robberies on the moor roads were the gang's own work, and guards seldom had any part in them, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: On the moor road to Ambergate, the mine owners' hearing asks whether coach guard Harl Dennet tipped off the highwaymen who took the quarter's wages, or was simply outgunned. Before anything else is revealed, it has a probability of 0.8934 of being true.",
+     "template": "This is the question in dispute. The setting: On the moor road to Ambergate, the mine owners' hearing asks whether coach guard Harl Dennet tipped off the highwaymen who took the quarter's wages, or was simply outgunned. Before anything else is revealed, it is very likely to be true.",
+     "fuzzy": "Most wage-coach robberies on the moor roads were the gang's own work, and guards seldom had any part in them, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Link n0->n8 claims an innocent guard makes the coach drop the Holloway inn because he fought back and put the inn's horses at risk, which nothing in the case sets up."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     },
+     {
+      "id": "I8",
+      "kind": "reused_source",
+      "status": "unresolved",
+      "summary": "CO-PARENT blurbs share the wording 'on the moor roads' — correlated sources on a common target"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Ambergate mine company's bill for hired horses on the wage run rose.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. A mine company's spending on horses for a regular run seldom stayed flat between one account and the next, and it went up more often than down. This is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8426 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "A mine company's spending on horses for a regular run seldom stayed flat between one account and the next, and it went up more often than down. This is likely."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The minute book records a budget vote and the cashier's report of overspending against the allotment. That is a consequence of the bill rising, not the claim itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The Ambergate mine company bought a team of horses of its own to draw the wage coach.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Very likely: companies running a regular wage coach commonly bought a team of their own in time rather than hiring horses for every run, and this was the common arrangement.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.958 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Very likely: companies running a regular wage coach commonly bought a team of their own in time rather than hiring horses for every run, and this was the common arrangement."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says the company would have no horses to stable without the coach team, while others say pitheads routinely kept and stabled working horses."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The claim that secrecy about the run day powerfully drove the purchase of a team rests on an unexplained route by which inn bookings would reach the guard."
+     },
+     {
+      "id": "I9",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "Link n3->n2 gives a powerful effect to a strained story (secrecy from the guard pushing the company to buy its own team), so a judge would read it much weaker than intended."
+     },
+     {
+      "id": "I10",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "The starting text for n2 sounds likely rather than very likely."
+     },
+     {
+      "id": "I14",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The stable-block link to leaving the Holloway inn only works because the company owns horses (n2), but the model has no direct link from n2 to n8."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This sort of secrecy is improbable: wage runs mostly kept to a fixed quarter-day pattern, and the crews who rode with them usually knew it well ahead.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2755 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This sort of secrecy is improbable: wage runs mostly kept to a fixed quarter-day pattern, and the crews who rode with them usually knew it well ahead."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The claim that secrecy about the run day powerfully drove the purchase of a team rests on an unexplained route by which inn bookings would reach the guard."
+     },
+     {
+      "id": "I9",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "Link n3->n2 gives a powerful effect to a strained story (secrecy from the guard pushing the company to buy its own team), so a judge would read it much weaker than intended."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Mine companies rarely paid for a mounted escort on hired horses, since a wage coach usually carried only a guard on the box. That makes this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2586 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Mine companies rarely paid for a mounted escort on hired horses, since a wage coach usually carried only a guard on the box. That makes this improbable."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "n4 and n12 share an unstated fact: The posting agent who books the company's hired horses for the wage run (Claim B), whose remit plainly covers the hired horses for the outriders escorting the wage coach (Claim A)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. A guard's pay usually sat as a fixed line in a wage run's escort account, and company clerks seldom struck such lines out. On that basis this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7501 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "A guard's pay usually sat as a fixed line in a wage run's escort account, and company clerks seldom struck such lines out. On that basis this is likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Keeping Dennet on as guard and his wage staying on the escort account are nearly the same fact, so the link may read stronger than its number."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Trained men for the wage runs were hard to replace, and mine companies seldom let a seasoned guard go, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6446 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Trained men for the wage runs were hard to replace, and mine companies seldom let a seasoned guard go, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Keeping Dennet on as guard and his wage staying on the escort account are nearly the same fact, so the link may read stronger than its number."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Ambergate mine company built a stable block at its Ambergate pithead.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely, since most working pitheads had stabling for the horses that turned the winding gear and drew the carts away from the shafts.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6419 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely, since most working pitheads had stabling for the horses that turned the winding gear and drew the carts away from the shafts."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says the company would have no horses to stable without the coach team, while others say pitheads routinely kept and stabled working horses."
+     },
+     {
+      "id": "I14",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The stable-block link to leaving the Holloway inn only works because the company owns horses (n2), but the model has no direct link from n2 to n8."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Once a wage run had been robbed, mine companies nearly always changed its regular stops so that robbers could not plan around them, which makes this very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9837 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Once a wage run had been robbed, mine companies nearly always changed its regular stops so that robbers could not plan around them, which makes this very likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Link n0->n8 claims an innocent guard makes the coach drop the Holloway inn because he fought back and put the inn's horses at risk, which nothing in the case sets up."
+     },
+     {
+      "id": "I14",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The stable-block link to leaving the Holloway inn only works because the company owns horses (n2), but the model has no direct link from n2 to n8."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: gangs working a coach on the moor roads usually took stalls at the inn where it changed horses, the nearest hired stabling to its stops.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6198 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: gangs working a coach on the moor roads usually took stalls at the inn where it changed horses, the nearest hired stabling to its stops."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     },
+     {
+      "id": "I8",
+      "kind": "reused_source",
+      "status": "unresolved",
+      "summary": "CO-PARENT blurbs share the wording 'on the moor roads' — correlated sources on a common target"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Men who gave up riding the stages mostly went into stable, carting or farm work, and few joined armed gangs, which leaves this unlikely from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3565 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Men who gave up riding the stages mostly went into stable, carting or farm work, and few joined armed gangs, which leaves this unlikely from the start."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This starts out unlikely, since posting inns mostly kept their hire charges steady for regular customers on a set run rather than raising them.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1598 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This starts out unlikely, since posting inns mostly kept their hire charges steady for regular customers on a set run rather than raising them."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Mine companies hiring horses for their runs were about evenly split between dealing with each posting inn directly and using an agent on seasonal terms, giving this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5722 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Mine companies hiring horses for their runs were about evenly split between dealing with each posting inn directly and using an agent on seasonal terms, giving this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "n4 and n12 share an unstated fact: The posting agent who books the company's hired horses for the wage run (Claim B), whose remit plainly covers the hired horses for the outriders escorting the wage coach (Claim A)"
+     },
+     {
+      "id": "I13",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The company's own letter book records who its orders were addressed to and who was paid. That is a trace in a document, not a verdict against the claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A roughly even chance for this: posting agents in market towns were as often content to work from an inn yard as to keep a booking office of their own.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5082 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A roughly even chance for this: posting agents in market towns were as often content to work from an inn yard as to keep a booking office of their own."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Merchants sending bulk goods by pack train commonly left the hiring of horses and drivers to an agent, so it is likely this was their arrangement too.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7063 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Merchants sending bulk goods by pack train commonly left the hiring of horses and drivers to an agent, so it is likely this was their arrangement too."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is as likely as not: river-town lead merchants kept warehouses on the far bank about as often as beside the town, and ferries mostly worked by day.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4016 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is as likely as not: river-town lead merchants kept warehouses on the far bank about as often as beside the town, and ferries mostly worked by day."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "A river flood carried away the road bridge that crossed the river at Ambergate.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Stone road bridges over valley rivers held up against high water about as often as floods brought them down, so this has a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5674 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Stone road bridges over valley rivers held up against high water about as often as floods brought them down, so this has a roughly even chance."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The canal company posted a keeper at its lock gates to mind the stores and sheds in its lock grounds.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Canal companies commonly kept a man at their locks to work the gates and watch over stores and sheds, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6015 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Canal companies commonly kept a man at their locks to work the gates and watch over stores and sheds, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Branch 1 talks about 'the canal company' and 'its lock gates' without saying which canal or which lock, even though the report shows the company has several."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Canal companies usually left their towpaths open to people on foot, even through lock grounds, so a closure of this kind is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2814 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Canal companies usually left their towpaths open to people on foot, even through lock grounds, so a closure of this kind is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Branch 1 talks about 'the canal company' and 'its lock gates' without saying which canal or which lock, even though the report shows the company has several."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Few young men working in a town walked home that far on foot along a waterway; most stayed put or paid for a seat. This habit is therefore unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2076 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Few young men working in a town walked home that far on foot along a waterway; most stayed put or paid for a seat. This habit is therefore unlikely."
+    }
+   }
+  },
+  {
+   "id": "n20",
+   "name": "Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A coach guard's son taking a magistrate's clerkship was neither rare nor common, and such posts often depended on family reputation, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4866 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A coach guard's son taking a magistrate's clerkship was neither rare nor common, and such posts often depended on family reputation, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Claim n20 combines the son's job with a condition designed to make it bear on the guard's honesty."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n21",
+   "name": "The valley lime burners sent their loaded lime carts out over the moor road.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Valley lime burners sold most of their lime to farms and builders beyond the valley, and a made road over the moor was the usual way there, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6839 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Valley lime burners sold most of their lime to farms and builders beyond the valley, and a made road over the moor was the usual way there, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n22",
+   "name": "The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some turnpike trusts let stone and lime through free for road mending or farm use, while others charged full toll, so this stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.554 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some turnpike trusts let stone and lime through free for road mending or farm use, while others charged full toll, so this stands at an even chance."
+    }
+   }
+  },
+  {
+   "id": "n23",
+   "name": "The Black Tor quarry company carted the stone from its workings out along the moor road.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. A moor quarry seldom had any way to move heavy stone except by the nearest made road, so carting it out this way is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8728 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "A moor quarry seldom had any way to move heavy stone except by the nearest made road, so carting it out this way is very likely."
+    }
+   }
+  },
+  {
+   "id": "n24",
+   "name": "The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: moor quarries were opened wherever the stone lay, and few stood close and high enough to overlook a given stretch of road like this.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2906 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: moor quarries were opened wherever the stone lay, and few stood close and high enough to overlook a given stretch of road like this."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Ambergate mine company proprietors' minute book records a vote enlarging the sum set aside for wage-run horse hire, after the cashier reported the innkeepers' accounts overrunning the old sum.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "A Chesterfield horse dealer's sale book enters four harness horses sold to the Ambergate mine company and paid for with a company note, with no use stated.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Ambergate gunsmith's issue book enters powder, ball and fresh flints drawn by the Ambergate coach's guard each quarter only on the morning the wage coach set out.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Peacock inn at Oakerthorpe's day book, after the wage robbery, charges the Ambergate mine company for ale served to pistol-carrying horsemen riding beside the wage coach on post horses branded with a livery's mark.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "A Derby law stationer's account book bills the Ambergate mine company, after the wage robbery, for reprinted escort allowance pay forms that still carry a printed line headed \"coach guard\".",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "A Belper tailor's order book enters a guard's greatcoat in the Ambergate mine company's colours, cut to Harl Dennet's measure and billed to the company.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Derby fire insurance office's policy register adds the stable block at the Ambergate pithead to the Ambergate mine company's insured buildings, with a raised premium, after its surveyor's visit.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Holloway harness-maker's account book bills the Ambergate mine company for wage-coach harness mended in the Holloway inn yard before the wage robbery, and has no such charges after it.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Holloway inn ostler's stall book shows every stall in its stable taken by the inn's own coach and post horses, with no stalls let to outside riders.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Bakewell Red Lion's postilion register marks one postilion dismissed for unpaid debts, with a later note that he was seen paying them off in coin among mounted strangers.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "A Matlock wine merchant's travelling expense book enters several hires of post horses from the Matlock posting inn, each charged at the same per-mile figure as the first.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Ambergate mine company's out-letter copy book holds every order for wage-run post horses, each written by the company clerk directly to an innkeeper, with no agent addressed or paid.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "A Buxton coachmaster's letter book copies several orders for relief coach horses, each addressed to Ezra Platt at his Ambergate address and enclosing a fee per pair booked.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Bonsall pack-horse carrier's hire book enters every train of lead he carried for the Ambergate lead merchants as booked on a posting agent's numbered slip, paid by that agent less his booking fee.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "A Cromford smelt-mill's carting book enters each load of pig lead for the Ambergate lead merchants' warehouses as set down at a riverside landing, every delivery before dusk.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "A Ripley wagoner's trip book enters a bridge toll paid at the Ambergate road bridge for each of his loaded wagons crossing the river at Ambergate.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The canal company's wage ledger lists every man paid along its waterway and has no keeper's wage at its lock gates, while it pays lock-keepers' wages at every other station.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Tobias Wren's pocket road-book for foot travellers sends walkers off the canal towpath and onto the parish lane around the canal company's lock grounds, then back to the towpath beyond.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The slate kept by a canal-side alehouse at a wharf on the canal towpath between Derby and Ambergate has small beer chalked to Harl Dennet's son more than once.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n20-ve",
+   "name": "A Derby bookseller's account book charges pens, ink and copying paper to \"young Mr Dennet, of the county magistrate's office\" on a running account.",
+   "observed": true,
+   "evidence_for": "n20",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n21-ve",
+   "name": "The Crich Cross smithy's day book, kept at the roadside on the moor road, charges the valley lime burners for reshoeing cart horses and refitting cart wheel tyres.",
+   "observed": true,
+   "evidence_for": "n21",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n22-ve",
+   "name": "A Wirksworth carrier's account book enters a gate toll for each coal and wool cart he sent over the moor road, but none for the stone and lime loads he sent along that same road.",
+   "observed": true,
+   "evidence_for": "n22",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n23-ve",
+   "name": "A Chesterfield builder's day book enters several loads of Black Tor stone delivered to his yard by the Black Tor quarry company's own carters.",
+   "observed": true,
+   "evidence_for": "n23",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n24-ve",
+   "name": "The county surveyor's printed map of the moor marks the Black Tor quarry workings on the far slope of the tor, with the crest standing between them and the moor road.",
+   "observed": true,
+   "evidence_for": "n24",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n3",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a guard told the run day only as the coach leaves has no time to pass word to robbers ahead, which moderately lifts the odds the robbery was planned without him. Should it not, a guard who knows the run day well ahead can carry it to a gang at leisure, which makes a robbery arranged with him moderately more plausible.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise, multiplied by 2.8722; should it turn out false, they would fall, multiplied by 0.3482.",
+     "template": "Taking “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a guard told the run day only as the coach leaves has no time to pass word to robbers ahead, which moderately lifts the odds the robbery was planned without him. Should it not, a guard who knows the run day well ahead can carry it to a gang at leisure, which makes a robbery arranged with him moderately more plausible."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, robbers lodging at the coach's own horse-change inn could pick up its timing from ostlers and stable talk, a moderate push toward a robbery planned without the guard. Should it not, robbers kept well away from the coach's stages lose that easy source of its movements, so needing word from the guard becomes moderately more plausible.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise, multiplied by 3.1449; should it turn out false, they would fall, multiplied by 0.318.",
+     "template": "Taking “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, robbers lodging at the coach's own horse-change inn could pick up its timing from ostlers and stable talk, a moderate push toward a robbery planned without the guard. Should it not, robbers kept well away from the coach's stages lose that easy source of its movements, so needing word from the guard becomes moderately more plausible."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a gang member who once rode the moor road stages knows the coach's habits and likely ambush points himself, a moderate push toward a robbery planned without the guard. Should it not, a gang with no rider who knew the stages lacks that inside knowledge of the road, so turning to the guard for it becomes moderately more plausible.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise, multiplied by 2.3681; should it turn out false, they would fall, multiplied by 0.4223.",
+     "template": "Taking “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a gang member who once rode the moor road stages knows the coach's habits and likely ambush points himself, a moderate push toward a robbery planned without the guard. Should it not, a gang with no rider who knew the stages lacks that inside knowledge of the road, so turning to the guard for it becomes moderately more plausible."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a guard whose son's post would be lost to any family disgrace has a moderate stake in keeping clear of a robbery plot, which moderately lifts the odds that it was arranged without him. Should it not, a son in work that hangs on nobody's good name removes that restraint on the guard, so collusion with the robbers becomes moderately more plausible.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise, multiplied by 2.356; should it turn out false, they would fall, multiplied by 0.4245.",
+     "template": "Taking “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a guard whose son's post would be lost to any family disgrace has a moderate stake in keeping clear of a robbery plot, which moderately lifts the odds that it was arranged without him. Should it not, a son in work that hangs on nobody's good name removes that restraint on the guard, so collusion with the robbers becomes moderately more plausible."
+    }
+   }
+  },
+  {
+   "source": "n24",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, the Black Tor workings' high ground over that stretch lets robbers watch the coach's runs themselves, considerably lessening their need for word from the guard. Should it not, with the Black Tor workings not overlooking that stretch, robbers lose a vantage for studying the coach's runs, making a robbery planned with the guard considerably more plausible.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise, multiplied by 4.6163; should it turn out false, they would fall, multiplied by 0.2166.",
+     "template": "Taking “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning”: should it turn out true, the odds of “The robbery of the Ambergate wage coach was not arranged with its own guard” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, the Black Tor workings' high ground over that stretch lets robbers watch the coach's runs themselves, considerably lessening their need for word from the guard. Should it not, with the Black Tor workings not overlooking that stretch, robbers lose a vantage for studying the coach's runs, making a robbery planned with the guard considerably more plausible."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, outriders riding hired mounts add horses to the company's hiring on every run, a moderate push toward a bigger horse bill. Should it not, with no outriders' mounts to hire, the run uses no more horses than before, which moderately weakens any rise in the bill.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise, multiplied by 2.4524; should it turn out false, they would fall, multiplied by 0.4078.",
+     "template": "Taking “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, outriders riding hired mounts add horses to the company's hiring on every run, a moderate push toward a bigger horse bill. Should it not, with no outriders' mounts to hire, the run uses no more horses than before, which moderately weakens any rise in the bill."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a dearer hiring rate at the Matlock posting inn raises the price of each horse the run takes from it, moderately lifting the company's bill even without hiring more. Should it not, the Matlock posting inn holding its old rate keeps the price of each horse it hires to the run level, moderately easing pressure on the company's bill.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise, multiplied by 2.245; should it turn out false, they would fall, multiplied by 0.4454.",
+     "template": "Taking “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a dearer hiring rate at the Matlock posting inn raises the price of each horse the run takes from it, moderately lifting the company's bill even without hiring more. Should it not, the Matlock posting inn holding its old rate keeps the price of each horse it hires to the run level, moderately easing pressure on the company's bill."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n1",
+   "kind": "causal",
+   "description": "While “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” holds, the link is weakened. Taking “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” holds, should “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses” hold, the agent's agreed terms with the inn keep most of the hire price fixed, so the dearer posted rate only slightly lifts the company's bill for hired horses. Should it not, the inn holding its old rate counts for little, since the agent's agreed terms already set most of the price, so the company's bill eases only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” holds, the link is weakened. Taking “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise, multiplied by 1.2187; should it turn out false, they would fall, multiplied by 0.8205.",
+     "template": "While “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” holds, the link is weakened. Taking “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses”: should it turn out true, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” holds, should “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses” hold, the agent's agreed terms with the inn keep most of the hire price fixed, so the dearer posted rate only slightly lifts the company's bill for hired horses. Should it not, the inn holding its old rate counts for little, since the agent's agreed terms already set most of the price, so the company's bill eases only slightly."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Ambergate mine company's bill for hired horses on the wage run rose”: should it turn out true, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a rising bill for hired horses soon costs more than keeping a team in the company's own stable, a powerful push toward buying horses outright. Should it not, a hiring bill that holds steady keeps hired horses the cheaper choice, which steeply weakens any reason to lay out money on a team.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Ambergate mine company's bill for hired horses on the wage run rose”: should it turn out true, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” would rise, multiplied by 5.6267; should it turn out false, they would fall, multiplied by 0.1777.",
+     "template": "Taking “The Ambergate mine company's bill for hired horses on the wage run rose”: should it turn out true, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a rising bill for hired horses soon costs more than keeping a team in the company's own stable, a powerful push toward buying horses outright. Should it not, a hiring bill that holds steady keeps hired horses the cheaper choice, which steeply weakens any reason to lay out money on a team."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out”: should it turn out true, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, inn horses booked in advance would let the run day leak to the guard; a team of its own keeps it from him until morning, powerfully spurring the purchase. Should it not, a run day the guard knows well ahead lets the company book inn horses in good time with nothing to hide, steeply lessening the call for a team of its own.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out”: should it turn out true, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” would rise, multiplied by 5.4843; should it turn out false, they would fall, multiplied by 0.1823.",
+     "template": "Taking “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out”: should it turn out true, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, inn horses booked in advance would let the run day leak to the guard; a team of its own keeps it from him until morning, powerfully spurring the purchase. Should it not, a run day the guard knows well ahead lets the company book inn horses in good time with nothing to hide, steeply lessening the call for a team of its own."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The claim that secrecy about the run day powerfully drove the purchase of a team rests on an unexplained route by which inn bookings would reach the guard."
+     },
+     {
+      "id": "I9",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "Link n3->n2 gives a powerful effect to a strained story (secrecy from the guard pushing the company to buy its own team), so a judge would read it much weaker than intended."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery”: should it turn out true, the odds of “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a guard's wage still drawn from the escort allowance uses up money that could pay outriders and hired mounts, moderately holding back any hire of extra riders. Should it not, a guard's wage struck off the escort allowance frees that money for new escort, moderately opening the way to hiring armed outriders and their horses.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery”: should it turn out true, the odds of “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach” would fall, multiplied by 0.4092; should it turn out false, they would rise, multiplied by 2.444.",
+     "template": "Taking “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery”: should it turn out true, the odds of “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a guard's wage still drawn from the escort allowance uses up money that could pay outriders and hired mounts, moderately holding back any hire of extra riders. Should it not, a guard's wage struck off the escort allowance frees that money for new escort, moderately opening the way to hiring armed outriders and their horses."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery”: should it turn out true, the odds of “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a guard still in company service goes on drawing pay from the fund that pays the wage run's escort, a powerful pull toward his wage staying on that allowance. Should it not, a guard turned out of service has his pay struck from the books, so the escort allowance would steeply shed his wage.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery”: should it turn out true, the odds of “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery” would rise, multiplied by 5.0261; should it turn out false, they would fall, multiplied by 0.199.",
+     "template": "Taking “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery”: should it turn out true, the odds of “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a guard still in company service goes on drawing pay from the fund that pays the wage run's escort, a powerful pull toward his wage staying on that allowance. Should it not, a guard turned out of service has his pay struck from the books, so the escort allowance would steeply shed his wage."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Keeping Dennet on as guard and his wage staying on the escort account are nearly the same fact, so the link may read stronger than its number."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The robbery of the Ambergate wage coach was not arranged with its own guard”: should it turn out true, the odds of “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a guard with no part in the plot leaves no gang dealings or unexplained money for a hearing to turn up, considerably strengthening the company's grounds for keeping Harl Dennet on. Should it not, a guard who arranged the robbery leaves gang dealings and stolen money that tend to come out at a hearing, considerably raising the company's grounds to dismiss Harl Dennet.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The robbery of the Ambergate wage coach was not arranged with its own guard”: should it turn out true, the odds of “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery” would rise, multiplied by 3.9419; should it turn out false, they would fall, multiplied by 0.2537.",
+     "template": "Taking “The robbery of the Ambergate wage coach was not arranged with its own guard”: should it turn out true, the odds of “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a guard with no part in the plot leaves no gang dealings or unexplained money for a hearing to turn up, considerably strengthening the company's grounds for keeping Harl Dennet on. Should it not, a guard who arranged the robbery leaves gang dealings and stolen money that tend to come out at a hearing, considerably raising the company's grounds to dismiss Harl Dennet."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The Ambergate mine company bought a team of horses of its own to draw the wage coach”: should it turn out true, the odds of “The Ambergate mine company built a stable block at its Ambergate pithead” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a team of the company's own needs stalls, fodder and a groom's room near the coach's starting point, a powerful push toward putting up stables at the pithead. Should it not, with every horse still hired from inns and returned after each run, the company has no animals to house, which steeply cuts the call for a stable block.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Ambergate mine company bought a team of horses of its own to draw the wage coach”: should it turn out true, the odds of “The Ambergate mine company built a stable block at its Ambergate pithead” would rise, multiplied by 5.0453; should it turn out false, they would fall, multiplied by 0.1982.",
+     "template": "Taking “The Ambergate mine company bought a team of horses of its own to draw the wage coach”: should it turn out true, the odds of “The Ambergate mine company built a stable block at its Ambergate pithead” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a team of the company's own needs stalls, fodder and a groom's room near the coach's starting point, a powerful push toward putting up stables at the pithead. Should it not, with every horse still hired from inns and returned after each run, the company has no animals to house, which steeply cuts the call for a stable block."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says the company would have no horses to stable without the coach team, while others say pitheads routinely kept and stabled working horses."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The robbery of the Ambergate wage coach was not arranged with its own guard”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a guard with no part in the plot fights back, putting the Holloway inn's horses in the line of fire, which considerably raises the odds the inn stops hiring them to the run. Should it not, a guard in league with the robbers hands over the wages without a fight, so the Holloway horses come back unhurt and the inn has considerably less cause to stop serving the run.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The robbery of the Ambergate wage coach was not arranged with its own guard”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise, multiplied by 4.4969; should it turn out false, they would fall, multiplied by 0.2224.",
+     "template": "Taking “The robbery of the Ambergate wage coach was not arranged with its own guard”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a guard with no part in the plot fights back, putting the Holloway inn's horses in the line of fire, which considerably raises the odds the inn stops hiring them to the run. Should it not, a guard in league with the robbers hands over the wages without a fight, so the Holloway horses come back unhurt and the inn has considerably less cause to stop serving the run."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Link n0->n8 claims an innocent guard makes the coach drop the Holloway inn because he fought back and put the inn's horses at risk, which nothing in the case sets up."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The Ambergate mine company built a stable block at its Ambergate pithead”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a pithead stable block lets the company stall relief horses itself and send them ahead to a halt of its choosing, considerably favouring a break from the Holloway change. Should it not, with no pithead stalls to send relief horses out from, the coach stays considerably more dependent on the fresh horses kept at the Holloway inn's stage.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Ambergate mine company built a stable block at its Ambergate pithead”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise, multiplied by 4.0261; should it turn out false, they would fall, multiplied by 0.2484.",
+     "template": "Taking “The Ambergate mine company built a stable block at its Ambergate pithead”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a pithead stable block lets the company stall relief horses itself and send them ahead to a halt of its choosing, considerably favouring a break from the Holloway change. Should it not, with no pithead stalls to send relief horses out from, the coach stays considerably more dependent on the fresh horses kept at the Holloway inn's stage."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The stable-block link to leaving the Holloway inn only works because the company owns horses (n2), but the model has no direct link from n2 to n8."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, an inn that housed the gang's horses gave them a base beside the coach's halt, and avoiding it becomes a considerably likelier step for the owners. Should it not, an inn with no tie to the gang's lodging carries no taint from the robbery, so a move away from it becomes considerably less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise, multiplied by 3.5311; should it turn out false, they would fall, multiplied by 0.2832.",
+     "template": "Taking “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses”: should it turn out true, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, an inn that housed the gang's horses gave them a base beside the coach's halt, and avoiding it becomes a considerably likelier step for the owners. Should it not, an inn with no tie to the gang's lodging carries no taint from the robbery, so a move away from it becomes considerably less likely."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang”: should it turn out true, the odds of “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a former post-boy knows the stage inns and their ostlers, so the gang lodging its horses at the coach's own change inn becomes moderately more likely. Should it not, a gang with no old hand from the stages has no easy footing at the coaching inns, moderately lowering the odds it chose the Holloway stables.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang”: should it turn out true, the odds of “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses” would rise, multiplied by 2.2545; should it turn out false, they would fall, multiplied by 0.4435.",
+     "template": "Taking “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang”: should it turn out true, the odds of “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a former post-boy knows the stage inns and their ostlers, so the gang lodging its horses at the coach's own change inn becomes moderately more likely. Should it not, a gang with no old hand from the stages has no easy footing at the coaching inns, moderately lowering the odds it chose the Holloway stables."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, an agent's office on the company's own doorstep makes booking horses through him the easiest course, moderately drawing the wage run's hiring into his hands. Should it not, with no agent keeping an office close by, the company is moderately more inclined to deal with the inns directly rather than route bookings through a distant middleman.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” would rise, multiplied by 3.3339; should it turn out false, they would fall, multiplied by 0.3.",
+     "template": "Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, an agent's office on the company's own doorstep makes booking horses through him the easiest course, moderately drawing the wage run's hiring into his hands. Should it not, with no agent keeping an office close by, the company is moderately more inclined to deal with the inns directly rather than route bookings through a distant middleman."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, Ezra Platt's coach-horse booking office at Ambergate puts a posting agent in the merchants' own town, ready to take their pack-horse trains onto his books, considerably favouring hiring through an agent. Should it not, with no posting agent booking coach horses from an Ambergate office, the merchants lack a town agent to take on their pack-horse trains, considerably lessening hiring through an agent.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” would rise, multiplied by 4.9665; should it turn out false, they would fall, multiplied by 0.2013.",
+     "template": "Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, Ezra Platt's coach-horse booking office at Ambergate puts a posting agent in the merchants' own town, ready to take their pack-horse trains onto his books, considerably favouring hiring through an agent. Should it not, with no posting agent booking coach horses from an Ambergate office, the merchants lack a town agent to take on their pack-horse trains, considerably lessening hiring through an agent."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several 'if not' explanations treat a narrow false claim as if it ruled out much more."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "While “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” holds, the link is weakened. Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” holds, should “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate” hold, the town office stands across the river from the warehouses where the trains are loaded, so it draws the merchants' pack-horse hiring through an agent mildly. Should it not, the lack of a town office mildly lowers the odds they hired through an agent, since with their warehouses across the ferry a town office counted for less.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” holds, the link is weakened. Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” would rise, multiplied by 1.7549; should it turn out false, they would fall, multiplied by 0.5698.",
+     "template": "While “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” holds, the link is weakened. Taking “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” holds, should “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate” hold, the town office stands across the river from the warehouses where the trains are loaded, so it draws the merchants' pack-horse hiring through an agent mildly. Should it not, the lack of a town office mildly lowers the odds they hired through an agent, since with their warehouses across the ferry a town office counted for less."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “A river flood carried away the road bridge that crossed the river at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the bridge gone, lead bound for roads beyond the river loses its cart route out of town, moderately favouring warehouses on the far bank, stocked by a daylight ferry. Should it not, a standing bridge lets lead carts cross the river at any hour, moderately cutting the merchants' reason to keep warehouses over the river reached only by a daylight ferry.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A river flood carried away the road bridge that crossed the river at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” would rise, multiplied by 2.129; should it turn out false, they would fall, multiplied by 0.4697.",
+     "template": "Taking “A river flood carried away the road bridge that crossed the river at Ambergate”: should it turn out true, the odds of “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the bridge gone, lead bound for roads beyond the river loses its cart route out of town, moderately favouring warehouses on the far bank, stocked by a daylight ferry. Should it not, a standing bridge lets lead carts cross the river at any hour, moderately cutting the merchants' reason to keep warehouses over the river reached only by a daylight ferry."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds”: should it turn out true, the odds of “The canal company posted a keeper at its lock gates to mind the stores and sheds in its lock grounds” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a towpath shut to walkers through the lock grounds needs a man at the gates to turn them back, and giving that same man charge of the nearby stores and sheds becomes considerably more likely. Should it not, with walkers free to pass through the lock grounds, nobody has to stand at the gates turning them away, so the company has considerably less call to station a keeper there over its stores and sheds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds”: should it turn out true, the odds of “The canal company posted a keeper at its lock gates to mind the stores and sheds in its lock grounds” would rise, multiplied by 4.1315; should it turn out false, they would fall, multiplied by 0.242.",
+     "template": "Taking “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds”: should it turn out true, the odds of “The canal company posted a keeper at its lock gates to mind the stores and sheds in its lock grounds” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a towpath shut to walkers through the lock grounds needs a man at the gates to turn them back, and giving that same man charge of the nearby stores and sheds becomes considerably more likely. Should it not, with walkers free to pass through the lock grounds, nobody has to stand at the gates turning them away, so the company has considerably less call to station a keeper there over its stores and sheds."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds”: should it turn out true, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a towpath shut to walkers through the lock grounds cuts the walking route in two, which moderately lowers the odds the son came home that way. Should it not, an open towpath leaves a cheap, direct footway between the towns, moderately raising the odds the son used it for his visits home.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds”: should it turn out true, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” would fall, multiplied by 0.3044; should it turn out false, they would rise, multiplied by 3.2849.",
+     "template": "Taking “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds”: should it turn out true, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a towpath shut to walkers through the lock grounds cuts the walking route in two, which moderately lowers the odds the son came home that way. Should it not, an open towpath leaves a cheap, direct footway between the towns, moderately raising the odds the son used it for his visits home."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name”: should it turn out true, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a clerk's post at Derby keeps the son living there on a clerk's small pay, and walking the level canal footway home saves coach fare, moderately raising the odds of those rest-day walks. Should it not, with no such clerk's post, the son is less surely tied to work and lodgings at Derby, which moderately lowers the odds of his towpath walks home to Ambergate.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name”: should it turn out true, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” would rise, multiplied by 3.3985; should it turn out false, they would fall, multiplied by 0.2943.",
+     "template": "Taking “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name”: should it turn out true, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a clerk's post at Derby keeps the son living there on a clerk's small pay, and walking the level canal footway home saves coach fare, moderately raising the odds of those rest-day walks. Should it not, with no such clerk's post, the son is less surely tied to work and lodgings at Derby, which moderately lowers the odds of his towpath walks home to Ambergate."
+    }
+   }
+  },
+  {
+   "source": "n22",
+   "target": "n21",
+   "kind": "causal",
+   "description": "Taking “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll”: should it turn out true, the odds of “The valley lime burners sent their loaded lime carts out over the moor road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, toll-free passage for lime carts takes away the moor road's main running cost, moderately drawing the lime burners' loads onto it. Should it not, a toll charged at each gate on every lime cart makes the moor road dearer, moderately pushing the burners toward a free route round by the valley.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll”: should it turn out true, the odds of “The valley lime burners sent their loaded lime carts out over the moor road” would rise, multiplied by 3.4555; should it turn out false, they would fall, multiplied by 0.2894.",
+     "template": "Taking “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll”: should it turn out true, the odds of “The valley lime burners sent their loaded lime carts out over the moor road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, toll-free passage for lime carts takes away the moor road's main running cost, moderately drawing the lime burners' loads onto it. Should it not, a toll charged at each gate on every lime cart makes the moor road dearer, moderately pushing the burners toward a free route round by the valley."
+    }
+   }
+  },
+  {
+   "source": "n22",
+   "target": "n23",
+   "kind": "causal",
+   "description": "Taking “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll”: should it turn out true, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, free passage through the turnpike gates makes the moor road the cheaper haul for every cartload, moderately drawing the quarry's stone traffic onto it. Should it not, tolls charged on each stone cart add a running cost to the moor road, moderately pushing the quarry toward hauling by a free lane instead.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll”: should it turn out true, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” would rise, multiplied by 3.1595; should it turn out false, they would fall, multiplied by 0.3165.",
+     "template": "Taking “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll”: should it turn out true, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, free passage through the turnpike gates makes the moor road the cheaper haul for every cartload, moderately drawing the quarry's stone traffic onto it. Should it not, tolls charged on each stone cart add a running cost to the moor road, moderately pushing the quarry toward hauling by a free lane instead."
+    }
+   }
+  },
+  {
+   "source": "n24",
+   "target": "n23",
+   "kind": "causal",
+   "description": "Taking “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning”: should it turn out true, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, workings that sit right above the moor road give the quarry carts a short, direct climb down onto it, moderately favouring that road for haulage. Should it not, workings set back from the moor road mean a longer track to reach it, which moderately tips the quarry toward whatever lane lies nearer its pits.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning”: should it turn out true, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” would rise, multiplied by 2.1815; should it turn out false, they would fall, multiplied by 0.4584.",
+     "template": "Taking “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning”: should it turn out true, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, workings that sit right above the moor road give the quarry carts a short, direct climb down onto it, moderately favouring that road for haulage. Should it not, workings set back from the moor road mean a longer track to reach it, which moderately tips the quarry toward whatever lane lies nearer its pits."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” rise by a powerful factor. Given this, proprietors seldom vote extra money unless the innkeepers' accounts have outrun the old sum, so the claim's odds rise powerfully, though the vote might partly provide for costs not yet billed.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” rise, multiplied by 5.3501.",
+     "template": "Given the report on file, the odds of “The Ambergate mine company's bill for hired horses on the wage run rose” rise by a powerful factor.",
+     "fuzzy": "Given this, proprietors seldom vote extra money unless the innkeepers' accounts have outrun the old sum, so the claim's odds rise powerfully, though the vote might partly provide for costs not yet billed."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The minute book records a budget vote and the cashier's report of overspending against the allotment. That is a consequence of the bill rising, not the claim itself."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” rise by a weak factor. Given this, the purchase fits a team bought for the wage coach, but a mine company also buys harness horses for ore carts and haulage, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” rise, multiplied by 1.4963.",
+     "template": "Given the report on file, the odds of “The Ambergate mine company bought a team of horses of its own to draw the wage coach” rise by a weak factor.",
+     "fuzzy": "Given this, the purchase fits a team bought for the wage coach, but a mine company also buys harness horses for ore carts and haulage, so the claim's odds rise only weakly."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says the company would have no horses to stable without the coach team, while others say pitheads routinely kept and stabled working horses."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out” rise by a weak factor. Given this, the book weakly raises the claim's odds, since a guard told the day in advance would often draw his arms earlier, though some guards simply leave it late by habit.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out” rise, multiplied by 1.7243.",
+     "template": "Given the report on file, the odds of “The mine owners kept each quarter's wage-run day from the Ambergate coach's guard until the morning the coach set out” rise by a weak factor.",
+     "fuzzy": "Given this, the book weakly raises the claim's odds, since a guard told the day in advance would often draw his arms earlier, though some guards simply leave it late by habit."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach” rise by a overwhelming factor. Given this, an innkeeper's charge to the company for armed riders on livery-branded horses beside the wage coach has hardly any other reading, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach” rise, multiplied by 36.9218.",
+     "template": "Given the report on file, the odds of “After the wage robbery, the Ambergate mine company hired armed outriders, mounted on hired horses, to escort the wage coach” rise by a overwhelming factor.",
+     "fuzzy": "Given this, an innkeeper's charge to the company for armed riders on livery-branded horses beside the wage coach has hardly any other reading, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery” rise by a weak factor. Given this, the reprinted forms fit a guard's wage still being charged to the escort allowance, but old form plates are often reused out of habit and the line names no man, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery” rise, multiplied by 1.5887.",
+     "template": "Given the report on file, the odds of “Harl Dennet's guard wage remained charged against the escort allowance of the Ambergate wage run after the wage robbery” rise by a weak factor.",
+     "fuzzy": "Given this, the reprinted forms fit a guard's wage still being charged to the escort allowance, but old form plates are often reused out of habit and the line names no man, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery” rise by a faint factor. Given this, a company coat made for him fits a man still in its service, but the undated order could come from before the robbery, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery” rise, multiplied by 1.1246.",
+     "template": "Given the report on file, the odds of “The Ambergate mine company kept Harl Dennet on as a coach guard in its service after the wage robbery” rise by a faint factor.",
+     "fuzzy": "Given this, a company coat made for him fits a man still in its service, but the undated order could come from before the robbery, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambergate mine company built a stable block at its Ambergate pithead” rise by a overwhelming factor. Given this, an insurer whose own surveyor has been on the ground would hardly charge the company a higher premium for a stable not standing there, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambergate mine company built a stable block at its Ambergate pithead” rise, multiplied by 20.1165.",
+     "template": "Given the report on file, the odds of “The Ambergate mine company built a stable block at its Ambergate pithead” rise by a overwhelming factor.",
+     "fuzzy": "Given this, an insurer whose own surveyor has been on the ground would hardly charge the company a higher premium for a stable not standing there, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” rise by a weak factor. Given this, the end of the inn-yard harness work fits a coach no longer changing there, though the company could simply have sent repairs elsewhere, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” rise, multiplied by 1.6857.",
+     "template": "Given the report on file, the odds of “After the wage robbery, the Ambergate wage coach stopped changing horses at the Holloway inn” rise by a weak factor.",
+     "fuzzy": "Given this, the end of the inn-yard harness work fits a coach no longer changing there, though the company could simply have sent repairs elsewhere, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses” fall by a dramatic factor. Given this, the claim's odds fall dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses” fall, multiplied by 0.1073.",
+     "template": "Given the report on file, the odds of “The highwaymen stabled their horses at the Holloway inn, the stage where the Ambergate wage coach changed horses” fall by a dramatic factor.",
+     "fuzzy": "Given this, the claim's odds fall dramatically."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang” rise by a faint factor. Given this, a dismissed rider who later had money while in the company of horsemen fits the claim, but many men pay debts honestly, so the odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang” rise, multiplied by 1.332.",
+     "template": "Given the report on file, the odds of “A former post-boy who had once ridden the moor road stages for hire rode with the highwaymen's gang” rise by a faint factor.",
+     "fuzzy": "Given this, a dismissed rider who later had money while in the company of horsemen fits the claim, but many men pay debts honestly, so the odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses” fall by a faint factor. Given this, the claim's odds drop only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses” fall, multiplied by 0.7981.",
+     "template": "Given the report on file, the odds of “The Matlock posting inn, one of the inns that hired horses to the Ambergate wage run, raised the rate it charged for hiring out its horses” fall by a faint factor.",
+     "fuzzy": "Given this, the claim's odds drop only slightly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” fall by a overwhelming factor. Given this, a company copy book kept letter by letter would be expected to show an agent's bookings if there had been any, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Ambergate mine company booked its hired horses for the wage run through a posting agent who held seasonal terms with the posting inns” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a company copy book kept letter by letter would be expected to show an agent's bookings if there had been any, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The company's own letter book records who its orders were addressed to and who was paid. That is a trace in a document, not a verdict against the claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate” rise by a overwhelming factor. Given this, a coachmaster repeatedly sending horse orders and booking fees to Ezra Platt at Ambergate is very hard to explain without his office there, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate” rise, multiplied by 21.6205.",
+     "template": "Given the report on file, the odds of “The posting agent Ezra Platt opened a booking office for hired coach horses at Ambergate” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a coachmaster repeatedly sending horse orders and booking fees to Ezra Platt at Ambergate is very hard to explain without his office there, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” rise by a dramatic factor. Given this, a carrier's own pay record has little reason to name an agent or deduct his fee on loads that were hired directly, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” rise, multiplied by 8.685.",
+     "template": "Given the report on file, the odds of “The Ambergate lead merchants hired the pack-horse trains that carried their lead through a posting agent” rise by a dramatic factor.",
+     "fuzzy": "Given this, a carrier's own pay record has little reason to name an agent or deduct his fee on loads that were hired directly, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” rise by a weak factor. Given this, the record raises the claim's odds weakly, since a riverside drop made only in daylight fits warehouses reached by a day ferry, though carters often avoid driving after dark anyway.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” rise, multiplied by 1.6165.",
+     "template": "Given the report on file, the odds of “The Ambergate lead merchants kept their warehouses across the river from the town, reached by a ferry that crossed in daylight hours” rise by a weak factor.",
+     "fuzzy": "Given this, the record raises the claim's odds weakly, since a riverside drop made only in daylight fits warehouses reached by a day ferry, though carters often avoid driving after dark anyway."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A river flood carried away the road bridge that crossed the river at Ambergate” fall by a moderate factor. Given this, repeated bridge tolls for loaded wagons suggest the Ambergate road bridge stood and carried traffic, though his trips may not span every stretch of its history, so the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A river flood carried away the road bridge that crossed the river at Ambergate” fall, multiplied by 0.3108.",
+     "template": "Given the report on file, the odds of “A river flood carried away the road bridge that crossed the river at Ambergate” fall by a moderate factor.",
+     "fuzzy": "Given this, repeated bridge tolls for loaded wagons suggest the Ambergate road bridge stood and carried traffic, though his trips may not span every stretch of its history, so the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The canal company posted a keeper at its lock gates to mind the stores and sheds in its lock grounds” fall by a overwhelming factor. Given this, a company paying every man from one ledger would hardly post a keeper without a wage, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The canal company posted a keeper at its lock gates to mind the stores and sheds in its lock grounds” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The canal company posted a keeper at its lock gates to mind the stores and sheds in its lock grounds” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a company paying every man from one ledger would hardly post a keeper without a wage, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Branch 1 talks about 'the canal company' and 'its lock gates' without saying which canal or which lock, even though the report shows the company has several."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds” rise by a moderate factor. Given this, a printed detour for walkers around the lock grounds fits a towpath closed to them there, though repairs or a printer's caution could also explain it, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds” rise, multiplied by 3.4318.",
+     "template": "Given the report on file, the odds of “The canal company closed its towpath to walkers along the stretch that ran through the company's lock grounds” rise by a moderate factor.",
+     "fuzzy": "Given this, a printed detour for walkers around the lock grounds fits a towpath closed to them there, though repairs or a printer's caution could also explain it, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” rise by a weak factor. Given this, repeated stops at a towpath alehouse fit walks along the canal towpath, though he may have called there on other errands, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” rise, multiplied by 1.8255.",
+     "template": "Given the report on file, the odds of “Harl Dennet's son walked home from Derby to Ambergate along the canal towpath on his rest days” rise by a weak factor.",
+     "fuzzy": "Given this, repeated stops at a towpath alehouse fit walks along the canal towpath, though he may have called there on other errands, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n20-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name” rise by a weak factor. Given this, the entry gives weak support to the claim's odds, since an errand-runner or another Dennet could hold such an account, and it says nothing about the good-name condition.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name” rise, multiplied by 1.7816.",
+     "template": "Given the report on file, the odds of “Harl Dennet's son held a clerk's post in the county magistrate's office at Derby, a post kept only while the clerk's family kept its good name” rise by a weak factor.",
+     "fuzzy": "Given this, the entry gives weak support to the claim's odds, since an errand-runner or another Dennet could hold such an account, and it says nothing about the good-name condition."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n21-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The valley lime burners sent their loaded lime carts out over the moor road” rise by a moderate factor. Given this, the record moderately raises the claim's odds, since a roadside smithy mostly serves passing traffic, though the burners could have brought carts there on other errands.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The valley lime burners sent their loaded lime carts out over the moor road” rise, multiplied by 2.9034.",
+     "template": "Given the report on file, the odds of “The valley lime burners sent their loaded lime carts out over the moor road” rise by a moderate factor.",
+     "fuzzy": "Given this, the record moderately raises the claim's odds, since a roadside smithy mostly serves passing traffic, though the burners could have brought carts there on other errands."
+    }
+   }
+  },
+  {
+   "source": "n22",
+   "target": "n22-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll” rise by a dramatic factor. Given this, a carrier who paid at the moor road gates for other loads but entered nothing for stone and lime raises the claim's odds dramatically, since a careless clerk rarely accounts for so steady a pattern.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll” rise, multiplied by 13.3577.",
+     "template": "Given the report on file, the odds of “The moor road turnpike trust let carts carrying stone and lime pass its gates without paying toll” rise by a dramatic factor.",
+     "fuzzy": "Given this, a carrier who paid at the moor road gates for other loads but entered nothing for stone and lime raises the claim's odds dramatically, since a careless clerk rarely accounts for so steady a pattern."
+    }
+   }
+  },
+  {
+   "source": "n23",
+   "target": "n23-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” rise by a weak factor. Given this, the company's carts plainly took stone out of its workings, which fits use of the moor road, though other roads could reach that yard, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” rise, multiplied by 1.9849.",
+     "template": "Given the report on file, the odds of “The Black Tor quarry company carted the stone from its workings out along the moor road” rise by a weak factor.",
+     "fuzzy": "Given this, the company's carts plainly took stone out of its workings, which fits use of the moor road, though other roads could reach that yard, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n24",
+   "target": "n24-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning” fall by a powerful factor. Given this, the claim's odds fall sharply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning” fall, multiplied by 0.1519.",
+     "template": "Given the report on file, the odds of “The Black Tor quarry workings overlooked the stretch of moor road that the Ambergate wage coach travelled before the Ambergate turning” fall by a powerful factor.",
+     "fuzzy": "Given this, the claim's odds fall sharply."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n9",
+     "n10",
+     "n20",
+     "n24"
+    ],
+    "baseline": 0.034781696973939145,
+    "weights": {
+     "n3": 3.0443292671095263,
+     "n9": 3.306068462802357,
+     "n10": 2.487440050844613,
+     "n20": 2.4726377052364534,
+     "n24": 4.413458176690694
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n11",
+     "n12"
+    ],
+    "baseline": 0.49294349237952356,
+    "weights": {
+     "n4": 2.5884206241338563,
+     "n11": 2.3334449985459127,
+     "n12": 0.0
+    },
+    "gates": [
+     {
+      "source": "n12",
+      "modulates": "n11",
+      "weight_when_gated": 0.5707206059978432
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3"
+    ],
+    "baseline": 0.42505266186379426,
+    "weights": {
+     "n1": 4.9845975390494885,
+     "n3": 4.910597297298597
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7244868093533823,
+     0.2755131906466177
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.4601904819973054,
+    "weights": {
+     "n5": -2.578474260395212
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6"
+    ],
+    "baseline": 0.37390460651309576,
+    "weights": {
+     "n6": 4.658851125615097
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.31513955017756107,
+    "weights": {
+     "n0": 3.957754604554526
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.2621622620294801,
+    "weights": {
+     "n2": 4.669866326122302
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n7",
+     "n9"
+    ],
+    "baseline": 0.4863337403346076,
+    "weights": {
+     "n0": 4.337842972357205,
+     "n7": 4.018801368205875,
+     "n9": 3.6402142226207266
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.41967929561454775,
+    "weights": {
+     "n10": 2.3456774033340553
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6434925910740809,
+     0.35650740892591914
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8402454911849916,
+     0.15975450881500844
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13"
+    ],
+    "baseline": 0.28636042509059256,
+    "weights": {
+     "n13": 3.4743837596672664
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.49182743455121036,
+     0.5081725654487896
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13",
+     "n15"
+    ],
+    "baseline": 0.3261868849660786,
+    "weights": {
+     "n13": 4.62448095643284,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n13",
+      "weight_when_gated": 1.6227649079961923
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.2396687491651191,
+    "weights": {
+     "n16": 2.180284389844352
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.43257890499784135,
+     0.5674210950021586
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18"
+    ],
+    "baseline": 0.2675799440887338,
+    "weights": {
+     "n18": 4.093328121896311
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7186216345003331,
+     0.2813783654996669
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18",
+     "n20"
+    ],
+    "baseline": 0.20206746880127635,
+    "weights": {
+     "n18": -3.4317270473833394,
+     "n20": 3.529762805011972
+    }
+   }
+  },
+  {
+   "variable": "n20",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5134342580082872,
+     0.48656574199171276
+    ]
+   }
+  },
+  {
+   "variable": "n21",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n22"
+    ],
+    "baseline": 0.3850770938793111,
+    "weights": {
+     "n22": 3.5778251268840138
+    }
+   }
+  },
+  {
+   "variable": "n22",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.44598555070372126,
+     0.5540144492962787
+    ]
+   }
+  },
+  {
+   "variable": "n23",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n22",
+     "n24"
+    ],
+    "baseline": 0.49878277947290206,
+    "weights": {
+     "n22": 3.319360090652154,
+     "n24": 2.2506632178910517
+    }
+   }
+  },
+  {
+   "variable": "n24",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7093676639661999,
+     0.2906323360338001
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8149569105165051,
+      0.18504308948349496
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.8931032989799377,
+      0.10689670102006237
+     ],
+     [
+      0.8400522315904777,
+      0.15994776840952232
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8739043708026151,
+      0.12609562919738493
+     ],
+     [
+      0.7825793827231246,
+      0.21742061727687545
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9731865880287013,
+      0.026813411971298697
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8854603026676922,
+      0.11453969733230783
+     ],
+     [
+      0.8180363425924839,
+      0.18196365740751605
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7055912251089074,
+      0.29440877489109263
+     ],
+     [
+      0.6688940583824554,
+      0.3311059416175446
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9507867664774055,
+      0.049213233522594504
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9518580054164415,
+      0.04814199458355853
+     ],
+     [
+      0.9188465637639011,
+      0.08115343623609893
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.7112552832586236,
+      0.2887447167413763
+     ],
+     [
+      0.9690151106603624,
+      0.03098488933963765
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8075487281738462,
+      0.19245127182615385
+     ],
+     [
+      0.7436591487998422,
+      0.2563408512001578
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.8102682669033076,
+      0.18973173309669245
+     ],
+     [
+      0.8485725376292008,
+      0.1514274623707992
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8556048550188323,
+      0.1443951449811677
+     ],
+     [
+      0.9971120971003766,
+      0.0028879028996233545
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9664240232019329,
+      0.03357597679806716
+     ],
+     [
+      0.2740694565127295,
+      0.7259305434872705
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.8860100527514673,
+      0.1139899472485327
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9162951336874889,
+      0.08370486631251109
+     ],
+     [
+      0.8646913380609644,
+      0.1353086619390355
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.878193923082841,
+      0.12180607691715892
+     ],
+     [
+      0.9621374087765977,
+      0.03786259122340229
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.936785552217915,
+      0.06321444778208495
+     ],
+     [
+      0.9987357110443583,
+      0.0012642889556416992
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7282738770831324,
+      0.2717261229168676
+     ],
+     [
+      0.067483358254944,
+      0.932516641745056
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9113707701653162,
+      0.08862922983468385
+     ],
+     [
+      0.838206115435763,
+      0.1617938845642371
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n20-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n20"
+    ],
+    "rows": [
+     [
+      0.9681322832579045,
+      0.03186771674209552
+     ],
+     [
+      0.9432249195806667,
+      0.05677508041933331
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n21-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n21"
+    ],
+    "rows": [
+     [
+      0.65901738104609,
+      0.3409826189539101
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n22-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n22"
+    ],
+    "rows": [
+     [
+      0.9258856076624316,
+      0.07411439233756849
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n23-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n23"
+    ],
+    "rows": [
+     [
+      0.9407162698878704,
+      0.05928373011212962
+     ],
+     [
+      0.8823283092904493,
+      0.11767169070955076
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n24-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n24"
+    ],
+    "rows": [
+     [
+      0.8814267703866459,
+      0.1185732296133541
+     ],
+     [
+      0.9819932967010592,
+      0.018006703298940847
+     ]
+    ]
+   }
+  }
+ ]
+}

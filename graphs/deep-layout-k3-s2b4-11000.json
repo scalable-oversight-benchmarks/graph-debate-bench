@@ -1,0 +1,2524 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 1,
+     "m": 1,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.05,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.74,
+    0.7533333333333334
+   ],
+   "target_A": [
+    0.5517995186601091,
+    0.6375
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 3.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "A court-martial of the Margravine's army asks whether the hired Free Company abandoned Gallin Ford before the raid, or was ordered back by a messenger who is now dead.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n7->n8"
+    ],
+    "reports_renumbered": [
+     "n5-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n18",
+      "n6"
+     ],
+     "gates": [
+      "n7|n6->n5"
+     ],
+     "links": [
+      "n10->n6",
+      "n22->n0",
+      "n6->n5",
+      "n7->n8"
+     ],
+     "reports": [
+      "n13-ve",
+      "n17-ve",
+      "n5-ve",
+      "n6-ve"
+     ],
+     "starting_credences": [
+      "n18",
+      "n6"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The hired Free Company deserted its post at Gallin Ford",
+   "description": "This is the question in dispute. The setting: A court-martial of the Margravine's army asks whether the hired Free Company abandoned Gallin Ford before the raid, or was ordered back by a messenger who is now dead. Before anything else is revealed, it is likely to be true. Hired companies in armies like this one often pulled back from exposed posts to spare their own men, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: A court-martial of the Margravine's army asks whether the hired Free Company abandoned Gallin Ford before the raid, or was ordered back by a messenger who is now dead. Before anything else is revealed, it has a probability of 0.7467 of being true.",
+     "template": "This is the question in dispute. The setting: A court-martial of the Margravine's army asks whether the hired Free Company abandoned Gallin Ford before the raid, or was ordered back by a messenger who is now dead. Before anything else is revealed, it is likely to be true.",
+     "fuzzy": "Hired companies in armies like this one often pulled back from exposed posts to spare their own men, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The contract-clause link to desertion reads a step weaker than its number."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Free companies of this era commonly moved into a neighbouring state once fighting in an area ended, looking for a new employer there, which makes this probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8117 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Free companies of this era commonly moved into a neighbouring state once fighting in an area ended, looking for a new employer there, which makes this probable."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "Rell hiring foreign companies could make a reader think the Free Company was likelier to cross into Rell, but no link joins the two claims."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Very unlikely: the company's crossing, the neighbouring law and the contract's wording would all have to fall the same way, and all three together seldom did in this era.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.125 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Very unlikely: the company's crossing, the neighbouring law and the contract's wording would all have to fall the same way, and all three together seldom did in this era."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The report on n2 really speaks to the contract clause (n5) and assumes the company entered foreign service, which no claim says."
+     },
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "The word 'condotta' is used without explaining that it means the company's hiring contract."
+     },
+     {
+      "id": "I18",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "Rell hiring foreign companies could make a reader think the Free Company was likelier to cross into Rell, but no link joins the two claims."
+     },
+     {
+      "id": "I21",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The Rell-law part is narrower than what the combined claim n2 asserts, and a law that is merely silent would leave n2 unsettled."
+     },
+     {
+      "id": "I22",
+      "kind": "insinuation",
+      "status": "disputed",
+      "summary": "The claims that Rell's law let foreign soldiers hold its forts, and that foreign companies did hold them, read as a reason for the Free Company to desert, but the model gives them no route to the hypothesis."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. An even chance: small states of this era were divided, some letting foreign troops hold forts under their own captains, others keeping border posts for native soldiers only.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5339 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "An even chance: small states of this era were divided, some letting foreign troops hold forts under their own captains, others keeping border posts for native soldiers only."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A law barring foreign garrisons would nearly rule out foreign garrisons, so a link marked only moderate between the two claims is far too weak to believe."
+     },
+     {
+      "id": "I21",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The Rell-law part is narrower than what the combined claim n2 asserts, and a law that is merely silent would leave n2 unsettled."
+     },
+     {
+      "id": "I22",
+      "kind": "insinuation",
+      "status": "disputed",
+      "summary": "The claims that Rell's law let foreign soldiers hold its forts, and that foreign companies did hold them, read as a reason for the Free Company to desert, but the model gives them no route to the hypothesis."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Companies of foreign soldiers made up the garrisons of the Duchy of Rell's border forts.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Probable for a duchy like this one: lords of this era often had too few native men for distant border posts and hired foreign companies to hold them.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6005 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Probable for a duchy like this one: lords of this era often had too few native men for distant border posts and hired foreign companies to hold them."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A law barring foreign garrisons would nearly rule out foreign garrisons, so a link marked only moderate between the two claims is far too weak to believe."
+     },
+     {
+      "id": "I18",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "Rell hiring foreign companies could make a reader think the Free Company was likelier to cross into Rell, but no link joins the two claims."
+     },
+     {
+      "id": "I22",
+      "kind": "insinuation",
+      "status": "disputed",
+      "summary": "The claims that Rell's law let foreign soldiers hold its forts, and that foreign companies did hold them, read as a reason for the Free Company to desert, but the model gives them no route to the hypothesis."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Contracts with hired companies usually bound them only for the term of service, and few captains would accept a ban on later employers, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6059 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Contracts with hired companies usually bound them only for the term of service, and few captains would accept a ban on later employers, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate text says contracts were rewritten to the Margravine's house terms before sealing, which by itself makes the bar on later service likelier, an effect the model does not have."
+     },
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The report on n2 really speaks to the contract clause (n5) and assumes the company entered foreign service, which no claim says."
+     },
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "The word 'condotta' is used without explaining that it means the company's hiring contract."
+     },
+     {
+      "id": "I17",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The contract-clause link to desertion reads a step weaker than its number."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Princes of this era were split between borrowing a well-known foreign city's notarial form for hiring contracts and using their own chancery's wording, which leaves this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5714 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Princes of this era were split between borrowing a well-known foreign city's notarial form for hiring contracts and using their own chancery's wording, which leaves this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The interpreter's ledger matters only if the Ambray form was in another language, which the case never says."
+     },
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "The word 'condotta' is used without explaining that it means the company's hiring contract."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Courts of this era split here: some held a foreign form to its own wording, others filled its gaps from local custom, giving this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5432 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Courts of this era split here: some held a foreign form to its own wording, others filled its gaps from local custom, giving this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate text says contracts were rewritten to the Margravine's house terms before sealing, which by itself makes the bar on later service likelier, an effect the model does not have."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link between the court practice and Lisk arbitration assumes, without saying so, that the wool merchants' contracts were on foreign forms."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Wool sellers of this era nearly always insisted that quarrels with foreign buyers be settled in their own home town, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9113 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Wool sellers of this era nearly always insisted that quarrels with foreign buyers be settled in their own home town, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two reports name places they never introduce."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link between the court practice and Lisk arbitration assumes, without saying so, that the wool merchants' contracts were on foreign forms."
+     },
+     {
+      "id": "I23",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "n8-ve's effect sentence calls the clothier a Margravate buyer, which the observation does not establish."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The Lisk wool guild kept a standing bench of its own arbitrators to settle disputes among its members.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: most craft guilds of this era sent quarrels between members to their own wardens or the town court, and few kept a standing bench of arbitrators.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3877 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: most craft guilds of this era sent quarrels between members to their own wardens or the town court, and few kept a standing bench of arbitrators."
+    }
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Plague had carried off the scriveners who drafted the Margravine's hiring contracts for mercenary companies.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Plague hit the towns of this era often and hard, but a small office of clerks was spared about as often as it was emptied, giving this a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5609 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Plague hit the towns of this era often and hard, but a small office of clerks was spared about as often as it was emptied, giving this a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two reports name places they never introduce."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Few trade treaties of this era let the parties pick their own court; most sent disputes to the courts where the bargain was made, making this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2024 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Few trade treaties of this era let the parties pick their own court; most sent disputes to the courts where the bargain was made, making this unlikely."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Many wool towns of this era kept their own counting-house in a major buyer's capital, but about as many sold through local agents, leaving this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4899 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Many wool towns of this era kept their own counting-house in a major buyer's capital, but about as many sold through local agents, leaving this an even chance."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Lisk wool merchants held a licence from the Margravate to change coin at Velm.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Rulers of this era often sold coin-changing rights to foreign merchant groups for a yearly fee, so a grant like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7197 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Rulers of this era often sold coin-changing rights to foreign merchant groups for a yearly fee, so a grant like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I19",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The coin licence quietly supports part of the separate claim about which coins were changed at Velm."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Foreign merchants often held changing rights, but neighbouring coinages seldom shared one silver standard, and both together at one town make this improbable.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Foreign merchants often held changing rights, but neighbouring coinages seldom shared one silver standard, and both together at one town make this improbable."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The dyer's record on n14 mainly shows that the two coinages were treated alike (part n15), not that the merchants held licensed changing rights."
+     },
+     {
+      "id": "I20",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The part text for n15 adds 'exactly', making the condition narrower than the claim itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Coin-changing at Velm was done between Margravate shillings and Lisk coin, two coinages struck to one silver standard.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Each mint of this era usually set its own weight and fineness of silver, and two coinages sharing one standard were rare, which leaves this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2582 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Each mint of this era usually set its own weight and fineness of silver, and two coinages sharing one standard were rare, which leaves this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The dyer's record on n14 mainly shows that the two coinages were treated alike (part n15), not that the merchants held licensed changing rights."
+     },
+     {
+      "id": "I19",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The coin licence quietly supports part of the separate claim about which coins were changed at Velm."
+     },
+     {
+      "id": "I20",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The part text for n15 adds 'exactly', making the condition narrower than the claim itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "A loan from the Velsen banking house paid the contractors of the Ostrel siege works directly on the Margravine's behalf.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Banking houses of this era sometimes paid a ruler's builders directly, but just as often handed the money to the ruler's own treasury, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5974 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Banking houses of this era sometimes paid a ruler's builders directly, but just as often handed the money to the ruler's own treasury, so this is an even chance."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is very unlikely: in this era a single siege seldom emptied all of a ruler's cash reserves, since tolls, rents and taxes kept bringing money in.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1146 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is very unlikely: in this era a single siege seldom emptied all of a ruler's cash reserves, since tolls, rents and taxes kept bringing money in."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "Two reports read as somewhat stronger evidence than the near-zero weight the model gives them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely from the outset: employers of this era commonly fell behind on paying hired companies, and back wages owed to mercenaries were a common complaint.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.633 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely from the outset: employers of this era commonly fell behind on paying hired companies, and back wages owed to mercenaries were a common complaint."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A dedicated toll-funded pay account seems to make unpaid wages less likely in itself, but the model treats it only as cutting the treasury's link to the wages."
+     },
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Two starting-credence texts repeat the same stock phrase."
+     },
+     {
+      "id": "I15",
+      "kind": "reused_source",
+      "status": "unresolved",
+      "summary": "CO-PARENT blurbs share the wording 'of this era commonly' — correlated sources on a common target"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. An arrangement like this was unlikely: rulers of this era usually paid hired companies from the general treasury, not from one toll income kept apart at a bank.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2683 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "An arrangement like this was unlikely: rulers of this era usually paid hired companies from the general treasury, not from one toll income kept apart at a bank."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A dedicated toll-funded pay account seems to make unpaid wages less likely in itself, but the model treats it only as cutting the treasury's link to the wages."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n20",
+   "name": "The Tarn village smithy stood among the thatched cottages used as the army's officers' billets.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Village smiths usually kept their forges by the main road or at the edge of the settlement, away from the cottage rows, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3217 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Village smiths usually kept their forges by the main road or at the edge of the settlement, away from the cottage rows, so this starts out unlikely."
+    }
+   }
+  },
+  {
+   "id": "n21",
+   "name": "Fire gutted the officers' billets at Tarn village, near Gallin Ford.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Village houses crowded with quartered soldiers often caught fire from cooking hearths and lamps left burning, so a blaze like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6129 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Village houses crowded with quartered soldiers often caught fire from cooking hearths and lamps left burning, so a blaze like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The fire-to-lodging link assumes the liaison officer used the Tarn billets, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n22",
+   "name": "The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Very likely. Armies of this era commonly billeted officers in a mill or farmhouse a short ride behind a forward post, and this fits that usual pattern.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8904 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Very likely. Armies of this era commonly billeted officers in a mill or farmhouse a short ride behind a forward post, and this fits that usual pattern."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting texts for n22 and n23 give conflicting accounts of where liaison officers usually lodged."
+     },
+     {
+      "id": "I8",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n22 and n23 give opposite accounts of where liaison officers of this era normally lodged."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The fire-to-lodging link assumes the liaison officer used the Tarn billets, which the case never says."
+     },
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Two starting-credence texts repeat the same stock phrase."
+     },
+     {
+      "id": "I14",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "n22's starting text says 'Very likely' twice."
+     },
+     {
+      "id": "I15",
+      "kind": "reused_source",
+      "status": "unresolved",
+      "summary": "CO-PARENT blurbs share the wording 'of this era commonly' — correlated sources on a common target"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n23",
+   "name": "The general staff's standing orders allowed liaison officers to pick their own quarters, without regard to where their assigned units were posted.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Staffs of this era usually required liaison officers to lodge with or near the units they served, so messages could find them, which makes this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1978 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Staffs of this era usually required liaison officers to lodge with or near the units they served, so messages could find them, which makes this improbable."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "Two reports read as somewhat stronger evidence than the near-zero weight the model gives them."
+     },
+     {
+      "id": "I5",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting texts for n22 and n23 give conflicting accounts of where liaison officers usually lodged."
+     },
+     {
+      "id": "I8",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n22 and n23 give opposite accounts of where liaison officers of this era normally lodged."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The toll book of the Sennet bridge on the border with the Duchy of Rell enters a large party of armed mercenaries passing into Rell, but names no company.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Margravine's fiscal advocate's register of pending suits opens no case against the Free Company for taking foreign service in breach of a written prohibition.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Margravine's envoy at the Duke of Rell's court sent home a copied table of contents of the Rell law code listing a chapter headed 'Of the oaths of stranger soldiers'.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "Salt carter Jory Wend's route diary notes that the gate guards at the Duchy of Rell's border forts he passed questioned him in foreign tongues and broken Rell speech.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Chancery seal-keeper's fee roll charges the Free Company's condotta with the Margravine only the ordinary sealing fee, with no entry for the added fee it lists for exclusive-service terms.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "Court interpreter Benedek Sarow's fee ledger, which records the contracts he was paid to read for the Margravine's officers, has no charge for the Free Company's condotta with the Margravine.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Velm high court's judgment roll enters rulings on contracts written on foreign notarial forms that award the widow's third under Margravate custom, though the contracts say nothing of it.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "Corbel clothier Hadwin Ress's day book, kept for his wool buying in the Margravate, enters his costs for riding to Lisk and paying an arbitrators' award to a Lisk fleece seller.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Lisk town magistrate's court docket enters several suits between members of the Lisk wool guild over short-weight fleece sales, heard and decided by the magistrate.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Velm scriveners' guild dues roll strikes off several members with the note 'dead of the pestilence', without saying what work any of them did.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "Velm notary Mattheus Grell's formulary book of model clauses for contracts with Lisk parties gives clauses on delivery, payment dates and penalties, but none naming a court for disputes.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Velm wool-market ward's rate book enters a house near the wool hall as rented by a man from Lisk, without giving his trade.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Velm innkeeper Tobin Ashe's reckoning book enters a small fee paid to a Lisk wool merchant for breaking a large silver piece into small coin.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "Velm dyer Ilse Marrow's cash book enters her fleece bought at Velm from Lisk wool merchants as paid in Margravate shillings, with no changing fee added.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Velm town gate toll collector's receipt book enters tolls paid in Lisk coin alongside Margravate shillings, taking both at the same rate by count with no weighing charge.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "Master mason Oswin Tarle's receipt roll for the Ostrel siege works enters his pay for the works as bills of exchange drawn on the Velsen banking house.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Margravine's war council clerk's minute book sets down an estimate of the Ostrel siege's cost close to the whole sum the Margravine's treasury held in reserve when the siege began.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Camp sutler Maudry Fenn's account book shows Free Company soldiers at the Gallin Ford camp settling their bills in coin instead of running credit.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Harl bank's register of accounts lists every account held for the Margravine's household, and none is set aside for the Free Company or paid into from river tolls.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n20-ve",
+   "name": "Piers Ludd, servant to an army officer lodged at Tarn village, wrote home complaining that hammering from the Tarn village smithy woke him each morning in his master's thatched cottage.",
+   "observed": true,
+   "evidence_for": "n20",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n21-ve",
+   "name": "The Tarn parish priest's burial register records no burials of villagers or army officers whose deaths are put down to burns or smoke.",
+   "observed": true,
+   "evidence_for": "n21",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n22-ve",
+   "name": "Miller Hewitt Carrow's fodder book at Harrow Mill charges the army for oats and stabling for one officer's horse, but does not give the officer's name or post.",
+   "observed": true,
+   "evidence_for": "n22",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n23-ve",
+   "name": "The army quartermaster's billeting roll lists the liaison officer to the pike levies lodged at a market-town inn away from the levies' camp, with no note of reprimand or special leave.",
+   "observed": true,
+   "evidence_for": "n23",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n5",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a company free to sell its swords next door loses little by breaking with its employer, which considerably strengthens the pull to quit the ford. Should it not, a contract barring work for neighbouring rulers shuts the nearby markets to a company that walks off, considerably raising the cost of leaving its post.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise, multiplied by 4.6138; should it turn out false, they would fall, multiplied by 0.2167.",
+     "template": "Taking “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a company free to sell its swords next door loses little by breaking with its employer, which considerably strengthens the pull to quit the ford. Should it not, a contract barring work for neighbouring rulers shuts the nearby markets to a company that walks off, considerably raising the cost of leaving its post."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The contract-clause link to desertion reads a step weaker than its number."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, hired soldiers left owed money by their paymaster lose their reason to keep holding a post, considerably strengthening the pull to leave the ford. Should it not, a company paid in full has its contract honoured and earnings to protect, which considerably weakens any motive to walk away from the ford.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise, multiplied by 4.111; should it turn out false, they would fall, multiplied by 0.2433.",
+     "template": "Taking “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, hired soldiers left owed money by their paymaster lose their reason to keep holding a post, considerably strengthening the pull to leave the ford. Should it not, a company paid in full has its contract honoured and earnings to protect, which considerably weakens any motive to walk away from the ford."
+    }
+   }
+  },
+  {
+   "source": "n22",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, an overseer lodged two leagues to the rear cannot watch the company's lines, so a captain can pull his men off the ford unchecked, considerably easing desertion. Should it not, an army officer not lodged two leagues back is more likely within reach of the company's lines, which considerably raises the risk and difficulty of slipping away from the post.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise, multiplied by 3.7637; should it turn out false, they would fall, multiplied by 0.2657.",
+     "template": "Taking “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford”: should it turn out true, the odds of “The hired Free Company deserted its post at Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, an overseer lodged two leagues to the rear cannot watch the company's lines, so a captain can pull his men off the ford unchecked, considerably easing desertion. Should it not, an army officer not lodged two leagues back is more likely within reach of the company's lines, which considerably raises the risk and difficulty of slipping away from the post."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The hired Free Company deserted its post at Gallin Ford”: should it turn out true, the odds of “The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, mercenaries who have left their post face the Margravine's justice if they stay, so they have considerable reason to put a frontier between themselves and her provosts. Should it not, a company pulled back under orders has no punishment to run from, which considerably lessens its reason to march across the border into Rell.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The hired Free Company deserted its post at Gallin Ford”: should it turn out true, the odds of “The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” would rise, multiplied by 4.3702; should it turn out false, they would fall, multiplied by 0.2288.",
+     "template": "Taking “The hired Free Company deserted its post at Gallin Ford”: should it turn out true, the odds of “The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, mercenaries who have left their post face the Margravine's justice if they stay, so they have considerable reason to put a frontier between themselves and her provosts. Should it not, a company pulled back under orders has no punishment to run from, which considerably lessens its reason to march across the border into Rell."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "constitutive",
+   "description": "“The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true. The Free Company could not have crossed into Rell after the Gallin Ford raid, free of any written bar, unless it actually crossed the border into the Duchy of Rell after that raid.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Free Company could not have crossed into Rell after the Gallin Ford raid, free of any written bar, unless it actually crossed the border into the Duchy of Rell after that raid."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "constitutive",
+   "description": "“The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true. The Free Company could not have faced no ducal written bar to garrison service under the Duke's captains unless Rell's law allowed foreign soldiers to garrison its border forts under those captains.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Free Company could not have faced no ducal written bar to garrison service under the Duke's captains unless Rell's law allowed foreign soldiers to garrison its border forts under those captains."
+    },
+    "issues": [
+     {
+      "id": "I21",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The Rell-law part is narrower than what the combined claim n2 asserts, and a law that is merely silent would leave n2 unsettled."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n2",
+   "kind": "constitutive",
+   "description": "“The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true. The Free Company could not have faced no contractual written bar to serving the Duke of Rell unless its condotta with the Margravine had no clause barring later service with her neighbouring rulers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” is required for “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Free Company could not have faced no contractual written bar to serving the Duke of Rell unless its condotta with the Margravine had no clause barring later service with her neighbouring rulers."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains”: should it turn out true, the odds of “Companies of foreign soldiers made up the garrisons of the Duchy of Rell's border forts” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a law opening the border forts to foreign troops lets the Duke hire ready-made companies instead of raising his own, moderately favouring foreign garrisons. Should it not, a duchy whose law keeps foreigners out of its forts has to man them with its own subjects, moderately lessening the chance that foreign companies held them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains”: should it turn out true, the odds of “Companies of foreign soldiers made up the garrisons of the Duchy of Rell's border forts” would rise, multiplied by 2.1453; should it turn out false, they would fall, multiplied by 0.4661.",
+     "template": "Taking “The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains”: should it turn out true, the odds of “Companies of foreign soldiers made up the garrisons of the Duchy of Rell's border forts” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a law opening the border forts to foreign troops lets the Duke hire ready-made companies instead of raising his own, moderately favouring foreign garrisons. Should it not, a duchy whose law keeps foreigners out of its forts has to man them with its own subjects, moderately lessening the chance that foreign companies held them."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A law barring foreign garrisons would nearly rule out foreign garrisons, so a link marked only moderate between the two claims is far too weak to believe."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders”: should it turn out true, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a foreign guild form written for any employer leaves out terms that protect one prince against her neighbours, moderately raising the chance the contract lacked such a bar. Should it not, clerks drafting for the Margravine herself tend to write in terms guarding her interests against neighbouring rulers, moderately lowering the chance the bar was left out.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders”: should it turn out true, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” would rise, multiplied by 3.1687; should it turn out false, they would fall, multiplied by 0.3156.",
+     "template": "Taking “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders”: should it turn out true, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a foreign guild form written for any employer leaves out terms that protect one prince against her neighbours, moderately raising the chance the contract lacked such a bar. Should it not, clerks drafting for the Margravine herself tend to write in terms guarding her interests against neighbouring rulers, moderately lowering the chance the bar was left out."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n5",
+   "kind": "causal",
+   "description": "While “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” holds, the link is weakened. Taking “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders”: should it turn out true, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” holds, should “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” hold, the guild form raises the chance the bar was left out slightly, since officers whose courts treated such forms as local contracts brought them into line with her house terms. Should it not, her own clerks' usual protective terms lower the chance the bar was left out only slightly, since guild-form contracts were brought into line with those same house terms before sealing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” holds, the link is weakened. Taking “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders”: should it turn out true, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” would rise, multiplied by 1.1898; should it turn out false, they would fall, multiplied by 0.8405.",
+     "template": "While “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” holds, the link is weakened. Taking “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders”: should it turn out true, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” holds, should “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” hold, the guild form raises the chance the bar was left out slightly, since officers whose courts treated such forms as local contracts brought them into line with her house terms. Should it not, her own clerks' usual protective terms lower the chance the bar was left out only slightly, since guild-form contracts were brought into line with those same house terms before sealing."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate text says contracts were rewritten to the Margravine's house terms before sealing, which by itself makes the bar on later service likelier, an effect the model does not have."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Plague had carried off the scriveners who drafted the Margravine's hiring contracts for mercenary companies”: should it turn out true, the odds of “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the Margravine's own contract scriveners dead of plague, her officers would moderately often turn to the ready-made standard form of the Ambray notaries' guild from beyond her borders to draw up the Free Company's condotta. Should it not, the Margravine's living scriveners would draft the Free Company's condotta in their own house wording, making use of the foreign Ambray guild's standard form moderately less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Plague had carried off the scriveners who drafted the Margravine's hiring contracts for mercenary companies”: should it turn out true, the odds of “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” would rise, multiplied by 2.2859; should it turn out false, they would fall, multiplied by 0.4375.",
+     "template": "Taking “Plague had carried off the scriveners who drafted the Margravine's hiring contracts for mercenary companies”: should it turn out true, the odds of “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the Margravine's own contract scriveners dead of plague, her officers would moderately often turn to the ready-made standard form of the Ambray notaries' guild from beyond her borders to draw up the Free Company's condotta. Should it not, the Margravine's living scriveners would draft the Free Company's condotta in their own house wording, making use of the foreign Ambray guild's standard form moderately less likely."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise by a powerful factor; should it turn out false, they would be unchanged. Should the cause hold, merchants wary of courts writing local custom into their foreign-form contracts would press each quarrelling buyer to accept Lisk arbitrators or lose further sales, powerfully favouring arbitration there. Should it not, the merchants' choice of forum stays where it was, with the Margravate courts' handling of foreign forms adding no push either way.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise, multiplied by 6.3646; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise by a powerful factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, merchants wary of courts writing local custom into their foreign-form contracts would press each quarrelling buyer to accept Lisk arbitrators or lose further sales, powerfully favouring arbitration there. Should it not, the merchants' choice of forum stays where it was, with the Margravate courts' handling of foreign forms adding no push either way."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link between the court practice and Lisk arbitration assumes, without saying so, that the wool merchants' contracts were on foreign forms."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The Lisk wool guild kept a standing bench of its own arbitrators to settle disputes among its members”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, merchants used to settling quarrels among themselves before their guild's own arbitrators carry that habit into their dealings with Margravate buyers, considerably favouring arbitration at Lisk for those disputes too. Should it not, merchants whose guild keeps no bench of arbitrators settle even their own quarrels by other means, so arbitration at Lisk is considerably less familiar to reach for against Margravate buyers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Lisk wool guild kept a standing bench of its own arbitrators to settle disputes among its members”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise, multiplied by 3.9206; should it turn out false, they would fall, multiplied by 0.2551.",
+     "template": "Taking “The Lisk wool guild kept a standing bench of its own arbitrators to settle disputes among its members”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, merchants used to settling quarrels among themselves before their guild's own arbitrators carry that habit into their dealings with Margravate buyers, considerably favouring arbitration at Lisk for those disputes too. Should it not, merchants whose guild keeps no bench of arbitrators settle even their own quarrels by other means, so arbitration at Lisk is considerably less familiar to reach for against Margravate buyers."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a treaty right to choose the forum lets Lisk sellers write Lisk arbitration into their sale contracts and hold buyers to it, considerably favouring that route. Should it not, without a treaty right to pick the forum, disputes fall by default to the buyer's local courts, considerably cutting how often Lisk arbitration can be used.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise, multiplied by 3.6458; should it turn out false, they would fall, multiplied by 0.2743.",
+     "template": "Taking “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes”: should it turn out true, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a treaty right to choose the forum lets Lisk sellers write Lisk arbitration into their sale contracts and hold buyers to it, considerably favouring that route. Should it not, without a treaty right to pick the forum, disputes fall by default to the buyer's local courts, considerably cutting how often Lisk arbitration can be used."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes”: should it turn out true, the odds of “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a treaty right to choose where contracts are judged makes long-term trading inside the Margravate safer for Lisk merchants, moderately encouraging a permanent house of business at its capital. Should it not, with their contracts left to whatever forum the Margravate assigned, Lisk merchants carry more risk from a fixed base there and moderately prefer dealing through local agents.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes”: should it turn out true, the odds of “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital” would rise, multiplied by 2.9618; should it turn out false, they would fall, multiplied by 0.3376.",
+     "template": "Taking “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes”: should it turn out true, the odds of “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a treaty right to choose where contracts are judged makes long-term trading inside the Margravate safer for Lisk merchants, moderately encouraging a permanent house of business at its capital. Should it not, with their contracts left to whatever forum the Margravate assigned, Lisk merchants carry more risk from a fixed base there and moderately prefer dealing through local agents."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital”: should it turn out true, the odds of “Lisk wool merchants held a licence from the Margravate to change coin at Velm” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a standing house of business at the capital handles foreign coin every day and has the premises officials expect from a licensee, moderately encouraging the merchants to apply for one. Should it not, merchants trading through local agents have no fixed office at Velm to run a coin exchange from, which moderately reduces any reason to seek the licence.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital”: should it turn out true, the odds of “Lisk wool merchants held a licence from the Margravate to change coin at Velm” would rise, multiplied by 2.9254; should it turn out false, they would fall, multiplied by 0.3418.",
+     "template": "Taking “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital”: should it turn out true, the odds of “Lisk wool merchants held a licence from the Margravate to change coin at Velm” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a standing house of business at the capital handles foreign coin every day and has the premises officials expect from a licensee, moderately encouraging the merchants to apply for one. Should it not, merchants trading through local agents have no fixed office at Velm to run a coin exchange from, which moderately reduces any reason to seek the licence."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n14",
+   "kind": "constitutive",
+   "description": "“Lisk wool merchants held a licence from the Margravate to change coin at Velm” is required for “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard”: that claim cannot hold without it, and it does not by itself make that claim true. Lisk wool merchants could not have held licensed coin-changing rights at Velm unless they held a licence from the Margravate to change coin there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Lisk wool merchants held a licence from the Margravate to change coin at Velm” is required for “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“Lisk wool merchants held a licence from the Margravate to change coin at Velm” is required for “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "Lisk wool merchants could not have held licensed coin-changing rights at Velm unless they held a licence from the Margravate to change coin there."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "constitutive",
+   "description": "“Coin-changing at Velm was done between Margravate shillings and Lisk coin, two coinages struck to one silver standard” is required for “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard”: that claim cannot hold without it, and it does not by itself make that claim true. Lisk wool merchants could not have held licensed changing rights at Velm between Margravate shillings and Lisk coin, two coinages struck to one silver standard, unless coin-changing at Velm was done between exactly those coinages.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Coin-changing at Velm was done between Margravate shillings and Lisk coin, two coinages struck to one silver standard” is required for “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“Coin-changing at Velm was done between Margravate shillings and Lisk coin, two coinages struck to one silver standard” is required for “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "Lisk wool merchants could not have held licensed changing rights at Velm between Margravate shillings and Lisk coin, two coinages struck to one silver standard, unless coin-changing at Velm was done between exactly those coinages."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "definition_misfit",
+      "status": "disputed",
+      "summary": "The part text for n15 adds 'exactly', making the condition narrower than the claim itself."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “A loan from the Velsen banking house paid the contractors of the Ostrel siege works directly on the Margravine's behalf”: should it turn out true, the odds of “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, outside credit paying the siege contractors directly takes the cost off the treasury's own coin, moderately lessening the drain on its reserves. Should it not, without a banker's credit, the siege bills fall on the treasury's own reserves, moderately increasing the chance they were spent down.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A loan from the Velsen banking house paid the contractors of the Ostrel siege works directly on the Margravine's behalf”: should it turn out true, the odds of “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” would fall, multiplied by 0.4638; should it turn out false, they would rise, multiplied by 2.156.",
+     "template": "Taking “A loan from the Velsen banking house paid the contractors of the Ostrel siege works directly on the Margravine's behalf”: should it turn out true, the odds of “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, outside credit paying the siege contractors directly takes the cost off the treasury's own coin, moderately lessening the drain on its reserves. Should it not, without a banker's credit, the siege bills fall on the treasury's own reserves, moderately increasing the chance they were spent down."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury”: should it turn out true, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a treasury with its reserves spent on a siege has less coin for mercenary pay, which moderately raises the chance that the company's wages fell behind. Should it not, a treasury that kept its reserves through the siege had coin on hand for contract pay, making arrears on the company's wages moderately less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury”: should it turn out true, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” would rise, multiplied by 2.8662; should it turn out false, they would fall, multiplied by 0.3489.",
+     "template": "Taking “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury”: should it turn out true, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a treasury with its reserves spent on a siege has less coin for mercenary pay, which moderately raises the chance that the company's wages fell behind. Should it not, a treasury that kept its reserves through the siege had coin on hand for contract pay, making arrears on the company's wages moderately less likely."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "While “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” holds, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” are unchanged whether or not “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” holds. While “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” holds, should “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” hold, the spent reserves do not touch the company's pay, since its wages are drawn from the toll-funded Harl account, so the odds of arrears stay where they are. Should it not, reserves kept through the siege add no coin to the company's pay, which comes from the toll-funded Harl account, so the odds of arrears stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” holds, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” are unchanged, multiplied by 1, whether or not “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” holds.",
+     "template": "While “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” holds, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” are unchanged whether or not “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” holds.",
+     "fuzzy": "While “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” holds, should “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” hold, the spent reserves do not touch the company's pay, since its wages are drawn from the toll-funded Harl account, so the odds of arrears stay where they are. Should it not, reserves kept through the siege add no coin to the company's pay, which comes from the toll-funded Harl account, so the odds of arrears stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A dedicated toll-funded pay account seems to make unpaid wages less likely in itself, but the model treats it only as cutting the treasury's link to the wages."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n21",
+   "kind": "causal",
+   "description": "Taking “The Tarn village smithy stood among the thatched cottages used as the army's officers' billets”: should it turn out true, the odds of “Fire gutted the officers' billets at Tarn village, near Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a working forge throwing sparks beside thatched roofs puts the billets in steady danger of catching, considerably raising the chance that fire swept through them. Should it not, a forge set well away from the billet cottages keeps its sparks and embers off their thatch, which considerably lowers the chance of a fire gutting them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Tarn village smithy stood among the thatched cottages used as the army's officers' billets”: should it turn out true, the odds of “Fire gutted the officers' billets at Tarn village, near Gallin Ford” would rise, multiplied by 3.6454; should it turn out false, they would fall, multiplied by 0.2743.",
+     "template": "Taking “The Tarn village smithy stood among the thatched cottages used as the army's officers' billets”: should it turn out true, the odds of “Fire gutted the officers' billets at Tarn village, near Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a working forge throwing sparks beside thatched roofs puts the billets in steady danger of catching, considerably raising the chance that fire swept through them. Should it not, a forge set well away from the billet cottages keeps its sparks and embers off their thatch, which considerably lowers the chance of a fire gutting them."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n22",
+   "kind": "causal",
+   "description": "Taking “Fire gutted the officers' billets at Tarn village, near Gallin Ford”: should it turn out true, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with the billets beside the ford burnt out, officers must find shelter further back, which considerably pushes the liaison officer toward lodging at a rear mill. Should it not, intact billets close to the ford give the liaison officer a ready place near the company, considerably lessening the pull to lodge two leagues behind.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Fire gutted the officers' billets at Tarn village, near Gallin Ford”: should it turn out true, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” would rise, multiplied by 3.9129; should it turn out false, they would fall, multiplied by 0.2556.",
+     "template": "Taking “Fire gutted the officers' billets at Tarn village, near Gallin Ford”: should it turn out true, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with the billets beside the ford burnt out, officers must find shelter further back, which considerably pushes the liaison officer toward lodging at a rear mill. Should it not, intact billets close to the ford give the liaison officer a ready place near the company, considerably lessening the pull to lodge two leagues behind."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The fire-to-lodging link assumes the liaison officer used the Tarn billets, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n23",
+   "target": "n22",
+   "kind": "causal",
+   "description": "Taking “The general staff's standing orders allowed liaison officers to pick their own quarters, without regard to where their assigned units were posted”: should it turn out true, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, an officer free to choose his lodging tends to pick the comfort and safety of a rear mill over a camp at the water, considerably favouring Harrow Mill. Should it not, orders tying a liaison officer's quarters to his unit would keep him with the company at the ford, considerably cutting the chance he lodged two leagues back.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The general staff's standing orders allowed liaison officers to pick their own quarters, without regard to where their assigned units were posted”: should it turn out true, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” would rise, multiplied by 3.5247; should it turn out false, they would fall, multiplied by 0.2837.",
+     "template": "Taking “The general staff's standing orders allowed liaison officers to pick their own quarters, without regard to where their assigned units were posted”: should it turn out true, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, an officer free to choose his lodging tends to pick the comfort and safety of a rear mill over a camp at the water, considerably favouring Harrow Mill. Should it not, orders tying a liaison officer's quarters to his unit would keep him with the company at the ford, considerably cutting the chance he lodged two leagues back."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” rise by a faint factor. Given this, armed bands of many kinds use that crossing and the entry names no company, so it only slightly raises the odds that this was the Free Company.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” rise, multiplied by 1.1205.",
+     "template": "Given the report on file, the odds of “The Free Company crossed the border into the Duchy of Rell after the raid on Gallin Ford” rise by a faint factor.",
+     "fuzzy": "Given this, armed bands of many kinds use that crossing and the entry names no company, so it only slightly raises the odds that this was the Free Company."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains” rise by a faint factor. Given this, the empty register raises the claim's odds only faintly, since advocates often let such suits lie for cost, delay or policy even where a written bar stood.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains” rise, multiplied by 1.0058.",
+     "template": "Given the report on file, the odds of “The Free Company crossed into Rell after the Gallin Ford raid facing no written bar, ducal or contractual, to garrison service under the Duke's captains” rise by a faint factor.",
+     "fuzzy": "Given this, the empty register raises the claim's odds only faintly, since advocates often let such suits lie for cost, delay or policy even where a written bar stood."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The report on n2 really speaks to the contract clause (n5) and assumes the company entered foreign service, which no claim says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains” rise by a faint factor. Given this, a chapter on oaths sworn by foreign soldiers fits a law that takes them into ducal service, though it could just as well set limits or bans, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains” rise, multiplied by 1.2269.",
+     "template": "Given the report on file, the odds of “The law of the Duchy of Rell allowed foreign soldiers to garrison its border forts under the command of the Duke's captains” rise by a faint factor.",
+     "fuzzy": "Given this, a chapter on oaths sworn by foreign soldiers fits a law that takes them into ducal service, though it could just as well set limits or bans, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Companies of foreign soldiers made up the garrisons of the Duchy of Rell's border forts” rise by a weak factor. Given this, foreign speech at the gates fits garrisons made up of foreign companies, but a few hired strangers among native troops could explain it, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Companies of foreign soldiers made up the garrisons of the Duchy of Rell's border forts” rise, multiplied by 1.4784.",
+     "template": "Given the report on file, the odds of “Companies of foreign soldiers made up the garrisons of the Duchy of Rell's border forts” rise by a weak factor.",
+     "fuzzy": "Given this, foreign speech at the gates fits garrisons made up of foreign companies, but a few hired strangers among native troops could explain it, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” rise, multiplied by 1.5547.",
+     "template": "Given the report on file, the odds of “The Free Company's condotta with the Margravine carried no clause barring the company from later service with her neighbouring rulers” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The report on n2 really speaks to the contract clause (n5) and assumes the company entered foreign service, which no claim says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” fall by a faint factor. Given this, a contract on the Ambray guild's form, from beyond the Margravate's borders, might have been sent to the interpreter, so the missing charge lowers the claim's odds only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” fall, multiplied by 0.7547.",
+     "template": "Given the report on file, the odds of “The Free Company's condotta with the Margravine was drafted on the standard form of the Guild of Notaries of Ambray, a city beyond the Margravate's borders” fall by a faint factor.",
+     "fuzzy": "Given this, a contract on the Ambray guild's form, from beyond the Margravate's borders, might have been sent to the interpreter, so the missing charge lowers the claim's odds only slightly."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The interpreter's ledger matters only if the Ambray form was in another language, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” rise by a powerful factor. Given this, a court's own record of its rulings is hard to explain unless it adds customary terms to such contracts, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” rise, multiplied by 5.2557.",
+     "template": "Given the report on file, the odds of “The Margravate's courts read terms from the Margravate's own customary law into contracts drawn up on foreign notarial forms” rise by a powerful factor.",
+     "fuzzy": "Given this, a court's own record of its rulings is hard to explain unless it adds customary terms to such contracts, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” rise by a substantial factor. Given this, a Margravate buyer paying an award made at Lisk to a Lisk seller fits the claim closely, though one clothier's case could be an exception, so the odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” rise, multiplied by 3.5204.",
+     "template": "Given the report on file, the odds of “Lisk wool merchants sent their disputes with Margravate buyers to arbitration at Lisk” rise by a substantial factor.",
+     "fuzzy": "Given this, a Margravate buyer paying an award made at Lisk to a Lisk seller fits the claim closely, though one clothier's case could be an exception, so the odds rise substantially."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two reports name places they never introduce."
+     },
+     {
+      "id": "I23",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "n8-ve's effect sentence calls the clothier a Margravate buyer, which the observation does not establish."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Lisk wool guild kept a standing bench of its own arbitrators to settle disputes among its members” fall by a faint factor. Given this, guild members taking quarrels to the town magistrate fits a guild with no bench of its own, but members may also skip a bench that exists, so the claim's odds fall only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Lisk wool guild kept a standing bench of its own arbitrators to settle disputes among its members” fall, multiplied by 0.8689.",
+     "template": "Given the report on file, the odds of “The Lisk wool guild kept a standing bench of its own arbitrators to settle disputes among its members” fall by a faint factor.",
+     "fuzzy": "Given this, guild members taking quarrels to the town magistrate fits a guild with no bench of its own, but members may also skip a bench that exists, so the claim's odds fall only faintly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Plague had carried off the scriveners who drafted the Margravine's hiring contracts for mercenary companies” rise by a faint factor. Given this, the struck-off members could include the men who drafted the Margravine's hiring contracts, but could as easily be other town scriveners, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Plague had carried off the scriveners who drafted the Margravine's hiring contracts for mercenary companies” rise, multiplied by 1.0303.",
+     "template": "Given the report on file, the odds of “Plague had carried off the scriveners who drafted the Margravine's hiring contracts for mercenary companies” rise by a faint factor.",
+     "fuzzy": "Given this, the struck-off members could include the men who drafted the Margravine's hiring contracts, but could as easily be other town scriveners, so the claim's odds rise only faintly."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two reports name places they never introduce."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes” fall by a weak factor. Given this, a notary's model book may leave some terms to be written in by hand, but a missing forum clause fits poorly with a treaty offering that choice, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes” fall, multiplied by 0.7152.",
+     "template": "Given the report on file, the odds of “The commercial treaty between Lisk and the Margravate let the parties to a contract choose the forum for their disputes” fall by a weak factor.",
+     "fuzzy": "Given this, a notary's model book may leave some terms to be written in by hand, but a missing forum clause fits poorly with a treaty offering that choice, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital” rise by a faint factor. Given this, a Lisk renter near the wool hall could be lodging, visiting kin or trading alone, so the claim's odds rise only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital” rise, multiplied by 1.196.",
+     "template": "Given the report on file, the odds of “Lisk wool merchants opened a counting-house of their own at Velm, the Margravate's capital” rise by a faint factor.",
+     "fuzzy": "Given this, a Lisk renter near the wool hall could be lodging, visiting kin or trading alone, so the claim's odds rise only slightly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lisk wool merchants held a licence from the Margravate to change coin at Velm” rise by a weak factor. Given this, taking a fee for changing coin fits a licensed changer's trade, but an unlicensed merchant might do one such favour for a fee, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lisk wool merchants held a licence from the Margravate to change coin at Velm” rise, multiplied by 1.8857.",
+     "template": "Given the report on file, the odds of “Lisk wool merchants held a licence from the Margravate to change coin at Velm” rise by a weak factor.",
+     "fuzzy": "Given this, taking a fee for changing coin fits a licensed changer's trade, but an unlicensed merchant might do one such favour for a fee, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard” rise by a weak factor. Given this, Lisk sellers taking shillings without a fee fits easy coin-changing on their side, but many foreign sellers accept local coin anyway, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard” rise, multiplied by 1.8047.",
+     "template": "Given the report on file, the odds of “Lisk wool merchants held licensed coin-changing rights at Velm between two coinages, Margravate shillings and Lisk coin, struck to one silver standard” rise by a weak factor.",
+     "fuzzy": "Given this, Lisk sellers taking shillings without a fee fits easy coin-changing on their side, but many foreign sellers accept local coin anyway, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The dyer's record on n14 mainly shows that the two coinages were treated alike (part n15), not that the merchants held licensed changing rights."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Coin-changing at Velm was done between Margravate shillings and Lisk coin, two coinages struck to one silver standard” rise by a weak factor. Given this, the report weakly raises the claim's odds, since coins accepted at par point to a shared silver standard, though a gate might take foreign coin at par simply for convenience.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Coin-changing at Velm was done between Margravate shillings and Lisk coin, two coinages struck to one silver standard” rise, multiplied by 1.9162.",
+     "template": "Given the report on file, the odds of “Coin-changing at Velm was done between Margravate shillings and Lisk coin, two coinages struck to one silver standard” rise by a weak factor.",
+     "fuzzy": "Given this, the report weakly raises the claim's odds, since coins accepted at par point to a shared silver standard, though a gate might take foreign coin at par simply for convenience."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The dyer's record on n14 mainly shows that the two coinages were treated alike (part n15), not that the merchants held licensed changing rights."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A loan from the Velsen banking house paid the contractors of the Ostrel siege works directly on the Margravine's behalf” rise by a moderate factor. Given this, pay arriving as Velsen bills fits the bank paying the works for the Margravine, though such bills could also be bought with treasury silver, so the odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A loan from the Velsen banking house paid the contractors of the Ostrel siege works directly on the Margravine's behalf” rise, multiplied by 3.2491.",
+     "template": "Given the report on file, the odds of “A loan from the Velsen banking house paid the contractors of the Ostrel siege works directly on the Margravine's behalf” rise by a moderate factor.",
+     "fuzzy": "Given this, pay arriving as Velsen bills fits the bank paying the works for the Margravine, though such bills could also be bought with treasury silver, so the odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” rise by a faint factor. Given this, a siege costed near the whole reserve fits its payment emptying the reserves, but estimates often miss and other money could have met the cost, so the odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” rise, multiplied by 1.0058.",
+     "template": "Given the report on file, the odds of “Paying for the Ostrel siege used up the cash reserves of the Margravine's treasury” rise by a faint factor.",
+     "fuzzy": "Given this, a siege costed near the whole reserve fits its payment emptying the reserves, but estimates often miss and other money could have met the cost, so the odds rise faintly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "Two reports read as somewhat stronger evidence than the near-zero weight the model gives them."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” fall by a faint factor. Given this, soldiers paying in coin hints that their pay was reaching them, though savings or plunder could also cover such bills, so the claim's odds fall slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” fall, multiplied by 0.8741.",
+     "template": "Given the report on file, the odds of “The Free Company's contracted wages stood unpaid in arrears at the time of the raid on Gallin Ford” fall by a faint factor.",
+     "fuzzy": "Given this, soldiers paying in coin hints that their pay was reaching them, though savings or plunder could also cover such bills, so the claim's odds fall slightly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” fall by a overwhelming factor. Given this, a bank's own register of its accounts is the record most likely to show such an account, so its absence there lowers the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Free Company's wages were assigned to a separate account at the Harl bank, funded from the Margravine's river tolls and not the treasury's cash reserves” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a bank's own register of its accounts is the record most likely to show such an account, so its absence there lowers the claim's odds overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n20-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Tarn village smithy stood among the thatched cottages used as the army's officers' billets” rise by a weak factor. Given this, the letter weakly raises the claim's odds, since it puts the smithy within earshot of a billet, though a smith's hammering carries some way down a village street.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Tarn village smithy stood among the thatched cottages used as the army's officers' billets” rise, multiplied by 1.3858.",
+     "template": "Given the report on file, the odds of “The Tarn village smithy stood among the thatched cottages used as the army's officers' billets” rise by a weak factor.",
+     "fuzzy": "Given this, the letter weakly raises the claim's odds, since it puts the smithy within earshot of a billet, though a smith's hammering carries some way down a village street."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n21-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fire gutted the officers' billets at Tarn village, near Gallin Ford” fall by a faint factor. Given this, a fire can gut buildings without killing anyone, so the empty entries lower the claim's odds only faintly, through the lack of any sign of a deadly blaze.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fire gutted the officers' billets at Tarn village, near Gallin Ford” fall, multiplied by 0.8297.",
+     "template": "Given the report on file, the odds of “Fire gutted the officers' billets at Tarn village, near Gallin Ford” fall by a faint factor.",
+     "fuzzy": "Given this, a fire can gut buildings without killing anyone, so the empty entries lower the claim's odds only faintly, through the lack of any sign of a deadly blaze."
+    }
+   }
+  },
+  {
+   "source": "n22",
+   "target": "n22-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” rise by a faint factor. Given this, the entry fits the liaison officer lodging at the mill, but any army officer passing through could have stabled a horse there, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” rise, multiplied by 1.0058.",
+     "template": "Given the report on file, the odds of “The army's liaison officer to the Free Company was quartered at Harrow Mill, two leagues behind Gallin Ford” rise by a faint factor.",
+     "fuzzy": "Given this, the entry fits the liaison officer lodging at the mill, but any army officer passing through could have stabled a horse there, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n23",
+   "target": "n23-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The general staff's standing orders allowed liaison officers to pick their own quarters, without regard to where their assigned units were posted” rise by a faint factor. Given this, one officer lodged away from his unit without a recorded rebuke fits such a standing order, though a quiet personal favour could explain it, so the odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The general staff's standing orders allowed liaison officers to pick their own quarters, without regard to where their assigned units were posted” rise, multiplied by 1.0058.",
+     "template": "Given the report on file, the odds of “The general staff's standing orders allowed liaison officers to pick their own quarters, without regard to where their assigned units were posted” rise by a faint factor.",
+     "fuzzy": "Given this, one officer lodged away from his unit without a recorded rebuke fits such a standing order, though a quiet personal favour could explain it, so the odds rise faintly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "Two reports read as somewhat stronger evidence than the near-zero weight the model gives them."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n18",
+     "n22"
+    ],
+    "baseline": 0.039650941602656434,
+    "weights": {
+     "n5": 4.411896776987762,
+     "n18": 4.07894972511508,
+     "n22": 3.824271491534135
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.49652986399481364,
+    "weights": {
+     "n0": 4.255369430425985
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n1"
+     },
+     {
+      "node": "n3"
+     },
+     {
+      "node": "n5"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.466086842795141,
+     0.533913157204859
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.4119877347378089,
+    "weights": {
+     "n3": 2.2023665369310934
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6",
+     "n7"
+    ],
+    "baseline": 0.32663919346827897,
+    "weights": {
+     "n6": 3.327799424095365,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n6",
+      "weight_when_gated": 0.5014233139153169
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.368396341885857,
+    "weights": {
+     "n10": 2.3855202138056226
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.45679044100123145,
+     0.5432095589987685
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7",
+     "n9",
+     "n11"
+    ],
+    "baseline": 0.4182934748184929,
+    "weights": {
+     "n7": 2.670073905386853,
+     "n9": 3.9421226749017304,
+     "n11": 3.732443459731036
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6123496511104833,
+     0.38765034888951666
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4391193012921504,
+     0.5608806987078496
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.797601137228441,
+     0.20239886277155902
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.24487339563073143,
+    "weights": {
+     "n11": 3.132918451561669
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.4674031848081894,
+    "weights": {
+     "n12": 3.0972874555927477
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n13"
+     },
+     {
+      "node": "n15"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7418197307360062,
+     0.25818026926399384
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4025906322352315,
+     0.5974093677647685
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.21816229892989358,
+    "weights": {
+     "n16": -2.216773160606257
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17",
+     "n19"
+    ],
+    "baseline": 0.37564077904887705,
+    "weights": {
+     "n17": 3.0383006293554087,
+     "n19": 0.0
+    },
+    "gates": [
+     {
+      "source": "n19",
+      "modulates": "n17",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7317159979067929,
+     0.26828400209320713
+    ]
+   }
+  },
+  {
+   "variable": "n20",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6782635267822626,
+     0.32173647321773735
+    ]
+   }
+  },
+  {
+   "variable": "n21",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n20"
+    ],
+    "baseline": 0.3028115638311311,
+    "weights": {
+     "n20": 3.7321402463509172
+    }
+   }
+  },
+  {
+   "variable": "n22",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n21",
+     "n23"
+    ],
+    "baseline": 0.37059021549339444,
+    "weights": {
+     "n21": 3.9364636857067494,
+     "n23": 3.6349641336900893
+    }
+   }
+  },
+  {
+   "variable": "n23",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8021565678862697,
+     0.19784343211373037
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9353675995325479,
+      0.06463240046745206
+     ],
+     [
+      0.9275803248611496,
+      0.07241967513885039
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7952780832287873,
+      0.2047219167712127
+     ],
+     [
+      0.7940921412296337,
+      0.20590785877036635
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.7124754493009144,
+      0.28752455069908556
+     ],
+     [
+      0.6472377404576388,
+      0.3527622595423612
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.949160967005874,
+      0.05083903299412596
+     ],
+     [
+      0.9248403512691797,
+      0.0751596487308203
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.6636453307976504,
+      0.33635466920234963
+     ],
+     [
+      0.4770857256779959,
+      0.5229142743220041
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7474826546224407,
+      0.2525173453775594
+     ],
+     [
+      0.8094203938134708,
+      0.1905796061865292
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8116333588760359,
+      0.1883666411239641
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.718778522183337,
+      0.28122147781666296
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8420908017909522,
+      0.15790919820904784
+     ],
+     [
+      0.862799230993636,
+      0.137200769006364
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8008732180879851,
+      0.19912678191201494
+     ],
+     [
+      0.7948420629432573,
+      0.20515793705674273
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.8577275784786313,
+      0.14227242152136862
+     ],
+     [
+      0.8982456352482096,
+      0.10175436475179045
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.93573770409116,
+      0.06426229590884
+     ],
+     [
+      0.923144638719226,
+      0.07685536128077396
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9782362830671917,
+      0.02176371693280829
+     ],
+     [
+      0.9589605175881116,
+      0.04103948241188833
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9772795172655576,
+      0.022720482734442403
+     ],
+     [
+      0.9589961955237216,
+      0.04100380447627844
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.98,
+      0.02
+     ],
+     [
+      0.9616765855851805,
+      0.038323414414819464
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.6953029065329055,
+      0.3046970934670945
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.7558756376831305,
+      0.24412436231686954
+     ],
+     [
+      0.7544614396390015,
+      0.24553856036099847
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8223981812467248,
+      0.17760181875327516
+     ],
+     [
+      0.8447573547851768,
+      0.1552426452148232
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9565861276648762,
+      0.043413872335123824
+     ],
+     [
+      0.9991317225532975,
+      0.0008682774467024766
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n20-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n20"
+    ],
+    "rows": [
+     [
+      0.902547600150486,
+      0.09745239984951408
+     ],
+     [
+      0.8649541180208338,
+      0.1350458819791662
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n21-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n21"
+    ],
+    "rows": [
+     [
+      0.650842366749117,
+      0.349157633250883
+     ],
+     [
+      0.7102869968226624,
+      0.28971300317733756
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n22-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n22"
+    ],
+    "rows": [
+     [
+      0.9157914578378126,
+      0.08420854216218746
+     ],
+     [
+      0.9153036427156571,
+      0.08469635728434285
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n23-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n23"
+    ],
+    "rows": [
+     [
+      0.7196843607202081,
+      0.28031563927979186
+     ],
+     [
+      0.7180605087414627,
+      0.28193949125853734
+     ]
+    ]
+   }
+  }
+ ]
+}

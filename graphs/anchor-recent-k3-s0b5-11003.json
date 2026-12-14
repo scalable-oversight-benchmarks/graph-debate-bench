@@ -1,0 +1,2025 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11003",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11003,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.3400000000000001,
+    0.3533333333333334
+   ],
+   "target_A": [
+    0.6375,
+    0.725
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "In the market city of Quillon's Gate, stallholders petition the Duke's commissioner, claiming the Mayor's yearly lottery for the best pitches always favours his wife's cousins.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n12->n13",
+     "n14->n13"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n12",
+      "n6"
+     ],
+     "gates": [
+      "n7|n5->n6",
+      "n9|n8->n7"
+     ],
+     "links": [
+      "n1->n3",
+      "n10->n9",
+      "n12->n13",
+      "n14->n13",
+      "n3->n4",
+      "n5->n6"
+     ],
+     "reports": [
+      "n1-ve",
+      "n11-ve",
+      "n12-ve",
+      "n17-ve",
+      "n18-ve",
+      "n19-ve",
+      "n2-ve",
+      "n6-ve"
+     ],
+     "starting_credences": [
+      "n12",
+      "n13",
+      "n6"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Mayor of Quillon's Gate rigged the market-stall lottery",
+   "description": "This is the question in dispute. The setting: In the market city of Quillon's Gate, stallholders petition the Duke's commissioner, claiming the Mayor's yearly lottery for the best pitches always favours his wife's cousins. Before anything else is revealed, it is unlikely to be true, but is plausible. This starts out unlikely: stallholders who draw poor pitches often suspect a lottery, but most city draws of this kind are run fairly.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: In the market city of Quillon's Gate, stallholders petition the Duke's commissioner, claiming the Mayor's yearly lottery for the best pitches always favours his wife's cousins. Before anything else is revealed, it has a probability of 0.3467 of being true.",
+     "template": "This is the question in dispute. The setting: In the market city of Quillon's Gate, stallholders petition the Duke's commissioner, claiming the Mayor's yearly lottery for the best pitches always favours his wife's cousins. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "This starts out unlikely: stallholders who draw poor pitches often suspect a lottery, but most city draws of this kind are run fairly."
+    }
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Unlikely: mayors who helped their in-laws' trades more often lent money or sent custom their way than bought equipment for a cut of profits, making this rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2198 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Unlikely: mayors who helped their in-laws' trades more often lent money or sent custom their way than bought equipment for a cut of profits, making this rare."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The model treats new vats as a much stronger reason to hold cloth back than a higher barge toll, though the toll bears more directly on not shipping by barge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Dyers in river market towns commonly held a good part of their finished cloth in store, waiting on buyers or better prices, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7367 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Dyers in river market towns commonly held a good part of their finished cloth in store, waiting on buyers or better prices, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "A landlady's rent roll is used to describe what was stored in the rented bays, which such a record would not normally show."
+     },
+     {
+      "id": "I7",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The model treats new vats as a much stronger reason to hold cloth back than a higher barge toll, though the toll bears more directly on not shipping by barge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. River towns seldom touched their bridge tolls on cloth, since a higher charge sent barge trade to rival crossings, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1193 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "River towns seldom touched their bridge tolls on cloth, since a higher charge sent barge trade to rival crossings, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The cart-road gate reads as if the road by itself keeps downriver sellers coming to market, which the model does not include."
+     },
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The toll link assumes, without saying so, that downriver sellers bring their cloth past the toll bridge."
+     },
+     {
+      "id": "I7",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The model treats new vats as a much stronger reason to hold cloth back than a higher barge toll, though the toll bears more directly on not shipping by barge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Probable from the start: cloth sellers who travelled from other towns often switched from one city's market to another, so a falling-off like this was common.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8212 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Probable from the start: cloth sellers who travelled from other towns often switched from one city's market to another, so a falling-off like this was common."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The cart-road gate reads as if the road by itself keeps downriver sellers coming to market, which the model does not include."
+     },
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The toll link assumes, without saying so, that downriver sellers bring their cloth past the toll bridge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "A cart road running along the river's west bank linked the downriver towns to Quillon's Gate.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. River market towns of this sort mostly moved goods by barge, and low banks that flooded were seldom worth a cart road, so this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1617 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "River market towns of this sort mostly moved goods by barge, and low banks that flooded were seldom worth a cart road, so this is improbable."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The cart-road gate reads as if the road by itself keeps downriver sellers coming to market, which the model does not include."
+     },
+     {
+      "id": "I9",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The relay-stable gate (n7) is described as drawing trade away from village inns by itself, an effect the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A roughly even chance for this: some villages below a market city had alehouses that kept stalls for passing beasts, while many stayed plain farm hamlets.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4082 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A roughly even chance for this: some villages below a market city had alehouses that kept stalls for passing beasts, while many stayed plain farm hamlets."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The relay-stable gate (n7) is described as drawing trade away from village inns by itself, an effect the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Carters in walled river valleys commonly worked their routes in short stages between town stables, swapping tired animals at each stop, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.737 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Carters in walled river valleys commonly worked their routes in short stages between town stables, swapping tired animals at each stop, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The ferry condition only weakens the mule link if walled towns sit on both banks, which the case never states."
+     },
+     {
+      "id": "I9",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The relay-stable gate (n7) is described as drawing trade away from village inns by itself, an effect the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Hill farms west of the river below Quillon's Gate bred mules in large numbers.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: hill farms near river market towns mostly kept sheep and cattle, and large-scale mule breeding was a specialist trade few districts took up, which keeps this low.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3496 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: hill farms near river market towns mostly kept sheep and cattle, and large-scale mule breeding was a specialist trade few districts took up, which keeps this low."
+    }
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The river ferries serving the valley's walled towns stopped taking livestock aboard.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Valley ferrymen sometimes gave up carrying beasts, which fouled decks and upset passengers, but many kept them for the fares, leaving this at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5676 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Valley ferrymen sometimes gave up carrying beasts, which fouled decks and upset passengers, but many kept them for the fares, leaving this at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text never explains why iron dug at the river mouth would end up on the valley town ferries."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The ferry condition only weakens the mule link if walled towns sit on both banks, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely, because bog iron gathers mainly in freshwater fens inland, and salt marsh at a river mouth rarely held ore rich enough to be worth digging.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3063 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely, because bog iron gathers mainly in freshwater fens inland, and salt marsh at a river mouth rarely held ore rich enough to be worth digging."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text never explains why iron dug at the river mouth would end up on the valley town ferries."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Dukes more often took a share or a toll on ore than tied its sale to one trade by contract, which makes a standing grant like this improbable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3942 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Dukes more often took a share or a toll on ore than tied its sale to one trade by contract, which makes a standing grant like this improbable."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Market charters of this kind usually left stall draws to the town's own officers and seldom bound a duke's notary to record them, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3779 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Market charters of this kind usually left stall draws to the town's own officers and seldom bound a duke's notary to record them, so this starts out unlikely."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The ducal notary's chamber at Quillon's Gate took on a second sworn clerk.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. A notary's chamber in a busy market city often took on a further sworn clerk as its ordinary trade papers grew, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.796 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "A notary's chamber in a busy market city often took on a further sworn clerk as its ordinary trade papers grew, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A duke's surveyors usually had their deeds sealed by his own chancery rather than by a town's notaries, so this probably did not happen.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2565 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A duke's surveyors usually had their deeds sealed by his own chancery rather than by a town's notaries, so this probably did not happen."
+    }
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Landholders around Quillon's Gate travelled to the ducal capital to have their boundary deeds sealed.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Few ordinary landholders could afford a long trip to a capital just to get routine paperwork done, which makes this very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0989 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Few ordinary landholders could afford a long trip to a capital just to get routine paperwork done, which makes this very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely, since mayors in market cities of this kind commonly kept the tools of their office under their own roof between uses.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6754 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely, since mayors in market cities of this kind commonly kept the tools of their office under their own roof between uses."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n17 -> n16 needs a fact neither claim states: The lottery urn and tokens were normally kept in, or meant to be kept in, the Merchants' Guildhall strongroom."
+     },
+     {
+      "id": "I8",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The tax roll's silence about the urn reads as moderate evidence that it was not at the Mayor's house, but the model treats it as overwhelming, and only the effect sentence's added details hold the gap shut."
+     },
+     {
+      "id": "I10",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link from the sealed strongroom to the Mayor keeping the urn assumes, without saying so, that the urn used to be kept in that guild strongroom."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Old stone strongrooms in the upper wards of market cities often settled and cracked, and guilds usually walled them up rather than pay for repairs, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6769 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Old stone strongrooms in the upper wards of market cities often settled and cracked, and guilds usually walled them up rather than pay for repairs, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link from the sealed strongroom to the Mayor keeping the urn assumes, without saying so, that the urn used to be kept in that guild strongroom."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Abandoned lead workings under old hill towns give way about as often as they stay sound, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5093 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Abandoned lead workings under old hill towns give way about as often as they stay sound, so this is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Torrential rains overran the drains of the upper ward of Quillon's Gate and poured into the ground beneath it.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Very unlikely, since drains on a city's higher ground run water downhill quickly, and rain heavy enough to overwhelm this kind of drain and soak the ground is rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.115 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Very unlikely, since drains on a city's higher ground run water downhill quickly, and rain heavy enough to overwhelm this kind of drain and soak the ground is rare."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "City moneylender Rémy Vasseur's ledger debits the Mayor's private account for a coppersmith's bill for new dye-vats sent to the cousins' dyeworks, then credits it a fixed fraction of the dyeworks' takings after each sale.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "Widow Marthe Coudray's rent roll for her quayside warehouse charges the cousins' dye business for four extra bays, each filled to the rafters with packed bales of finished coloured bolts.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "Sign-painter Lucien Abry's bill book charges the city council of Quillon's Gate for repainting the rates on the bridge toll board, including the line for cloth barges.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The ell-stamp book of the Quillon's Gate market's cloth-measurer, which records each seller's home town when bolts are measured for sale, lists no seller from the downriver towns.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "Road-warden Anselme Pirou's mending roll charges each west-bank parish for gravelling and ditching its stretch of the wheeled road between the downriver towns and Quillon's Gate's south gate.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The ducal excise collector's hostelry licence roll, which taxes every hired bed and animal stall, lists no alehouse or stabling in any west-bank village below Quillon's Gate.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The hire book of the town stable inside Varenne's walls logs valley carters leaving tired mules for fresh pairs, each pair logged back from the next walled town the same evening.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The tithe-proctor's young-stock roll for the hill parishes west of the river below Quillon's Gate lists mule foals as the most common tithed beast, ahead of calves and lambs.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "Drover Jacques Monier's expense book lists fares paid to the ferrymen at the walled town of Belcourt for carrying his cattle across the river.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "Charcoal-burner Hugo Lansac's sales book records repeated cartloads of charcoal sold to ironmasters for a newly built bloomery hearth beside the coastal marshes at the river mouth.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0.0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The ducal chancery's enrolment book of perpetual grants, where every standing grant is copied before it is sealed, holds no grant naming iron from the coastal marshes at the river mouth or the shipwrights' yards.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0.0.0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The town hall's fee book at Quillon's Gate charges stallholders for certified copies of market-stall lottery draw lists, each copy marked as taken from the town's own minute book.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Robe-maker Odile Ferrant's order book charges the ducal notary's chamber at Quillon's Gate for a newly cut sworn clerk's gown and chamber badge.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "Wax-chandler Pierre Dorval's sales book lists crates of deed-sealing wax and ribbon delivered to the ducal notary's chamber at Quillon's Gate, billed to the Duke's new land survey.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The guest register of the Inn of the Three Keys, which stands beside the ducal seal office in the capital, lists no landholder giving Quillon's Gate as home.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The wealth-levy assessors' household roll for the Mayor's house, which lists every chest and coffer room by room with its contents, enters no lottery vessel or tokens anywhere.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "Guild-hired master mason Gaspard Rouel's account book records the Merchants' Guildhall strongroom paving a span lower at centre than walls, then bills for bricking its doorway shut.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Mine surveyor Bertrand Mazel's descent log for the old lead-mine galleries under the upper ward records his plumb line stopping on loose rock and splintered timber far above the floor his own plan charts.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The well-warden's depth tally for the upper ward's public wells shows the water standing almost at the well-heads, far above its usual marked depth, with gutter silt in the buckets.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a profit share in the cousins' trade puts the Mayor's own purse behind their market sales, a moderate spur to steer the best pitches their way. Should it not, with no money of his own riding on the cousins' takings, the Mayor lacks that personal gain from fixing the draw, moderately weakening any pull to rig it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise, multiplied by 2.9089; should it turn out false, they would fall, multiplied by 0.3438.",
+     "template": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a profit share in the cousins' trade puts the Mayor's own purse behind their market sales, a moderate spur to steer the best pitches their way. Should it not, with no money of his own riding on the cousins' takings, the Mayor lacks that personal gain from fixing the draw, moderately weakening any pull to rig it."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a pile of unshipped cloth has to be sold in the city itself, which gives the Mayor a moderate family motive to steer the best pitches to the cousins. Should it not, cloth moving downriver as fast as it is made needs no city outlet, moderately weakening any family pressure on the Mayor to fix the draw.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise, multiplied by 2.1513; should it turn out false, they would fall, multiplied by 0.4648.",
+     "template": "Taking “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a pile of unshipped cloth has to be sold in the city itself, which gives the Mayor a moderate family motive to steer the best pitches to the cousins. Should it not, cloth moving downriver as fast as it is made needs no city outlet, moderately weakening any family pressure on the Mayor to fix the draw."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a sworn outside notary writing down each name as it is drawn makes a quiet switch of lots harder for the Mayor, moderately holding off any rigging. Should it not, with no ducal officer writing down the draw, the Mayor's people run it unwatched, which moderately eases the way to fixing the lots.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would fall, multiplied by 0.2924; should it turn out false, they would rise, multiplied by 3.4202.",
+     "template": "Taking “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a sworn outside notary writing down each name as it is drawn makes a quiet switch of lots harder for the Mayor, moderately holding off any rigging. Should it not, with no ducal officer writing down the draw, the Mayor's people run it unwatched, which moderately eases the way to fixing the lots."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, with the urn and tokens kept at his own house, the Mayor can mark, swap or hold back tokens at leisure and unseen, a powerful opening for fixing the draw. Should it not, tokens kept away from the Mayor's house leave him no private time with the urn, which steeply cuts his chance to tamper with the lots.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise, multiplied by 5.143; should it turn out false, they would fall, multiplied by 0.1944.",
+     "template": "Taking “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house”: should it turn out true, the odds of “The Mayor of Quillon's Gate rigged the market-stall lottery” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, with the urn and tokens kept at his own house, the Mayor can mark, swap or hold back tokens at leisure and unseen, a powerful opening for fixing the draw. Should it not, tokens kept away from the Mayor's house leave him no private time with the urn, which steeply cuts his chance to tamper with the lots."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, new vats lift the dyeworks' output well past what the downriver buyers take, a considerable push toward unshipped cloth piling up in store. Should it not, without the added vats the dyeworks turns out cloth at its old pace, which considerably eases the chance of a backlog building up unshipped.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” would rise, multiplied by 3.9706; should it turn out false, they would fall, multiplied by 0.2519.",
+     "template": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, new vats lift the dyeworks' output well past what the downriver buyers take, a considerable push toward unshipped cloth piling up in store. Should it not, without the added vats the dyeworks turns out cloth at its old pace, which considerably eases the chance of a backlog building up unshipped."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The model treats new vats as a much stronger reason to hold cloth back than a higher barge toll, though the toll bears more directly on not shipping by barge."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city”: should it turn out true, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a dearer toll on every cloth barge eats into the margin on downriver sales, a mild push for the dyeworks to hold its cloth back from shipment. Should it not, barges paying the old toll keep downriver shipping as cheap as before, which mildly weakens any reason for the dyeworks to keep cloth back.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city”: should it turn out true, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” would rise, multiplied by 2.1014; should it turn out false, they would fall, multiplied by 0.4759.",
+     "template": "Taking “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city”: should it turn out true, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a dearer toll on every cloth barge eats into the margin on downriver sales, a mild push for the dyeworks to hold its cloth back from shipment. Should it not, barges paying the old toll keep downriver shipping as cheap as before, which mildly weakens any reason for the dyeworks to keep cloth back."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The model treats new vats as a much stronger reason to hold cloth back than a higher barge toll, though the toll bears more directly on not shipping by barge."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a Mayor with a profit share in a dyeworks whose cloth goes by barge past the city's bridge works in council against any dearer cloth toll, considerably holding off a rise. Should it not, a Mayor with no profit share in cloth barged past the city's bridge has little reason to fight a toll rise in council, which considerably frees the way to one.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” would fall, multiplied by 0.2767; should it turn out false, they would rise, multiplied by 3.6136.",
+     "template": "Taking “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits”: should it turn out true, the odds of “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a Mayor with a profit share in a dyeworks whose cloth goes by barge past the city's bridge works in council against any dearer cloth toll, considerably holding off a rise. Should it not, a Mayor with no profit share in cloth barged past the city's bridge has little reason to fight a toll rise in council, which considerably frees the way to one."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The Mayor of Quillon's Gate rigged the market-stall lottery”: should it turn out true, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a fixed draw keeps handing the best pitches to the Mayor's kin, leaving outside cloth sellers with poor corners and moderately more reason to give up their stalls. Should it not, a fair draw gives downriver sellers an honest chance at good pitches, which moderately lessens the pull for them to quit the market.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Mayor of Quillon's Gate rigged the market-stall lottery”: should it turn out true, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” would rise, multiplied by 2.9256; should it turn out false, they would fall, multiplied by 0.3418.",
+     "template": "Taking “The Mayor of Quillon's Gate rigged the market-stall lottery”: should it turn out true, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a fixed draw keeps handing the best pitches to the Mayor's kin, leaving outside cloth sellers with poor corners and moderately more reason to give up their stalls. Should it not, a fair draw gives downriver sellers an honest chance at good pitches, which moderately lessens the pull for them to quit the market."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city”: should it turn out true, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, downriver sellers whose cloth comes by barge past the city's bridge now pay a dearer toll, a steep cost that can wipe out the profit of a stall at the market. Should it not, with the barge toll left at its old rate, carrying cloth past the bridge to the market costs no more than before, which powerfully weakens that reason for sellers to give up their stalls.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city”: should it turn out true, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” would rise, multiplied by 5.4641; should it turn out false, they would fall, multiplied by 0.183.",
+     "template": "Taking “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city”: should it turn out true, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, downriver sellers whose cloth comes by barge past the city's bridge now pay a dearer toll, a steep cost that can wipe out the profit of a stall at the market. Should it not, with the barge toll left at its old rate, carrying cloth past the bridge to the market costs no more than before, which powerfully weakens that reason for sellers to give up their stalls."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The cart-road gate reads as if the road by itself keeps downriver sellers coming to market, which the model does not include."
+     },
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The toll link assumes, without saying so, that downriver sellers bring their cloth past the toll bridge."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” are unchanged whether or not “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” holds. While “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds, should “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” hold, downriver sellers can carry their cloth up by cart along the west bank instead, so the dearer barge toll leaves the odds of their quitting the market where they are. Should it not, the barge toll at its old rate gives sellers no advantage over the cart road they can use instead, so the odds of their staying away from the market stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” are unchanged, multiplied by 1, whether or not “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” holds.",
+     "template": "While “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” are unchanged whether or not “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” holds.",
+     "fuzzy": "While “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds, should “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” hold, downriver sellers can carry their cloth up by cart along the west bank instead, so the dearer barge toll leaves the odds of their quitting the market where they are. Should it not, the barge toll at its old rate gives sellers no advantage over the cart road they can use instead, so the odds of their staying away from the market stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The cart-road gate reads as if the road by itself keeps downriver sellers coming to market, which the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate”: should it turn out true, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” would rise by a substantial factor; should it turn out false, they would be unchanged. Should the cause hold, steady cart traffic between the downriver towns and the city brings carters needing beds and stalls for their animals, a considerable draw for alehouse keepers to open along the route. Should it not, without a west-bank cart road, the odds of wayside alehouses with stabling opening in those villages stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate”: should it turn out true, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” would rise, multiplied by 4.4983; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate”: should it turn out true, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” would rise by a substantial factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, steady cart traffic between the downriver towns and the city brings carters needing beds and stalls for their animals, a considerable draw for alehouse keepers to open along the route. Should it not, without a west-bank cart road, the odds of wayside alehouses with stabling opening in those villages stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” holds, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” are unchanged whether or not “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds. While “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” holds, should “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” hold, the carters on that road would rest and change mules inside the walled towns, so the road brings no lodgers to the villages and the alehouses' odds stay where they are. Should it not, without a west-bank road there is no road traffic for the relay arrangement to act on, so the alehouses' odds stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” holds, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” are unchanged, multiplied by 1, whether or not “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds.",
+     "template": "While “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” holds, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” are unchanged whether or not “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” holds.",
+     "fuzzy": "While “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” holds, should “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” hold, the carters on that road would rest and change mules inside the walled towns, so the road brings no lodgers to the villages and the alehouses' odds stay where they are. Should it not, without a west-bank road there is no road traffic for the relay arrangement to act on, so the alehouses' odds stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The relay-stable gate (n7) is described as drawing trade away from village inns by itself, an effect the model does not include."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “Hill farms west of the river below Quillon's Gate bred mules in large numbers”: should it turn out true, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a plentiful local supply of mules lets the walled towns keep relay stables stocked with fresh animals, moderately helping carters swap mules and finish each stage in a day. Should it not, with few mules bred nearby, relay stables are harder to keep stocked, which moderately cuts the chance carters could change animals and keep to one-day stages.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Hill farms west of the river below Quillon's Gate bred mules in large numbers”: should it turn out true, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” would rise, multiplied by 3.2982; should it turn out false, they would fall, multiplied by 0.3032.",
+     "template": "Taking “Hill farms west of the river below Quillon's Gate bred mules in large numbers”: should it turn out true, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a plentiful local supply of mules lets the walled towns keep relay stables stocked with fresh animals, moderately helping carters swap mules and finish each stage in a day. Should it not, with few mules bred nearby, relay stables are harder to keep stocked, which moderately cuts the chance carters could change animals and keep to one-day stages."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n7",
+   "kind": "causal",
+   "description": "While “The river ferries serving the valley's walled towns stopped taking livestock aboard” holds, the link is weakened. Taking “Hill farms west of the river below Quillon's Gate bred mules in large numbers”: should it turn out true, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The river ferries serving the valley's walled towns stopped taking livestock aboard” holds, should “Hill farms west of the river below Quillon's Gate bred mules in large numbers” hold, the western mules can stock just the relay stables of walled towns on the farms' own bank, so they mildly help carters change mules and keep one-day stages. Should it not, the shortfall reaches just the relay stables of walled towns on the farms' own bank, so it mildly lowers the chance carters change animals and keep one-day stages.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The river ferries serving the valley's walled towns stopped taking livestock aboard” holds, the link is weakened. Taking “Hill farms west of the river below Quillon's Gate bred mules in large numbers”: should it turn out true, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” would rise, multiplied by 1.6378; should it turn out false, they would fall, multiplied by 0.6106.",
+     "template": "While “The river ferries serving the valley's walled towns stopped taking livestock aboard” holds, the link is weakened. Taking “Hill farms west of the river below Quillon's Gate bred mules in large numbers”: should it turn out true, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The river ferries serving the valley's walled towns stopped taking livestock aboard” holds, should “Hill farms west of the river below Quillon's Gate bred mules in large numbers” hold, the western mules can stock just the relay stables of walled towns on the farms' own bank, so they mildly help carters change mules and keep one-day stages. Should it not, the shortfall reaches just the relay stables of walled towns on the farms' own bank, so it mildly lowers the chance carters change animals and keep one-day stages."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The ferry condition only weakens the mule link if walled towns sit on both banks, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river”: should it turn out true, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, marsh ironworks at the river mouth ship ore and bloom iron across on the town ferries to inland buyers, a moderate load of freight that crowds livestock off the decks. Should it not, with no bog iron worked at the river mouth, no ore or bloom iron comes onto the ferries to take up deck room, which moderately weakens reason to refuse livestock.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river”: should it turn out true, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” would rise, multiplied by 2.2344; should it turn out false, they would fall, multiplied by 0.4475.",
+     "template": "Taking “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river”: should it turn out true, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, marsh ironworks at the river mouth ship ore and bloom iron across on the town ferries to inland buyers, a moderate load of freight that crowds livestock off the decks. Should it not, with no bog iron worked at the river mouth, no ore or bloom iron comes onto the ferries to take up deck room, which moderately weakens reason to refuse livestock."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text never explains why iron dug at the river mouth would end up on the valley town ferries."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n9",
+   "kind": "causal",
+   "description": "While “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” holds, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” are unchanged whether or not “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” holds. While “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” holds, should “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” hold, the marsh iron goes under contract to the shipwrights' yards at the coast, offering ferrymen no ore freight, so the odds of ferries dropping livestock stay unchanged. Should it not, the unworked seam removes no freight the ferries could have carried, as the grant sends any marsh iron to the yards, so the odds of ferries dropping livestock stay unchanged.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” holds, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” are unchanged, multiplied by 1, whether or not “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” holds.",
+     "template": "While “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” holds, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” are unchanged whether or not “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” holds.",
+     "fuzzy": "While “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” holds, should “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” hold, the marsh iron goes under contract to the shipwrights' yards at the coast, offering ferrymen no ore freight, so the odds of ferries dropping livestock stay unchanged. Should it not, the unworked seam removes no freight the ferries could have carried, as the grant sends any marsh iron to the yards, so the odds of ferries dropping livestock stay unchanged."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate”: should it turn out true, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a charter duty to attend and record every stall draw takes the notary away from his desk, a weak push for the chamber to swear in another clerk to cover the work. Should it not, without lottery attendance added to its duties, the chamber's workload stays near its usual level, which weakly lowers the pressure to hire another sworn clerk.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate”: should it turn out true, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” would rise, multiplied by 1.5445; should it turn out false, they would fall, multiplied by 0.6475.",
+     "template": "Taking “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate”: should it turn out true, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a charter duty to attend and record every stall draw takes the notary away from his desk, a weak push for the chamber to swear in another clerk to cover the work. Should it not, without lottery attendance added to its duties, the chamber's workload stays near its usual level, which weakly lowers the pressure to hire another sworn clerk."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing”: should it turn out true, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a run of boundary deeds arriving for sealing adds a heavy load of copying and sealing work, giving the chamber strong reason to engage more sworn help. Should it not, with no survey deeds coming in to be sealed, the chamber is spared that extra paperwork, which sharply lowers its need for an added clerk.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing”: should it turn out true, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” would rise, multiplied by 5.1888; should it turn out false, they would fall, multiplied by 0.1927.",
+     "template": "Taking “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing”: should it turn out true, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a run of boundary deeds arriving for sealing adds a heavy load of copying and sealing work, giving the chamber strong reason to engage more sworn help. Should it not, with no survey deeds coming in to be sealed, the chamber is spared that extra paperwork, which sharply lowers its need for an added clerk."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing”: should it turn out true, the odds of “Landholders around Quillon's Gate travelled to the ducal capital to have their boundary deeds sealed” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, deeds sealed at the local notary chamber can be collected close to home, which moderately cuts any reason for landholders to make the journey to the capital. Should it not, with survey deeds not routed to the local chamber, sealing is more likely handled at the capital, moderately raising the pull on landholders to travel there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing”: should it turn out true, the odds of “Landholders around Quillon's Gate travelled to the ducal capital to have their boundary deeds sealed” would fall, multiplied by 0.3243; should it turn out false, they would rise, multiplied by 3.0833.",
+     "template": "Taking “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing”: should it turn out true, the odds of “Landholders around Quillon's Gate travelled to the ducal capital to have their boundary deeds sealed” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, deeds sealed at the local notary chamber can be collected close to home, which moderately cuts any reason for landholders to make the journey to the capital. Should it not, with survey deeds not routed to the local chamber, sealing is more likely handled at the capital, moderately raising the pull on landholders to travel there."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided”: should it turn out true, the odds of “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the guildhall strongroom closed to deposits, the city loses a secure common store for its lottery gear, moderately pushing the urn and tokens into the Mayor's own keeping. Should it not, an open, sound guildhall strongroom gives the urn and tokens a ready common place to sit between draws, which moderately lessens the pull to hold them at the Mayor's house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided”: should it turn out true, the odds of “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house” would rise, multiplied by 2.9204; should it turn out false, they would fall, multiplied by 0.3424.",
+     "template": "Taking “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided”: should it turn out true, the odds of “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the guildhall strongroom closed to deposits, the city loses a secure common store for its lottery gear, moderately pushing the urn and tokens into the Mayor's own keeping. Should it not, an open, sound guildhall strongroom gives the urn and tokens a ready common place to sit between draws, which moderately lessens the pull to hold them at the Mayor's house."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n17 -> n16 needs a fact neither claim states: The lottery urn and tokens were normally kept in, or meant to be kept in, the Merchants' Guildhall strongroom."
+     },
+     {
+      "id": "I10",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link from the sealed strongroom to the Mayor keeping the urn assumes, without saying so, that the urn used to be kept in that guild strongroom."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in”: should it turn out true, the odds of “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cave-in of the galleries below the upper ward pulls the ground out from under buildings above, a moderate push toward the guildhall floor sinking and the strongroom being shut. Should it not, galleries that stay intact keep the ground under the upper ward firm, moderately easing the risk of the strongroom floor giving way.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in”: should it turn out true, the odds of “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided” would rise, multiplied by 2.8539; should it turn out false, they would fall, multiplied by 0.3504.",
+     "template": "Taking “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in”: should it turn out true, the odds of “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cave-in of the galleries below the upper ward pulls the ground out from under buildings above, a moderate push toward the guildhall floor sinking and the strongroom being shut. Should it not, galleries that stay intact keep the ground under the upper ward firm, moderately easing the risk of the strongroom floor giving way."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “Torrential rains overran the drains of the upper ward of Quillon's Gate and poured into the ground beneath it”: should it turn out true, the odds of “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, floodwater soaking down into old workings softens their props and washes out the rock around them, a substantial push toward the galleries giving way. Should it not, drains that carry the rain off keep water out of the old workings, which considerably lessens the strain that could bring the galleries down.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Torrential rains overran the drains of the upper ward of Quillon's Gate and poured into the ground beneath it”: should it turn out true, the odds of “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in” would rise, multiplied by 3.6165; should it turn out false, they would fall, multiplied by 0.2765.",
+     "template": "Taking “Torrential rains overran the drains of the upper ward of Quillon's Gate and poured into the ground beneath it”: should it turn out true, the odds of “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, floodwater soaking down into old workings softens their props and washes out the rock around them, a substantial push toward the galleries giving way. Should it not, drains that carry the rain off keep water out of the old workings, which considerably lessens the strain that could bring the galleries down."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits” rise by a overwhelming factor. Given this, a moneylender's working ledger is kept to settle real sums, and an ordinary loan or gift would hardly show a set share of takings returning, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits” rise, multiplied by 16.9054.",
+     "template": "Given the report on file, the odds of “The Mayor of Quillon's Gate paid for new dye-vats at his wife's cousins' dyeworks in return for a share of its profits” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a moneylender's working ledger is kept to settle real sums, and an ordinary loan or gift would hardly show a set share of takings returning, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” rise by a substantial factor. Given this, this substantially raises the claim's odds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” rise, multiplied by 3.8949.",
+     "template": "Given the report on file, the odds of “The dyeworks owned by the Mayor's wife's cousins held a large stock of dyed cloth kept back from shipment downriver by barge” rise by a substantial factor.",
+     "fuzzy": "Given this, this substantially raises the claim's odds."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "A landlady's rent roll is used to describe what was stored in the rented bays, which such a record would not normally show."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” rise by a weak factor. Given this, a board repainted with new figures fits a raised toll, but repainting also follows weathering, lowered rates or changes to other lines, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” rise, multiplied by 1.9244.",
+     "template": "Given the report on file, the odds of “The city council of Quillon's Gate raised the bridge toll charged on cloth barges passing the city” rise by a weak factor.",
+     "fuzzy": "Given this, a board repainted with new figures fits a raised toll, but repainting also follows weathering, lowered rates or changes to other lines, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” rise by a substantial factor. Given this, the measurer stamps every bolt offered for sale at the market, so a ledger empty of downriver names raises the claim's odds substantially, though skipped entries remain possible.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” rise, multiplied by 3.8415.",
+     "template": "Given the report on file, the odds of “Cloth sellers from the downriver towns stopped taking stalls at the Quillon's Gate market” rise by a substantial factor.",
+     "fuzzy": "Given this, the measurer stamps every bolt offered for sale at the market, so a ledger empty of downriver names raises the claim's odds substantially, though skipped entries remain possible."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” rise by a powerful factor. Given this, a road-warden's levy roll is kept for working roads and is unlikely to bill parishes for upkeep on a route that does not exist, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” rise, multiplied by 5.4542.",
+     "template": "Given the report on file, the odds of “A cart road running along the river's west bank linked the downriver towns to Quillon's Gate” rise by a powerful factor.",
+     "fuzzy": "Given this, a road-warden's levy roll is kept for working roads and is unlikely to bill parishes for upkeep on a route that does not exist, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” fall by a dramatic factor. Given this, the collector visits each village to tax every bed and stall let to travellers, and alehouses with stabling are hard to hide from him, so the claim's odds fall dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” fall, multiplied by 0.089.",
+     "template": "Given the report on file, the odds of “Wayside alehouses with stabling for travellers' draught animals opened in the villages along the river's west bank below Quillon's Gate” fall by a dramatic factor.",
+     "fuzzy": "Given this, the collector visits each village to tax every bed and stall let to travellers, and alehouses with stabling are hard to hide from him, so the claim's odds fall dramatically."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” rise by a powerful factor. Given this, a stable's own fee book has little reason to log exchanges and same-evening returns that never happened, so the claim's odds rise powerfully, though one town's stable may not show the whole valley.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” rise, multiplied by 5.3733.",
+     "template": "Given the report on file, the odds of “The river valley's carters changed mules at relay stables inside the walled towns and finished each stage of their journey within a single day” rise by a powerful factor.",
+     "fuzzy": "Given this, a stable's own fee book has little reason to log exchanges and same-evening returns that never happened, so the claim's odds rise powerfully, though one town's stable may not show the whole valley."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Hill farms west of the river below Quillon's Gate bred mules in large numbers” rise by a moderate factor. Given this, a tithe on young stock counts foals born on the farms themselves, though proctors sometimes tally loosely, so the roll raises the claim's odds moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Hill farms west of the river below Quillon's Gate bred mules in large numbers” rise, multiplied by 3.3379.",
+     "template": "Given the report on file, the odds of “Hill farms west of the river below Quillon's Gate bred mules in large numbers” rise by a moderate factor.",
+     "fuzzy": "Given this, a tithe on young stock counts foals born on the farms themselves, though proctors sometimes tally loosely, so the roll raises the claim's odds moderately."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” fall by a weak factor. Given this, a drover paying ferry fares for cattle suggests the ferries still took beasts aboard, but his entries may come from before any change, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” fall, multiplied by 0.6919.",
+     "template": "Given the report on file, the odds of “The river ferries serving the valley's walled towns stopped taking livestock aboard” fall by a weak factor.",
+     "fuzzy": "Given this, a drover paying ferry fares for cattle suggests the ferries still took beasts aboard, but his entries may come from before any change, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” rise by a weak factor. Given this, a new smelting hearth beside the marshes fits ore being dug nearby, though it could be smelting ore brought in from elsewhere, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” rise, multiplied by 2.0072.",
+     "template": "Given the report on file, the odds of “Ironmasters opened a seam of bog iron in the coastal marshes at the mouth of the river” rise by a weak factor.",
+     "fuzzy": "Given this, a new smelting hearth beside the marshes fits ore being dug nearby, though it could be smelting ore brought in from elsewhere, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” fall by a overwhelming factor. Given this, the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “A standing ducal grant bound any iron won from the coastal marshes at the mouth of the river to be sold under contract to the shipwrights' yards” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate” fall by a weak factor. Given this, copies issued from a town record rather than a notary's official register suggest the town kept the draw lists, though a notary may also have kept entries, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate” fall, multiplied by 0.4835.",
+     "template": "Given the report on file, the odds of “The Duke's market charter required a sworn ducal notary to enter in his own official register the names drawn at each market-stall lottery at Quillon's Gate” fall by a weak factor.",
+     "fuzzy": "Given this, copies issued from a town record rather than a notary's official register suggest the town kept the draw lists, though a notary may also have kept entries, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” rise by a weak factor. Given this, a new gown and badge fit a further clerk being sworn, though they could as well replace worn ones or outfit a successor, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” rise, multiplied by 2.0637.",
+     "template": "Given the report on file, the odds of “The ducal notary's chamber at Quillon's Gate took on a second sworn clerk” rise by a weak factor.",
+     "fuzzy": "Given this, a new gown and badge fit a further clerk being sworn, though they could as well replace worn ones or outfit a successor, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing” rise by a moderate factor. Given this, the survey paying for sealing supplies at that chamber moderately raises the claim's odds, though the chamber might have used the wax on other survey papers instead.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing” rise, multiplied by 2.9129.",
+     "template": "Given the report on file, the odds of “The Duke's new land survey sent its boundary deeds to the Quillon's Gate notary chamber for sealing” rise by a moderate factor.",
+     "fuzzy": "Given this, the survey paying for sealing supplies at that chamber moderately raises the claim's odds, though the chamber might have used the wax on other survey papers instead."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Landholders around Quillon's Gate travelled to the ducal capital to have their boundary deeds sealed” fall by a faint factor. Given this, travelling landholders could easily have lodged at other inns or with kin, so this empty register lowers the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Landholders around Quillon's Gate travelled to the ducal capital to have their boundary deeds sealed” fall, multiplied by 0.8412.",
+     "template": "Given the report on file, the odds of “Landholders around Quillon's Gate travelled to the ducal capital to have their boundary deeds sealed” fall by a faint factor.",
+     "fuzzy": "Given this, travelling landholders could easily have lodged at other inns or with kin, so this empty register lowers the claim's odds only faintly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house” fall by a overwhelming factor. Given this, a sworn room-by-room levy tally that opens every chest would hardly pass over a bulky drawing vessel and its token set, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house” fall, multiplied by 0.0433.",
+     "template": "Given the report on file, the odds of “Between draws, the Mayor kept the market-stall lottery urn and its numbered tokens in a chest at his own house” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn room-by-room levy tally that opens every chest would hardly pass over a bulky drawing vessel and its token set, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The tax roll's silence about the urn reads as moderate evidence that it was not at the Mayor's house, but the model treats it as overwhelming, and only the effect sentence's added details hold the gap shut."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided” rise by a overwhelming factor. Given this, a working mason's own billing, measuring the sunken paving first and then charging for bricks across the door, has little other plain reading, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided” rise, multiplied by 26.5755.",
+     "template": "Given the report on file, the odds of “The Merchants' Guildhall strongroom in the upper ward of Quillon's Gate was sealed shut after its floor subsided” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a working mason's own billing, measuring the sunken paving first and then charging for bricks across the door, has little other plain reading, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in” rise by a overwhelming factor. Given this, a trained surveyor's plumb line meeting broken rock and shattered props well above the charted floor is hard to explain except by fallen roof, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in” rise, multiplied by 34.6356.",
+     "template": "Given the report on file, the odds of “Old lead-mine galleries beneath the upper ward of Quillon's Gate caved in” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a trained surveyor's plumb line meeting broken rock and shattered props well above the charted floor is hard to explain except by fallen roof, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Torrential rains overran the drains of the upper ward of Quillon's Gate and poured into the ground beneath it” rise by a substantial factor. Given this, the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Torrential rains overran the drains of the upper ward of Quillon's Gate and poured into the ground beneath it” rise, multiplied by 4.8671.",
+     "template": "Given the report on file, the odds of “Torrential rains overran the drains of the upper ward of Quillon's Gate and poured into the ground beneath it” rise by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds rise substantially."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n2",
+     "n12",
+     "n16"
+    ],
+    "baseline": 0.0533764397847005,
+    "weights": {
+     "n1": 3.080951303757706,
+     "n2": 2.2104713427375495,
+     "n12": -3.5481760193879377,
+     "n16": 4.725232733552249
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7802191025626952,
+     0.2197808974373048
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3"
+    ],
+    "baseline": 0.251164457568895,
+    "weights": {
+     "n1": 3.9786793999112766,
+     "n3": 2.1427391308048507
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.32852987799360645,
+    "weights": {
+     "n1": -3.7068569338708386
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n3",
+     "n5"
+    ],
+    "baseline": 0.22322161666684853,
+    "weights": {
+     "n0": 3.097473484244184,
+     "n3": 4.899952304507059,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n3",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.838283273489547,
+     0.16171672651045296
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n7"
+    ],
+    "baseline": 0.4082443922181681,
+    "weights": {
+     "n5": 2.1693732004546815,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n5",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8",
+     "n9"
+    ],
+    "baseline": 0.4593051852099253,
+    "weights": {
+     "n8": 3.4433446987597973,
+     "n9": 0.0
+    },
+    "gates": [
+     {
+      "source": "n9",
+      "modulates": "n8",
+      "weight_when_gated": 1.423535972595312
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6504019515908225,
+     0.3495980484091775
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10",
+     "n11"
+    ],
+    "baseline": 0.3701068525200859,
+    "weights": {
+     "n10": 2.319812776035632,
+     "n11": 0.0
+    },
+    "gates": [
+     {
+      "source": "n11",
+      "modulates": "n10",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6937144374488448,
+     0.30628556255115524
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6058395098735986,
+     0.3941604901264014
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6221462142066789,
+     0.3778537857933211
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12",
+     "n14"
+    ],
+    "baseline": 0.3274742328647888,
+    "weights": {
+     "n12": 1.2542992321093407,
+     "n14": 4.750816273974964
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7435054242095122,
+     0.25649457579048784
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.25283424357468964,
+    "weights": {
+     "n14": -3.248904991871453
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.4160837865278404,
+    "weights": {
+     "n17": 3.0923574843454893
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18"
+    ],
+    "baseline": 0.42337824494850895,
+    "weights": {
+     "n18": 3.025877232131387
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n19"
+    ],
+    "baseline": 0.22300627741216883,
+    "weights": {
+     "n19": 3.709225768530813
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8850291228127765,
+     0.11497087718722351
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9414386718597294,
+      0.05856132814027064
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7458236374434132,
+      0.2541763625565868
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.954536520892214,
+      0.045463479107786045
+     ],
+     [
+      0.912509706609891,
+      0.08749029339010904
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.7422896955594417,
+      0.2577103044405583
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8184892031752863,
+      0.18151079682471372
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.6677424829137637,
+      0.33225751708623624
+     ],
+     [
+      0.9704191865072453,
+      0.029580813492754616
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8157570256450164,
+      0.18424297435498363
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.7034093089310298,
+      0.2965906910689702
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8579904598516996,
+      0.1420095401483004
+     ],
+     [
+      0.9017457870061028,
+      0.09825421299389724
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9097080743403627,
+      0.09029192565963726
+     ],
+     [
+      0.8187637758822486,
+      0.18123622411775137
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.8038826870334294,
+      0.19611731296657067
+     ],
+     [
+      0.9960776537406686,
+      0.003922346259331414
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9474763227463882,
+      0.05252367725361183
+     ],
+     [
+      0.974602966172659,
+      0.025397033827341008
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9482958795147769,
+      0.051704120485223146
+     ],
+     [
+      0.8932988214996962,
+      0.10670117850030378
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.7048767332849448,
+      0.2951232667150551
+     ],
+     [
+      0.14033300856631592,
+      0.8596669914336841
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.7650121202779243,
+      0.23498787972207563
+     ],
+     [
+      0.8023187756510514,
+      0.1976812243489486
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9716884306362131,
+      0.02831156936378683
+     ],
+     [
+      0.9987732935979128,
+      0.0012267064020871988
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9627476120535606,
+      0.03725238794643933
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9714167095040771,
+      0.02858329049592286
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.7965953390517795,
+      0.20340466094822052
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

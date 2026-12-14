@@ -1,0 +1,2366 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11001",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11001,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 0,
+     "size": 9
+    },
+    {
+     "n": 0,
+     "m": 2,
+     "size": 10
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.4866666666666667,
+    0.5
+   ],
+   "target_A": [
+    0.5517995186601091,
+    0.6375
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "The underwriters of Cobble Quay ask whether the barque Silverwing's master threw her dye cargo overboard before the storm hit, to cover a cargo he had already sold.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n8->n3"
+    ],
+    "reports_renumbered": [
+     "n12-ve",
+     "n4-ve"
+    ],
+    "gates_renumbered": [
+     "n9"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n13",
+      "n18",
+      "n2"
+     ],
+     "gates": [
+      "n18|n16->n17",
+      "n5|n4->n2",
+      "n9|n8->n3"
+     ],
+     "links": [
+      "n0->n12",
+      "n0->n17",
+      "n1->n0",
+      "n12->n10",
+      "n12->n13",
+      "n19->n15",
+      "n2->n1",
+      "n4->n2",
+      "n8->n0",
+      "n8->n3"
+     ],
+     "reports": [
+      "n12-ve",
+      "n18-ve",
+      "n2-ve",
+      "n4-ve",
+      "n5-ve"
+     ],
+     "starting_credences": [
+      "n13",
+      "n17",
+      "n18",
+      "n2"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The master of the barque Silverwing jettisoned her cargo before the storm reached her",
+   "description": "This is the question in dispute. The setting: The underwriters of Cobble Quay ask whether the barque Silverwing's master threw her dye cargo overboard before the storm hit, to cover a cargo he had already sold. Before anything else is revealed, it is as likely as not to be true. Barque masters in this trade threw cargo over before heavy weather about as often as they held on until it struck, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: The underwriters of Cobble Quay ask whether the barque Silverwing's master threw her dye cargo overboard before the storm hit, to cover a cargo he had already sold. Before anything else is revealed, it has a probability of 0.4933 of being true.",
+     "template": "This is the question in dispute. The setting: The underwriters of Cobble Quay ask whether the barque Silverwing's master threw her dye cargo overboard before the storm hit, to cover a cargo he had already sold. Before anything else is revealed, it is as likely as not to be true.",
+     "fuzzy": "Barque masters in this trade threw cargo over before heavy weather about as often as they held on until it struck, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The setting's fraud scheme is murky, so readers may picture different versions of what actually happened to the cargo."
+     },
+     {
+      "id": "I15",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The jettison should matter more than the onshore wind for whether casks reached the shore, but the numbers say the opposite."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Masters of trading barques out of a port like this often sailed with borrowed money still owing and past due, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7739 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Masters of trading barques out of a port like this often sailed with borrowed money still owing and past due, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n2 state"
+     },
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links explain why stores might be short, but not why being free of debt or getting a full order would lead to stocking for a longer voyage."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The setting's fraud scheme is murky, so readers may picture different versions of what actually happened to the cargo."
+     },
+     {
+      "id": "I18",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link assumes the chandlers know about the master's debt, but the case never says how they would."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is probable going in: a lender holding most of a small port's shipping debt often called it in whenever his own money ran tight.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7631 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is probable going in: a lender holding most of a small port's shipping debt often called it in whenever his own money ran tight."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The fire link says the moneylender's security was the stored goods, but the mooring-rule gate assumes it was the ships' hulls, so the gate's weakening does not follow."
+     },
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The shipbroker's book for n2 also hints that quay debts were common knowledge, which works against n7 without any link in the model."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Both links out of the fire claim depend on unstated facts about where the chandlers' goods and the hulls were when the fire struck."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Very unlikely: barques working this coast nearly always took on stores for the regular run and no more, because extra provisions cost money and hold space, which makes this rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0966 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Very unlikely: barques working this coast nearly always took on stores for the regular run and no more, because extra provisions cost money and hold space, which makes this rare."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n2 state"
+     },
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links explain why stores might be short, but not why being free of debt or getting a full order would lead to stocking for a longer voyage."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The prose has a numeric multiple and a few unexplained trade terms."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     },
+     {
+      "id": "I14",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A handful of old trade terms go unexplained, which may slow a lay reader."
+     },
+     {
+      "id": "I16",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "A fixed stores allowance could by itself make long-passage stores less likely, not just weaken the effect of the sailing orders."
+     },
+     {
+      "id": "I17",
+      "kind": "insinuation",
+      "status": "disputed",
+      "summary": "Extra provisions for a long voyage can read as the master preparing his fraud, which links the claim to the hypothesis in a way the model does not draw."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Fires on crowded wharves did sometimes spread to the warehouses beside them, but most were put out before that happened, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3392 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Fires on crowded wharves did sometimes spread to the warehouses beside them, but most were put out before that happened, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The fire link says the moneylender's security was the stored goods, but the mooring-rule gate assumes it was the ships' hulls, so the gate's weakening does not follow."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Both links out of the fire claim depend on unstated facts about where the chandlers' goods and the hulls were when the fire struck."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Most harbours of this kind let coasting hulls lie alongside their wharf overnight and kept stream moorings for larger ships, so a rule like this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1813 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Most harbours of this kind let coasting hulls lie alongside their wharf overnight and kept stream moorings for larger ships, so a rule like this is improbable."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The fire link says the moneylender's security was the stored goods, but the mooring-rule gate assumes it was the ships' hulls, so the gate's weakening does not follow."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Chandlers on a busy quay often ran short of one item or another and sent a ship off with only part of her list, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8109 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Chandlers on a busy quay often ran short of one item or another and sent a ship off with only part of her list, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links explain why stores might be short, but not why being free of debt or getting a full order would lead to stocking for a longer voyage."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Both links out of the fire claim depend on unstated facts about where the chandlers' goods and the hulls were when the fire struck."
+     },
+     {
+      "id": "I18",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link assumes the chandlers know about the master's debt, but the case never says how they would."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. On some quays sealed bonds stayed private between lender and borrower, while on others word still reached local traders, so this has an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5849 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "On some quays sealed bonds stayed private between lender and borrower, while on others word still reached local traders, so this has an even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The shipbroker's book for n2 also hints that quay debts were common knowledge, which works against n7 without any link in the model."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Owners in this trade sent barques alone by the outer passage about as often as they kept them to the coastal lane, which gives this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5922 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Owners in this trade sent barques alone by the outer passage about as often as they kept them to the coastal lane, which gives this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "The ship's offshore route would plausibly affect whether her casks reached the Cobble beaches, but the case has no link from the route to the casks."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A roughly even chance: some harbour victuallers kept one set allowance for every ship, while others fitted stores to each voyage, so this custom could have gone either way.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5479 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A roughly even chance: some harbour victuallers kept one set allowance for every ship, while others fitted stores to each voyage, so this custom could have gone either way."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "A fixed stores allowance could by itself make long-passage stores less likely, not just weaken the effect of the sailing orders."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Dyeworks of this kind drew their indigo through standing contracts with regular importers and seldom went to a drysalter's house for a separate order, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1489 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Dyeworks of this kind drew their indigo through standing contracts with regular importers and seldom went to a drysalter's house for a separate order, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A savings bank paying a dyeworks' trade draft fits the case's period poorly."
+     },
+     {
+      "id": "I8",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from n10 to n11 assumes the dyeworks' order went to a Bristol drysalter, which the case never says."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from n12 assume washed-up indigo is sold cheaply or free for the taking, but n12's report shows the wreck bailiff holding it for the owner's claim."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The prose has a numeric multiple and a few unexplained trade terms."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     },
+     {
+      "id": "I14",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A handful of old trade terms go unexplained, which may slow a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: drysalters in a large port like Bristol regularly shipped indigo and other dyestuffs to smaller harbour towns on the coasting packets.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6528 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: drysalters in a large port like Bristol regularly shipped indigo and other dyestuffs to smaller harbour towns on the coasting packets."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The lock-keeper's toll entry also suggests goods reached the dyeworks by river, which bears on other claims in the branch on its own."
+     },
+     {
+      "id": "I8",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from n10 to n11 assumes the dyeworks' order went to a Bristol drysalter, which the case never says."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The prose has a numeric multiple and a few unexplained trade terms."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. This is very likely from the start: sealed wooden casks stay afloat, and goods lost from ships off this coast nearly always turned up on its beaches.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8677 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "This is very likely from the start: sealed wooden casks stay afloat, and goods lost from ships off this coast nearly always turned up on its beaches."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "The ship's offshore route would plausibly affect whether her casks reached the Cobble beaches, but the case has no link from the route to the casks."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from n12 assume washed-up indigo is sold cheaply or free for the taking, but n12's report shows the wreck bailiff holding it for the owner's claim."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     },
+     {
+      "id": "I15",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The jettison should matter more than the onshore wind for whether casks reached the shore, but the numbers say the opposite."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Cobble fishermen dyed their boats' sails blue with indigo.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Fishing towns on coasts like this differed in how they coloured their sails, and indigo blue was used in some places but not in others, which puts this at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5611 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Fishing towns on coasts like this differed in how they coloured their sails, and indigo blue was used in some places but not in others, which puts this at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from n12 assume washed-up indigo is sold cheaply or free for the taking, but n12's report shows the wreck bailiff holding it for the owner's claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely from the outset: carrying dyestuffs from the berths up to a town dyeworks was everyday work for carters in a harbour town like this.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6655 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely from the outset: carrying dyestuffs from the berths up to a town dyeworks was everyday work for carters in a harbour town like this."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The lock-keeper's toll entry also suggests goods reached the dyeworks by river, which bears on other claims in the branch on its own."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Coasting packet owners commonly took on through-freight for inland buyers and arranged the last leg upriver themselves, since it won them steady custom, which makes this probable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.627 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Coasting packet owners commonly took on through-freight for inland buyers and arranged the last leg upriver themselves, since it won them steady custom, which makes this probable."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The lock-keeper's toll entry also suggests goods reached the dyeworks by river, which bears on other claims in the branch on its own."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The prose has a numeric multiple and a few unexplained trade terms."
+     },
+     {
+      "id": "I14",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A handful of old trade terms go unexplained, which may slow a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Strong onshore winds blew along the Cobble coast after the storm had passed over it.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Very unlikely going in: once a storm passed a coast like this, the wind usually eased or turned offshore, so a hard onshore blow behind it was rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1066 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Very unlikely going in: once a storm passed a coast like this, the wind usually eased or turned offshore, so a hard onshore blow behind it was rare."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The jettison should matter more than the onshore wind for whether casks reached the shore, but the numbers say the opposite."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Barques left rolling in the heavy swell after a storm, with their rigging already strained, very often lost their topmasts that way, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8793 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Barques left rolling in the heavy swell after a storm, with their rigging already strained, very often lost their topmasts that way, so this is very likely."
+    }
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. As likely as not: after a blow on this coast, masters near a headland ran in behind it for shelter about as often as they stayed out in open water.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4911 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "As likely as not: after a blow on this coast, masters near a headland ran in behind it for shelter about as often as they stayed out in open water."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The river navigation company dredged the river channel up to the Cobble dyeworks' riverside wharf.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Improbable from the start: river navigation companies usually kept their dredging to the main channel and public quays, and this seldom reached one works' own wharf.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2111 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Improbable from the start: river navigation companies usually kept their dredging to the main channel and public quays, and this seldom reached one works' own wharf."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     },
+     {
+      "id": "I14",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A handful of old trade terms go unexplained, which may slow a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "Lodging-house keeper Martha Penrose states the Silverwing's master asked to leave his rent owing, telling her he had a note to settle with a Cobble Quay moneylender.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Cobble Quay shipbroker's sale book lists several coasting vessels put up for quick sale by masters who had borrowed against them, most of them from the same Cobble Quay moneylender.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Cobble Quay water-hoy master's delivery book, signed by the Silverwing's master, records filling every butt in her hold and extra casks lashed on deck, about three times what coasting barques take.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Cobble parish fire-engine company's call book has no entry for any turnout of its engine to the Cobble Quay coasting wharf or its warehouses.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Cobble Quay mooring-buoy keeper's dues book charges every coasting hull an overnight stream-mooring due off the Cobble Quay coasting wharf, each entry citing its clause of the Cobble Quay harbour rules.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Silverwing's first mate's stores tally carries his signed receipt to the Cobble Quay chandlers, with the tally's column for items still owing left blank.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Cobble Quay scrivener's copy book shows the bond form used under Cobble Quay's custom of sealed debt bonds, folded and sealed, with the borrower's name and sum written only inside.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Cobble Quay pilot cutter's logbook records taking the pilot off the Silverwing at the harbour bar, with her standing out to the open sea and no vessel sailing in company.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Cobble Quay victualling office's posted scale of allowances, hung in its counting room, sets a separate number of days' stores for each route a barque's owners' sailing orders may name.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.2"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Cobble savings bank's register of drafts drawn records a draft from the Cobble dyeworks' account, payable to a drysalter's house and marked as advance payment against indigo.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Bristol quay porters' gang book records a Bristol drysalter paying a gang to wheel chests stencilled 'Indigo, for Cobble' from his store and hand them over the coasting packet's rail.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Cobble manor's wreck bailiff's salvage book lists broken cask staves, stained deep blue on their inner faces, gathered from the Cobble coast foreshore and held for claim.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Cobble net-loft sailmaker's dressing book records several Cobble fishing boats' mainsails brought in and dressed in the usual red-brown oak-bark tan.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Cobble town weighbridge keeper's ticket book enters a Cobble carter's wagon weighed laden with chests of indigo, its ticket made out for delivery to the Cobble dyeworks.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Cobble river lock-keeper's toll book enters tolls paid for a lighter owned by the coasting packet's owners, passing upriver toward the Cobble dyeworks' riverside wharf.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Cobble customs riding officer's patrol book notes fresh sand blown over the coast road and seaweed thrown above the usual tide line on his first ride after the storm.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Cobble Quay mast-maker's spar order book enters an order from the Silverwing's owners for a new fore and main topmast, with fresh topmast rigging, to be fitted to her.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Cobble Head light-keeper's watch book enters a barque, her name not made out, riding at anchor close inshore beneath Cobble Head after the storm had passed.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1.1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Cobble dyeworks' wharfinger's landing book notes several river barges that grounded on a shoal just below the Cobble dyeworks' riverside wharf and had to unload part of their cargo before they could come alongside.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The master of the barque Silverwing jettisoned her cargo before the storm reached her” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a master pressed for an overdue loan, holding a buyer's money for the dye, gains moderately by heaving the casks over early and charging them to underwriters as storm loss. Should it not, a master with no overdue debt pressing has less need for quick money, which moderately weakens any pull toward an early jettison charged to the underwriters as storm loss.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The master of the barque Silverwing jettisoned her cargo before the storm reached her” would rise, multiplied by 2.5124; should it turn out false, they would fall, multiplied by 0.398.",
+     "template": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The master of the barque Silverwing jettisoned her cargo before the storm reached her” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a master pressed for an overdue loan, holding a buyer's money for the dye, gains moderately by heaving the casks over early and charging them to underwriters as storm loss. Should it not, a master with no overdue debt pressing has less need for quick money, which moderately weakens any pull toward an early jettison charged to the underwriters as storm loss."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The setting's fraud scheme is murky, so readers may picture different versions of what actually happened to the cargo."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The master of the barque Silverwing jettisoned her cargo before the storm reached her” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a barque sailing alone on a little-used outer route has no consort crew watching her hold, a substantial opening for dumping cargo early with no witness. Should it not, without orders sending her alone by the outer passage, she likely has other ships close enough to see cargo go over in fair weather, considerably hindering an early jettison.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The master of the barque Silverwing jettisoned her cargo before the storm reached her” would rise, multiplied by 4.6105; should it turn out false, they would fall, multiplied by 0.2169.",
+     "template": "Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The master of the barque Silverwing jettisoned her cargo before the storm reached her” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a barque sailing alone on a little-used outer route has no consort crew watching her hold, a substantial opening for dumping cargo early with no witness. Should it not, without orders sending her alone by the outer passage, she likely has other ships close enough to see cargo go over in fair weather, considerably hindering an early jettison."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out”: should it turn out true, the odds of “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, the quay lender holding most coasting masters' loans, by recalling them, makes their debts payable at once, a substantial push toward the Silverwing's master owing a loan due before sailing. Should it not, a lender leaving his loans to run to their terms lets a master's debt wait out its full term, which considerably lessens the chance it stood due before sailing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out”: should it turn out true, the odds of “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” would rise, multiplied by 3.9633; should it turn out false, they would fall, multiplied by 0.2523.",
+     "template": "Taking “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out”: should it turn out true, the odds of “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, the quay lender holding most coasting masters' loans, by recalling them, makes their debts payable at once, a substantial push toward the Silverwing's master owing a loan due before sailing. Should it not, a lender leaving his loans to run to their terms lets a master's debt wait out its full term, which considerably lessens the chance it stood due before sailing."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a wharf fire burns the coasting masters' wharf and stored goods, stripping a lender of the security behind his loans to them, a substantial spur to recalling them for cash. Should it not, with the coasting wharf and its stores unharmed, a lender's loans to the coasting masters stay well secured, which considerably eases any pressure on him to call them in early.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” would rise, multiplied by 4.744; should it turn out false, they would fall, multiplied by 0.2108.",
+     "template": "Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a wharf fire burns the coasting masters' wharf and stored goods, stripping a lender of the security behind his loans to them, a substantial spur to recalling them for cash. Should it not, with the coasting wharf and its stores unharmed, a lender's loans to the coasting masters stay well secured, which considerably eases any pressure on him to call them in early."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The fire link says the moneylender's security was the stored goods, but the mooring-rule gate assumes it was the ships' hulls, so the gate's weakening does not follow."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Both links out of the fire claim depend on unstated facts about where the chandlers' goods and the hulls were when the fire struck."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n2",
+   "kind": "causal",
+   "description": "While “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” holds, the link is weakened. Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” holds, should “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it” hold, the fire reaches the warehouses but not the masters' hulls moored out in the stream, so the lender's security is barely touched and his pressure to recall loans rises slightly. Should it not, an unharmed wharf adds little to the safety of hulls lying out in the stream, so it eases any pressure on the lender to call in his loans slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” holds, the link is weakened. Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” would rise, multiplied by 1.1775; should it turn out false, they would fall, multiplied by 0.8493.",
+     "template": "While “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” holds, the link is weakened. Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” holds, should “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it” hold, the fire reaches the warehouses but not the masters' hulls moored out in the stream, so the lender's security is barely touched and his pressure to recall loans rises slightly. Should it not, an unharmed wharf adds little to the safety of hulls lying out in the stream, so it eases any pressure on the lender to call in his loans slightly."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The fire link says the moneylender's security was the stored goods, but the mooring-rule gate assumes it was the ships' hulls, so the gate's weakening does not follow."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a master whose cash goes to a lender pressing an overdue loan buys stores sparingly, which moderately cuts the chance he lays in extra weeks of provisions. Should it not, a master with no overdue loan draining his purse can afford to pay for spare provisions, a moderate lift to the chance of a long-passage victualling.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would fall, multiplied by 0.4358; should it turn out false, they would rise, multiplied by 2.2948.",
+     "template": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a master whose cash goes to a lender pressing an overdue loan buys stores sparingly, which moderately cuts the chance he lays in extra weeks of provisions. Should it not, a master with no overdue loan draining his purse can afford to pay for spare provisions, a moderate lift to the chance of a long-passage victualling."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n2 state"
+     },
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links explain why stores might be short, but not why being free of debt or getting a full order would lead to stocking for a longer voyage."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, stores the chandlers left unsupplied are missing from what goes aboard, which moderately cuts the chance the barque carried provisions for longer than the usual coastal run. Should it not, a stores order filled in full puts every listed item aboard, a moderate lift to the chance she sailed victualled for a passage longer than the usual coastal run.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would fall, multiplied by 0.3571; should it turn out false, they would rise, multiplied by 2.8007.",
+     "template": "Taking “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, stores the chandlers left unsupplied are missing from what goes aboard, which moderately cuts the chance the barque carried provisions for longer than the usual coastal run. Should it not, a stores order filled in full puts every listed item aboard, a moderate lift to the chance she sailed victualled for a passage longer than the usual coastal run."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links explain why stores might be short, but not why being free of debt or getting a full order would lead to stocking for a longer voyage."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, owners' orders for a long outer route alone make the master lay in food and water for the extra distance, a powerful push toward long-passage victualling. Should it not, orders for the ordinary coastal lane call only for the usual run's provisions, which strongly lessens any reason to stock for a longer passage.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would rise, multiplied by 5.6889; should it turn out false, they would fall, multiplied by 0.1758.",
+     "template": "Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, owners' orders for a long outer route alone make the master lay in food and water for the extra distance, a powerful push toward long-passage victualling. Should it not, orders for the ordinary coastal lane call only for the usual run's provisions, which strongly lessens any reason to stock for a longer passage."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n3",
+   "kind": "causal",
+   "description": "While “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” holds, the link is weakened. Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” holds, should “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane” hold, the outer-route orders raise the odds of long-passage stores mildly, since the quay's allowance does not follow the route and the orders no longer drive what the master lays in. Should it not, coastal-lane orders lower the odds of long-passage stores only mildly, since the quay's allowance does not follow the route and the master merely loses a small reason to add private stores.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” holds, the link is weakened. Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would rise, multiplied by 1.533; should it turn out false, they would fall, multiplied by 0.6523.",
+     "template": "While “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” holds, the link is weakened. Taking “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane”: should it turn out true, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” holds, should “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane” hold, the outer-route orders raise the odds of long-passage stores mildly, since the quay's allowance does not follow the route and the orders no longer drive what the master lays in. Should it not, coastal-lane orders lower the odds of long-passage stores only mildly, since the quay's allowance does not follow the route and the master merely loses a small reason to add private stores."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "A fixed stores allowance could by itself make long-passage stores less likely, not just weaken the effect of the sailing orders."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, chandlers wary of a master with an overdue loan give him less credit and hand over fewer goods on account, a moderate push toward a short-filled order. Should it not, a master free of overdue debt gets ordinary credit at the chandlers' counters, which moderately eases the chance his order goes out short.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise, multiplied by 2.6168; should it turn out false, they would fall, multiplied by 0.3821.",
+     "template": "Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, chandlers wary of a master with an overdue loan give him less credit and hand over fewer goods on account, a moderate push toward a short-filled order. Should it not, a master free of overdue debt gets ordinary credit at the chandlers' counters, which moderately eases the chance his order goes out short."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link assumes the chandlers know about the master's debt, but the case never says how they would."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a fire through the wharf warehouses burns the chandlers' stocks of rope, canvas and provisions, leaving them considerably short of goods to fill a full order. Should it not, with the wharf warehouses standing, the chandlers keep their usual stocks on hand, which considerably lessens the chance an order goes out short.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise, multiplied by 3.4927; should it turn out false, they would fall, multiplied by 0.2863.",
+     "template": "Taking “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a fire through the wharf warehouses burns the chandlers' stocks of rope, canvas and provisions, leaving them considerably short of goods to fill a full order. Should it not, with the wharf warehouses standing, the chandlers keep their usual stocks on hand, which considerably lessens the chance an order goes out short."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Both links out of the fire claim depend on unstated facts about where the chandlers' goods and the hulls were when the fire struck."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” holds, the link is weakened. Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” holds, should “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” hold, the chandlers, kept unaware of the overdue loan, extend credit much as usual, so the debt only slightly raises the odds that the stores order goes out short. Should it not, the master's freedom from overdue debt counts for little at the counters, since the chandlers see no debts either way, so the odds of a short-filled order ease only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” holds, the link is weakened. Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise, multiplied by 1.1123; should it turn out false, they would fall, multiplied by 0.8991.",
+     "template": "While “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” holds, the link is weakened. Taking “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed”: should it turn out true, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” holds, should “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” hold, the chandlers, kept unaware of the overdue loan, extend credit much as usual, so the debt only slightly raises the odds that the stores order goes out short. Should it not, the master's freedom from overdue debt counts for little at the counters, since the chandlers see no debts either way, so the odds of a short-filled order ease only slightly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast”: should it turn out true, the odds of “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, Silverwing indigo cast ashore tends to sell cheap in town, letting the dyeworks stock up and considerably cutting its need to order fresh indigo from a drysalter's house. Should it not, with no Silverwing indigo coming ashore, the dyeworks has no cheap salvaged dye to buy in town, a substantial push toward ordering fresh indigo from a drysalter's house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast”: should it turn out true, the odds of “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house” would fall, multiplied by 0.2524; should it turn out false, they would rise, multiplied by 3.9618.",
+     "template": "Taking “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast”: should it turn out true, the odds of “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, Silverwing indigo cast ashore tends to sell cheap in town, letting the dyeworks stock up and considerably cutting its need to order fresh indigo from a drysalter's house. Should it not, with no Silverwing indigo coming ashore, the dyeworks has no cheap salvaged dye to buy in town, a substantial push toward ordering fresh indigo from a drysalter's house."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from n12 assume washed-up indigo is sold cheaply or free for the taking, but n12's report shows the wreck bailiff holding it for the owner's claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house”: should it turn out true, the odds of “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a dyeworks order lodged with a drysalter's house gives a drysalter, a Bristol one among them, a paying buyer to ship to, a considerable spur to loading indigo onto the coasting packet for Cobble. Should it not, with no dyeworks order on a drysalter's books, a Bristol drysalter has no buyer waiting in Cobble, which substantially cuts the chance he puts indigo aboard the coasting packet.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house”: should it turn out true, the odds of “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” would rise, multiplied by 3.7984; should it turn out false, they would fall, multiplied by 0.2633.",
+     "template": "Taking “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house”: should it turn out true, the odds of “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a dyeworks order lodged with a drysalter's house gives a drysalter, a Bristol one among them, a paying buyer to ship to, a considerable spur to loading indigo onto the coasting packet for Cobble. Should it not, with no dyeworks order on a drysalter's books, a Bristol drysalter has no buyer waiting in Cobble, which substantially cuts the chance he puts indigo aboard the coasting packet."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from n10 to n11 assumes the dyeworks' order went to a Bristol drysalter, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The master of the barque Silverwing jettisoned her cargo before the storm reached her”: should it turn out true, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, cargo put over the side before the storm puts every cask in the sea and free to drift, a moderate lift to the chance some of them wash up on the coast. Should it not, casks kept in the hold reach the sea just when the storm tears them out of her, which moderately cuts the number set adrift to come ashore.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The master of the barque Silverwing jettisoned her cargo before the storm reached her”: should it turn out true, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” would rise, multiplied by 2.2646; should it turn out false, they would fall, multiplied by 0.4416.",
+     "template": "Taking “The master of the barque Silverwing jettisoned her cargo before the storm reached her”: should it turn out true, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, cargo put over the side before the storm puts every cask in the sea and free to drift, a moderate lift to the chance some of them wash up on the coast. Should it not, casks kept in the hold reach the sea just when the storm tears them out of her, which moderately cuts the number set adrift to come ashore."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The jettison should matter more than the onshore wind for whether casks reached the shore, but the numbers say the opposite."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, steady onshore winds push floating casks toward the beaches, a powerful drive carrying drifting cargo onto the Cobble coast. Should it not, without onshore winds behind them, floating casks drift wherever current and offshore breezes take them, and a large share are carried out to sea.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” would rise, multiplied by 5.2863; should it turn out false, they would fall, multiplied by 0.1892.",
+     "template": "Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, steady onshore winds push floating casks toward the beaches, a powerful drive carrying drifting cargo onto the Cobble coast. Should it not, without onshore winds behind them, floating casks drift wherever current and offshore breezes take them, and a large share are carried out to sea."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "The jettison should matter more than the onshore wind for whether casks reached the shore, but the numbers say the opposite."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast”: should it turn out true, the odds of “Cobble fishermen dyed their boats' sails blue with indigo” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, indigo casks lying free on the beaches give fishermen a dye that costs them nothing, a moderate pull toward dyeing their boats' sails blue with it. Should it not, with none of the Silverwing's indigo casks washing up along the coast, fishermen have less free dye to hand, which moderately weakens any switch to dyeing sails blue.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast”: should it turn out true, the odds of “Cobble fishermen dyed their boats' sails blue with indigo” would rise, multiplied by 2.447; should it turn out false, they would fall, multiplied by 0.4087.",
+     "template": "Taking “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast”: should it turn out true, the odds of “Cobble fishermen dyed their boats' sails blue with indigo” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, indigo casks lying free on the beaches give fishermen a dye that costs them nothing, a moderate pull toward dyeing their boats' sails blue with it. Should it not, with none of the Silverwing's indigo casks washing up along the coast, fishermen have less free dye to hand, which moderately weakens any switch to dyeing sails blue."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from n12 assume washed-up indigo is sold cheaply or free for the taking, but n12's report shows the wreck bailiff holding it for the owner's claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet”: should it turn out true, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a drysalter's indigo landed by the coasting packet sits at the packet berth until someone moves it, a substantial push toward carters hauling it to the dyeworks. Should it not, with no Bristol consignment coming in on the packet, the berth holds no indigo waiting to be moved, which considerably cuts the chance carters haul any up.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet”: should it turn out true, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” would rise, multiplied by 3.7091; should it turn out false, they would fall, multiplied by 0.2696.",
+     "template": "Taking “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet”: should it turn out true, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a drysalter's indigo landed by the coasting packet sits at the packet berth until someone moves it, a substantial push toward carters hauling it to the dyeworks. Should it not, with no Bristol consignment coming in on the packet, the berth holds no indigo waiting to be moved, which considerably cuts the chance carters haul any up."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "While “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” holds, the link is weakened. Taking “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet”: should it turn out true, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” holds, should “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” hold, the packet would mostly carry that indigo on upriver to the dyeworks' own wharf instead of leaving it at the berth, so it gives only a mild push toward carters hauling a load. Should it not, the missing consignment takes away little carting work, since such indigo would mostly have gone on upriver by water anyway, so the odds of a haul drop only mildly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” holds, the link is weakened. Taking “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet”: should it turn out true, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” would rise, multiplied by 1.9208; should it turn out false, they would fall, multiplied by 0.5206.",
+     "template": "While “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” holds, the link is weakened. Taking “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet”: should it turn out true, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” holds, should “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” hold, the packet would mostly carry that indigo on upriver to the dyeworks' own wharf instead of leaving it at the berth, so it gives only a mild push toward carters hauling a load. Should it not, the missing consignment takes away little carting work, since such indigo would mostly have gone on upriver by water anyway, so the odds of a haul drop only mildly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “The river navigation company dredged the river channel up to the Cobble dyeworks' riverside wharf”: should it turn out true, the odds of “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a channel dredged up to the dyeworks' wharf lets the packet owners' laden craft reach it from the river without grounding, a moderate push toward their carrying Bristol drysalters' consignments on upriver. Should it not, with the river channel left undredged up to the dyeworks' wharf, laden river craft risk grounding on the upriver stretch, which moderately discourages the packet's owners from carrying Bristol drysalters' consignments that far.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The river navigation company dredged the river channel up to the Cobble dyeworks' riverside wharf”: should it turn out true, the odds of “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” would rise, multiplied by 3.4592; should it turn out false, they would fall, multiplied by 0.2891.",
+     "template": "Taking “The river navigation company dredged the river channel up to the Cobble dyeworks' riverside wharf”: should it turn out true, the odds of “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a channel dredged up to the dyeworks' wharf lets the packet owners' laden craft reach it from the river without grounding, a moderate push toward their carrying Bristol drysalters' consignments on upriver. Should it not, with the river channel left undredged up to the dyeworks' wharf, laden river craft risk grounding on the upriver stretch, which moderately discourages the packet's owners from carrying Bristol drysalters' consignments that far."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The master of the barque Silverwing jettisoned her cargo before the storm reached her”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a hold emptied of its casks leaves the barque riding light and high, so she rolls quick and hard in a swell, a moderate strain toward snapping her topmasts. Should it not, a barque that kept her casks until the storm loses at most what the sea tears out, keeping more weight low and moderately easing the roll that carries topmasts away.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The master of the barque Silverwing jettisoned her cargo before the storm reached her”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise, multiplied by 2.2545; should it turn out false, they would fall, multiplied by 0.4435.",
+     "template": "Taking “The master of the barque Silverwing jettisoned her cargo before the storm reached her”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a hold emptied of its casks leaves the barque riding light and high, so she rolls quick and hard in a swell, a moderate strain toward snapping her topmasts. Should it not, a barque that kept her casks until the storm loses at most what the sea tears out, keeping more weight low and moderately easing the roll that carries topmasts away."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, strong winds blowing on after the storm keep the sea heaped up and press on the rigging, a substantial load on topmasts already worked by the gale. Should it not, with the wind dropping once the storm passed, the swell eases and the rigging slackens, which considerably lessens the strain that brings topmasts down.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise, multiplied by 4.4682; should it turn out false, they would fall, multiplied by 0.2238.",
+     "template": "Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, strong winds blowing on after the storm keep the sea heaped up and press on the rigging, a substantial load on topmasts already worked by the gale. Should it not, with the wind dropping once the storm passed, the swell eases and the rigging slackens, which considerably lessens the strain that brings topmasts down."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "While “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” holds, the link is weakened. Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” holds, should “Strong onshore winds blew along the Cobble coast after the storm had passed over it” hold, the headland screens most of that onshore wind, so it adds little to the swell or the strain on her rigging, making the loss of her topmasts slightly more likely. Should it not, the dropping wind changes little in her berth under the headland, where onshore wind was screened from her, so the loss of her topmasts becomes only slightly less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” holds, the link is weakened. Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise, multiplied by 1.3303; should it turn out false, they would fall, multiplied by 0.7517.",
+     "template": "While “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” holds, the link is weakened. Taking “Strong onshore winds blew along the Cobble coast after the storm had passed over it”: should it turn out true, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” holds, should “Strong onshore winds blew along the Cobble coast after the storm had passed over it” hold, the headland screens most of that onshore wind, so it adds little to the swell or the strain on her rigging, making the loss of her topmasts slightly more likely. Should it not, the dropping wind changes little in her berth under the headland, where onshore wind was screened from her, so the loss of her topmasts becomes only slightly less likely."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” rise by a weak factor. Given this, the master's own words point to a debt pressing on him, but a man asking a landlady for credit may give any excuse, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” rise, multiplied by 1.4406.",
+     "template": "Given the report on file, the odds of “The Silverwing's master owed a Cobble Quay moneylender a loan that had fallen due before the barque sailed” rise by a weak factor.",
+     "fuzzy": "Given this, the master's own words point to a debt pressing on him, but a man asking a landlady for credit may give any excuse, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” rise by a faint factor. Given this, masters selling mortgaged vessels fits their main lender calling in his loans, but slack trade or private debts could prompt such sales, so the odds rise only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” rise, multiplied by 1.2752.",
+     "template": "Given the report on file, the odds of “A Cobble Quay moneylender who carried most of the loans made to the quay's coasting masters called in the loans he had out” rise by a faint factor.",
+     "fuzzy": "Given this, masters selling mortgaged vessels fits their main lender calling in his loans, but slack trade or private debts could prompt such sales, so the odds rise only slightly."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The shipbroker's book for n2 also hints that quay debts were common knowledge, which works against n7 without any link in the model."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” rise by a dramatic factor. Given this, a signed delivery book kept for payment is seldom wrong, and a master rarely gives up cargo room and deck space to so much water for a short run, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” rise, multiplied by 11.2264.",
+     "template": "Given the report on file, the odds of “The Silverwing sailed with provisions laid in for a passage longer than the usual coastal run” rise by a dramatic factor.",
+     "fuzzy": "Given this, a signed delivery book kept for payment is seldom wrong, and a master rarely gives up cargo room and deck space to so much water for a short run, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The prose has a numeric multiple and a few unexplained trade terms."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     },
+     {
+      "id": "I14",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A handful of old trade terms go unexplained, which may slow a lay reader."
+     },
+     {
+      "id": "I17",
+      "kind": "insinuation",
+      "status": "disputed",
+      "summary": "Extra provisions for a long voyage can read as the master preparing his fraud, which links the claim to the hypothesis in a way the model does not draw."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it” fall by a substantial factor. Given this, the claim's odds fall substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it” fall, multiplied by 0.2471.",
+     "template": "Given the report on file, the odds of “A fire swept through the Cobble Quay coasting wharf and the warehouses standing along it” fall by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds fall substantially."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” rise by a overwhelming factor. Given this, a keeper's book that charges every coasting hull a mooring due under a cited clause of the rules points to a binding standing order, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” rise, multiplied by 20.1505.",
+     "template": "Given the report on file, the odds of “Cobble Quay's harbour rules required coasting hulls to lie overnight at moorings out in the stream, off the coasting wharf” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a keeper's book that charges every coasting hull a mooring due under a cited clause of the rules points to a binding standing order, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” fall by a moderate factor. Given this, the claim's odds fall moderately, since a mate signing for stores would usually note any shortfall, though a busy mate may leave that column unfilled.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” fall, multiplied by 0.4603.",
+     "template": "Given the report on file, the odds of “The Cobble Quay chandlers filled the Silverwing's stores order in part, leaving some of the listed stores unsupplied” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately, since a mate signing for stores would usually note any shortfall, though a busy mate may leave that column unfilled."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” rise by a faint factor. Given this, a form that hides names and sums from sight raises the claim's odds faintly, since tradesmen could still hear of a borrower's debts through quay talk or from lenders.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” rise, multiplied by 1.1176.",
+     "template": "Given the report on file, the odds of “Cobble Quay's custom of sealed debt bonds kept a borrower's debts hidden from the quay's tradesmen, the Cobble Quay chandlers among them” rise by a faint factor.",
+     "fuzzy": "Given this, a form that hides names and sums from sight raises the claim's odds faintly, since tradesmen could still hear of a borrower's debts through quay talk or from lenders."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The shipbroker's book for n2 also hints that quay debts were common knowledge, which works against n7 without any link in the model."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane” rise by a weak factor. Given this, a seaward heading with no companion fits orders for the outer passage, but a master may set his own first course, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane” rise, multiplied by 2.0689.",
+     "template": "Given the report on file, the odds of “The Silverwing's owners' sailing orders sent her without a consort by the outer passage, a longer route than the coastal shipping lane” rise by a weak factor.",
+     "fuzzy": "Given this, a seaward heading with no companion fits orders for the outer passage, but a master may set his own first course, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” fall by a overwhelming factor. Given this, a standing scale that ties a barque's stores to her named route cuts against any fixed allowance, so the claim's odds fall by an overwhelming margin.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Cobble Quay's victualling custom stored each departing barque for a fixed allowance of days, whatever route her owners' sailing orders named” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a standing scale that ties a barque's stores to her named route cuts against any fixed allowance, so the claim's odds fall by an overwhelming margin."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house” rise by a dramatic factor. Given this, a bank pays advance money to a drysalter only when a buyer has bespoken goods, so this draft raises the claim's odds dramatically, with little else that could account for it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house” rise, multiplied by 15.4548.",
+     "template": "Given the report on file, the odds of “The Cobble dyeworks placed an order for a fresh supply of indigo with a drysalter's house” rise by a dramatic factor.",
+     "fuzzy": "Given this, a bank pays advance money to a drysalter only when a buyer has bespoken goods, so this draft raises the claim's odds dramatically, with little else that could account for it."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A savings bank paying a dyeworks' trade draft fits the case's period poorly."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The prose has a numeric multiple and a few unexplained trade terms."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” rise by a dramatic factor. Given this, porters' pay entries are kept to settle real work, and a drysalter paying for his own addressed chests to go aboard leaves little other account, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” rise, multiplied by 10.0441.",
+     "template": "Given the report on file, the odds of “A Bristol drysalter sent a consignment of indigo to Cobble aboard the coasting packet” rise by a dramatic factor.",
+     "fuzzy": "Given this, porters' pay entries are kept to settle real work, and a drysalter paying for his own addressed chests to go aboard leaves little other account, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The lock-keeper's toll entry also suggests goods reached the dyeworks by river, which bears on other claims in the branch on its own."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” rise by a moderate factor. Given this, the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” rise, multiplied by 3.139.",
+     "template": "Given the report on file, the odds of “Casks of indigo from the Silverwing's cargo drifted ashore along the Cobble coast” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from n12 assume washed-up indigo is sold cheaply or free for the taking, but n12's report shows the wreck bailiff holding it for the owner's claim."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Cobble fishermen dyed their boats' sails blue with indigo” fall by a weak factor. Given this, fishermen paying for the ordinary bark tan suggests they were not dyeing their sails blue, though other boats may have done so at home, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Cobble fishermen dyed their boats' sails blue with indigo” fall, multiplied by 0.6862.",
+     "template": "Given the report on file, the odds of “Cobble fishermen dyed their boats' sails blue with indigo” fall by a weak factor.",
+     "fuzzy": "Given this, fishermen paying for the ordinary bark tan suggests they were not dyeing their sails blue, though other boats may have done so at home, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” rise by a substantial factor. Given this, the weighbridge keeper's ticket considerably raises the claim's odds, though the ticket does not say where the load was picked up, so it may not have come from the packet berth.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” rise, multiplied by 4.9785.",
+     "template": "Given the report on file, the odds of “Cobble carters hauled a load of indigo from the packet berth to the Cobble dyeworks” rise by a substantial factor.",
+     "fuzzy": "Given this, the weighbridge keeper's ticket considerably raises the claim's odds, though the ticket does not say where the load was picked up, so it may not have come from the packet berth."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The lock-keeper's toll entry also suggests goods reached the dyeworks by river, which bears on other claims in the branch on its own."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” rise by a weak factor. Given this, the claim's odds rise weakly, since the owners' lighter working upriver fits such an undertaking, though it could just as well be carrying the owners' own goods or other freight.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” rise, multiplied by 1.5728.",
+     "template": "Given the report on file, the odds of “The coasting packet's owners undertook to carry consignments from Bristol drysalters on upriver to the Cobble dyeworks' riverside wharf” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly, since the owners' lighter working upriver fits such an undertaking, though it could just as well be carrying the owners' own goods or other freight."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The lock-keeper's toll entry also suggests goods reached the dyeworks by river, which bears on other claims in the branch on its own."
+     },
+     {
+      "id": "I14",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A handful of old trade terms go unexplained, which may slow a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Strong onshore winds blew along the Cobble coast after the storm had passed over it” rise by a weak factor. Given this, windblown sand and high wrack fit wind blowing onto the shore, but the storm itself could have left them, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Strong onshore winds blew along the Cobble coast after the storm had passed over it” rise, multiplied by 1.9576.",
+     "template": "Given the report on file, the odds of “Strong onshore winds blew along the Cobble coast after the storm had passed over it” rise by a weak factor.",
+     "fuzzy": "Given this, windblown sand and high wrack fit wind blowing onto the shore, but the storm itself could have left them, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” rise by a weak factor. Given this, new topmasts show she lost or sprung her upper spars, but a storm's blow could do that as readily as a later swell, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” rise, multiplied by 1.469.",
+     "template": "Given the report on file, the odds of “The Silverwing rolled her topmasts over the side in the swell that ran after the storm had passed” rise by a weak factor.",
+     "fuzzy": "Given this, new topmasts show she lost or sprung her upper spars, but a storm's blow could do that as readily as a later swell, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” rise by a weak factor. Given this, the keeper's entry fits the Silverwing lying there in the headland's lee, but the unnamed barque could be another vessel taking shelter, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” rise, multiplied by 1.3955.",
+     "template": "Given the report on file, the odds of “Once the storm had passed, the Silverwing lay under the lee of Cobble Head, where the headland screened her from winds blowing onto the coast, though the swell still ran in round it” rise by a weak factor.",
+     "fuzzy": "Given this, the keeper's entry fits the Silverwing lying there in the headland's lee, but the unnamed barque could be another vessel taking shelter, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The river navigation company dredged the river channel up to the Cobble dyeworks' riverside wharf” fall by a moderate factor. Given this, a channel that barges still ground on below the wharf counts moderately against its having been dredged that far, though silt can build up again after dredging, so the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The river navigation company dredged the river channel up to the Cobble dyeworks' riverside wharf” fall, multiplied by 0.4548.",
+     "template": "Given the report on file, the odds of “The river navigation company dredged the river channel up to the Cobble dyeworks' riverside wharf” fall by a moderate factor.",
+     "fuzzy": "Given this, a channel that barges still ground on below the wharf counts moderately against its having been dredged that far, though silt can build up again after dredging, so the claim's odds fall moderately."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Old trade terms like drysalter, wharfinger and water-hoy are never explained."
+     },
+     {
+      "id": "I14",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A handful of old trade terms go unexplained, which may slow a lay reader."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n8"
+    ],
+    "baseline": 0.07753862801203534,
+    "weights": {
+     "n1": 2.658181965042295,
+     "n8": 4.409867955326833
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.4634753439078538,
+    "weights": {
+     "n2": 3.9734256910821237
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n5"
+    ],
+    "baseline": 0.4044643897832354,
+    "weights": {
+     "n4": 4.4921836197902785,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n4",
+      "weight_when_gated": 0.47141898269266963
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n6",
+     "n8",
+     "n9"
+    ],
+    "baseline": 0.10776914183780331,
+    "weights": {
+     "n1": -2.396687491651191,
+     "n6": -2.9715718273543636,
+     "n8": 5.016302257178611,
+     "n9": 0.0
+    },
+    "gates": [
+     {
+      "source": "n9",
+      "modulates": "n8",
+      "weight_when_gated": 1.232659096927733
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6608152905385037,
+     0.33918470946149626
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8186513916408296,
+     0.1813486083591704
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n4",
+     "n7"
+    ],
+    "baseline": 0.3193108594093219,
+    "weights": {
+     "n1": 2.7756336031401654,
+     "n4": 3.608690904776732,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n1",
+      "weight_when_gated": 0.3069838888627373
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4151198057505828,
+     0.5848801942494172
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4078128175384931,
+     0.5921871824615069
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4520892110589674,
+     0.5479107889410326
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.4093328121896312,
+    "weights": {
+     "n12": -3.972295565776841
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.33107512806008077,
+    "weights": {
+     "n10": 3.8507709387931106
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n16"
+    ],
+    "baseline": 0.35390444535555154,
+    "weights": {
+     "n0": 2.3585270528900506,
+     "n16": 4.804526570012952
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.34317270473833394,
+    "weights": {
+     "n12": 2.5820033358403576
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11",
+     "n15"
+    ],
+    "baseline": 0.3491472497566134,
+    "weights": {
+     "n11": 3.782145691663227,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n11",
+      "weight_when_gated": 1.8834000035443343
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n19"
+    ],
+    "baseline": 0.3270184876976343,
+    "weights": {
+     "n19": 3.5809124209936103
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8933702080456585,
+     0.10662979195434155
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n16",
+     "n18"
+    ],
+    "baseline": 0.41967929561454775,
+    "weights": {
+     "n0": 2.3456774033340553,
+     "n16": 4.319394451950276,
+     "n18": 0.0
+    },
+    "gates": [
+     {
+      "source": "n18",
+      "modulates": "n16",
+      "weight_when_gated": 0.8234162546267169
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5089469924496602,
+     0.49105300755033976
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7888626135514438,
+     0.21113738644855615
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8824459477190688,
+      0.11755405228093115
+     ],
+     [
+      0.8306532951228683,
+      0.16934670487713166
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.6875263761823394,
+      0.31247362381766064
+     ],
+     [
+      0.6015449601414765,
+      0.3984550398585235
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9118147582497823,
+      0.08818524175021773
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9433210501599496,
+      0.0566789498400504
+     ],
+     [
+      0.985992524328863,
+      0.014007475671137078
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9508697692760119,
+      0.049130230723988116
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.8560148663308434,
+      0.14398513366915652
+     ],
+     [
+      0.9337228068015047,
+      0.06627719319849538
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.6516942707045563,
+      0.3483057292954437
+     ],
+     [
+      0.6107420362133719,
+      0.38925796378662814
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9451608421543248,
+      0.05483915784567521
+     ],
+     [
+      0.8865454256205911,
+      0.11345457437940884
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.6863147041265467,
+      0.31368529587345323
+     ],
+     [
+      0.9937262940825309,
+      0.006273705917469066
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9359421616415233,
+      0.06405783835847671
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9014347530692978,
+      0.09856524693070219
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8734692525968933,
+      0.12653074740310669
+     ],
+     [
+      0.6028153007548529,
+      0.3971846992451471
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9247634352298213,
+      0.07523656477017875
+     ],
+     [
+      0.9483735640393344,
+      0.051626435960665656
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.80114392276271,
+      0.1988560772372901
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.8137087287787402,
+      0.18629127122125974
+     ],
+     [
+      0.7069936783350959,
+      0.2930063216649041
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9141534433978167,
+      0.08584655660218328
+     ],
+     [
+      0.8319494708977672,
+      0.16805052910223287
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9289897758918724,
+      0.07101022410812766
+     ],
+     [
+      0.895685553000779,
+      0.10431444699922093
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8366503800250229,
+      0.1633496199749771
+     ],
+     [
+      0.7720471481534108,
+      0.22795285184658914
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.837934947308876,
+      0.1620650526911241
+     ],
+     [
+      0.9262986529219522,
+      0.07370134707804772
+     ]
+    ]
+   }
+  }
+ ]
+}

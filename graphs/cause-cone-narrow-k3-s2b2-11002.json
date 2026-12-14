@@ -1,0 +1,2136 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11002",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11002,
+  "spec": {
+   "structures": [
+    {
+     "n": 3,
+     "m": 0,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.6333333333333333,
+    0.6466666666666666
+   ],
+   "target_A": [
+    0.275,
+    0.3625
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "A buyer's surveyor at Wrenfold Manor asks whether the lights and footsteps that drove out three tenants were staged by the steward, who is paid while the house stands empty and has bid for its farms.",
+  "review": {
+   "changes": {
+    "reports_renumbered": [
+     "n17-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n7"
+     ],
+     "gates": [
+      "n7|n5->n6"
+     ],
+     "links": [
+      "n1->n4",
+      "n13->n12",
+      "n15->n14",
+      "n16->n17",
+      "n3->n0",
+      "n8->n7"
+     ],
+     "reports": [
+      "n12-ve",
+      "n15-ve",
+      "n17-ve",
+      "n4-ve",
+      "n7-ve"
+     ],
+     "starting_credences": [
+      "n7"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The haunting of Wrenfold Manor was staged by its steward",
+   "description": "This is the question in dispute. The setting: A buyer's surveyor at Wrenfold Manor asks whether the lights and footsteps that drove out three tenants were staged by the steward, who is paid while the house stands empty and has bid for its farms. Before anything else is revealed, it is likely to be true. Hauntings that empty a let country house usually turn out to be the work of whoever runs the place day to day, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: A buyer's surveyor at Wrenfold Manor asks whether the lights and footsteps that drove out three tenants were staged by the steward, who is paid while the house stands empty and has bid for its farms. Before anything else is revealed, it has a probability of 0.64 of being true.",
+     "template": "This is the question in dispute. The setting: A buyer's surveyor at Wrenfold Manor asks whether the lights and footsteps that drove out three tenants were staged by the steward, who is paid while the house stands empty and has bid for its farms. Before anything else is revealed, it is likely to be true.",
+     "fuzzy": "Hauntings that empty a let country house usually turn out to be the work of whoever runs the place day to day, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "The claim about builders working by lamplight reads as an innocent explanation for the haunting lights, though the model links it to nothing about the haunting."
+     },
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n3→n0 account only works if the steward has no keys of his own, which is a different claim (n4)."
+     },
+     {
+      "id": "I8",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "n4 (weak) read as moving n0 more than n13 (substantial): The setting already gives him a motive, so the farm-lease option adds only a little. Holding keys while tenants lived there is the main thing that would let him stage it, and without them he would struggle to get in."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Trustees of a manor of this size usually hired a new housekeeper when the old one left, because the stores and maids needed managing, which makes this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1633 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Trustees of a manor of this size usually hired a new housekeeper when the old one left, because the stores and maids needed managing, which makes this unlikely."
+    }
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Most manors were run by the owner's own agent, and the court named a receiver for only a small share of contested estates, so this starts out improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3364 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Most manors were run by the owner's own agent, and the court named a receiver for only a small share of contested estates, so this starts out improbable."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The case mixes court officers from before 1852 with a Post Office telegraph from after 1870."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Keys to an empty country house were kept by a lawyer in town about as often as by an agent or caretaker on the spot, leaving this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4854 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Keys to an empty country house were kept by a lawyer in town about as often as by an agent or caretaker on the spot, leaving this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n3→n0 account only works if the steward has no keys of his own, which is a different claim (n4)."
+     },
+     {
+      "id": "I12",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The parcels-office claim assumes the parish clerk normally held house keys, which partly gives away the standing-order claim it controls."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Once a country house was let, its keys normally passed to the tenant, and a steward holding his own set was uncommon, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3102 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Once a country house was let, its keys normally passed to the tenant, and a steward holding his own set was uncommon, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n3→n0 account only works if the steward has no keys of his own, which is a different claim (n4)."
+     },
+     {
+      "id": "I7",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The gate text on n5->n4 talks about a vacant post's keys in the very case where the post is not vacant."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely: parish clerks looked after church registers, not private houses, and trustees seldom wrote standing orders placing estate keys with them.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3677 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely: parish clerks looked after church registers, not private houses, and trustees seldom wrote standing orders placing estate keys with them."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "Builders working by lamplight in the Wrenfold estate houses looks like an innocent explanation for the ghostly lights, but the model never connects this claim to whether the steward staged the haunting."
+     },
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n5→n6 link invents a rule that keys must be returned by dusk."
+     },
+     {
+      "id": "I7",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The gate text on n5->n4 talks about a vacant post's keys in the very case where the post is not vacant."
+     },
+     {
+      "id": "I12",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The parcels-office claim assumes the parish clerk normally held house keys, which partly gives away the standing-order claim it controls."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Town builders often stopped at dusk, but indoor work on estate houses was commonly carried on by lamplight, so this kind of evening work stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4221 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Town builders often stopped at dusk, but indoor work on estate houses was commonly carried on by lamplight, so this kind of evening work stands at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "The claim about builders working by lamplight reads as an innocent explanation for the haunting lights, though the model links it to nothing about the haunting."
+     },
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "Builders working by lamplight in the Wrenfold estate houses looks like an innocent explanation for the ghostly lights, but the model never connects this claim to whether the steward staged the haunting."
+     },
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n5→n6 link invents a rule that keys must be returned by dusk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "Ludbury's builders drew the keys for their house jobs from a railway parcels office.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: owners and agents living away from their houses commonly sent keys to market-town builders by rail parcel, for collection at the parcels counter.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7047 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: owners and agents living away from their houses commonly sent keys to market-town builders by rail parcel, for collection at the parcels counter."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "Builders working by lamplight in the Wrenfold estate houses looks like an innocent explanation for the ghostly lights, but the model never connects this claim to whether the steward staged the haunting."
+     },
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n5→n6 link invents a rule that keys must be returned by dusk."
+     },
+     {
+      "id": "I12",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The parcels-office claim assumes the parish clerk normally held house keys, which partly gives away the standing-order claim it controls."
+     },
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from the branch station to the builders collecting keys by rail assumes, without saying so, that the station is near Ludbury and its builders."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "A railway branch station served the county parishes lying east of Ludbury.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Branch lines reached some country districts around a market town and bypassed others entirely, so this stands at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5027 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Branch lines reached some country districts around a market town and bypassed others entirely, so this stands at a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from the branch station to the builders collecting keys by rail assumes, without saying so, that the station is near Ludbury and its builders."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Railway companies and the Post Office chose their routes separately, and they seldom both served the same side of one market town, which leaves this unlikely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Railway companies and the Post Office chose their routes separately, and they seldom both served the same side of one market town, which leaves this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "The starting text for n9 implies that a railway and a telegraph rarely came together, a link between its two parts that the model does not contain."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "A Post Office telegraph line ran out of Ludbury along the eastern turnpike road.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Post Office wires leaving a market town were strung along some main roads and not along others, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5761 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Post Office wires leaving a market town were strung along some main roads and not along others, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The case mixes court officers from before 1852 with a Post Office telegraph from after 1870."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Ludbury eastern turnpike trust cut back the hedges along the eastern turnpike road out of Ludbury.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is an even chance: some turnpike trusts paid men to cut back roadside hedges, while others left that work to the farmers whose fields bordered the road.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5845 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is an even chance: some turnpike trusts paid men to cut back roadside hedges, while others left that work to the farmers whose fields bordered the road."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "Turnpike trusts appear in two unconnected branches."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The steward bought in a flock of breeding ewes for the Wrenfold home farms.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Stewards of country estates routinely bought in breeding stock to keep the home farms working, and ewes were among the commonest purchases, so this is probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6692 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Stewards of country estates routinely bought in breeding stock to keep the home farms working, and ewes were among the commonest purchases, so this is probable."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The case never says the county bank was the steward's lender, though the gate on his ewe purchase depends on it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This starts at an even chance: some estates gave their steward first refusal on the home farms on easy terms, while many others let them only by open tender.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4027 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This starts at an even chance: some estates gave their steward first refusal on the home farms on easy terms, while many others let them only by open tender."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The case never says the county bank was the steward's lender, though the gate on his ewe purchase depends on it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The county agricultural bank refused to take a farm lease option as security for its livestock loans.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. A refusal like this is likely: country banks lending on livestock wanted deeds, the stock itself or a sound guarantor, and seldom counted a bare lease option as security.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6359 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "A refusal like this is likely: country banks lending on livestock wanted deeds, the stock itself or a sound guarantor, and seldom counted a bare lease option as security."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The case never says the county bank was the steward's lender, though the gate on his ewe purchase depends on it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The county agricultural bank had written off heavy losses on loans to graziers who held no lease on the land they stocked.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some county banks lent freely to graziers stocking grass they did not lease and suffered for it, while others refused such borrowers; this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5259 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some county banks lent freely to graziers stocking grass they did not lease and suffered for it, while others refused such borrowers; this is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Falls in the hunting field were common, but this kind of lasting lameness was rare in a man still fit to run an estate, which places it among the unlikely cases.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3534 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Falls in the hunting field were common, but this kind of lasting lameness was rare in a man still fit to run an estate, which places it among the unlikely cases."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "A crippled leg reads as a stronger reason to drive a trap than the weak number allows, set against the substantial lanes link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Estate stewards mostly rode their farm rounds on horseback and kept a trap for market errands, so a steward doing this is the unlikely case.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1784 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Estate stewards mostly rode their farm rounds on horseback and kept a trap for market errands, so a steward doing this is the unlikely case."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The broad-tyre gate assumes the steward's trap was shod by the Ashby wheelwright, which the case never says."
+     },
+     {
+      "id": "I9",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "A crippled leg reads as a stronger reason to drive a trap than the weak number allows, set against the substantial lanes link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Estates of this standing usually laid stone or gravel on the lanes their carts used, and wholly unsurfaced clay tracks were the exception, making this probably not the case.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3539 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Estates of this standing usually laid stone or gravel on the lanes their carts used, and wholly unsurfaced clay tracks were the exception, making this probably not the case."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "A crippled leg reads as a stronger reason to drive a trap than the weak number allows, set against the substantial lanes link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Village wheelwrights split on this: some shod light traps with broad iron to suit turnpike rules, while others kept to narrow tyres, so it starts evenly balanced.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5108 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Village wheelwrights split on this: some shod light traps with broad iron to suit turnpike rules, while others kept to narrow tyres, so it starts evenly balanced."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The broad-tyre gate assumes the steward's trap was shod by the Ashby wheelwright, which the case never says."
+     },
+     {
+      "id": "I11",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "Turnpike trusts appear in two unconnected branches."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Thornby grocer's account book closes the Wrenfold estate housekeeper's household account when she retired, and opens no later account in any Wrenfold housekeeper's name.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Chancery Masters' roll of receivers' recognizances, where every court-appointed receiver enters his surety bond before acting, holds no bond entered for the rents of Wrenfold Manor.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Bramcote auctioneers' viewing diary has their clerk going to a Kingsmere solicitor's office and signing a slip before he was handed Wrenfold Manor's front and garden door keys.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Hollinbrook locksmith's order book shows Wrenfold Manor's door locks changed at each new letting, with no new key cut for or signed for by the steward.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Ludbury churchwardens' yearly inventory of the vestry chest lists parish plate, registers and the church's own keys, but no keys from any Wrenfold estate post.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Ludbury chandler's delivery ledger charges Ludbury builders for lamp oil and wicks carried out to Wrenfold estate houses, each winter entry marked \"for evening work on site\".",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Ludbury carter's daybook charges several Ludbury builders for fetching sealed packets marked \"house keys\" from a railway parcels office before their house jobs began.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Fenwick seed merchant's invoice book bills farmers in several county parishes east of Ludbury for seed sacks sent \"carriage paid by rail, to await collection at the branch station\".",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Mortlake fish salesmen's order book enters orders from dealers on Ludbury's eastern side placed and confirmed the same morning, each marked \"sent off today, delivered by evening\".",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Ludbury timber yard's sales book bills the Post Office engineers for tarred poles and crossarms, delivered in lots at milestones along the eastern turnpike road out of Ludbury.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Ludbury hurdle-maker's purchase book pays the Ludbury eastern turnpike trust's roadmen for loads of cut hazel and thorn brush, collected from the verges of the eastern turnpike road.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Pelham Cross sheep-dip maker's sales ledger charges the Wrenfold steward for casks of dip and for the marking dye put on rams at mating time, sent by carrier to the Wrenfold home farms.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Hadleigh stamp office's register of stamped deeds lists no lease, option or rent agreement for the Wrenfold home farms entered in the steward's name.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Dunmere land agents' letter book copies several clients' livestock loan applications to the county agricultural bank, each returned with its lease option papers enclosed and a request for a guarantor instead.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Stowbridge auditors' certified accounts of the county agricultural bank show its reserve fund more than halved, each defaulted grazing loan noted \"stock kept on grass rented by the season\".",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Hexley bonesetter's casebook records setting the Wrenfold steward's broken thigh after a fall in the hunting field, with a later note that the knee healed stiff and would not bend.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Marlow coachbuilder's repair book bills the Wrenfold steward for steady repairs to the steward's pony trap, and for a loan trap and pony sent out whenever it was in the shop.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Sedgecombe drainage contractor's job book records his men cutting side ditches along the Wrenfold estate farm lanes, each entry noted \"heavy clay to full depth, no stone bed met.\".",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Corley iron merchant's sales ledger bills the Ashby wheelwright for repeated lots of broad tyre bar, each lot entered \"for pony traps, cut to turnpike width.\".",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n2",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a court-appointed receiver answers to Chancery for every quarter's lost rent, so he looks hard at why tenants leave, a moderate check on the steward staging a haunting. Should it not, with no receiver accountable to the court for the rents, the steward's handling of departing tenants goes unquestioned, moderately easing the way to staging lights and footsteps.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall, multiplied by 0.4158; should it turn out false, they would rise, multiplied by 2.4051.",
+     "template": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a court-appointed receiver answers to Chancery for every quarter's lost rent, so he looks hard at why tenants leave, a moderate check on the steward staging a haunting. Should it not, with no receiver accountable to the court for the rents, the steward's handling of departing tenants goes unquestioned, moderately easing the way to staging lights and footsteps."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a signed docket for every issue of the outer-door keys gives a record of who had entry to set any night lights against, so staging them risks being traced, a moderate deterrent. Should it not, with no signed docket recording who drew the outer-door keys, staged lights and footsteps could not be traced through any key record, moderately lowering the steward's risk in staging them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall, multiplied by 0.3713; should it turn out false, they would rise, multiplied by 2.6934.",
+     "template": "Taking “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a signed docket for every issue of the outer-door keys gives a record of who had entry to set any night lights against, so staging them risks being traced, a moderate deterrent. Should it not, with no signed docket recording who drew the outer-door keys, staged lights and footsteps could not be traced through any key record, moderately lowering the steward's risk in staging them."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n3→n0 account only works if the steward has no keys of his own, which is a different claim (n4)."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a steward with his own keys could get into the house at night unseen, which mildly eases the way to staging lights and footsteps. Should it not, without keys of his own the steward would have to find another way in past the tenants, a mild obstacle to staging the haunting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would rise, multiplied by 2.0084; should it turn out false, they would fall, multiplied by 0.4979.",
+     "template": "Taking “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a steward with his own keys could get into the house at night unseen, which mildly eases the way to staging lights and footsteps. Should it not, without keys of his own the steward would have to find another way in past the tenants, a mild obstacle to staging the haunting."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "n4 (weak) read as moving n0 more than n13 (substantial): The setting already gives him a motive, so the farm-lease option adds only a little. Holding keys while tenants lived there is the main thing that would let him stage it, and without them he would struggle to get in."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, every month the manor stood empty cut the rent the steward would pay for the farms, a considerable spur to frightening tenants out with staged lights and footsteps. Should it not, with no farm lease waiting to cheapen as the house emptied, the steward stood to gain far less from driving tenants out, substantially weakening any motive to stage a haunting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would rise, multiplied by 4.0005; should it turn out false, they would fall, multiplied by 0.25.",
+     "template": "Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, every month the manor stood empty cut the rent the steward would pay for the farms, a considerable spur to frightening tenants out with staged lights and footsteps. Should it not, with no farm lease waiting to cheapen as the house emptied, the steward stood to gain far less from driving tenants out, substantially weakening any motive to stage a haunting."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "n4 (weak) read as moving n0 more than n13 (substantial): The setting already gives him a motive, so the farm-lease option adds only a little. Holding keys while tenants lived there is the main thing that would let him stage it, and without them he would struggle to get in."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a man who cannot manage stairs or ladders is hard put to carry lights through upper rooms or tread the floors at night, a considerable bar to staging the haunting. Should it not, a steward sound in both legs could climb stairs and ladders freely, carrying lamps through upper rooms and pacing the floors at night, which considerably opens the way to staging the haunting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall, multiplied by 0.2509; should it turn out false, they would rise, multiplied by 3.9849.",
+     "template": "Taking “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders”: should it turn out true, the odds of “The haunting of Wrenfold Manor was staged by its steward” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a man who cannot manage stairs or ladders is hard put to carry lights through upper rooms or tread the floors at night, a considerable bar to staging the haunting. Should it not, a steward sound in both legs could climb stairs and ladders freely, carrying lamps through upper rooms and pacing the floors at night, which considerably opens the way to staging the haunting."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a receiver bound by the court to keep the manor in lettable order presses the trustees to pay for proper upkeep, a considerable push against leaving the housekeeper's post empty. Should it not, without a court receiver overseeing the estate's upkeep, the trustees can save a housekeeper's wages unchallenged, substantially raising the chance they left the post unfilled.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” would fall, multiplied by 0.2757; should it turn out false, they would rise, multiplied by 3.6267.",
+     "template": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a receiver bound by the court to keep the manor in lettable order presses the trustees to pay for proper upkeep, a considerable push against leaving the housekeeper's post empty. Should it not, without a court receiver overseeing the estate's upkeep, the trustees can save a housekeeper's wages unchallenged, substantially raising the chance they left the post unfilled."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a Kingsmere solicitor managing the manor's rents for the court tends to keep its door keys under his own control, mildly favouring a strongroom and signed docket. Should it not, with no Kingsmere solicitor acting as receiver, the manor's door keys have less reason to sit in such a strongroom under docket, a mild pull away from that arrangement.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket” would rise, multiplied by 2.0331; should it turn out false, they would fall, multiplied by 0.4919.",
+     "template": "Taking “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor”: should it turn out true, the odds of “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a Kingsmere solicitor managing the manor's rents for the court tends to keep its door keys under his own control, mildly favouring a strongroom and signed docket. Should it not, with no Kingsmere solicitor acting as receiver, the manor's door keys have less reason to sit in such a strongroom under docket, a mild pull away from that arrangement."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no housekeeper to hold her keys to the trustees' locked stores and rooms, those keys are apt to pass into the steward's keeping, moderately raising the chance he kept a set at his cottage. Should it not, a housekeeper in post would hold her own keys to the trustees' locked stores and rooms, giving the steward moderately less cause to keep a set at home.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would rise, multiplied by 2.1836; should it turn out false, they would fall, multiplied by 0.458.",
+     "template": "Taking “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no housekeeper to hold her keys to the trustees' locked stores and rooms, those keys are apt to pass into the steward's keeping, moderately raising the chance he kept a set at his cottage. Should it not, a housekeeper in post would hold her own keys to the trustees' locked stores and rooms, giving the steward moderately less cause to keep a set at home."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, keys signed out from a solicitor's strongroom are expected back, so the steward keeping a set at his cottage becomes moderately less likely. Should it not, with no strongroom or docket governing the door keys, nothing stops the steward taking a set home, which moderately raises the chance he kept one.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would fall, multiplied by 0.3581; should it turn out false, they would rise, multiplied by 2.7923.",
+     "template": "Taking “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, keys signed out from a solicitor's strongroom are expected back, so the steward keeping a set at his cottage becomes moderately less likely. Should it not, with no strongroom or docket governing the door keys, nothing stops the steward taking a set home, which moderately raises the chance he kept one."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds, the link is weakened. Taking “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds, should “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” hold, the household keys go to the parish clerk, so the steward's added daily care gives him a slight extra reason, mostly for convenience, to keep his own set at his cottage. Should it not, a housekeeper in post would relieve the steward of daily care that, with the clerk holding the vacant post's keys, gave him little call for his own set, so the chance falls slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds, the link is weakened. Taking “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would rise, multiplied by 1.0247; should it turn out false, they would fall, multiplied by 0.9759.",
+     "template": "While “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds, the link is weakened. Taking “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired”: should it turn out true, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds, should “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” hold, the household keys go to the parish clerk, so the steward's added daily care gives him a slight extra reason, mostly for convenience, to keep his own set at his cottage. Should it not, a housekeeper in post would relieve the steward of daily care that, with the clerk holding the vacant post's keys, gave him little call for his own set, so the chance falls slightly."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The gate text on n5->n4 talks about a vacant post's keys in the very case where the post is not vacant."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping”: should it turn out true, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” would fall by a substantial factor; should it turn out false, they would be unchanged. Should the cause hold, keys held by a parish clerk are handed out in his working hours and called back by dusk, which substantially cuts into builders staying on indoors by lamplight. Should it not, without that standing order the builders' access to the houses after dark is neither helped nor hindered, so the odds of evening work stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping”: should it turn out true, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” would fall, multiplied by 0.2267; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping”: should it turn out true, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” would fall by a substantial factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, keys held by a parish clerk are handed out in his working hours and called back by dusk, which substantially cuts into builders staying on indoors by lamplight. Should it not, without that standing order the builders' access to the houses after dark is neither helped nor hindered, so the odds of evening work stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "Builders working by lamplight in the Wrenfold estate houses looks like an innocent explanation for the ghostly lights, but the model never connects this claim to whether the steward staged the haunting."
+     },
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n5→n6 link invents a rule that keys must be returned by dusk."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “Ludbury's builders drew the keys for their house jobs from a railway parcels office” holds, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” are unchanged whether or not “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds. While “Ludbury's builders drew the keys for their house jobs from a railway parcels office” holds, should “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” hold, the clerk's hours and dusk recall do not reach builders who collect their keys at the parcels office, so the odds of lamplit evening work stay where they are. Should it not, the builders still draw their keys from the parcels office as before, so the missing standing order changes nothing and the odds of evening work stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Ludbury's builders drew the keys for their house jobs from a railway parcels office” holds, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” are unchanged, multiplied by 1, whether or not “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds.",
+     "template": "While “Ludbury's builders drew the keys for their house jobs from a railway parcels office” holds, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” are unchanged whether or not “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” holds.",
+     "fuzzy": "While “Ludbury's builders drew the keys for their house jobs from a railway parcels office” holds, should “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” hold, the clerk's hours and dusk recall do not reach builders who collect their keys at the parcels office, so the odds of lamplit evening work stay where they are. Should it not, the builders still draw their keys from the parcels office as before, so the missing standing order changes nothing and the odds of evening work stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "Builders working by lamplight in the Wrenfold estate houses looks like an innocent explanation for the ghostly lights, but the model never connects this claim to whether the steward staged the haunting."
+     },
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The n5→n6 link invents a rule that keys must be returned by dusk."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “A railway branch station served the county parishes lying east of Ludbury”: should it turn out true, the odds of “Ludbury's builders drew the keys for their house jobs from a railway parcels office” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a branch station serving the parishes east of Ludbury puts a railway parcels counter within reach of Ludbury's builders, where owners can send house keys for collection, moderately favouring it. Should it not, without that branch station, Ludbury's builders lack a railway parcels counter within easy reach where keys sent by rail could wait, moderately lessening the chance they collect keys there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A railway branch station served the county parishes lying east of Ludbury”: should it turn out true, the odds of “Ludbury's builders drew the keys for their house jobs from a railway parcels office” would rise, multiplied by 2.449; should it turn out false, they would fall, multiplied by 0.4083.",
+     "template": "Taking “A railway branch station served the county parishes lying east of Ludbury”: should it turn out true, the odds of “Ludbury's builders drew the keys for their house jobs from a railway parcels office” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a branch station serving the parishes east of Ludbury puts a railway parcels counter within reach of Ludbury's builders, where owners can send house keys for collection, moderately favouring it. Should it not, without that branch station, Ludbury's builders lack a railway parcels counter within easy reach where keys sent by rail could wait, moderately lessening the chance they collect keys there."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from the branch station to the builders collecting keys by rail assumes, without saying so, that the station is near Ludbury and its builders."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n9",
+   "kind": "constitutive",
+   "description": "“A railway branch station served the county parishes lying east of Ludbury” is required for “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road”: that claim cannot hold without it, and it does not by itself make that claim true. Ludbury's eastern side could not have had the links claimed for it unless a railway branch station served the county parishes lying east of Ludbury.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“A railway branch station served the county parishes lying east of Ludbury” is required for “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“A railway branch station served the county parishes lying east of Ludbury” is required for “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "Ludbury's eastern side could not have had the links claimed for it unless a railway branch station served the county parishes lying east of Ludbury."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "constitutive",
+   "description": "“A Post Office telegraph line ran out of Ludbury along the eastern turnpike road” is required for “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road”: that claim cannot hold without it, and it does not by itself make that claim true. Ludbury's eastern side could not have had the links claimed for it unless a Post Office telegraph line ran out of Ludbury along the eastern turnpike road.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“A Post Office telegraph line ran out of Ludbury along the eastern turnpike road” is required for “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“A Post Office telegraph line ran out of Ludbury along the eastern turnpike road” is required for “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "Ludbury's eastern side could not have had the links claimed for it unless a Post Office telegraph line ran out of Ludbury along the eastern turnpike road."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “A Post Office telegraph line ran out of Ludbury along the eastern turnpike road”: should it turn out true, the odds of “The Ludbury eastern turnpike trust cut back the hedges along the eastern turnpike road out of Ludbury” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, wires strung on poles beside the road foul on overgrown hedgerows, so linemen press the trust to trim them back, a considerable push toward cutting. Should it not, with no wires along the verge to keep clear, the trust has little call to spend on hedge cutting, substantially lessening the chance it was done.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A Post Office telegraph line ran out of Ludbury along the eastern turnpike road”: should it turn out true, the odds of “The Ludbury eastern turnpike trust cut back the hedges along the eastern turnpike road out of Ludbury” would rise, multiplied by 4.3752; should it turn out false, they would fall, multiplied by 0.2286.",
+     "template": "Taking “A Post Office telegraph line ran out of Ludbury along the eastern turnpike road”: should it turn out true, the odds of “The Ludbury eastern turnpike trust cut back the hedges along the eastern turnpike road out of Ludbury” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, wires strung on poles beside the road foul on overgrown hedgerows, so linemen press the trust to trim them back, a considerable push toward cutting. Should it not, with no wires along the verge to keep clear, the trust has little call to spend on hedge cutting, substantially lessening the chance it was done."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a steward holding a cheapening lease option on the home farms can borrow against it to buy breeding ewes ahead of taking them on, a considerable spur. Should it not, without the option he has no lease right to raise money on, so the estate's ordinary needs alone drive a ewe purchase, substantially lessening its likelihood.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” would rise, multiplied by 4.5717; should it turn out false, they would fall, multiplied by 0.2187.",
+     "template": "Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a steward holding a cheapening lease option on the home farms can borrow against it to buy breeding ewes ahead of taking them on, a considerable spur. Should it not, without the option he has no lease right to raise money on, so the estate's ordinary needs alone drive a ewe purchase, substantially lessening its likelihood."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The case never says the county bank was the steward's lender, though the gate on his ewe purchase depends on it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n12",
+   "kind": "causal",
+   "description": "While “The county agricultural bank refused to take a farm lease option as security for its livestock loans” holds, the link is weakened. Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The county agricultural bank refused to take a farm lease option as security for its livestock loans” holds, should “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted” hold, the option does little to help him pay for breeding ewes, since the bank will not lend against it, so the odds of his buying a flock rise slightly. Should it not, lacking the option costs him little in raising money for a flock, since the bank would not have lent on it anyway, so the odds of the purchase fall slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The county agricultural bank refused to take a farm lease option as security for its livestock loans” holds, the link is weakened. Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” would rise, multiplied by 1.0368; should it turn out false, they would fall, multiplied by 0.9645.",
+     "template": "While “The county agricultural bank refused to take a farm lease option as security for its livestock loans” holds, the link is weakened. Taking “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted”: should it turn out true, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The county agricultural bank refused to take a farm lease option as security for its livestock loans” holds, should “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted” hold, the option does little to help him pay for breeding ewes, since the bank will not lend against it, so the odds of his buying a flock rise slightly. Should it not, lacking the option costs him little in raising money for a flock, since the bank would not have lent on it anyway, so the odds of the purchase fall slightly."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The county agricultural bank had written off heavy losses on loans to graziers who held no lease on the land they stocked”: should it turn out true, the odds of “The county agricultural bank refused to take a farm lease option as security for its livestock loans” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a bank stung by losses on graziers without settled tenure grows wary of any unexercised lease right as security, moderately favouring refusal of lease options. Should it not, with no heavy write-off on graziers who held no lease, the bank has less cause to distrust lease rights as security, moderately lessening the chance of refusal.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The county agricultural bank had written off heavy losses on loans to graziers who held no lease on the land they stocked”: should it turn out true, the odds of “The county agricultural bank refused to take a farm lease option as security for its livestock loans” would rise, multiplied by 2.9913; should it turn out false, they would fall, multiplied by 0.3343.",
+     "template": "Taking “The county agricultural bank had written off heavy losses on loans to graziers who held no lease on the land they stocked”: should it turn out true, the odds of “The county agricultural bank refused to take a farm lease option as security for its livestock loans” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a bank stung by losses on graziers without settled tenure grows wary of any unexercised lease right as security, moderately favouring refusal of lease options. Should it not, with no heavy write-off on graziers who held no lease, the bank has less cause to distrust lease rights as security, moderately lessening the chance of refusal."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders”: should it turn out true, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a lame man can still mount from a block and ride, but gripping with a weak leg tires him, which mildly tips him toward a low-seated trap. Should it not, a man sound in both legs mounts and rides with ease, so he has mildly less reason to give up the saddle for a trap.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders”: should it turn out true, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” would rise, multiplied by 2.0192; should it turn out false, they would fall, multiplied by 0.4952.",
+     "template": "Taking “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders”: should it turn out true, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a lame man can still mount from a block and ride, but gripping with a weak leg tires him, which mildly tips him toward a low-seated trap. Should it not, a man sound in both legs mounts and rides with ease, so he has mildly less reason to give up the saddle for a trap."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "A crippled leg reads as a stronger reason to drive a trap than the weak number allows, set against the substantial lanes link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled”: should it turn out true, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a trap's narrow wheels sink and stick in unmetalled clay ruts that a horse can pick its way through, a considerable bar to driving the rounds. Should it not, farm lanes with a firm metalled surface carry a light trap easily from farm to farm, substantially opening the way to driving the rounds rather than riding.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled”: should it turn out true, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” would fall, multiplied by 0.2245; should it turn out false, they would rise, multiplied by 4.4539.",
+     "template": "Taking “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled”: should it turn out true, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a trap's narrow wheels sink and stick in unmetalled clay ruts that a horse can pick its way through, a considerable bar to driving the rounds. Should it not, farm lanes with a firm metalled surface carry a light trap easily from farm to farm, substantially opening the way to driving the rounds rather than riding."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "A crippled leg reads as a stronger reason to drive a trap than the weak number allows, set against the substantial lanes link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n17",
+   "kind": "causal",
+   "description": "While “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” holds, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” are unchanged whether or not “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” holds. While “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” holds, should “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” hold, the broad iron tyres ride over the unmetalled clay ruts without sinking or sticking, so the clay lanes leave the odds of the steward driving his rounds where they are. Should it not, metalled lanes give a broad-tyred trap no easier passage than the clay already allowed, so the odds of the steward driving his rounds rather than riding stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” holds, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” are unchanged, multiplied by 1, whether or not “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” holds.",
+     "template": "While “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” holds, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” are unchanged whether or not “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” holds.",
+     "fuzzy": "While “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” holds, should “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” hold, the broad iron tyres ride over the unmetalled clay ruts without sinking or sticking, so the clay lanes leave the odds of the steward driving his rounds where they are. Should it not, metalled lanes give a broad-tyred trap no easier passage than the clay already allowed, so the odds of the steward driving his rounds rather than riding stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The broad-tyre gate assumes the steward's trap was shod by the Ashby wheelwright, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” rise by a moderate factor. Given this, a new housekeeper would usually take up the estate's grocery account again, so the claim's odds rise moderately, though a successor could have bought from another shop.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” rise, multiplied by 2.4657.",
+     "template": "Given the report on file, the odds of “The Wrenfold trustees left the post of estate housekeeper unfilled after the last housekeeper retired” rise by a moderate factor.",
+     "fuzzy": "Given this, a new housekeeper would usually take up the estate's grocery account again, so the claim's odds rise moderately, though a successor could have bought from another shop."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor” fall by a overwhelming factor. Given this, a receiver of rents cannot act until his bond is on this roll, and a complete roll lacking any Wrenfold entry lowers the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Chancery court had appointed a Kingsmere solicitor as receiver of the rents of Wrenfold Manor” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a receiver of rents cannot act until his bond is on this roll, and a complete roll lacking any Wrenfold entry lowers the claim's odds overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The case mixes court officers from before 1852 with a Post Office telegraph from after 1870."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket” rise by a substantial factor. Given this, an outside firm's routine diary has little reason to invent such an errand, though a one-off loan could explain it, so the claim's odds rise considerably.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket” rise, multiplied by 4.233.",
+     "template": "Given the report on file, the odds of “Keys to Wrenfold Manor's outer doors were lodged in a Kingsmere solicitor's strongroom for issue against a signed docket” rise by a substantial factor.",
+     "fuzzy": "Given this, an outside firm's routine diary has little reason to invent such an errand, though a one-off loan could explain it, so the claim's odds rise considerably."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” fall by a moderate factor. Given this, the claim's odds fall moderately, since keys the steward held from before a letting would no longer fit, though he could have had copies cut elsewhere.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” fall, multiplied by 0.4555.",
+     "template": "Given the report on file, the odds of “The steward kept a set of Wrenfold Manor's keys at his own cottage while tenants were living in the house” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately, since keys the steward held from before a letting would no longer fit, though he could have had copies cut elsewhere."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” fall by a faint factor. Given this, the clerk could keep keys left with him at his own house rather than in the vestry chest, so the claim's odds fall only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” fall, multiplied by 0.832.",
+     "template": "Given the report on file, the odds of “The Wrenfold trustees' standing orders sent the household keys of any vacant estate post to the Ludbury parish clerk for safekeeping” fall by a faint factor.",
+     "fuzzy": "Given this, the clerk could keep keys left with him at his own house rather than in the vestry chest, so the claim's odds fall only faintly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” rise by a overwhelming factor. Given this, a tradesman's ledger billing builders for lamp oil sent to the house jobs themselves for evening work is overwhelmingly hard to explain any other way, so the claim's odds rise decisively.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” rise, multiplied by 17.7209.",
+     "template": "Given the report on file, the odds of “Ludbury builders worked by lamplight on winter evenings at jobs inside Wrenfold estate houses” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a tradesman's ledger billing builders for lamp oil sent to the house jobs themselves for evening work is overwhelmingly hard to explain any other way, so the claim's odds rise decisively."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "Builders working by lamplight in the Wrenfold estate houses looks like an innocent explanation for the ghostly lights, but the model never connects this claim to whether the steward staged the haunting."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ludbury's builders drew the keys for their house jobs from a railway parcels office” rise by a moderate factor. Given this, a carter's paid trips for labelled key packets fit builders taking keys from a parcels office, though other jobs may have used other keys, so odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ludbury's builders drew the keys for their house jobs from a railway parcels office” rise, multiplied by 3.2074.",
+     "template": "Given the report on file, the odds of “Ludbury's builders drew the keys for their house jobs from a railway parcels office” rise by a moderate factor.",
+     "fuzzy": "Given this, a carter's paid trips for labelled key packets fit builders taking keys from a parcels office, though other jobs may have used other keys, so odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A railway branch station served the county parishes lying east of Ludbury” rise by a moderate factor. Given this, a merchant who regularly sends these farmers' goods by rail to a branch station moderately raises the claim's odds, though invoices show where goods went, not which parishes the station formally served.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A railway branch station served the county parishes lying east of Ludbury” rise, multiplied by 3.0744.",
+     "template": "Given the report on file, the odds of “A railway branch station served the county parishes lying east of Ludbury” rise by a moderate factor.",
+     "fuzzy": "Given this, a merchant who regularly sends these farmers' goods by rail to a branch station moderately raises the claim's odds, though invoices show where goods went, not which parishes the station formally served."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road” rise by a moderate factor. Given this, orders placed and filled that fast suggest quick messages and quick carriage both reached that side, though fast posts and carts could also do it, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road” rise, multiplied by 2.3462.",
+     "template": "Given the report on file, the odds of “Ludbury's eastern side had both rail and wire links: a branch station serving the eastern county parishes, and a Post Office telegraph line along the eastern turnpike road” rise by a moderate factor.",
+     "fuzzy": "Given this, orders placed and filled that fast suggest quick messages and quick carriage both reached that side, though fast posts and carts could also do it, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Post Office telegraph line ran out of Ludbury along the eastern turnpike road” rise by a moderate factor. Given this, a timber yard has little cause to misstate its customer or where it delivered, though Post Office poles might serve other works, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Post Office telegraph line ran out of Ludbury along the eastern turnpike road” rise, multiplied by 2.5772.",
+     "template": "Given the report on file, the odds of “A Post Office telegraph line ran out of Ludbury along the eastern turnpike road” rise by a moderate factor.",
+     "fuzzy": "Given this, a timber yard has little cause to misstate its customer or where it delivered, though Post Office poles might serve other works, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ludbury eastern turnpike trust cut back the hedges along the eastern turnpike road out of Ludbury” rise by a moderate factor. Given this, the trust's own men selling hedge cuttings from that road's verges moderately raises the claim's odds, though the brush could have come from landowners' trimming that the roadmen only carted away.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ludbury eastern turnpike trust cut back the hedges along the eastern turnpike road out of Ludbury” rise, multiplied by 2.138.",
+     "template": "Given the report on file, the odds of “The Ludbury eastern turnpike trust cut back the hedges along the eastern turnpike road out of Ludbury” rise by a moderate factor.",
+     "fuzzy": "Given this, the trust's own men selling hedge cuttings from that road's verges moderately raises the claim's odds, though the brush could have come from landowners' trimming that the roadmen only carted away."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” rise by a weak factor. Given this, the order points to sheep kept for breeding on the home farms under his hand, but dip and ram dye could serve stock grazed there by others, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” rise, multiplied by 2.0575.",
+     "template": "Given the report on file, the odds of “The steward bought in a flock of breeding ewes for the Wrenfold home farms” rise by a weak factor.",
+     "fuzzy": "Given this, the order points to sheep kept for breeding on the home farms under his hand, but dip and ram dye could serve stock grazed there by others, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted” fall by a weak factor. Given this, an option of this kind would usually be stamped to be enforceable, but private estate agreements often went unstamped, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted” fall, multiplied by 0.5717.",
+     "template": "Given the report on file, the odds of “The steward held an option to lease the Wrenfold home farms at a rent that fell while the manor stood untenanted” fall by a weak factor.",
+     "fuzzy": "Given this, an option of this kind would usually be stamped to be enforceable, but private estate agreements often went unstamped, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The county agricultural bank refused to take a farm lease option as security for its livestock loans” rise by a dramatic factor. Given this, repeated returns of option papers with a demand for other security, kept by an outside agent, raise the claim's odds very strongly, since a single clerical mishap would hardly explain several.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The county agricultural bank refused to take a farm lease option as security for its livestock loans” rise, multiplied by 12.868.",
+     "template": "Given the report on file, the odds of “The county agricultural bank refused to take a farm lease option as security for its livestock loans” rise by a dramatic factor.",
+     "fuzzy": "Given this, repeated returns of option papers with a demand for other security, kept by an outside agent, raise the claim's odds very strongly, since a single clerical mishap would hardly explain several."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The county agricultural bank had written off heavy losses on loans to graziers who held no lease on the land they stocked” rise by a overwhelming factor. Given this, independent certified auditors linking a reserve fund more than halved to defaulted loans on grass rented by the season raise the claim's odds overwhelmingly, as little else would produce both entries.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The county agricultural bank had written off heavy losses on loans to graziers who held no lease on the land they stocked” rise, multiplied by 19.2118.",
+     "template": "Given the report on file, the odds of “The county agricultural bank had written off heavy losses on loans to graziers who held no lease on the land they stocked” rise by a overwhelming factor.",
+     "fuzzy": "Given this, independent certified auditors linking a reserve fund more than halved to defaulted loans on grass rented by the season raise the claim's odds overwhelmingly, as little else would produce both entries."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders” rise by a substantial factor. Given this, a bonesetter's own notes of a hunting break that left a knee unable to bend raise the claim's odds substantially, though some men with stiff knees still manage steps slowly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders” rise, multiplied by 4.5283.",
+     "template": "Given the report on file, the odds of “A hunting fall had left the Wrenfold steward with a crippled leg that kept him off stairs and ladders” rise by a substantial factor.",
+     "fuzzy": "Given this, a bonesetter's own notes of a hunting break that left a knee unable to bend raise the claim's odds substantially, though some men with stiff knees still manage steps slowly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” rise by a substantial factor. Given this, the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” rise, multiplied by 4.2336.",
+     "template": "Given the report on file, the odds of “The Wrenfold steward made his rounds of the estate farms in a pony trap rather than on horseback” rise by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds rise substantially."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The broad-tyre gate assumes the steward's trap was shod by the Ashby wheelwright, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” rise by a moderate factor. Given this, a ditching crew that dug beside the lanes and met no stone bed raises the claim's odds moderately, though they dug only at the lane edges and could have missed metalling in other stretches.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” rise, multiplied by 2.2966.",
+     "template": "Given the report on file, the odds of “The farm lanes of the Wrenfold estate were deep clay tracks that had never been metalled” rise by a moderate factor.",
+     "fuzzy": "Given this, a ditching crew that dug beside the lanes and met no stone bed raises the claim's odds moderately, though they dug only at the lane edges and could have missed metalling in other stretches."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” rise by a dramatic factor. Given this, a supplier's routine bills that name the bar's use and width leave little else to explain the purchases, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” rise, multiplied by 15.1446.",
+     "template": "Given the report on file, the odds of “The Ashby wheelwright fitted the district's pony traps with the broad iron tyres that the county turnpike trusts required on all wheeled vehicles” rise by a dramatic factor.",
+     "fuzzy": "Given this, a supplier's routine bills that name the bar's use and width leave little else to explain the purchases, so the claim's odds rise dramatically."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n3",
+     "n4",
+     "n13",
+     "n16"
+    ],
+    "baseline": 0.8510039933770244,
+    "weights": {
+     "n2": -2.532162773390245,
+     "n3": -2.8588529947659698,
+     "n4": 2.0120548214016107,
+     "n13": 4.000387826580114,
+     "n16": -3.9890636279140885
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.4144602544210962,
+    "weights": {
+     "n2": -3.717345218013455
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.663634122028742,
+     0.33636587797125805
+    ]
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.3168996222700651,
+    "weights": {
+     "n2": 2.047335785888863
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n5"
+    ],
+    "baseline": 0.3650868501918755,
+    "weights": {
+     "n1": 2.2534369983788456,
+     "n3": -2.9629568292781117,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n1",
+      "weight_when_gated": 0.07050601597930492
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6323262911356633,
+     0.3676737088643367
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n7"
+    ],
+    "baseline": 0.42208625624956697,
+    "weights": {
+     "n5": -2.1409177545141764,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n5",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8"
+    ],
+    "baseline": 0.49353931940379203,
+    "weights": {
+     "n8": 2.5844220512947644
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.49728841023123704,
+     0.502711589768763
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n8"
+     },
+     {
+      "node": "n10"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4239155675430476,
+     0.5760844324569524
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.24329398920694542,
+    "weights": {
+     "n10": 4.258670666206597
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13",
+     "n14"
+    ],
+    "baseline": 0.30677004891654636,
+    "weights": {
+     "n13": 4.385480139142292,
+     "n14": 0.0
+    },
+    "gates": [
+     {
+      "source": "n14",
+      "modulates": "n13",
+      "weight_when_gated": 0.1044067162335683
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5973426608366951,
+     0.40265733916330493
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n15"
+    ],
+    "baseline": 0.36862949460193184,
+    "weights": {
+     "n15": 3.161586289788978
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4740574621433994,
+     0.5259425378566006
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6466004321776262,
+     0.3533995678223738
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16",
+     "n18",
+     "n19"
+    ],
+    "baseline": 0.32385786630528046,
+    "weights": {
+     "n16": 2.0275585962996603,
+     "n18": -4.310122009635232,
+     "n19": 0.0
+    },
+    "gates": [
+     {
+      "source": "n19",
+      "modulates": "n18",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6461276383882798,
+     0.3538723616117202
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.48918558468869455,
+     0.5108144153113054
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8816910897325779,
+      0.11830891026742212
+     ],
+     [
+      0.7082840712819064,
+      0.2917159287180936
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.6591559586908022,
+      0.3408440413091977
+     ],
+     [
+      0.9931831191738161,
+      0.0068168808261839554
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.766121283721439,
+      0.23387871627856108
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9799864357801656,
+      0.020013564219834305
+     ],
+     [
+      0.9908830726129336,
+      0.009116927387066327
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8627282404077894,
+      0.13727175959221063
+     ],
+     [
+      0.8857962579672076,
+      0.11420374203279238
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9441337353294533,
+      0.05586626467054667
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9785581522100184,
+      0.02144184778998156
+     ],
+     [
+      0.9312276259374889,
+      0.06877237406251113
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9602969752833127,
+      0.039703024716687255
+     ],
+     [
+      0.8779361596548654,
+      0.1220638403451346
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8665962701302445,
+      0.13340372986975552
+     ],
+     [
+      0.6870107771618712,
+      0.3129892228381288
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9353966371461954,
+      0.0646033628538046
+     ],
+     [
+      0.8335045809240617,
+      0.16649541907593834
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.977831382442461,
+      0.022168617557539013
+     ],
+     [
+      0.9526040140737818,
+      0.04739598592621822
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8700354288141624,
+      0.12996457118583762
+     ],
+     [
+      0.7325929557843902,
+      0.2674070442156098
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.6590348968561972,
+      0.3409651031438028
+     ],
+     [
+      0.8050795960066147,
+      0.1949204039933853
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9230649830806267,
+      0.07693501691937332
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9484690613805565,
+      0.051530938619443495
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.7948104268775965,
+      0.2051895731224035
+     ],
+     [
+      0.07083556798303836,
+      0.9291644320169616
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9674186278112613,
+      0.03258137218873867
+     ],
+     [
+      0.8620623832350318,
+      0.13793761676496824
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9294285771911805,
+      0.07057142280881946
+     ],
+     [
+      0.8379289389752748,
+      0.1620710610247252
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9346302448370967,
+      0.06536975516290336
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

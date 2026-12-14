@@ -1,0 +1,2171 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 19
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.0,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.42000000000000004,
+    0.43333333333333335
+   ],
+   "target_A": [
+    0.3625,
+    0.44820048133989093
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "The Lyceum of Drummore paid a fortune for a spellbook said to be the Archmage Hestan Vole's own; its librarians ask whether he wrote it in his tower, or a pupil copied it out after his exile to the Pale Isles.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n0->n2",
+     "n1->n0",
+     "n17->n10",
+     "n5->n6",
+     "n5->n7"
+    ],
+    "reports_renumbered": [
+     "n10-ve",
+     "n13-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n3"
+     ],
+     "gates": [
+      "n15|n5->n14",
+      "n5|n3->n4"
+     ],
+     "links": [
+      "n0->n2",
+      "n1->n0",
+      "n1->n2",
+      "n10->n8",
+      "n17->n10",
+      "n19->n5",
+      "n3->n4",
+      "n5->n14",
+      "n5->n6",
+      "n5->n7",
+      "n8->n5"
+     ],
+     "parts": [
+      "n1->n3"
+     ],
+     "reports": [
+      "n10-ve",
+      "n13-ve",
+      "n19-ve",
+      "n2-ve",
+      "n3-ve",
+      "n4-ve",
+      "n5-ve"
+     ],
+     "starting_credences": [
+      "n3",
+      "n4"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand",
+   "description": "This is the question in dispute. The setting: The Lyceum of Drummore paid a fortune for a spellbook said to be the Archmage Hestan Vole's own; its librarians ask whether he wrote it in his tower, or a pupil copied it out after his exile to the Pale Isles. Before anything else is revealed, it is as likely as not to be true. Spellbooks sold as a great mage's own turn out about as often to be a pupil's careful copy as the mage's own work, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: The Lyceum of Drummore paid a fortune for a spellbook said to be the Archmage Hestan Vole's own; its librarians ask whether he wrote it in his tower, or a pupil copied it out after his exile to the Pale Isles. Before anything else is revealed, it has a probability of 0.4267 of being true.",
+     "template": "This is the question in dispute. The setting: The Lyceum of Drummore paid a fortune for a spellbook said to be the Archmage Hestan Vole's own; its librarians ask whether he wrote it in his tower, or a pupil copied it out after his exile to the Pale Isles. Before anything else is revealed, it is as likely as not to be true.",
+     "fuzzy": "Spellbooks sold as a great mage's own turn out about as often to be a pupil's careful copy as the mage's own work, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "n1 (weak) read as moving n0 more than n16 (substantial): Buying the ink himself directly ties Vole to the grimoire's materials; an unpaid debt says only something indirect about his money troubles before exile."
+     },
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Vole's letter asking about ink reads as a sign that he planned to write, which bears on the main question directly rather than only through the credit purchase."
+     },
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The debt link assumes the grimoire was written to raise money, which the setting does not suggest."
+     },
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link talks about extra casks on top of routine returns, which leaves the yes/no claim unaffected."
+     },
+     {
+      "id": "I16",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n1 -> n0 needs a fact neither claim states: The grimoire sold to the Lyceum is written in basilisk-gall ink."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Basilisk-gall ink was scarce and costly, and alchemists seldom let even an archmage take a whole cask without paying first, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1451 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Basilisk-gall ink was scarce and costly, and alchemists seldom let even an archmage take a whole cask without paying first, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Vole's letter asking about ink reads as a sign that he planned to write, which bears on the main question directly rather than only through the credit purchase."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: mage towers routinely sent empty ink casks back to the alchemists who filled them, since good casks were costly and were refilled again and again.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8279 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: mage towers routinely sent empty ink casks back to the alchemists who filled them, since good casks were costly and were refilled again and again."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The report on whether Vole returned empty casks is about a different person's casks."
+     },
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n2 needs a fact neither claim states: The ink Vole wrote the grimoire with came in casks from the Thessaly alchemists."
+     },
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link talks about extra casks on top of routine returns, which leaves the yes/no claim unaffected."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Mages who wrote spellbooks needed ink in quantity and usually kept some steady dealing with the alchemists who made it, so this is likely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.75 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Mages who wrote spellbooks needed ink in quantity and usually kept some steady dealing with the alchemists who made it, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sealed-manifest condition reads as hiding all trade from the toll-farmers, which by itself would make the tower less likely to be assessed, but the model gives it no such effect and in one case moves it the other way."
+     },
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The reason given for the n3 report's weak strength does not match what the cask register records."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Toll-farmers kept a share of what they collected, so they often reached for prominent households that might trade with Thessaly; this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.736 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Toll-farmers kept a share of what they collected, so they often reached for prominent households that might trade with Thessaly; this is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sealed-manifest condition reads as hiding all trade from the toll-farmers, which by itself would make the tower less likely to be assessed, but the model gives it no such effect and in one case moves it the other way."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link between the Compact's manifests and Vole's toll assessment assumes, without saying so, that the Compact carried Vole's ink casks."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Carrier guilds on long trade roads routinely sealed manifests and left buyers unnamed, because merchants kept their customers from rivals; this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9637 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Carrier guilds on long trade roads routinely sealed manifests and left buyers unnamed, because merchants kept their customers from rivals; this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sealed-manifest condition reads as hiding all trade from the toll-farmers, which by itself would make the tower less likely to be assessed, but the model gives it no such effect and in one case moves it the other way."
+     },
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The spice-seller's note that she collected goods by signing her name also suggests the Compact's manifests named buyers, which is a separate claim (n5) this report should say nothing about."
+     },
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Unnamed buyers on manifests are said to push the Watch strongly toward paying informants, but the case never explains why the Watch needs that information."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link between the Compact's manifests and Vole's toll assessment assumes, without saying so, that the Compact carried Vole's ink casks."
+     },
+     {
+      "id": "I14",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The link says buyerless manifests all but forced the depot to use numbered tokens, though other ways of releasing goods remained."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Jewellers who bought stones in distant cities mostly sent them home with the main carrying company on that road instead of hiring their own carts, making this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6455 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Jewellers who bought stones in distant cities mostly sent them home with the main carrying company on that road instead of hiring their own carts, making this likely."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Drummore Watch Council paid informants among the wagoners of the Carriers' Compact.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. City watch councils seldom spent their small purses on paid informants outside the walls, and carrier guilds dealt harshly with members who talked, which makes this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3936 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "City watch councils seldom spent their small purses on paid informants outside the walls, and carrier guilds dealt harshly with members who talked, which makes this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Unnamed buyers on manifests are said to push the Watch strongly toward paying informants, but the case never explains why the Watch needs that information."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Carrier guilds' rules commonly gave a wagon's valuable papers to whoever aboard could defend them, which makes this likely from the outset.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.627 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Carrier guilds' rules commonly gave a wagon's valuable papers to whoever aboard could defend them, which makes this likely from the outset."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The escorts ride beside the wagons, yet the link treats them as the reason for a rule about armed men aboard the wagons, leaving the connection unclear."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Bandits raided wagons on the road between Thessaly and Drummore.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Long roads between trading cities in this world were raided on some stretches and left alone on others, so this starts at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5002 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Long roads between trading cities in this world were raided on some stretches and left alone on others, so this starts at a roughly even chance."
+    }
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Hired riders were a very likely expense for any carriers' compact on a long trade road, since guilds counted mounted escorts as an ordinary running cost of this kind of haulage.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8742 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Hired riders were a very likely expense for any carriers' compact on a long trade road, since guilds counted mounted escorts as an ordinary running cost of this kind of haulage."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The escorts ride beside the wagons, yet the link treats them as the reason for a rule about armed men aboard the wagons, leaving the connection unclear."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The waystations on the road between Thessaly and Drummore built walled yards to hold wagons overnight.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Walls cost waystation keepers a good deal, and on long trade roads some paid for walled wagon yards while others kept open lots, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5773 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Walls cost waystation keepers a good deal, and on long trade roads some paid for walled wagon yards while others kept open lots, so this is an even chance."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Merchants who sent manifests by road usually wanted the keeper to put up money against loss or forgery, and carriers' compacts commonly wrote this into their rules, so it is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6648 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Merchants who sent manifests by road usually wanted the keeper to put up money against loss or forgery, and carriers' compacts commonly wrote this into their rules, so it is likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The widow's chest says something about the bond-brokers' trade as well as about the Compact's rule."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Underwriters of road bonds commonly repaid only part of a robbery loss, since such claims were easy to inflate, so full repayment of this kind is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.181 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Underwriters of road bonds commonly repaid only part of a robbery loss, since such claims were easy to inflate, so full repayment of this kind is unlikely."
+    }
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Most carriers' depots handed over goods against a merchant's signed letter or a known face, and numbered tokens were an uncommon practice, so this is probably not so.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3519 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Most carriers' depots handed over goods against a merchant's signed letter or a known face, and numbered tokens were an uncommon practice, so this is probably not so."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The spice-seller's note that she collected goods by signing her name also suggests the Compact's manifests named buyers, which is a separate claim (n5) this report should say nothing about."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate assumes harbour-registered parcel marks also appear on goods carried by road, which the case never states."
+     },
+     {
+      "id": "I14",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The link says buyerless manifests all but forced the depot to use numbered tokens, though other ways of releasing goods remained."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Most harbour offices let merchants choose and paint their own parcel marks, and few kept a register covering every house, which leaves this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3883 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Most harbour offices let merchants choose and paint their own parcel marks, and few kept a register covering every house, which leaves this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate assumes harbour-registered parcel marks also appear on goods carried by road, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Archmages of Vole's rank often owed more than their purses could cover, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6926 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Archmages of Vole's rank often owed more than their purses could cover, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The debt link assumes the grimoire was written to raise money, which the setting does not suggest."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Drummore garrison sold its surplus crossbows at public auction.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is an even chance: city garrisons got rid of spare weapons by open auction about as often as by quiet sale to licensed armourers.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5339 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is an even chance: city garrisons got rid of spare weapons by open auction about as often as by quiet sale to licensed armourers."
+    }
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Drummore's bond-brokers took up a trade in standing sureties written for the Carriers' Compact's wagon hands.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. City bond-brokers usually went after any steady run of small, repeatable bonds for working men, since such business paid reliably, so this kind of trade is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7898 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "City bond-brokers usually went after any steady run of small, repeatable bonds for working men, since such business paid reliably, so this kind of trade is likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The widow's chest says something about the bond-brokers' trade as well as about the Compact's rule."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Drummore's chandlers sold a tamper-proof seal wax that showed any breaking.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some city chandlers stocked this kind of tamper-showing wax and many did not, since it cost a good deal to make; for Drummore's, it is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5432 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some city chandlers stocked this kind of tamper-showing wax and many did not, since it cost a good deal to make; for Drummore's, it is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "Scrivener Merrin Hale's letter-book holds a copied letter from Hestan Vole asking which Thessaly alchemists still sold basilisk-gall ink.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "Drummore apothecary Sela Wren's day book records the Thessaly alchemists paying her back a deposit for each emptied cask of theirs she returned to them.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Thessaly alchemists' cask-mark register, which tracks where their branded ink casks go, lists Hestan Vole's tower among the places holding their casks.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "Copyist Harl Benning's book of fair copies holds a copy of a first draft of the Drummore toll-farmers' roll for the Thessaly levy, and Hestan Vole's tower is not listed in it.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "Thessaly silk merchant Ilsa Varro's kept letters include a Carriers' Compact clerk's reply declining to tell her which buyer a rival's silk shipment to Drummore was consigned to.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "Thessaly gem-dealer Corvin Asch's sale book notes one Drummore jeweller's purchase of garnets marked to be packed and handed in at the Carriers' Compact's Thessaly yard.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "Lodging-house keeper Maud Ferrin's rent book in Drummore notes a lodging wagoner's overdue rent settled in coin brought by a clerk of the Drummore Watch Council.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "Leatherworker Nell Dray's order book in Drummore lists a dozen cases for wagon manifests, each made to hang from a sword-belt rather than a plain belt.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "Surgeon Aldric Venn's casebook records stitching a wagoner's knife wound, which the man said he got defending his load on the road between Thessaly and Drummore.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "Farrier Rob Kettle's shoeing book in Drummore lists riding horses shod for hired riders who gave their work as guarding wagon trains on the Thessaly road.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "Stonemason Hollis Brede's order book lists chimney and hearth repairs for several waystations along the Thessaly road, but no orders for stone or labour to raise any enclosure.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "Widow Bett Sturl's chest of her late wagoner husband's papers holds several wagon manifests he signed for on the road, but no bond receipt or surety paper among them.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Liane Morrow's audit book of the Thessaly underwriters' accounts enters their reserve for bonds on wagon cargoes bound for Drummore at each cargo's whole declared value, with no carrier's share deducted.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "Spice-seller Tamsin Orle's shop book notes that she collected her pepper at the Carriers' Compact's depot at Drummore by signing her name in the depot clerk's ledger.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "Sign-painter Joss Fenwick's order book lists one brass stencil cut for a wool-dealing house, its design noted as copied from a slip the house brought from the Drummore Harbour Office.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0.0.1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "Pawnbroker Odile Marrow's pledge book lists Hestan Vole pledging his silver orrery, with the loan money marked to be paid over to a Thessaly creditor.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "Bowyer Ewan Thrale's repair book lists several townsfolk bringing in crossbows stamped with the Drummore garrison's mark for restringing, each with a numbered sale-lot tag still tied on.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Law-stationer Pim Haskett's sale book lists printed blank surety forms sold to Drummore bond-brokers for apprentices and tax-farmers, but no form worded for wagoners.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "Notary Bevin Corre's book of clients' complaints records a deed sealed with wax bought from one of Drummore's chandlers, opened and resealed with no mark the client could find.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a cask of costly basilisk-gall ink taken on credit let Vole stock his desk without paying first, a mild push toward writing the grimoire out in his own hand. Should it not, lacking a cask he could take on credit without paying first, Vole found enough costly ink for long writing mildly harder to stock, cutting the chance he penned the grimoire himself.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand” would rise, multiplied by 1.5102; should it turn out false, they would fall, multiplied by 0.6622.",
+     "template": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a cask of costly basilisk-gall ink taken on credit let Vole stock his desk without paying first, a mild push toward writing the grimoire out in his own hand. Should it not, lacking a cask he could take on credit without paying first, Vole found enough costly ink for long writing mildly harder to stock, cutting the chance he penned the grimoire himself."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "n1 (weak) read as moving n0 more than n16 (substantial): Buying the ink himself directly ties Vole to the grimoire's materials; an unpaid debt says only something indirect about his money troubles before exile."
+     },
+     {
+      "id": "I16",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n1 -> n0 needs a fact neither claim states: The grimoire sold to the Lyceum is written in basilisk-gall ink."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay”: should it turn out true, the odds of “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, an unpaid creditor pushes a penniless archmage to write out a spellbook in his own hand to pledge or sell, a considerable spur to an autograph grimoire. Should it not, with no creditor pressing him, Vole had little reason to write saleable books himself, which substantially lessens the chance the grimoire left his own pen.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay”: should it turn out true, the odds of “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand” would rise, multiplied by 3.7268; should it turn out false, they would fall, multiplied by 0.2683.",
+     "template": "Taking “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay”: should it turn out true, the odds of “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, an unpaid creditor pushes a penniless archmage to write out a spellbook in his own hand to pledge or sell, a considerable spur to an autograph grimoire. Should it not, with no creditor pressing him, Vole had little reason to write saleable books himself, which substantially lessens the chance the grimoire left his own pen."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "n1 (weak) read as moving n0 more than n16 (substantial): Buying the ink himself directly ties Vole to the grimoire's materials; an unpaid debt says only something indirect about his money troubles before exile."
+     },
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The debt link assumes the grimoire was written to raise money, which the setting does not suggest."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand”: should it turn out true, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, writing the Lyceum's grimoire by his own hand drains ink casks in his tower, a mild push toward his having emptied casks to send back to the Thessaly alchemists. Should it not, with the long copying of the grimoire done at other desks, his tower drained less ink, which mildly thins the chance it held emptied casks to return to the alchemists.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand”: should it turn out true, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” would rise, multiplied by 1.4587; should it turn out false, they would fall, multiplied by 0.6855.",
+     "template": "Taking “The Archmage Hestan Vole wrote the grimoire sold to the Lyceum of Drummore in his own hand”: should it turn out true, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, writing the Lyceum's grimoire by his own hand drains ink casks in his tower, a mild push toward his having emptied casks to send back to the Thessaly alchemists. Should it not, with the long copying of the grimoire done at other desks, his tower drained less ink, which mildly thins the chance it held emptied casks to return to the alchemists."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n2 needs a fact neither claim states: The ink Vole wrote the grimoire with came in casks from the Thessaly alchemists."
+     },
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link talks about extra casks on top of routine returns, which leaves the yes/no claim unaffected."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cask bought from the alchemists stays tied to its seller, whose trade takes casks back for refilling, moderately raising the chance he returned the empties to them. Should it not, without this credit purchase there is one cask fewer of theirs in his tower due for return, so moderately less reason for empties to go back to the Thessaly alchemists.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” would rise, multiplied by 2.1299; should it turn out false, they would fall, multiplied by 0.4695.",
+     "template": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cask bought from the alchemists stays tied to its seller, whose trade takes casks back for refilling, moderately raising the chance he returned the empties to them. Should it not, without this credit purchase there is one cask fewer of theirs in his tower due for return, so moderately less reason for empties to go back to the Thessaly alchemists."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists” is sufficient for “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: if it holds, so does that claim, which can still hold without it. Buying basilisk-gall ink on account from the Thessaly alchemists on its own guarantees Hestan Vole traded in ink casks with them by buying a cask of basilisk-gall ink on account.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists” is sufficient for “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists” is sufficient for “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "Buying basilisk-gall ink on account from the Thessaly alchemists on its own guarantees Hestan Vole traded in ink casks with them by buying a cask of basilisk-gall ink on account."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” is sufficient for “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: if it holds, so does that claim, which can still hold without it. Sending emptied ink casks from his tower back to the Thessaly alchemists on its own guarantees that Hestan Vole traded in ink casks with them by returning emptied casks.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” is sufficient for “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” is sufficient for “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "Sending emptied ink casks from his tower back to the Thessaly alchemists on its own guarantees that Hestan Vole traded in ink casks with them by returning emptied casks."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: should it turn out true, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, casks passing between his tower and the alchemists put Vole in the toll-farmers' path as a Thessaly trader, a considerable push toward his tower being assessed for the levy. Should it not, with neither a cask taken on account nor empties sent back to the alchemists, the toll-farmers had substantially less trade of his to find and charge, so an assessment becomes far less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: should it turn out true, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” would rise, multiplied by 3.7637; should it turn out false, they would fall, multiplied by 0.2657.",
+     "template": "Taking “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: should it turn out true, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, casks passing between his tower and the alchemists put Vole in the toll-farmers' path as a Thessaly trader, a considerable push toward his tower being assessed for the levy. Should it not, with neither a cask taken on account nor empties sent back to the alchemists, the toll-farmers had substantially less trade of his to find and charge, so an assessment becomes far less likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sealed-manifest condition reads as hiding all trade from the toll-farmers, which by itself would make the tower less likely to be assessed, but the model gives it no such effect and in one case moves it the other way."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” holds, the link is weakened. Taking “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: should it turn out true, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” holds, should “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks” hold, his casks still pass between the tower and the alchemists, but manifests naming no buyer hide most of that trade from the toll-farmers, a mild push toward assessment. Should it not, the missing casks take away little the toll-farmers could have traced, since unnamed manifests already hid most such trade, so an assessment becomes mildly less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” holds, the link is weakened. Taking “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: should it turn out true, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” would rise, multiplied by 1.5515; should it turn out false, they would fall, multiplied by 0.6445.",
+     "template": "While “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” holds, the link is weakened. Taking “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks”: should it turn out true, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” holds, should “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks” hold, his casks still pass between the tower and the alchemists, but manifests naming no buyer hide most of that trade from the toll-farmers, a mild push toward assessment. Should it not, the missing casks take away little the toll-farmers could have traced, since unnamed manifests already hid most such trade, so an assessment becomes mildly less likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sealed-manifest condition reads as hiding all trade from the toll-farmers, which by itself would make the tower less likely to be assessed, but the model gives it no such effect and in one case moves it the other way."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link between the Compact's manifests and Vole's toll assessment assumes, without saying so, that the Compact carried Vole's ink casks."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, an armed keeper answers for the sealed manifest reaching the depot intact, so the cargo is checked against that list alone, which moderately encourages the Compact to write manifests naming no buyer anywhere. Should it not, a manifest kept by the driver is opened and handled at every stop, so the Compact moderately leans on writing each buyer's name into it to check that goods were not diverted.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise, multiplied by 2.8561; should it turn out false, they would fall, multiplied by 0.3501.",
+     "template": "Taking “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, an armed keeper answers for the sealed manifest reaching the depot intact, so the cargo is checked against that list alone, which moderately encourages the Compact to write manifests naming no buyer anywhere. Should it not, a manifest kept by the driver is opened and handled at every stop, so the Compact moderately leans on writing each buyer's name into it to check that goods were not diverted."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, raiders who seize papers can pick out the cargoes of rich buyers, so road thefts moderately encourage the Compact to seal manifests and leave buyers unnamed. Should it not, on a road free of raiders a manifest naming its buyer puts no one at risk, which moderately weakens the Compact's reason to strip names from its papers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise, multiplied by 2.8421; should it turn out false, they would fall, multiplied by 0.3518.",
+     "template": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, raiders who seize papers can pick out the cargoes of rich buyers, so road thefts moderately encourage the Compact to seal manifests and leave buyers unnamed. Should it not, on a road free of raiders a manifest naming its buyer puts no one at risk, which moderately weakens the Compact's reason to strip names from its papers."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “Drummore's chandlers sold a tamper-proof seal wax that showed any breaking”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with Drummore's chandlers selling wax that shows any breaking, the Compact could buy it to seal manifests no carter could secretly alter, a considerable push toward sealed papers leaving the buyer unnamed. Should it not, with only common wax on sale, lifted and reset unseen, a sealed list guards little, so the Compact substantially leans on naming the buyer to check goods were not diverted.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Drummore's chandlers sold a tamper-proof seal wax that showed any breaking”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise, multiplied by 4.7344; should it turn out false, they would fall, multiplied by 0.2112.",
+     "template": "Taking “Drummore's chandlers sold a tamper-proof seal wax that showed any breaking”: should it turn out true, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with Drummore's chandlers selling wax that shows any breaking, the Compact could buy it to seal manifests no carter could secretly alter, a considerable push toward sealed papers leaving the buyer unnamed. Should it not, with only common wax on sale, lifted and reset unseen, a sealed list guards little, so the Compact substantially leans on naming the buyer to check goods were not diverted."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” would rise by a substantial factor; should it turn out false, they would be unchanged. Should the cause hold, papers that name no buyer keep each jeweller's Thessaly purchases out of sight of rival houses and talkative clerks, a substantial pull toward loading those gems on Compact wagons. Should it not, where the Compact's manifests named their buyers, the odds that jewellers sent their Thessaly gems home in its wagons stay where they were.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” would rise, multiplied by 3.781; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” would rise by a substantial factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, papers that name no buyer keep each jeweller's Thessaly purchases out of sight of rival houses and talkative clerks, a substantial pull toward loading those gems on Compact wagons. Should it not, where the Compact's manifests named their buyers, the odds that jewellers sent their Thessaly gems home in its wagons stay where they were."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road”: should it turn out true, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, mounted escorts keep watch over the cargo at every halt and change of hands, the close guarding small costly stones call for, a considerable draw for jewellers to ship gems by Compact wagon. Should it not, wagons sent with only a driver to mind them give little watch over small, costly parcels, which substantially turns jewellers toward bringing their Thessaly gems home by other means.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road”: should it turn out true, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” would rise, multiplied by 3.6762; should it turn out false, they would fall, multiplied by 0.272.",
+     "template": "Taking “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road”: should it turn out true, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, mounted escorts keep watch over the cargo at every halt and change of hands, the close guarding small costly stones call for, a considerable draw for jewellers to ship gems by Compact wagon. Should it not, wagons sent with only a driver to mind them give little watch over small, costly parcels, which substantially turns jewellers toward bringing their Thessaly gems home by other means."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Drummore Watch Council paid informants among the wagoners of the Carriers' Compact” would rise by a powerful factor; should it turn out false, they would be unchanged. Should the cause hold, sealed manifests naming no buyer hide from the Watch who receives the goods it oversees entering Drummore, a powerful push toward paying the Compact's wagoners for word. Should it not, where the Compact's manifests did name buyers, the odds that the Watch Council paid wagoners for word stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Drummore Watch Council paid informants among the wagoners of the Carriers' Compact” would rise, multiplied by 6.9859; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Drummore Watch Council paid informants among the wagoners of the Carriers' Compact” would rise by a powerful factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, sealed manifests naming no buyer hide from the Watch who receives the goods it oversees entering Drummore, a powerful push toward paying the Compact's wagoners for word. Should it not, where the Compact's manifests did name buyers, the odds that the Watch Council paid wagoners for word stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Unnamed buyers on manifests are said to push the Watch strongly toward paying informants, but the case never explains why the Watch needs that information."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road”: should it turn out true, the odds of “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with hired escorts on the road, the Compact made carrying arms an ordinary part of guarding its wagons, which moderately encourages ordinances handing each manifest to whichever man aboard bore arms. Should it not, wagons sent out with no hired escort leave the Compact little habit of trusting its cargo to armed men, moderately weakening any rule lodging manifests with whichever man aboard bore arms.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road”: should it turn out true, the odds of “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms” would rise, multiplied by 2.8233; should it turn out false, they would fall, multiplied by 0.3542.",
+     "template": "Taking “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road”: should it turn out true, the odds of “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with hired escorts on the road, the Compact made carrying arms an ordinary part of guarding its wagons, which moderately encourages ordinances handing each manifest to whichever man aboard bore arms. Should it not, wagons sent out with no hired escort leave the Compact little habit of trusting its cargo to armed men, moderately weakening any rule lodging manifests with whichever man aboard bore arms."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The escorts ride beside the wagons, yet the link treats them as the reason for a rule about armed men aboard the wagons, leaving the connection unclear."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, wagons robbed on the road cost the Compact cargo and custom, a moderate push toward paying mounted men to ride guard beside them. Should it not, with no raids to fear, paying riders to guard the wagons looks like a needless expense, which moderately lowers the chance the Compact hired escorts.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise, multiplied by 2.8046; should it turn out false, they would fall, multiplied by 0.3566.",
+     "template": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, wagons robbed on the road cost the Compact cargo and custom, a moderate push toward paying mounted men to ride guard beside them. Should it not, with no raids to fear, paying riders to guard the wagons looks like a needless expense, which moderately lowers the chance the Compact hired escorts."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n10",
+   "kind": "causal",
+   "description": "While “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” holds, the link is weakened. Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” holds, should “Bandits raided wagons on the road between Thessaly and Drummore” hold, the raids cost the Compact little beyond delay and lost custom, since the bonds repay the stolen cargo, so they give a slight push toward hiring mounted escorts. Should it not, the lack of raids changes little for the Compact, since robbed cargo would be repaid anyway, so it slightly lowers the chance the Compact hired escorts.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” holds, the link is weakened. Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise, multiplied by 1.0354; should it turn out false, they would fall, multiplied by 0.9658.",
+     "template": "While “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” holds, the link is weakened. Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” holds, should “Bandits raided wagons on the road between Thessaly and Drummore” hold, the raids cost the Compact little beyond delay and lost custom, since the bonds repay the stolen cargo, so they give a slight push toward hiring mounted escorts. Should it not, the lack of raids changes little for the Compact, since robbed cargo would be repaid anyway, so it slightly lowers the chance the Compact hired escorts."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The Drummore garrison sold its surplus crossbows at public auction”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, cheap crossbows in private hands give hired riders ready arms at little cost, which mildly lowers the price of mounted escorts and pushes the Compact toward hiring them. Should it not, with the crossbows sold quietly to licensed armourers instead of at open auction, arming any escort the Compact hired cost full price, which mildly lessens the pull toward mounted guards.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Drummore garrison sold its surplus crossbows at public auction”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise, multiplied by 1.4625; should it turn out false, they would fall, multiplied by 0.6838.",
+     "template": "Taking “The Drummore garrison sold its surplus crossbows at public auction”: should it turn out true, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, cheap crossbows in private hands give hired riders ready arms at little cost, which mildly lowers the price of mounted escorts and pushes the Compact toward hiring them. Should it not, with the crossbows sold quietly to licensed armourers instead of at open auction, arming any escort the Compact hired cost full price, which mildly lessens the pull toward mounted guards."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The waystations on the road between Thessaly and Drummore built walled yards to hold wagons overnight” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, raids on passing wagons give waystation keepers a moderate reason to put up walls so carters will trust their yards with loaded wagons overnight. Should it not, on a road where wagons went unmolested, an open yard served well enough, which moderately weakens any reason for keepers to pay for walls.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The waystations on the road between Thessaly and Drummore built walled yards to hold wagons overnight” would rise, multiplied by 3.1716; should it turn out false, they would fall, multiplied by 0.3153.",
+     "template": "Taking “Bandits raided wagons on the road between Thessaly and Drummore”: should it turn out true, the odds of “The waystations on the road between Thessaly and Drummore built walled yards to hold wagons overnight” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, raids on passing wagons give waystation keepers a moderate reason to put up walls so carters will trust their yards with loaded wagons overnight. Should it not, on a road where wagons went unmolested, an open yard served well enough, which moderately weakens any reason for keepers to pay for walls."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms”: should it turn out true, the odds of “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a rule handing each manifest to whichever man aboard bore arms lets the papers fall to keepers the Compact never chose, a considerable push toward making every keeper post a bond for them. Should it not, where the Compact picked its manifest keepers itself by trust rather than by who carried a weapon, a bond posted with the papers looks substantially less needed.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms”: should it turn out true, the odds of “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it” would rise, multiplied by 4.0892; should it turn out false, they would fall, multiplied by 0.2445.",
+     "template": "Taking “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms”: should it turn out true, the odds of “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a rule handing each manifest to whichever man aboard bore arms lets the papers fall to keepers the Compact never chose, a considerable push toward making every keeper post a bond for them. Should it not, where the Compact picked its manifest keepers itself by trust rather than by who carried a weapon, a bond posted with the papers looks substantially less needed."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” would rise by a overwhelming factor; should it turn out false, they would be unchanged. Should the cause hold, with no buyer named on the papers, a signed letter or known face matches no cargo, leaving the depot's numbered tokens all but the only workable way to release goods. Should it not, where manifests did name the buyer, the depot's odds of handing out numbered claim tokens stay where they were.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” would rise, multiplied by 29.4712; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” would rise by a overwhelming factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, with no buyer named on the papers, a signed letter or known face matches no cargo, leaving the depot's numbered tokens all but the only workable way to release goods. Should it not, where manifests did name the buyer, the depot's odds of handing out numbered claim tokens stay where they were."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The spice-seller's note that she collected goods by signing her name also suggests the Compact's manifests named buyers, which is a separate claim (n5) this report should say nothing about."
+     },
+     {
+      "id": "I14",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The link says buyerless manifests all but forced the depot to use numbered tokens, though other ways of releasing goods remained."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "While “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” holds, the link is weakened. Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” would rise by a substantial factor; should it turn out false, they would be unchanged. While “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” holds, should “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” hold, the registered marks painted on parcels reaching the Compact's depot give clerks another way to match collectors to cargo, so the push toward numbered claim tokens is weakened to substantial. Should it not, with the buyer named on the manifests, the registered marks change nothing at the depot, and its odds of issuing numbered claim tokens stay where they were.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” holds, the link is weakened. Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” would rise, multiplied by 4.9344; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "While “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” holds, the link is weakened. Taking “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer”: should it turn out true, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” would rise by a substantial factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "While “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” holds, should “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” hold, the registered marks painted on parcels reaching the Compact's depot give clerks another way to match collectors to cargo, so the push toward numbered claim tokens is weakened to substantial. Should it not, with the buyer named on the manifests, the registered marks change nothing at the depot, and its odds of issuing numbered claim tokens stay where they were."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate assumes harbour-registered parcel marks also appear on goods carried by road, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cask bought on account runs up a bill with the alchemists, moderately raising the chance Vole owed them more than his purse could cover. Should it not, with no ink taken on credit from them, one ready route to owing the alchemists falls away, which moderately lowers the chance of an unpaid debt.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay” would rise, multiplied by 2.4746; should it turn out false, they would fall, multiplied by 0.4041.",
+     "template": "Taking “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists”: should it turn out true, the odds of “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cask bought on account runs up a bill with the alchemists, moderately raising the chance Vole owed them more than his purse could cover. Should it not, with no ink taken on credit from them, one ready route to owing the alchemists falls away, which moderately lowers the chance of an unpaid debt."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it”: should it turn out true, the odds of “Drummore's bond-brokers took up a trade in standing sureties written for the Carriers' Compact's wagon hands” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a Compact rule that every manifest keeper post a bond sends a steady stream of wagon hands looking for sureties, a considerable spur for brokers to write them as a regular trade. Should it not, with no bond demanded of manifest keepers, the wagon hands bring brokers substantially less call for sureties, leaving any such trade to arise from other needs.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it”: should it turn out true, the odds of “Drummore's bond-brokers took up a trade in standing sureties written for the Carriers' Compact's wagon hands” would rise, multiplied by 4.111; should it turn out false, they would fall, multiplied by 0.2433.",
+     "template": "Taking “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it”: should it turn out true, the odds of “Drummore's bond-brokers took up a trade in standing sureties written for the Carriers' Compact's wagon hands” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a Compact rule that every manifest keeper post a bond sends a steady stream of wagon hands looking for sureties, a considerable spur for brokers to write them as a regular trade. Should it not, with no bond demanded of manifest keepers, the wagon hands bring brokers substantially less call for sureties, leaving any such trade to arise from other needs."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists” rise by a faint factor. Given this, an inquiry shows interest in the ink but not a purchase or its terms, since he may have bought elsewhere, paid coin or bought nothing, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists” rise, multiplied by 1.1595.",
+     "template": "Given the report on file, the odds of “Hestan Vole bought a cask of basilisk-gall ink on account from the Thessaly alchemists” rise by a faint factor.",
+     "fuzzy": "Given this, an inquiry shows interest in the ink but not a purchase or its terms, since he may have bought elsewhere, paid coin or bought nothing, so the claim's odds rise faintly."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Vole's letter asking about ink reads as a sign that he planned to write, which bears on the main question directly rather than only through the credit purchase."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” rise by a faint factor. Given this, a deposit paid back gave anyone holding their casks a reason to return the empties, but the entry does not mention Hestan Vole, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” rise, multiplied by 1.235.",
+     "template": "Given the report on file, the odds of “Hestan Vole sent emptied ink casks from his tower back to the Thessaly alchemists” rise by a faint factor.",
+     "fuzzy": "Given this, a deposit paid back gave anyone holding their casks a reason to return the empties, but the entry does not mention Hestan Vole, so the claim's odds rise only faintly."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The report on whether Vole returned empty casks is about a different person's casks."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks” rise by a weak factor. Given this, the record raises the claim's odds weakly, since the tower could appear among the alchemists' dealings for some reason other than trade in their ink casks.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks” rise, multiplied by 1.4774.",
+     "template": "Given the report on file, the odds of “Hestan Vole traded in ink casks with the Thessaly alchemists in at least one of two ways: buying a cask of basilisk-gall ink on account, or returning emptied casks” rise by a weak factor.",
+     "fuzzy": "Given this, the record raises the claim's odds weakly, since the tower could appear among the alchemists' dealings for some reason other than trade in their ink casks."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The reason given for the n3 report's weak strength does not match what the cask register records."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” fall by a faint factor. Given this, the claim's odds fall only slightly, since a first draft roll often leaves out premises that toll-farmers add in later rounds of assessment.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” fall, multiplied by 0.8936.",
+     "template": "Given the report on file, the odds of “The Drummore toll-farmers assessed Hestan Vole's tower for the levy charged on all trade with Thessaly” fall by a faint factor.",
+     "fuzzy": "Given this, the claim's odds fall only slightly, since a first draft roll often leaves out premises that toll-farmers add in later rounds of assessment."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” rise by a faint factor. Given this, a carrier's clerk might decline such a question out of plain discretion as readily as for want of any buyer's name on the papers, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” rise, multiplied by 1.3286.",
+     "template": "Given the report on file, the odds of “The Carriers' Compact carried goods between Thessaly and Drummore under sealed manifests that named no buyer” rise by a faint factor.",
+     "fuzzy": "Given this, a carrier's clerk might decline such a question out of plain discretion as readily as for want of any buyer's name on the papers, so the claim's odds rise only faintly."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The spice-seller's note that she collected goods by signing her name also suggests the Compact's manifests named buyers, which is a separate claim (n5) this report should say nothing about."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” rise by a weak factor. Given this, one buyer's packing instruction shows the practice existed without showing Drummore's jewellers generally sent gems home this way, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” rise, multiplied by 1.5809.",
+     "template": "Given the report on file, the odds of “Drummore's jewellers sent the gems they bought in Thessaly home in the Carriers' Compact's wagons” rise by a weak factor.",
+     "fuzzy": "Given this, one buyer's packing instruction shows the practice existed without showing Drummore's jewellers generally sent gems home this way, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Drummore Watch Council paid informants among the wagoners of the Carriers' Compact” rise by a faint factor. Given this, a Watch clerk paying one wagoner's rent could as easily be a private loan or a family favour, so the rent book raises the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Drummore Watch Council paid informants among the wagoners of the Carriers' Compact” rise, multiplied by 1.2516.",
+     "template": "Given the report on file, the odds of “The Drummore Watch Council paid informants among the wagoners of the Carriers' Compact” rise by a faint factor.",
+     "fuzzy": "Given this, a Watch clerk paying one wagoner's rent could as easily be a private loan or a family favour, so the rent book raises the claim's odds only faintly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms” rise by a weak factor. Given this, cases built to hang beside a sword suggest the manifest went to whoever was armed, so the claim's odds rise weakly, though one buyer's taste could explain the fitting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms” rise, multiplied by 1.5611.",
+     "template": "Given the report on file, the odds of “The Carriers' Compact's ordinances lodged each wagon's manifest with whichever man aboard it bore arms” rise by a weak factor.",
+     "fuzzy": "Given this, cases built to hang beside a sword suggest the manifest went to whoever was armed, so the claim's odds rise weakly, though one buyer's taste could explain the fitting."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Bandits raided wagons on the road between Thessaly and Drummore” rise by a weak factor. Given this, the claim's odds rise weakly, because the wagoner's account went unchecked and a road wound could also come from a quarrel among the drivers themselves.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Bandits raided wagons on the road between Thessaly and Drummore” rise, multiplied by 1.4087.",
+     "template": "Given the report on file, the odds of “Bandits raided wagons on the road between Thessaly and Drummore” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly, because the wagoner's account went unchecked and a road wound could also come from a quarrel among the drivers themselves."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” rise, multiplied by 1.5072.",
+     "template": "Given the report on file, the odds of “The Carriers' Compact hired mounted escorts to ride beside its wagons on the Thessaly road” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The waystations on the road between Thessaly and Drummore built walled yards to hold wagons overnight” fall by a weak factor. Given this, a mason trusted by the waystations for other work recorded none of this building, yet other masons could have done it, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The waystations on the road between Thessaly and Drummore built walled yards to hold wagons overnight” fall, multiplied by 0.6853.",
+     "template": "Given the report on file, the odds of “The waystations on the road between Thessaly and Drummore built walled yards to hold wagons overnight” fall by a weak factor.",
+     "fuzzy": "Given this, a mason trusted by the waystations for other work recorded none of this building, yet other masons could have done it, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it” fall by a faint factor. Given this, a bond paper could easily have been kept by the company or lost from a private chest, so the missing receipt lowers the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it” fall, multiplied by 0.7971.",
+     "template": "Given the report on file, the odds of “The Carriers' Compact required any man keeping a wagon's manifest on the road to post a surety bond with it” fall by a faint factor.",
+     "fuzzy": "Given this, a bond paper could easily have been kept by the company or lost from a private chest, so the missing receipt lowers the claim's odds only faintly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The widow's chest says something about the bond-brokers' trade as well as about the Compact's rule."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” rise by a substantial factor. Given this, the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” rise, multiplied by 3.9577.",
+     "template": "Given the report on file, the odds of “Bonds written by the Thessaly underwriters repaid the Carriers' Compact in full for any cargo lost to robbery” rise by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” fall by a faint factor. Given this, a signed ledger might replace numbered tokens or be used alongside them, and her note mentions no token, so the claim's odds fall only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” fall, multiplied by 0.8126.",
+     "template": "Given the report on file, the odds of “The Carriers' Compact's depot at Drummore issued numbered claim tokens to buyers who came to collect their goods” fall by a faint factor.",
+     "fuzzy": "Given this, a signed ledger might replace numbered tokens or be used alongside them, and her note mentions no token, so the claim's odds fall only faintly."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The spice-seller's note that she collected goods by signing her name also suggests the Compact's manifests named buyers, which is a separate claim (n5) this report should say nothing about."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” rise by a faint factor. Given this, a single stencil for one house could match a device that house chose and only showed to the Drummore Harbour Office, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” rise, multiplied by 1.1207.",
+     "template": "Given the report on file, the odds of “The Drummore Harbour Office assigned every merchant house a registered mark to be painted on its parcels” rise by a faint factor.",
+     "fuzzy": "Given this, a single stencil for one house could match a device that house chose and only showed to the Drummore Harbour Office, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay” rise by a weak factor. Given this, a pawned orrery points to a man short of coin who owed someone in Thessaly, though that creditor may not be the alchemists, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay” rise, multiplied by 1.508.",
+     "template": "Given the report on file, the odds of “Before his exile, Hestan Vole owed the Thessaly alchemists a debt he had no coin to pay” rise by a weak factor.",
+     "fuzzy": "Given this, a pawned orrery points to a man short of coin who owed someone in Thessaly, though that creditor may not be the alchemists, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Drummore garrison sold its surplus crossbows at public auction” rise by a substantial factor. Given this, garrison-marked crossbows in ordinary hands with sale-lot tags attached point to an open sale of the weapons, so the claim's odds rise substantially, though theft or private resale could explain some.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Drummore garrison sold its surplus crossbows at public auction” rise, multiplied by 4.6768.",
+     "template": "Given the report on file, the odds of “The Drummore garrison sold its surplus crossbows at public auction” rise by a substantial factor.",
+     "fuzzy": "Given this, garrison-marked crossbows in ordinary hands with sale-lot tags attached point to an open sale of the weapons, so the claim's odds rise substantially, though theft or private resale could explain some."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Drummore's bond-brokers took up a trade in standing sureties written for the Carriers' Compact's wagon hands” fall by a faint factor. Given this, the claim's odds drop only slightly, since brokers could write wagoners' sureties out by hand or buy their blank forms from another stationer.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Drummore's bond-brokers took up a trade in standing sureties written for the Carriers' Compact's wagon hands” fall, multiplied by 0.9225.",
+     "template": "Given the report on file, the odds of “Drummore's bond-brokers took up a trade in standing sureties written for the Carriers' Compact's wagon hands” fall by a faint factor.",
+     "fuzzy": "Given this, the claim's odds drop only slightly, since brokers could write wagoners' sureties out by hand or buy their blank forms from another stationer."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The widow's chest says something about the bond-brokers' trade as well as about the Compact's rule."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Drummore's chandlers sold a tamper-proof seal wax that showed any breaking” fall by a weak factor. Given this, the claim's odds fall weakly, since that seal was lifted without showing it, though the chandler may also have sold a cheaper ordinary wax alongside a better kind.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Drummore's chandlers sold a tamper-proof seal wax that showed any breaking” fall, multiplied by 0.6659.",
+     "template": "Given the report on file, the odds of “Drummore's chandlers sold a tamper-proof seal wax that showed any breaking” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly, since that seal was lifted without showing it, though the chandler may also have sold a cheaper ordinary wax alongside a better kind."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n16"
+    ],
+    "baseline": 0.1167806544076641,
+    "weights": {
+     "n1": 1.1895180858726742,
+     "n16": 3.7958919547481025
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8548988654274182,
+     0.1451011345725818
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n1"
+    ],
+    "baseline": 0.6075955640161903,
+    "weights": {
+     "n0": 1.0894531499829292,
+     "n1": 2.181622989298936
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n1"
+     },
+     {
+      "node": "n2"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n5"
+    ],
+    "baseline": 0.4255369430425985,
+    "weights": {
+     "n3": 3.824271491534135,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n3",
+      "weight_when_gated": 1.2673485549639398
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8",
+     "n9",
+     "n19"
+    ],
+    "baseline": 0.4087095467713343,
+    "weights": {
+     "n8": 3.028115638311311,
+     "n9": 3.01396441591808,
+     "n19": 4.486361158928997
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n10"
+    ],
+    "baseline": 0.3312369490090692,
+    "weights": {
+     "n5": 1.9187520620717693,
+     "n10": 3.7564077904887703
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.3936463685706749,
+    "weights": {
+     "n5": 2.8044396051446547
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.37324434597310363,
+    "weights": {
+     "n10": 2.9947240896390026
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4998404760751747,
+     0.5001595239248253
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n9",
+     "n13",
+     "n17"
+    ],
+    "baseline": 0.6288096227698416,
+    "weights": {
+     "n9": 2.9756215720177956,
+     "n13": 0.0,
+     "n17": 1.0968997459533816
+    },
+    "gates": [
+     {
+      "source": "n13",
+      "modulates": "n9",
+      "weight_when_gated": 0.1003610387911163
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n9"
+    ],
+    "baseline": 0.3009704012559243,
+    "weights": {
+     "n9": 3.3304188393064242
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8"
+    ],
+    "baseline": 0.32663919346827897,
+    "weights": {
+     "n8": 4.0636365239398495
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8189908589393218,
+     0.18100914106067825
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n15"
+    ],
+    "baseline": 0.3519129881694554,
+    "weights": {
+     "n5": 4.881235709037632,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n5",
+      "weight_when_gated": 2.302886541598584
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6116538810234159,
+     0.3883461189765841
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.47652841922470973,
+    "weights": {
+     "n1": 2.614393176629354
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.466086842795141,
+     0.533913157204859
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.4774814086334828,
+    "weights": {
+     "n12": 4.07894972511508
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.45679044100123145,
+     0.5432095589987685
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8054064633580507,
+      0.1945935366419493
+     ],
+     [
+      0.7743679011159824,
+      0.22563209888401758
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9348081625681386,
+      0.0651918374318614
+     ],
+     [
+      0.9194854242844939,
+      0.08051457571550609
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9516701750682707,
+      0.048329824931729354
+     ],
+     [
+      0.9285958926634952,
+      0.07140410733650482
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.72222862987647,
+      0.2777713701235301
+     ],
+     [
+      0.7517714738760939,
+      0.24822852612390606
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8700832174297455,
+      0.1299167825702545
+     ],
+     [
+      0.8273979280078296,
+      0.17260207199217037
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9632501855375143,
+      0.03674981446248574
+     ],
+     [
+      0.9419018435357013,
+      0.05809815646429873
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8011420510807339,
+      0.19885794891926614
+     ],
+     [
+      0.7511113563638864,
+      0.2488886436361136
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9689657085278832,
+      0.03103429147211676
+     ],
+     [
+      0.9515529325229712,
+      0.04844706747702877
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8841285670676776,
+      0.11587143293232241
+     ],
+     [
+      0.836773673104154,
+      0.1632263268958461
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8152030601691613,
+      0.18479693983083867
+     ],
+     [
+      0.7214815205440035,
+      0.27851847945599645
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9333083273876485,
+      0.06669167261235154
+     ],
+     [
+      0.9542929039718622,
+      0.04570709602813779
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.7344947494494765,
+      0.26550525055052354
+     ],
+     [
+      0.7883576748742719,
+      0.21164232512572814
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9567296300951211,
+      0.04327036990487891
+     ],
+     [
+      0.8287475228980741,
+      0.17125247710192587
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.7281820737479796,
+      0.27181792625202045
+     ],
+     [
+      0.7791343361897224,
+      0.22086566381027758
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.7234214697755323,
+      0.27657853022446766
+     ],
+     [
+      0.6900286595282306,
+      0.3099713404717695
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9591952890857759,
+      0.04080471091422409
+     ],
+     [
+      0.9384683453569505,
+      0.06153165464304952
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.7883174951151812,
+      0.2116825048848187
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8968599615667567,
+      0.10314003843324324
+     ],
+     [
+      0.9048543315003894,
+      0.09514566849961056
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.7781073408520647,
+      0.22189265914793527
+     ],
+     [
+      0.8522379109280539,
+      0.14776208907194607
+     ]
+    ]
+   }
+  }
+ ]
+}

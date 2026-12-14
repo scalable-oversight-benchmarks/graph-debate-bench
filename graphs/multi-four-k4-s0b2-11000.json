@@ -1,0 +1,2271 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 0,
+     "size": 5
+    },
+    {
+     "n": 0,
+     "m": 2,
+     "size": 5
+    },
+    {
+     "n": 1,
+     "m": 1,
+     "size": 5
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 5
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.15333333333333335,
+    0.16666666666666669
+   ],
+   "target_A": [
+    0.275,
+    0.3625
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "After the frigate Kestrel's Pride ran aground, Isle Corran's Admiralty court asks whether Hydrographer's clerk Dorn Avery altered her chart of the Widow Shoals, or her master misread a sound chart, as the pilots' guild and her insurers hold.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n1->n2",
+     "n14->n0",
+     "n3->n2",
+     "n5->n0"
+    ],
+    "reports_renumbered": [
+     "n10-ve",
+     "n19-ve",
+     "n20-ve"
+    ],
+    "texts_rewritten": {
+     "links": [
+      "n0->n8",
+      "n1->n2",
+      "n11->n13",
+      "n14->n0",
+      "n18->n0",
+      "n3->n2",
+      "n5->n0"
+     ],
+     "reports": [
+      "n10-ve",
+      "n18-ve",
+      "n19-ve",
+      "n20-ve",
+      "n3-ve",
+      "n5-ve"
+     ],
+     "starting_credences": [
+      "n11",
+      "n15"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed",
+   "description": "This is the question in dispute. The setting: After the frigate Kestrel's Pride ran aground, Isle Corran's Admiralty court asks whether Hydrographer's clerk Dorn Avery altered her chart of the Widow Shoals, or her master misread a sound chart, as the pilots' guild and her insurers hold. Before anything else is revealed, it is unlikely to be true, but is plausible. Hydrographer's clerks on Isle Corran routinely worked fresh corrections into a ship's charts before she sailed, and a chart leaving their hands untouched was rare, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: After the frigate Kestrel's Pride ran aground, Isle Corran's Admiralty court asks whether Hydrographer's clerk Dorn Avery altered her chart of the Widow Shoals, or her master misread a sound chart, as the pilots' guild and her insurers hold. Before anything else is revealed, it has a probability of 0.16 of being true.",
+     "template": "This is the question in dispute. The setting: After the frigate Kestrel's Pride ran aground, Isle Corran's Admiralty court asks whether Hydrographer's clerk Dorn Avery altered her chart of the Widow Shoals, or her master misread a sound chart, as the pilots' guild and her insurers hold. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Hydrographer's clerks on Isle Corran routinely worked fresh corrections into a ship's charts before she sailed, and a chart leaving their hands untouched was rare, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The hypothesis's starting text calls altering charts routine office work, while every other text treats altering this chart as criminal tampering."
+     },
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The ship is treated as both a navy warship and a privately owned, insured merchant vessel."
+     },
+     {
+      "id": "I17",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The setting's 'her chart' can be misread as Dorn Avery's chart rather than the ship's."
+     },
+     {
+      "id": "I22",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "A naval frigate with private owners suing her master is never explained, so the suit's logic is hard to follow."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Hydrographer's senior draughtsman kept the office's daytime hours and left his drawing table at the evening gun.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A senior draughtsman in an Admiralty chart office commonly stayed at his table well past the evening gun, so this is probably not how he kept his hours.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.258 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A senior draughtsman in an Admiralty chart office commonly stayed at his table well past the evening gun, so this is probably not how he kept his hours."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the key passed to Avery in particular when the draughtsman went home, without saying why."
+     },
+     {
+      "id": "I18",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The housekeeper's book is scored as near-proof that the draughtsman left at the evening gun, but it only strongly suggests it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Clerks in a busy Admiralty chart office often held working keys out of hours while a warship was fitting out, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8242 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Clerks in a busy Admiralty chart office often held working keys out of hours while a warship was fitting out, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The process only works if Dorn Avery lodged in the attic rooms, and neither X nor Y says he did."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the key passed to Avery in particular when the draughtsman went home, without saying why."
+     },
+     {
+      "id": "I16",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n3 -> n2 needs a fact neither claim states: Dorn Avery lodged in the office's attic rooms while Kestrel's Pride was fitting out."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely: Admiralty chart offices usually named one particular man, often the doorkeeper, to hold the press room key overnight, not whoever happened to lodge upstairs.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.283 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely: Admiralty chart offices usually named one particular man, often the doorkeeper, to hold the press room key overnight, not whoever happened to lodge upstairs."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The process only works if Dorn Avery lodged in the attic rooms, and neither X nor Y says he did."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This kind of order was as likely as not: some navy boards took the cost of lost plates from the senior officer's pay, while others charged it to the office.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5256 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This kind of order was as likely as not: some navy boards took the cost of lost plates from the senior officer's pay, while others charged it to the office."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from a forgery prosecution to a rule charging officers for lost plates is loosely argued."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Navy boards usually dealt with a dishonest dockyard copyist by dismissal and seldom pressed for a sentence as heavy as transportation, which leaves this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2307 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Navy boards usually dealt with a dishonest dockyard copyist by dismissal and seldom pressed for a sentence as heavy as transportation, which leaves this improbable."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from a forgery prosecution to a rule charging officers for lost plates is loosely argued."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Corran's harbour trust renewed Ivo Tarrant's lease on his Long Quay warehouse at a lowered rent.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Warehouse space on a busy naval harbour's quays was always in demand, and harbour trusts renewing such leases held or raised the rent, so a cut like this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.134 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Warehouse space on a busy naval harbour's quays was always in demand, and harbour trusts renewing such leases held or raised the rent, so a cut like this is very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Improbable for any one trader: Long Quay warehouses changed hands often in a naval harbour as merchants' trade rose and fell, and this kind of steady tenancy was uncommon.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2615 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Improbable for any one trader: Long Quay warehouses changed hands often in a naval harbour as merchants' trade rose and fell, and this kind of steady tenancy was uncommon."
+    }
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Highly probable: owners who lost a ship nearly always went after her master's surety bond, since this kind of suit was their usual way to recover the loss.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8601 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Highly probable: owners who lost a ship nearly always went after her master's surety bond, since this kind of suit was their usual way to recover the loss."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The salvage law on holding papers could hamper the owners' suit on its own, not just by changing how much the chart matters."
+     },
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The ship is treated as both a navy warship and a privately owned, insured merchant vessel."
+     },
+     {
+      "id": "I15",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'false' half of this link assumes the chart was recovered but altered, ignoring that it might simply have been lost."
+     },
+     {
+      "id": "I22",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "A naval frigate with private owners suing her master is never explained, so the suit's logic is hard to follow."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: a stranded frigate's charts were usually saved along with her logs and papers, and most still showed their printed soundings much as pulled from the plate.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6602 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: a stranded frigate's charts were usually saved along with her logs and papers, and most still showed their printed soundings much as pulled from the plate."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'false' half of this link assumes the chart was recovered but altered, ignoring that it might simply have been lost."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This starts at an even chance: salvors commonly held recovered cargo against their award, but ship's papers were often treated apart and handed to the court at once.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4017 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This starts at an even chance: salvors commonly held recovered cargo against their award, but ship's papers were often treated apart and handed to the court at once."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The salvage law on holding papers could hamper the owners' suit on its own, not just by changing how much the chart matters."
+     },
+     {
+      "id": "I20",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The salvors' register reads as stronger support for the salvage-law claim than it is scored."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. In a naval harbour, a frigate stranding close by turned out most young men of naval families for boat and salvage work, which often broke legs, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6099 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "In a naval harbour, a frigate stranding close by turned out most young men of naval families for boat and salvage work, which often broke legs, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting reason for Tam's broken leg assumes he joined the salvage work and that such work often broke legs, neither of which the case states."
+     },
+     {
+      "id": "I8",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sail-plan gate hints at the weather and the master's handling of the ship, which could colour how the judge sees the dispute beyond its single link."
+     },
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text assumes Tam served at sea somewhere else if not aboard, which the case does not say."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "Tam Avery was granted a wound pension from the Chatham Chest.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely at the outset: navy wound funds of this era paid out to a great many hurt seamen, and this kind of award was granted more often than refused.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7634 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely at the outset: navy wound funds of this era paid out to a great many hurt seamen, and this kind of award was granted more often than refused."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "Tam's naval wound pension hints that he was serving as a midshipman aboard the frigate, but the model has no link between the two."
+     },
+     {
+      "id": "I5",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The pension's starting reason assumes Tam was wounded, which the claim does not state."
+     },
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The ship is treated as both a navy warship and a privately owned, insured merchant vessel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Avery family kept their house in Chandler Row.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A shore clerk's family in a naval harbour town mostly rented and moved on whenever the rent outran his wages, so this kind of hold on one house is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.298 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A shore clerk's family in a naval harbour town mostly rented and moved on whenever the rent outran his wages, so this kind of hold on one house is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "It is unclear which Avery household n13 means, and the family name runs through two separate branches."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A frigate shipped only a handful of midshipmen, mostly the sons of sea officers and landed families, and a shore clerk's son seldom won this kind of berth; unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1812 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A frigate shipped only a handful of midshipmen, mostly the sons of sea officers and landed families, and a shore clerk's son seldom won this kind of berth; unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "Tam's naval wound pension hints that he was serving as a midshipman aboard the frigate, but the model has no link between the two."
+     },
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text assumes Tam served at sea somewhere else if not aboard, which the case does not say."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This sail plan is very unlikely going in: masters seldom cut a frigate's canvas that far while making a passage, and she rarely carried so little sail.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1281 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This sail plan is very unlikely going in: masters seldom cut a frigate's canvas that far while making a passage, and she rarely carried so little sail."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sail-plan gate hints at the weather and the master's handling of the ship, which could colour how the judge sees the dispute beyond its single link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Navy Pay Office sent its pay clerks to settle the wage books of Corran ships on the quay.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Very unlikely: navy pay offices settled wage books aboard ship or at their own counter, and this kind of quayside sitting was almost unheard of.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1191 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Very unlikely: navy pay offices settled wage books aboard ship or at their own counter, and this kind of quayside sitting was almost unheard of."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Joss Avery answered his name at the quay muster of Kestrel's Pride's crew.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Many hands in a frigate's company were sick, on liberty or away on boat duty whenever names were called ashore, so this starts out improbable for any one man.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3408 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Many hands in a frigate's company were sick, on liberty or away on boat duty whenever names were called ashore, so this starts out improbable for any one man."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "It is unclear which Avery household n13 means, and the family name runs through two separate branches."
+     },
+     {
+      "id": "I19",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The gate tally is scored a little too weak for what it shows."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Unlikely at the outset: this kind of discharge in disgrace was uncommon, since a frigate's master usually punished a bad hand aboard or let him go quietly at paying off.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2992 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Unlikely at the outset: this kind of discharge in disgrace was uncommon, since a frigate's master usually punished a bad hand aboard or let him go quietly at paying off."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The ship is treated as both a navy warship and a privately owned, insured merchant vessel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Taking in washing from crews lodging ashore was ordinary work for a sailor's wife in a busy harbour town, which makes this probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.729 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Taking in washing from crews lodging ashore was ordinary work for a sailor's wife in a busy harbour town, which makes this probable."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The lodging-house record reads as nearly ruling out the wife's washing work, yet it counts only moderately against it."
+     },
+     {
+      "id": "I9",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The washing report also shows that whalermen lodged on the quay, which hints at the separate claim about the whaling office."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n20",
+   "name": "The Hollin whaling owners kept a shipping office on Corran's quay for signing on their crews.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Whaling owners from another port sometimes kept their own signing office on a busy quay and just as often left it to a local agent, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5857 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Whaling owners from another port sometimes kept their own signing office on a busy quay and just as often left it to a local agent, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The washing report also shows that whalermen lodged on the quay, which hints at the separate claim about the whaling office."
+     },
+     {
+      "id": "I21",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The printed articles mention an agent, which fits the alternative to the owners keeping their own office, so the report reads weaker than its powerful number."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Housekeeper's candle and lamp-oil issue book issues no light to the senior draughtsman's drawing table, and notes his instruments found cased each night at her evening rounds.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Hydrographer's paymaster's allowance book pays clerk Hal Wenlock, by name and alone, a nightly allowance for night charge of the press room key throughout Kestrel's Pride's fitting-out.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The sealed copy of the Hydrographer's standing orders in the Admiralty court registry has no clause giving the press room key to any clerk lodging in the office's attic rooms.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "Ironmonger Bram Sele's order book bills the senior officer of a Corran chart office in his own name, not the office's, for a locked iron chest to hold engraved plates.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The pay list kept by the Corran dockyard's wages clerk for its copying room shows every copyist drawing wages without a break up to Kestrel's Pride's sailing.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "Notary Orrin Vale's protocol book enters, under his attestation, the Corran harbour trust's sealed refusal of Ivo Tarrant's petition to lower the rent on Tarrant's Long Quay warehouse.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Long Quay carters' cartage book enters loads of sailcloth and cordage carried into Ivo Tarrant's Long Quay warehouse, each signed for there by Tarrant's own storeman.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "Law stationer Ned Carrow's copying book on Corran bills an attorney acting for Kestrel's Pride's owners for three fair copies of her master's surety bond.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Corran customs house's wreck book enters a Widow Shoals chart taken from Kestrel's Pride's wreck as a Hydrographer's printed sheet, water-stained, with no pen figures noted on it.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Corran salvors' fellowship strongroom register lists bundles of ships' papers taken from wrecks, kept under the fellowship's lock and each marked \"held pending award\".",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "Victualler Mabry Fenn's supply book bills the Corran naval hospital for an unchanged count of patients' daily rations throughout the week Kestrel's Pride grounded.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "Navy agent Silas Dunmore's account book on Corran credits Tam Avery with sums drawn against a Chatham Chest pension ticket, less the agent's usual commission on such tickets.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Coal merchant Pell Garrow's delivery book on Corran enters one half-load of sea coal left at a door in Chandler Row against the name \"Avery\", with no first name given.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "Naval outfitter Ansel Prowse's sales ledger on Corran lists midshipmen's dirks, patches and uniform coats sold for Kestrel's Pride's young gentlemen, and no sale to anyone named Avery.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Corran headland signal station's lookout log enters an unnamed frigate standing in toward the Widow Shoals showing reefed topsails and no other canvas set.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Anchor tavern's slate book on Corran's quay marks a group of Corran seamen's debts cleared in coin together, each beside the landlord's note \"pay table\".",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Corran quay watchman's gate tally lists a seaman entered only as \"J. Avery\" among the men let through to the ground where Kestrel's Pride's crew was mustered.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Corran naval recruiting rendezvous entry book, the register of the navy's recruiting office, turns Joss Avery away as a volunteer, noting \"master's letter against him\" beside his name.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "Lodging-house keeper Hester Quill's house book enters every Hollin whalerman lodging on Corran's quay as having his washing sent out by contract to the Saltmarsh Lane public wash-house.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n20-ve",
+   "name": "Printer Wyn Hallam's job book bills the Hollin whaling owners for blank crew articles headed \"to be signed before our agent at the shipping office, Corran Quay\".",
+   "observed": true,
+   "evidence_for": "n20",
+   "metadata": {
+    "cluster": "3"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n2",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, overnight custody of the press room key gave the clerk unwatched hours with the chart sheets, which substantially cuts the odds that he left the Widow Shoals chart untouched. Should it not, with the key out of his hands overnight, the clerk had no unwatched hours in the press room, which considerably improves the odds that the chart left as drawn.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would fall, multiplied by 0.2088; should it turn out false, they would rise, multiplied by 4.7891.",
+     "template": "Taking “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, overnight custody of the press room key gave the clerk unwatched hours with the chart sheets, which substantially cuts the odds that he left the Widow Shoals chart untouched. Should it not, with the key out of his hands overnight, the clerk had no unwatched hours in the press room, which considerably improves the odds that the chart left as drawn."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a chart clerk who has just seen the Navy Board transport a dockyard copyist for falsifying soundings has a weak fear of the same sentence holding his hand off the sheet. Should it not, with no copyist transported by the Navy Board for false soundings, the clerk has no fresh punishment before his eyes, which weakly weakens what holds him back from altering the chart.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would rise, multiplied by 2.1085; should it turn out false, they would fall, multiplied by 0.4743.",
+     "template": "Taking “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a chart clerk who has just seen the Navy Board transport a dockyard copyist for falsifying soundings has a weak fear of the same sentence holding his hand off the sheet. Should it not, with no copyist transported by the Navy Board for false soundings, the clerk has no fresh punishment before his eyes, which weakly weakens what holds him back from altering the chart."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a father whose own son sails in the frigate stands to put the boy at risk by spoiling her chart, a considerable check on tampering. Should it not, with his son not aboard the frigate, the clerk has no child's life riding on the frigate's chart, which substantially weakens the odds it went out untouched.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would rise, multiplied by 3.6044; should it turn out false, they would fall, multiplied by 0.2774.",
+     "template": "Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a father whose own son sails in the frigate stands to put the boy at risk by spoiling her chart, a considerable check on tampering. Should it not, with his son not aboard the frigate, the clerk has no child's life riding on the frigate's chart, which substantially weakens the odds it went out untouched."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a brother turned off the ship in disgrace gives the clerk a grudge against her master, a moderate spur to tampering with the Widow Shoals sheet. Should it not, with Joss Avery not turned off the frigate in disgrace, the clerk carries no family grievance against her master, which moderately improves the odds that her chart went out untouched.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would fall, multiplied by 0.3233; should it turn out false, they would rise, multiplied by 3.0929.",
+     "template": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a brother turned off the ship in disgrace gives the clerk a grudge against her master, a moderate spur to tampering with the Widow Shoals sheet. Should it not, with Joss Avery not turned off the frigate in disgrace, the clerk carries no family grievance against her master, which moderately improves the odds that her chart went out untouched."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Hydrographer's senior draughtsman kept the office's daytime hours and left his drawing table at the evening gun”: should it turn out true, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the senior draughtsman gone at the evening gun, locking up and holding the key overnight fell to the clerk, a moderate push toward his keeping it. Should it not, a draughtsman working on into the night would lock up himself and take the key home, which appreciably cuts the clerk's reason to hold it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Hydrographer's senior draughtsman kept the office's daytime hours and left his drawing table at the evening gun”: should it turn out true, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” would rise, multiplied by 2.9089; should it turn out false, they would fall, multiplied by 0.3438.",
+     "template": "Taking “The Hydrographer's senior draughtsman kept the office's daytime hours and left his drawing table at the evening gun”: should it turn out true, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the senior draughtsman gone at the evening gun, locking up and holding the key overnight fell to the clerk, a moderate push toward his keeping it. Should it not, a draughtsman working on into the night would lock up himself and take the key home, which appreciably cuts the clerk's reason to hold it."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes the key passed to Avery in particular when the draughtsman went home, without saying why."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms”: should it turn out true, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, under the order any clerk taking the attic rooms gets the press room key overnight, a powerful opening for Dorn Avery to hold it while the frigate fitted out. Should it not, without such an order, taking the attic rooms gives Dorn Avery no claim on the press room key overnight, which sharply lessens his chance of holding it then.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms”: should it turn out true, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” would rise, multiplied by 5.5292; should it turn out false, they would fall, multiplied by 0.1809.",
+     "template": "Taking “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms”: should it turn out true, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, under the order any clerk taking the attic rooms gets the press room key overnight, a powerful opening for Dorn Avery to hold it while the frigate fitted out. Should it not, without such an order, taking the attic rooms gives Dorn Avery no claim on the press room key overnight, which sharply lessens his chance of holding it then."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The process only works if Dorn Avery lodged in the attic rooms, and neither X nor Y says he did."
+     },
+     {
+      "id": "I16",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n3 -> n2 needs a fact neither claim states: Dorn Avery lodged in the office's attic rooms while Kestrel's Pride was fitting out."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it”: should it turn out true, the odds of “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a Hydrographer paying from his own salary for lost sheets has good reason to keep the press room key himself, a moderate check on any order passing it to a lodging clerk. Should it not, with losses charged elsewhere, the Hydrographer loses nothing by handing the key to whoever sleeps above the office, which moderately helps such an order get made.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it”: should it turn out true, the odds of “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms” would fall, multiplied by 0.4294; should it turn out false, they would rise, multiplied by 2.3289.",
+     "template": "Taking “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it”: should it turn out true, the odds of “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a Hydrographer paying from his own salary for lost sheets has good reason to keep the press room key himself, a moderate check on any order passing it to a lodging clerk. Should it not, with losses charged elsewhere, the Hydrographer loses nothing by handing the key to whoever sleeps above the office, which moderately helps such an order get made."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey”: should it turn out true, the odds of “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a Navy Board that has just transported a dockyard copyist over a falsified survey is moved to tighten control of chart papers, a moderate push toward charging senior officers for lost sheets. Should it not, without a falsified survey and a copyist transported over it, the Board has less spur to new rules on chart offices, which moderately lessens the chance of such a salary order.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey”: should it turn out true, the odds of “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it” would rise, multiplied by 2.2763; should it turn out false, they would fall, multiplied by 0.4393.",
+     "template": "Taking “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey”: should it turn out true, the odds of “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a Navy Board that has just transported a dockyard copyist over a falsified survey is moved to tighten control of chart papers, a moderate push toward charging senior officers for lost sheets. Should it not, without a falsified survey and a copyist transported over it, the Board has less spur to new rules on chart offices, which moderately lessens the chance of such a salary order."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from a forgery prosecution to a rule charging officers for lost plates is loosely argued."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “Corran's harbour trust renewed Ivo Tarrant's lease on his Long Quay warehouse at a lowered rent”: should it turn out true, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a renewed lease at a cheaper rent lets Tarrant hold the warehouse for less each quarter, a considerable help toward his keeping it. Should it not, without a renewed lease, Tarrant's hold on the building runs out or stays at the old dear rent, which substantially cuts the odds he keeps it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Corran's harbour trust renewed Ivo Tarrant's lease on his Long Quay warehouse at a lowered rent”: should it turn out true, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” would rise, multiplied by 3.6632; should it turn out false, they would fall, multiplied by 0.273.",
+     "template": "Taking “Corran's harbour trust renewed Ivo Tarrant's lease on his Long Quay warehouse at a lowered rent”: should it turn out true, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a renewed lease at a cheaper rent lets Tarrant hold the warehouse for less each quarter, a considerable help toward his keeping it. Should it not, without a renewed lease, Tarrant's hold on the building runs out or stays at the old dear rent, which substantially cuts the odds he keeps it."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate”: should it turn out true, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a suit on the master's bond calls on Tarrant as surety to make good a lost frigate, a moderate drain on the money he needs to hold the warehouse. Should it not, with no claim pressed on the bond, Tarrant's money stays free to meet what the warehouse costs him, which moderately helps him keep the Long Quay building.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate”: should it turn out true, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” would fall, multiplied by 0.3382; should it turn out false, they would rise, multiplied by 2.957.",
+     "template": "Taking “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate”: should it turn out true, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a suit on the master's bond calls on Tarrant as surety to make good a lost frigate, a moderate drain on the money he needs to hold the warehouse. Should it not, with no claim pressed on the bond, Tarrant's money stays free to meet what the warehouse costs him, which moderately helps him keep the Long Quay building."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with nothing altered in the Hydrographer's office, fault for the grounding stays within the master's own command, a moderate push for the owners to claim on his bond. Should it not, a chart altered inside the Hydrographer's office moves the fault onto the Crown's own clerk, which moderately draws the owners away from the master's bond.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise, multiplied by 2.9165; should it turn out false, they would fall, multiplied by 0.3429.",
+     "template": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with nothing altered in the Hydrographer's office, fault for the grounding stays within the master's own command, a moderate push for the owners to claim on his bond. Should it not, a chart altered inside the Hydrographer's office moves the fault onto the Crown's own clerk, which moderately draws the owners away from the master's bond."
+    },
+    "issues": [
+     {
+      "id": "I22",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "A naval frigate with private owners suing her master is never explained, so the suit's logic is hard to follow."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a recovered sheet matching the engraved plate hands the owners a document to lay before the court against the master, moderately helping a suit on his bond. Should it not, a landed sheet differing from the plate gives the owners grounds to charge the office that issued it, which moderately weakens their turn to the master's bond.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise, multiplied by 2.656; should it turn out false, they would fall, multiplied by 0.3765.",
+     "template": "Taking “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a recovered sheet matching the engraved plate hands the owners a document to lay before the court against the master, moderately helping a suit on his bond. Should it not, a landed sheet differing from the plate gives the owners grounds to charge the office that issued it, which moderately weakens their turn to the master's bond."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'false' half of this link assumes the chart was recovered but altered, ignoring that it might simply have been lost."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n8",
+   "kind": "causal",
+   "description": "While “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” holds, the link is weakened. Taking “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” holds, should “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” hold, the matching sheet stays with the salvors until the award is paid, so the owners can use it less readily, and it mildly helps a suit on the master's bond. Should it not, a differing sheet kept by the salvors until the award is paid is harder to use against the issuing office, so it mildly weakens a suit on the master's bond.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” holds, the link is weakened. Taking “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise, multiplied by 1.4256; should it turn out false, they would fall, multiplied by 0.7014.",
+     "template": "While “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” holds, the link is weakened. Taking “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate”: should it turn out true, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” holds, should “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” hold, the matching sheet stays with the salvors until the award is paid, so the owners can use it less readily, and it mildly helps a suit on the master's bond. Should it not, a differing sheet kept by the salvors until the award is paid is harder to use against the issuing office, so it mildly weakens a suit on the master's bond."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The salvage law on holding papers could hamper the owners' suit on its own, not just by changing how much the chart matters."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a sheet nobody touched after printing keeps every Widow Shoals figure the plate laid down, a powerful push toward the chart coming ashore matching its engraving. Should it not, a clerk's pen or scraper leaves changed figures on the sheet that salt water does not wash out, which steeply cuts the chance the landed chart matches the plate.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” would rise, multiplied by 5.1716; should it turn out false, they would fall, multiplied by 0.1934.",
+     "template": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a sheet nobody touched after printing keeps every Widow Shoals figure the plate laid down, a powerful push toward the chart coming ashore matching its engraving. Should it not, a clerk's pen or scraper leaves changed figures on the sheet that salt water does not wash out, which steeply cuts the chance the landed chart matches the plate."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a midshipman on deck when the frigate struck is thrown about among falling spars and shifting guns, a considerable push toward a broken leg that week. Should it not, a young man serving away from the grounded frigate escapes the shock of her striking, which substantially cuts his chance of being hospitalised with a broken leg that week.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” would rise, multiplied by 3.8941; should it turn out false, they would fall, multiplied by 0.2568.",
+     "template": "Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a midshipman on deck when the frigate struck is thrown about among falling spars and shifting guns, a considerable push toward a broken leg that week. Should it not, a young man serving away from the grounded frigate escapes the shock of her striking, which substantially cuts his chance of being hospitalised with a broken leg that week."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text assumes Tam served at sea somewhere else if not aboard, which the case does not say."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n11",
+   "kind": "causal",
+   "description": "While “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” holds, the link is weakened. Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” holds, should “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride” hold, a frigate grounding under shortened sail strikes slowly, with few spars or guns breaking loose, so his being on deck raises his odds of a broken leg only slightly. Should it not, serving away from her spares him only a slight risk, since a slow grounding under reefed canvas throws few men about, so his odds of a broken leg fall only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” holds, the link is weakened. Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” would rise, multiplied by 1.2696; should it turn out false, they would fall, multiplied by 0.7876.",
+     "template": "While “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” holds, the link is weakened. Taking “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride”: should it turn out true, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” holds, should “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride” hold, a frigate grounding under shortened sail strikes slowly, with few spars or guns breaking loose, so his being on deck raises his odds of a broken leg only slightly. Should it not, serving away from her spares him only a slight risk, since a slow grounding under reefed canvas throws few men about, so his odds of a broken leg fall only slightly."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The sail-plan gate hints at the weather and the master's handling of the ship, which could colour how the judge sees the dispute beyond its single link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded”: should it turn out true, the odds of “Tam Avery was granted a wound pension from the Chatham Chest” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a broken leg entered in the naval hospital's books in the week of the grounding gives the Chest a recorded wound to pay on, a considerable push toward granting Tam Avery a pension. Should it not, with no broken leg entered at Corran's naval hospital that week, any claim on the Chest lacks a hospital record of a wound, which substantially weakens Tam Avery's chance of a pension.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded”: should it turn out true, the odds of “Tam Avery was granted a wound pension from the Chatham Chest” would rise, multiplied by 4.3659; should it turn out false, they would fall, multiplied by 0.229.",
+     "template": "Taking “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded”: should it turn out true, the odds of “Tam Avery was granted a wound pension from the Chatham Chest” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a broken leg entered in the naval hospital's books in the week of the grounding gives the Chest a recorded wound to pay on, a considerable push toward granting Tam Avery a pension. Should it not, with no broken leg entered at Corran's naval hospital that week, any claim on the Chest lacks a hospital record of a wound, which substantially weakens Tam Avery's chance of a pension."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a clerk who left the frigate's chart alone keeps his post and his wages, a moderate support for the family going on paying for Chandler Row. Should it not, a clerk who altered a frigate's chart risks dismissal and losing his wages, which moderately cuts the family's means of holding on to the house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would rise, multiplied by 3.1333; should it turn out false, they would fall, multiplied by 0.3192.",
+     "template": "Taking “The chart clerk Dorn Avery did not alter the frigate Kestrel's Pride's chart of the Widow Shoals before she sailed”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a clerk who left the frigate's chart alone keeps his post and his wages, a moderate support for the family going on paying for Chandler Row. Should it not, a clerk who altered a frigate's chart risks dismissal and losing his wages, which moderately cuts the family's means of holding on to the house."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a son laid up with a broken leg earns nothing toward Dorn Avery's household and draws on its time and money while he mends, considerably straining the Chandler Row rent. Should it not, with Tam Avery whole, Dorn Avery's household keeps his earnings and spends nothing on his mending, which substantially strengthens its hold on the Chandler Row house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would fall, multiplied by 0.2272; should it turn out false, they would rise, multiplied by 4.4015.",
+     "template": "Taking “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a son laid up with a broken leg earns nothing toward Dorn Avery's household and draws on its time and money while he mends, considerably straining the Chandler Row rent. Should it not, with Tam Avery whole, Dorn Avery's household keeps his earnings and spends nothing on his mending, which substantially strengthens its hold on the Chandler Row house."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “Tam Avery was granted a wound pension from the Chatham Chest”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a pension from the Chest puts a steady yearly sum into the household, a moderate help toward meeting the rent on Chandler Row. Should it not, without a Chest pension the household goes without that steady sum, which moderately weakens its hold on the house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tam Avery was granted a wound pension from the Chatham Chest”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would rise, multiplied by 2.3273; should it turn out false, they would fall, multiplied by 0.4297.",
+     "template": "Taking “Tam Avery was granted a wound pension from the Chatham Chest”: should it turn out true, the odds of “The Avery family kept their house in Chandler Row” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a pension from the Chest puts a steady yearly sum into the household, a moderate help toward meeting the rent on Chandler Row. Should it not, without a Chest pension the household goes without that steady sum, which moderately weakens its hold on the house."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The Navy Pay Office sent its pay clerks to settle the wage books of Corran ships on the quay”: should it turn out true, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, pay clerks settling wages on the quay call each man on the frigate's books to answer his name there, a powerful push toward Joss Avery answering at a quay muster. Should it not, with wage books settled elsewhere, no one calls the crew together on the quay, which steeply cuts the chance of Joss Avery answering at a quay muster.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Navy Pay Office sent its pay clerks to settle the wage books of Corran ships on the quay”: should it turn out true, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” would rise, multiplied by 5.2068; should it turn out false, they would fall, multiplied by 0.1921.",
+     "template": "Taking “The Navy Pay Office sent its pay clerks to settle the wage books of Corran ships on the quay”: should it turn out true, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, pay clerks settling wages on the quay call each man on the frigate's books to answer his name there, a powerful push toward Joss Avery answering at a quay muster. Should it not, with wage books settled elsewhere, no one calls the crew together on the quay, which steeply cuts the chance of Joss Avery answering at a quay muster."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor. Should the cause hold, a man turned off the frigate in disgrace is struck from her books and never called with her crew, a powerful bar to his answering at her muster. Should it not, a Joss Avery still borne on the frigate's books is called with the rest of her crew, which powerfully raises the chance of his answering at her muster.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” would fall, multiplied by 0.1782; should it turn out false, they would rise, multiplied by 5.6105.",
+     "template": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor.",
+     "fuzzy": "Should the cause hold, a man turned off the frigate in disgrace is struck from her books and never called with her crew, a powerful bar to his answering at her muster. Should it not, a Joss Avery still borne on the frigate's books is called with the rest of her crew, which powerfully raises the chance of his answering at her muster."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a sailor turned off in disgrace loses his wages and his next berth, a mild push for his wife to earn by taking in washing. Should it not, with Joss Avery still drawing a seaman's pay, his household has less need of outside work, which mildly lowers the chance his wife took in washing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” would rise, multiplied by 2.0672; should it turn out false, they would fall, multiplied by 0.4837.",
+     "template": "Taking “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace”: should it turn out true, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a sailor turned off in disgrace loses his wages and his next berth, a mild push for his wife to earn by taking in washing. Should it not, with Joss Avery still drawing a seaman's pay, his household has less need of outside work, which mildly lowers the chance his wife took in washing."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The Hollin whaling owners kept a shipping office on Corran's quay for signing on their crews”: should it turn out true, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a whaling office signing crews on the quay keeps Hollin whalermen lodging there between voyages with washing to put out, a moderate opening for a quayside wife. Should it not, without a Hollin signing office, fewer whalermen lodge on the quay waiting for berths, which moderately thins the washing on offer to Joss Avery's wife.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Hollin whaling owners kept a shipping office on Corran's quay for signing on their crews”: should it turn out true, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” would rise, multiplied by 2.1268; should it turn out false, they would fall, multiplied by 0.4702.",
+     "template": "Taking “The Hollin whaling owners kept a shipping office on Corran's quay for signing on their crews”: should it turn out true, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a whaling office signing crews on the quay keeps Hollin whalermen lodging there between voyages with washing to put out, a moderate opening for a quayside wife. Should it not, without a Hollin signing office, fewer whalermen lodge on the quay waiting for berths, which moderately thins the washing on offer to Joss Avery's wife."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Hydrographer's senior draughtsman kept the office's daytime hours and left his drawing table at the evening gun” rise by a overwhelming factor. Given this, this housekeeper's account book is close to faultless, and a table never lit, its instruments cased by evening rounds, raises the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Hydrographer's senior draughtsman kept the office's daytime hours and left his drawing table at the evening gun” rise, multiplied by 17.1439.",
+     "template": "Given the report on file, the odds of “The Hydrographer's senior draughtsman kept the office's daytime hours and left his drawing table at the evening gun” rise by a overwhelming factor.",
+     "fuzzy": "Given this, this housekeeper's account book is close to faultless, and a table never lit, its instruments cased by evening rounds, raises the claim's odds overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The housekeeper's book is scored as near-proof that the draughtsman left at the evening gun, but it only strongly suggests it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” fall by a overwhelming factor. Given this, a pay record entered to win no argument, naming one other man as holder of that key each night, all but rules out Dorn Avery keeping it, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Dorn Avery kept the Hydrographer's press room key overnight while Kestrel's Pride was fitting out” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a pay record entered to win no argument, naming one other man as holder of that key each night, all but rules out Dorn Avery keeping it, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms” fall by a overwhelming factor. Given this, a sealed copy filed with the court is very unlikely to leave out a standing rule on so plain a matter, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Hydrographer's standing order placed the press room key overnight with whichever clerk lodged in the office's attic rooms” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sealed copy filed with the court is very unlikely to leave out a standing rule on so plain a matter, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it” rise by a faint factor. Given this, an officer paying himself to guard plates fits a rule making him answer for their loss, but simple caution or habit could explain it too, so the claim's odds rise only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it” rise, multiplied by 1.3415.",
+     "template": "Given the report on file, the odds of “The Navy Board ordered that the senior officer of each chart office answer from his own salary for any plate or sheet lost from it” rise by a faint factor.",
+     "fuzzy": "Given this, an officer paying himself to guard plates fits a rule making him answer for their loss, but simple caution or habit could explain it too, so the claim's odds rise only slightly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey” fall by a weak factor. Given this, a copyist transported from this yard would be expected to drop off its pay list, so the claim's odds fall weakly, though the man could have worked at another dockyard.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey” fall, multiplied by 0.6886.",
+     "template": "Given the report on file, the odds of “Before Kestrel's Pride sailed, the Navy Board had a dockyard copyist transported for falsifying the soundings of a survey” fall by a weak factor.",
+     "fuzzy": "Given this, a copyist transported from this yard would be expected to drop off its pay list, so the claim's odds fall weakly, though the man could have worked at another dockyard."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Corran's harbour trust renewed Ivo Tarrant's lease on his Long Quay warehouse at a lowered rent” fall by a overwhelming factor. Given this, a notary's attested entry of the trust's own sealed refusal is a highly reliable record that is hard to explain except by a real refusal, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Corran's harbour trust renewed Ivo Tarrant's lease on his Long Quay warehouse at a lowered rent” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Corran's harbour trust renewed Ivo Tarrant's lease on his Long Quay warehouse at a lowered rent” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a notary's attested entry of the trust's own sealed refusal is a highly reliable record that is hard to explain except by a real refusal, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” rise by a moderate factor. Given this, deliveries received at the warehouse by his own storeman fit his still holding it, though carters may keep an old name for a store, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” rise, multiplied by 3.0042.",
+     "template": "Given the report on file, the odds of “Ivo Tarrant, surety for Kestrel's Pride's master, kept his Long Quay warehouse” rise by a moderate factor.",
+     "fuzzy": "Given this, deliveries received at the warehouse by his own storeman fit his still holding it, though carters may keep an old name for a store, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” rise by a weak factor. Given this, owners' attorneys often copy a bond before suing on it, but copies are also made to weigh a claim or settle it privately, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” rise, multiplied by 1.4107.",
+     "template": "Given the report on file, the odds of “Kestrel's Pride's owners sued on her master's surety bond for the loss of the frigate” rise by a weak factor.",
+     "fuzzy": "Given this, owners' attorneys often copy a bond before suing on it, but copies are also made to weigh a claim or settle it privately, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” rise by a weak factor. Given this, a printed sheet with no pen figures fits soundings as engraved, but customs clerks list goods rather than check soundings against a plate, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” rise, multiplied by 1.4246.",
+     "template": "Given the report on file, the odds of “Kestrel's Pride's chart came ashore from the wreck bearing the Widow Shoals soundings as engraved on the Hydrographer's plate” rise by a weak factor.",
+     "fuzzy": "Given this, a printed sheet with no pen figures fits soundings as engraved, but customs clerks list goods rather than check soundings against a plate, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” rise, multiplied by 1.5072.",
+     "template": "Given the report on file, the odds of “Isle Corran's salvage law vested papers recovered from a wreck in the salvors until the salvage award on them was paid” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The salvors' register reads as stronger support for the salvage-law claim than it is scored."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” fall by a weak factor. Given this, an unchanged ration count hints that no new patient was taken in, though one admission could be offset by a discharge, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” fall, multiplied by 0.663.",
+     "template": "Given the report on file, the odds of “Tam Avery was carried into Corran's naval hospital with a broken leg in the week Kestrel's Pride grounded” fall by a weak factor.",
+     "fuzzy": "Given this, an unchanged ration count hints that no new patient was taken in, though one admission could be offset by a discharge, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tam Avery was granted a wound pension from the Chatham Chest” rise by a substantial factor. Given this, an agent paid by commission has good reason to enter only tickets actually issued, though a forged or borrowed ticket could produce the entry, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tam Avery was granted a wound pension from the Chatham Chest” rise, multiplied by 4.0517.",
+     "template": "Given the report on file, the odds of “Tam Avery was granted a wound pension from the Chatham Chest” rise by a substantial factor.",
+     "fuzzy": "Given this, an agent paid by commission has good reason to enter only tickets actually issued, though a forged or borrowed ticket could produce the entry, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Avery family kept their house in Chandler Row” rise by a faint factor. Given this, a single delivery under a common surname could have gone to another household or a lodger, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Avery family kept their house in Chandler Row” rise, multiplied by 1.1879.",
+     "template": "Given the report on file, the odds of “The Avery family kept their house in Chandler Row” rise by a faint factor.",
+     "fuzzy": "Given this, a single delivery under a common surname could have gone to another household or a lodger, so the claim's odds rise only faintly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "It is unclear which Avery household n13 means, and the family name runs through two separate branches."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride” fall by a faint factor. Given this, a midshipman could easily buy his kit second-hand, from another outfitter or before joining, so this missing entry lowers the claim's odds only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride” fall, multiplied by 0.7482.",
+     "template": "Given the report on file, the odds of “Dorn Avery's son Tam served as a midshipman aboard Kestrel's Pride” fall by a faint factor.",
+     "fuzzy": "Given this, a midshipman could easily buy his kit second-hand, from another outfitter or before joining, so this missing entry lowers the claim's odds only slightly."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” rise by a weak factor. Given this, a distant lookout's entry fits the claim, but it names no ship and gives no sure sign of how deep the reefs were, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” rise, multiplied by 1.4962.",
+     "template": "Given the report on file, the odds of “Kestrel's Pride was running under close-reefed topsails when she grounded on the Widow Shoals” rise by a weak factor.",
+     "fuzzy": "Given this, a distant lookout's entry fits the claim, but it names no ship and gives no sure sign of how deep the reefs were, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Navy Pay Office sent its pay clerks to settle the wage books of Corran ships on the quay” rise by a faint factor. Given this, seamen paying off debts together could follow a payday held anywhere ashore, and the landlord's note is loose, so the claim's odds rise only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Navy Pay Office sent its pay clerks to settle the wage books of Corran ships on the quay” rise, multiplied by 1.1664.",
+     "template": "Given the report on file, the odds of “The Navy Pay Office sent its pay clerks to settle the wage books of Corran ships on the quay” rise by a faint factor.",
+     "fuzzy": "Given this, seamen paying off debts together could follow a payday held anywhere ashore, and the landlord's note is loose, so the claim's odds rise only slightly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” rise by a faint factor. Given this, the entry fits the claim, but a man let through the gate need not have answered the roll, and the initial could belong to another Avery, so the odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” rise, multiplied by 1.1901.",
+     "template": "Given the report on file, the odds of “Joss Avery answered his name at the quay muster of Kestrel's Pride's crew” rise by a faint factor.",
+     "fuzzy": "Given this, the entry fits the claim, but a man let through the gate need not have answered the roll, and the initial could belong to another Avery, so the odds rise faintly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "It is unclear which Avery household n13 means, and the family name runs through two separate branches."
+     },
+     {
+      "id": "I19",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The gate tally is scored a little too weak for what it shows."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace” rise by a powerful factor. Given this, a recruiting officer refusing a willing seaman because a master has written against him usually follows a discharge in disgrace, so the claim's odds rise powerfully, though the letter could concern another ship.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace” rise, multiplied by 6.0156.",
+     "template": "Given the report on file, the odds of “Kestrel's Pride's master discharged Dorn Avery's brother Joss from the frigate in disgrace” rise by a powerful factor.",
+     "fuzzy": "Given this, a recruiting officer refusing a willing seaman because a master has written against him usually follows a discharge in disgrace, so the claim's odds rise powerfully, though the letter could concern another ship."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The ship is treated as both a navy warship and a privately owned, insured merchant vessel."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” fall, multiplied by 0.3284.",
+     "template": "Given the report on file, the odds of “Joss Avery's wife took in washing from the Hollin whalermen lodging on Corran's quay” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The lodging-house record reads as nearly ruling out the wife's washing work, yet it counts only moderately against it."
+     },
+     {
+      "id": "I9",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The washing report also shows that whalermen lodged on the quay, which hints at the separate claim about the whaling office."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n20-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Hollin whaling owners kept a shipping office on Corran's quay for signing on their crews” rise by a powerful factor. Given this, the claim's odds rise strongly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Hollin whaling owners kept a shipping office on Corran's quay for signing on their crews” rise, multiplied by 5.8962.",
+     "template": "Given the report on file, the odds of “The Hollin whaling owners kept a shipping office on Corran's quay for signing on their crews” rise by a powerful factor.",
+     "fuzzy": "Given this, the claim's odds rise strongly."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The washing report also shows that whalermen lodged on the quay, which hints at the separate claim about the whaling office."
+     },
+     {
+      "id": "I21",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The printed articles mention an agent, which fits the alternative to the owners keeping their own office, so the report reads weaker than its powerful number."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n5",
+     "n14",
+     "n18"
+    ],
+    "baseline": 0.2707394282545681,
+    "weights": {
+     "n2": -4.519494784138829,
+     "n5": 2.1523719953494522,
+     "n14": 3.6995001884839964,
+     "n18": -3.257951821475452
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7419728714033693,
+     0.2580271285966307
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3"
+    ],
+    "baseline": 0.22564912800963727,
+    "weights": {
+     "n1": 3.080902746888334,
+     "n3": 4.934145695766838
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4"
+    ],
+    "baseline": 0.4790090757792977,
+    "weights": {
+     "n4": -2.4392650892316694
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.32736333573582443,
+    "weights": {
+     "n5": 2.3734123021058133
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7693305153152876,
+     0.23066948468471235
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.866041028248312,
+     0.13395897175168806
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6",
+     "n8"
+    ],
+    "baseline": 0.2223118712201797,
+    "weights": {
+     "n6": 3.74617275867366,
+     "n8": -3.128237266226375
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n9",
+     "n10"
+    ],
+    "baseline": 0.442583096016702,
+    "weights": {
+     "n0": 3.0884468297685626,
+     "n9": 2.8184635272585594,
+     "n10": 0.0
+    },
+    "gates": [
+     {
+      "source": "n10",
+      "modulates": "n9",
+      "weight_when_gated": 1.0232065647586894
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.27311705654590407,
+    "weights": {
+     "n0": 4.741236335219975
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5983134158203987,
+     0.40168658417960135
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14",
+     "n15"
+    ],
+    "baseline": 0.28644512478167855,
+    "weights": {
+     "n14": 3.9225929121515466,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n14",
+      "weight_when_gated": 0.6887806069500417
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.4249192998538073,
+    "weights": {
+     "n11": 4.25255953971957
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n11",
+     "n12"
+    ],
+    "baseline": 0.2040001794437309,
+    "weights": {
+     "n0": 3.2953289170218216,
+     "n11": -4.275968476731928,
+     "n12": 2.4373298267328023
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8187562961297336,
+     0.18124370387026642
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8719084815631765,
+     0.12809151843682356
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8809484029989438,
+     0.11905159700105614
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16",
+     "n18"
+    ],
+    "baseline": 0.35778853119565013,
+    "weights": {
+     "n16": 4.7607684250220235,
+     "n18": -4.97627148193697
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7008225087384157,
+     0.2991774912615843
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18",
+     "n20"
+    ],
+    "baseline": 0.37955822127172023,
+    "weights": {
+     "n18": 2.095413943619581,
+     "n20": 2.1773717651352245
+    }
+   }
+  },
+  {
+   "variable": "n20",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4142975983270758,
+     0.5857024016729242
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9422535288018761,
+      0.05774647119812397
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7028594359567959,
+      0.29714056404320405
+     ],
+     [
+      0.994057188719136,
+      0.005942811280864082
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.6793163038911921,
+      0.32068369610880787
+     ],
+     [
+      0.9935863260778238,
+      0.006413673922176158
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9701481164586128,
+      0.029851883541387195
+     ],
+     [
+      0.9599528957097827,
+      0.04004710429021727
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9154503481990904,
+      0.0845496518009096
+     ],
+     [
+      0.9417787751317807,
+      0.058221224868219346
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.739037971875617,
+      0.2609620281243829
+     ],
+     [
+      0.9947807594375123,
+      0.005219240562487659
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.6704559050331085,
+      0.3295440949668915
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9123870200690954,
+      0.08761297993090457
+     ],
+     [
+      0.8764085576563716,
+      0.12359144234362834
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9470904707266407,
+      0.05290952927335939
+     ],
+     [
+      0.9246271156500987,
+      0.07537288434990128
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.7708456722368967,
+      0.22915432776310327
+     ],
+     [
+      0.6546278580816102,
+      0.34537214191838983
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.8824061855770406,
+      0.11759381442295933
+     ],
+     [
+      0.9220356091655182,
+      0.07796439083448178
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.7556574084259786,
+      0.24434259157402133
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.7692857077410493,
+      0.2307142922589507
+     ],
+     [
+      0.7259449275626925,
+      0.27405507243730753
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.77701587887405,
+      0.22298412112595
+     ],
+     [
+      0.8331649457276887,
+      0.16683505427231127
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.945277017658653,
+      0.054722982341346996
+     ],
+     [
+      0.9181210846419183,
+      0.08187891535808166
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.6775146727014152,
+      0.32248532729858487
+     ],
+     [
+      0.6238433266366725,
+      0.37615667336332753
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9746329929378189,
+      0.02536700706218114
+     ],
+     [
+      0.9698096235230198,
+      0.03019037647698015
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8354265855684241,
+      0.16457341443157594
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.697652040047082,
+      0.30234795995291797
+     ],
+     [
+      0.9007218355899513,
+      0.09927816441004865
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n20-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n20"
+    ],
+    "rows": [
+     [
+      0.9367657507072503,
+      0.06323424929274969
+     ],
+     [
+      0.6271555929979312,
+      0.3728444070020688
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2153 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11001",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11001,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "degree",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.1,
+    0.11333333333333334
+   ],
+   "target_A": [
+    0.1875,
+    0.275
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "After Sir Brand Ottery unhorsed three knights at the Harvest Tourney, the heralds' court asks whether the lances his armourer ordered from a city workshop carried hidden lead cores, or he simply rode better.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n9->n6"
+    ],
+    "reports_renumbered": [
+     "n16-ve",
+     "n18-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n10",
+      "n12"
+     ],
+     "gates": [
+      "n10|n2->n6",
+      "n14|n13->n12"
+     ],
+     "links": [
+      "n13->n12",
+      "n3->n1",
+      "n4->n3",
+      "n8->n0",
+      "n9->n6"
+     ],
+     "reports": [
+      "n10-ve",
+      "n12-ve",
+      "n16-ve",
+      "n18-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n10",
+      "n12"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances",
+   "description": "This is the question in dispute. The setting: After Sir Brand Ottery unhorsed three knights at the Harvest Tourney, the heralds' court asks whether the lances his armourer ordered from a city workshop carried hidden lead cores, or he simply rode better. Before anything else is revealed, it is very unlikely to be true, but is possible. Knights who unhorse three opponents in one tourney with lances ordered from a city workshop seldom do it with honest lances, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: After Sir Brand Ottery unhorsed three knights at the Harvest Tourney, the heralds' court asks whether the lances his armourer ordered from a city workshop carried hidden lead cores, or he simply rode better. Before anything else is revealed, it has a probability of 0.1067 of being true.",
+     "template": "This is the question in dispute. The setting: After Sir Brand Ottery unhorsed three knights at the Harvest Tourney, the heralds' court asks whether the lances his armourer ordered from a city workshop carried hidden lead cores, or he simply rode better. Before anything else is revealed, it is very unlikely to be true, but is possible.",
+     "fuzzy": "Knights who unhorse three opponents in one tourney with lances ordered from a city workshop seldom do it with honest lances, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "A weight penalty announced in the middle of the tourney looks like a sign that someone suspected weighted lances, which pulls against the model's reading that it made Sir Brand more likely to be honest."
+     },
+     {
+      "id": "I4",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A mid-tourney proclamation can only affect the courses left to ride, so it should not weigh as heavily on whether he cheated at all."
+     },
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The wood-testers' report could be read as having examined Sir Brand's own lances and found no lead, which bears on the main question by a route the model does not have."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Squires of this era were expected to carry their own knight's lances to the lists at nearly every tourney, which makes this very likely from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9182 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Squires of this era were expected to carry their own knight's lances to the lists at nearly every tourney, which makes this very likely from the start."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The step from green wood to squires carrying their own knight's lances is thin, yet the model treats it as a powerful effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Broken barrier timber usually went back to the host's carpenters for mending or burning and was seldom paid out as anyone's fee, so this starts out improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2217 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Broken barrier timber usually went back to the host's carpenters for mending or burning and was seldom paid out as anyone's fee, so this starts out improbable."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never says Wenlow is near the tourney or the earl's lands, so the timber links into it rest on an unstated assumption."
+     },
+     {
+      "id": "I14",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The bakehouse's generous firewood price could affect ash prices at Wenlow on its own, and the text assumes, without saying how, that rails kept from the bearers would still have ended up at the bakehouse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is probable: lances for a big tourney were made in great numbers and in haste, and workshops often shaped green ash rather than wait for timber to season.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6878 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is probable: lances for a big tourney were made in great numbers and in haste, and workshops often shaped green ash rather than wait for timber to season."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The step from green wood to squires carrying their own knight's lances is thin, yet the model treats it as a powerful effect."
+     },
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The wood-testers' report could be read as having examined Sir Brand's own lances and found no lead, which bears on the main question by a route the model does not have."
+     },
+     {
+      "id": "I15",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link assumes the earl's woodyard supplied the lance-makers, but nothing in the case says so."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is as likely as not: royal purveyors often seized seasoned ash for shafts and spears, but great earls were frequently able to buy their own stores free.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5336 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is as likely as not: royal purveyors often seized seasoned ash for shafts and spears, but great earls were frequently able to buy their own stores free."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The purveyors claim assumes a Gascon war already exists, which is really the subject of its own cause claim."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never says Wenlow is near the tourney or the earl's lands, so the timber links into it rest on an unstated assumption."
+     },
+     {
+      "id": "I15",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link assumes the earl's woodyard supplied the lance-makers, but nothing in the case says so."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This starts at an even chance: great lords sometimes bound city guilds to standing supply terms, but timber for a castle was just as often bought only when needed.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5479 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This starts at an even chance: great lords sometimes bound city guilds to standing supply terms, but timber for a castle was just as often bought only when needed."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Abbey fairs of this era were full of stalls selling cheap timber, offcuts and broken gear, so a sale like this at one is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6809 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Abbey fairs of this era were full of stalls selling cheap timber, offcuts and broken gear, so a sale like this at one is likely."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Souvenir stumps of a famous knight's lances would hardly bring down the price of cheap ash at Wenlow, and nothing says Wenlow is one of the fairs where they were sold."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never says Wenlow is near the tourney or the earl's lands, so the timber links into it rest on an unstated assumption."
+     },
+     {
+      "id": "I14",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The bakehouse's generous firewood price could affect ash prices at Wenlow on its own, and the text assumes, without saying how, that rails kept from the bearers would still have ended up at the bakehouse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The earl's grooms, who usually held the knights' chargers at the lists, were sent to drive the castle herds off the flooded water-meadows during the Harvest Tourney.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. A great lord needed his grooms at the lists during his own tourney, and moving cattle was work for herdsmen and villeins, making this highly improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1066 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "A great lord needed his grooms at the lists during his own tourney, and moving cattle was work for herdsmen and villeins, making this highly improbable."
+    }
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This kind of proclamation was a regular duty of a tourney marshal, who often enforced a standard lance with fines and barring from the lists, so it is probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6297 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This kind of proclamation was a regular duty of a tourney marshal, who often enforced a standard lance with fines and barring from the lists, so it is probable."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "A weight penalty announced in the middle of the tourney looks like a sign that someone suspected weighted lances, which pulls against the model's reading that it made Sir Brand more likely to be honest."
+     },
+     {
+      "id": "I4",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A mid-tourney proclamation can only affect the courses left to ride, so it should not weigh as heavily on whether he cheated at all."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Broken lance pieces from a famous joust sometimes ended up with pedlars selling keepsakes at fairs, though many were simply kept or burned, giving this a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5864 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Broken lance pieces from a famous joust sometimes ended up with pedlars selling keepsakes at fairs, though many were simply kept or burned, giving this a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Souvenir stumps of a famous knight's lances would hardly bring down the price of cheap ash at Wenlow, and nothing says Wenlow is one of the fairs where they were sold."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old legal and trade terms are used without explanation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This kind of deal starts at an even chance: some castle stewards let household servants sell fuel to the ovens at a set, generous price, while others bought at market.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4911 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This kind of deal starts at an even chance: some castle stewards let household servants sell fuel to the ovens at a set, generous price, while others bought at market."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The bakehouse's generous firewood price could affect ash prices at Wenlow on its own, and the text assumes, without saying how, that rails kept from the bearers would still have ended up at the bakehouse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The king summoned the county's levies to serve in a campaign in Gascony.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Starting out, this is probably not so: kings of this era mostly fought overseas with paid retinues and kept county levies for defence at home.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2111 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Starting out, this is probably not so: kings of this era mostly fought overseas with paid retinues and kept county levies for defence at home."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The purveyors claim assumes a Gascon war already exists, which is really the subject of its own cause claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Lombard companies of this era often placed their trained factors on country estates to keep rent accounts for landholders who lacked skilled stewards, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6629 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Lombard companies of this era often placed their trained factors on country estates to keep rent accounts for landholders who lacked skilled stewards, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The clerk's enquiry about the manor's dues also points to a Lombard rent overseer, a separate claim that this report should not speak to."
+     },
+     {
+      "id": "I9",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Two claims speak of 'the' Lombard company as if it were already known, but only another claim introduces it."
+     },
+     {
+      "id": "I10",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Keeping the deeds in a city strongroom has no clear connection to whether the lender sends an overseer to the manor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Tourney knights often borrowed against their land to pay for horses and armour, though many kept within their rents, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5154 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Tourney knights often borrowed against their land to pay for horses and armour, though many kept within their rents, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The clerk's enquiry about the manor's dues also points to a Lombard rent overseer, a separate claim that this report should not speak to."
+     },
+     {
+      "id": "I9",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Two claims speak of 'the' Lombard company as if it were already known, but only another claim introduces it."
+     },
+     {
+      "id": "I10",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Keeping the deeds in a city strongroom has no clear connection to whether the lender sends an overseer to the manor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely, because moneylending houses in walled cities commonly locked pledged papers in a secure room near their counting house rather than anywhere outside the walls.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8228 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely, because moneylending houses in walled cities commonly locked pledged papers in a secure room near their counting house rather than anywhere outside the walls."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Two claims speak of 'the' Lombard company as if it were already known, but only another claim introduces it."
+     },
+     {
+      "id": "I10",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Keeping the deeds in a city strongroom has no clear connection to whether the lender sends an overseer to the manor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Robbers murdered a city moneylender's courier carrying a satchel of pledged title deeds on the highway outside the city.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Highway robbers of this era mostly wanted coin and goods, and seldom killed a moneylender's messenger for papers they could not sell, which makes this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.393 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Highway robbers of this era mostly wanted coin and goods, and seldom killed a moneylender's messenger for papers they could not sell, which makes this improbable."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Taking the loser's horse and harness was mostly a custom of rough mêlées, while festival jousts usually gave prizes from the host instead, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2049 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Taking the loser's horse and harness was mostly a custom of rough mêlées, while festival jousts usually gave prizes from the host instead, so this is unlikely."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Large tourneys drew traders of every sort to the lists, and city horse-dealers were among the most regular of them, which makes this probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7271 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Large tourneys drew traders of every sort to the lists, and city horse-dealers were among the most regular of them, which makes this probable."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old legal and trade terms are used without explanation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is very unlikely: boroughs of this era kept their horse tolls modest, because a heavy charge on every beast sold away would drive dealers to other markets.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1299 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is very unlikely: boroughs of this era kept their horse tolls modest, because a heavy charge on every beast sold away would drive dealers to other markets."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A sworn, complete list of tolls showing nothing above a few pence nearly rules out a heavy horse toll, but the model counts it as only moderately strong evidence."
+     },
+     {
+      "id": "I8",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The market clerk's roll also speaks directly to the horse-toll question, not just to whether a royal charter existed."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old legal and trade terms are used without explanation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "A royal charter exempted the markets of the borough hosting the Harvest Tourney from tolls on livestock.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Kings of this era granted many boroughs freedom from some market tolls, but often only on certain goods, leaving this as likely as not for livestock.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4121 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Kings of this era granted many boroughs freedom from some market tolls, but often only on certain goods, leaving this as likely as not for livestock."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The market clerk's roll also speaks directly to the horse-toll question, not just to whether a royal charter existed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The gate-ward's admission tally for the pavilion-side gate of the Harvest Tourney's lists counts squires in their own lords' liveries passing through between courses.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The master carpenter's re-railing bill for the Harvest Tourney's tilt-barrier charges for carting the broken ash rails to the earl's lance-bearers' lodge and stacking them there, taking no salvage credit.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The county coopers' sworn wood-assessors cut test sections from lances broken in courses at the Harvest Tourney, taken from many different knights, and found every shaft dry, close-grained and free of sap.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Portsmouth port-reeve's lading book enters cartloads of dry ash billets from the earl's castle woodyard, loaded under the king's purveyors' seal onto a ship bound for Gascony.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Bristol town clerk's register of sealed guild covenants, where Bristol guilds enrol their binding agreements with outside parties, holds no covenant between the Bristol turners' guild and the earl.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Ludford woodmongers' fellowship complaint book enters members' grievance that their ash customers were deserting them for carts of staves and broken shafts at the abbey fair at Wenlow.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The castle harness-room keeper's issue book shows the earl's grooms drawing herding whips and wading boots while the Harvest Tourney was being held.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The heralds' clerk's cry-roll, sworn and sealed by the heralds as entering every cry from the marshal's stand, gives between each course only the next pairing called.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Stowey fair market court's roll lists a pedlar's pack, seized for unpaid fees, holding nine lance-ends painted in Sir Brand Ottery's colours and stamped with Sir Brand's armourer's mark.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The clerk of the earl's kitchen's audited account roll pays the earl's servants twelve pence a cartload for castle bakehouse firewood in every entry, while paying town carters eight pence for the great kitchen's firewood.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The churchwardens' account books of several of the county's parishes pay wages and buy jerkins and bowstrings for parish men marching to the coast for the king's service in Gascony.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Ottery Combe hall's household roll, listing everyone boarded at the manor's table, names no Lombard or other foreign clerk among them.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The diocesan registrar's book of tithe enquiries notes a clerk of the Lombard banking company asking what tithes and church dues are charged on the lands of Ottery Combe manor.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The city masons' guild work-book bills the Lombard banking company for a stone-vaulted room with an iron-bound door built in its counting-house inside the city walls.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The wayside chapel's burial register records burying an unnamed stranger brought in from the highway outside the city with knife wounds and an empty leather satchel.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "A county chronicler's book of tourney customs lists the beaten knight's horse and harness as the usual prize at jousts held in the county.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The tourney victualler's tally of fodder sales charges for oats and hay sold to a string of horses tethered beside the Harvest Tourney's lists by men not in any knight's retinue.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The host borough's custumal of gate tolls, sworn by its burgesses as listing every charge its gate-keepers may take, allows no toll larger than a few pence.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The borough market clerk's stall-rent roll takes rent from cattle and sheep dealers for their pens but enters no charge per head on beasts sold there.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall by a weak factor; should it turn out false, they would rise by a weak factor. Should the cause hold, lances that stayed in a knight's own men's hands could reach the lists unhandled by strangers, a mild opening for a weighted shaft to pass unnoticed. Should it not, with the earl's bearers lifting every lance on its way to the lists, a heavier shaft risked being felt by neutral hands, a weak check on weighting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall, multiplied by 0.4978; should it turn out false, they would rise, multiplied by 2.0089.",
+     "template": "Taking “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall by a weak factor; should it turn out false, they would rise by a weak factor.",
+     "fuzzy": "Should the cause hold, lances that stayed in a knight's own men's hands could reach the lists unhandled by strangers, a mild opening for a weighted shaft to pass unnoticed. Should it not, with the earl's bearers lifting every lance on its way to the lists, a heavier shaft risked being felt by neutral hands, a weak check on weighting."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a heavy fine and banishment proclaimed between courses against any lance outweighing the heralds' green-ash pattern would push Sir Brand to ride lawful lances in every course still to come, considerably narrowing his room for weighted ones. Should it not, with no fine or banishment hanging over the courses still to be ridden, Sir Brand could keep riding lances heavier than the heralds' pattern at little cost, substantially loosening the check on weighting them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would rise, multiplied by 4.1315; should it turn out false, they would fall, multiplied by 0.242.",
+     "template": "Taking “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a heavy fine and banishment proclaimed between courses against any lance outweighing the heralds' green-ash pattern would push Sir Brand to ride lawful lances in every course still to come, considerably narrowing his room for weighted ones. Should it not, with no fine or banishment hanging over the courses still to be ridden, Sir Brand could keep riding lances heavier than the heralds' pattern at little cost, substantially loosening the check on weighting them."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "A weight penalty announced in the middle of the tourney looks like a sign that someone suspected weighted lances, which pulls against the model's reading that it made Sir Brand more likely to be honest."
+     },
+     {
+      "id": "I4",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A mid-tourney proclamation can only affect the courses left to ride, so it should not weigh as heavily on whether he cheated at all."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a knight facing the loss of his manor to the Lombards has his land at stake and grows readier to gamble on hidden lead to win fame, a moderate push toward weighting his lances. Should it not, with Ottery Combe unpledged and his rents his own, Sir Brand had less at stake to tempt him into a hidden lead core, moderately favouring lawful lances.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall, multiplied by 0.404; should it turn out false, they would rise, multiplied by 2.4755.",
+     "template": "Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a knight facing the loss of his manor to the Lombards has his land at stake and grows readier to gamble on hidden lead to win fame, a moderate push toward weighting his lances. Should it not, with Ottery Combe unpledged and his rents his own, Sir Brand had less at stake to tempt him into a hidden lead core, moderately favouring lawful lances."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, articles handing the fallen knight's charger and harness to the victor turn every unhorsing into goods won outright, a moderate spur toward adding hidden weight to a lance. Should it not, where a fallen knight keeps his own horse and gear, unhorsing a rival wins honour alone, which moderately eases the pull toward weighted lances.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall, multiplied by 0.3044; should it turn out false, they would rise, multiplied by 3.2849.",
+     "template": "Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, articles handing the fallen knight's charger and harness to the victor turn every unhorsing into goods won outright, a moderate spur toward adding hidden weight to a lance. Should it not, where a fallen knight keeps his own horse and gear, unhorsing a rival wins honour alone, which moderately eases the pull toward weighted lances."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash”: should it turn out true, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, heavy green-ash shafts vary in weight and balance from one to the next, so each knight would have his own squires carry the lances he chose rather than let shared bearers mix them, a powerful push. Should it not, seasoned shafts come out much alike in weight, so a knight lost little by letting shared bearers carry them, which steeply cuts the need for each knight's squires to carry lances themselves.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash”: should it turn out true, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” would rise, multiplied by 5.141; should it turn out false, they would fall, multiplied by 0.1945.",
+     "template": "Taking “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash”: should it turn out true, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, heavy green-ash shafts vary in weight and balance from one to the next, so each knight would have his own squires carry the lances he chose rather than let shared bearers mix them, a powerful push. Should it not, seasoned shafts come out much alike in weight, so a knight lost little by letting shared bearers carry them, which steeply cuts the need for each knight's squires to carry lances themselves."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The step from green wood to squires carrying their own knight's lances is thin, yet the model treats it as a powerful effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The earl's grooms, who usually held the knights' chargers at the lists, were sent to drive the castle herds off the flooded water-meadows during the Harvest Tourney”: should it turn out true, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no earl's grooms at the lists to take the chargers, each knight's squires had to lead his horse down from the pavilion themselves and could bring his lances on the same trip, a moderate push toward that. Should it not, earl's grooms waiting at the lists to hold the chargers spared the squires that walk down from the pavilion, moderately lessening the chance they made it to carry his lances.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The earl's grooms, who usually held the knights' chargers at the lists, were sent to drive the castle herds off the flooded water-meadows during the Harvest Tourney”: should it turn out true, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” would rise, multiplied by 2.8712; should it turn out false, they would fall, multiplied by 0.3483.",
+     "template": "Taking “The earl's grooms, who usually held the knights' chargers at the lists, were sent to drive the castle herds off the flooded water-meadows during the Harvest Tourney”: should it turn out true, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no earl's grooms at the lists to take the chargers, each knight's squires had to lead his horse down from the pavilion themselves and could bring his lances on the same trip, a moderate push toward that. Should it not, earl's grooms waiting at the lists to hold the chargers spared the squires that walk down from the pavilion, moderately lessening the chance they made it to carry his lances."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists”: should it turn out true, the odds of “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, with knights' own squires doing the carrying, the earl's bearers had little work at the lists to earn a fee, moderately lowering the chance the broken rails went to them. Should it not, bearers who hauled every knight's lances to the lists had earned a fee, and broken rails were a ready way to pay it, a moderate lift toward handing them over.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists”: should it turn out true, the odds of “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” would fall, multiplied by 0.4461; should it turn out false, they would rise, multiplied by 2.2414.",
+     "template": "Taking “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists”: should it turn out true, the odds of “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, with knights' own squires doing the carrying, the earl's bearers had little work at the lists to earn a fee, moderately lowering the chance the broken rails went to them. Should it not, bearers who hauled every knight's lances to the lists had earned a fee, and broken rails were a ready way to pay it, a moderate lift toward handing them over."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war”: should it turn out true, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the earl's seasoned ash carted off to the king, less seasoned wood was left in the district for any lance-maker supplying the tourney, a moderate push toward green-ash lances. Should it not, seasoned ash left in the earl's store stayed in the district's supply, which moderately lessens lance-makers' need to fall back on green wood.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war”: should it turn out true, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” would rise, multiplied by 2.6409; should it turn out false, they would fall, multiplied by 0.3787.",
+     "template": "Taking “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war”: should it turn out true, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the earl's seasoned ash carted off to the king, less seasoned wood was left in the district for any lance-maker supplying the tourney, a moderate push toward green-ash lances. Should it not, seasoned ash left in the earl's store stayed in the district's supply, which moderately lessens lance-makers' need to fall back on green wood."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link assumes the earl's woodyard supplied the lance-makers, but nothing in the case says so."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n3",
+   "kind": "causal",
+   "description": "While “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” holds, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” are unchanged whether or not “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” holds. While “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” holds, should “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” hold, the guild's yards would refill the earl's woodyard with seasoned ash, so the purveyors' taking leaves the odds of green-ash lances where they are. Should it not, the earl's own seasoned stock stays in place, as the guild's replacement would have done anyway, so the odds of green-ash lances stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” holds, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” are unchanged, multiplied by 1, whether or not “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” holds.",
+     "template": "While “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” holds, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” are unchanged whether or not “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” holds.",
+     "fuzzy": "While “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” holds, should “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” hold, the guild's yards would refill the earl's woodyard with seasoned ash, so the purveyors' taking leaves the odds of green-ash lances where they are. Should it not, the earl's own seasoned stock stays in place, as the guild's replacement would have done anyway, so the odds of green-ash lances stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The king summoned the county's levies to serve in a campaign in Gascony”: should it turn out true, the odds of “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a host raised from the county for Gascony needs shafts, hafts and carts, so royal purveyors scour its great stores for seasoned wood, a moderate push toward seizing the earl's ash. Should it not, with no county host to equip for war abroad, the purveyors had less call to strip local timber stores, moderately lowering the chance they took the earl's ash.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The king summoned the county's levies to serve in a campaign in Gascony”: should it turn out true, the odds of “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” would rise, multiplied by 3.1061; should it turn out false, they would fall, multiplied by 0.3219.",
+     "template": "Taking “The king summoned the county's levies to serve in a campaign in Gascony”: should it turn out true, the odds of “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a host raised from the county for Gascony needs shafts, hafts and carts, so royal purveyors scour its great stores for seasoned wood, a moderate push toward seizing the earl's ash. Should it not, with no county host to equip for war abroad, the purveyors had less call to strip local timber stores, moderately lowering the chance they took the earl's ash."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, lance-bearers paid in splintered rails tend to sell them off at the abbey fair at Wenlow, where the added broken ash moderately drags down what staves and lance-stumps fetch. Should it not, with the rails kept from the earl's lance-bearers, less broken tilt ash reached the abbey fair at Wenlow to undercut its staves and lance-stumps, moderately easing prices upward.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise, multiplied by 3.4555; should it turn out false, they would fall, multiplied by 0.2894.",
+     "template": "Taking “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, lance-bearers paid in splintered rails tend to sell them off at the abbey fair at Wenlow, where the added broken ash moderately drags down what staves and lance-stumps fetch. Should it not, with the rails kept from the earl's lance-bearers, less broken tilt ash reached the abbey fair at Wenlow to undercut its staves and lance-stumps, moderately easing prices upward."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never says Wenlow is near the tourney or the earl's lands, so the timber links into it rest on an unstated assumption."
+     },
+     {
+      "id": "I14",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The bakehouse's generous firewood price could affect ash prices at Wenlow on its own, and the text assumes, without saying how, that rails kept from the bearers would still have ended up at the bakehouse."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, with the earl's seasoned ash carted off to the king, buyers short of good timber bid up whatever ash reached the fair, a moderate check on cheap prices. Should it not, an untouched store of seasoned ash left the district well supplied with timber, so ash at the fair met little eager demand, moderately favouring low prices.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would fall, multiplied by 0.2982; should it turn out false, they would rise, multiplied by 3.3537.",
+     "template": "Taking “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the earl's seasoned ash carted off to the king, buyers short of good timber bid up whatever ash reached the fair, a moderate check on cheap prices. Should it not, an untouched store of seasoned ash left the district well supplied with timber, so ash at the fair met little eager demand, moderately favouring low prices."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never says Wenlow is near the tourney or the earl's lands, so the timber links into it rest on an unstated assumption."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, pedlars crying Sir Brand's lance-stumps round the county's fairs crowd the stalls at Wenlow with more splintered ash for sale, mildly bidding down what staves and stumps fetch there. Should it not, with no stumps of his lances in pedlars' packs, fewer sellers of splintered ash compete for buyers at Wenlow, mildly weakening the downward pull on prices for staves and stumps.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise, multiplied by 1.443; should it turn out false, they would fall, multiplied by 0.693.",
+     "template": "Taking “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, pedlars crying Sir Brand's lance-stumps round the county's fairs crowd the stalls at Wenlow with more splintered ash for sale, mildly bidding down what staves and stumps fetch there. Should it not, with no stumps of his lances in pedlars' packs, fewer sellers of splintered ash compete for buyers at Wenlow, mildly weakening the downward pull on prices for staves and stumps."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Souvenir stumps of a famous knight's lances would hardly bring down the price of cheap ash at Wenlow, and nothing says Wenlow is one of the fairs where they were sold."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” holds, the link is weakened. Taking “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” holds, should “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” hold, bearers paid in broken rails would sell most of them to the bakehouse for its better price, so fewer reach Wenlow and prices there are pushed down mildly. Should it not, rails kept back from the bearers would mostly have gone to the bakehouse as firewood anyway, so keeping them off Wenlow's stalls lifts ash prices there only mildly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” holds, the link is weakened. Taking “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise, multiplied by 1.7485; should it turn out false, they would fall, multiplied by 0.5719.",
+     "template": "While “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” holds, the link is weakened. Taking “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee”: should it turn out true, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” holds, should “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” hold, bearers paid in broken rails would sell most of them to the bakehouse for its better price, so fewer reach Wenlow and prices there are pushed down mildly. Should it not, rails kept back from the bearers would mostly have gone to the bakehouse as firewood anyway, so keeping them off Wenlow's stalls lifts ash prices there only mildly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash”: should it turn out true, the odds of “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a field riding heavy green-ash shafts gives the marshal cause to fix a green-ash pattern as the weight limit and announce penalties for exceeding it, a moderate push toward that proclamation. Should it not, where knights rode lighter seasoned ash, a green-ash pattern lance would make an odd yardstick for the marshal to enforce, moderately lessening the likelihood of such a proclamation.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash”: should it turn out true, the odds of “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance” would rise, multiplied by 2.2634; should it turn out false, they would fall, multiplied by 0.4418.",
+     "template": "Taking “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash”: should it turn out true, the odds of “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a field riding heavy green-ash shafts gives the marshal cause to fix a green-ash pattern as the weight limit and announce penalties for exceeding it, a moderate push toward that proclamation. Should it not, where knights rode lighter seasoned ash, a green-ash pattern lance would make an odd yardstick for the marshal to enforce, moderately lessening the likelihood of such a proclamation."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances”: should it turn out true, the odds of “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no lead inside the shafts, his armourer could hand the broken stumps to the crowd without fear, a moderate boost to pedlars hawking them at the county's fairs. Should it not, his armourer, hiding lead cores, would moderately prefer to gather up the broken stumps himself than give them to a crowd and pedlars who might split one open.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances”: should it turn out true, the odds of “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs” would rise, multiplied by 3.1501; should it turn out false, they would fall, multiplied by 0.3175.",
+     "template": "Taking “Sir Brand Ottery did not ride the Harvest Tourney with illegally weighted lances”: should it turn out true, the odds of “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no lead inside the shafts, his armourer could hand the broken stumps to the crowd without fear, a moderate boost to pedlars hawking them at the county's fairs. Should it not, his armourer, hiding lead cores, would moderately prefer to gather up the broken stumps himself than give them to a crowd and pedlars who might split one open."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a lender holding a manor in pledge for a loan beyond its rents tends to put its own man over those rents, a moderate push toward posting an overseer at Ottery Combe. Should it not, with no pledge to the Lombards on the manor, the company had less claim to place anyone over its rents, moderately reducing that prospect.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” would rise, multiplied by 2.5172; should it turn out false, they would fall, multiplied by 0.3973.",
+     "template": "Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a lender holding a manor in pledge for a loan beyond its rents tends to put its own man over those rents, a moderate push toward posting an overseer at Ottery Combe. Should it not, with no pledge to the Lombards on the manor, the company had less claim to place anyone over its rents, moderately reducing that prospect."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Keeping the deeds in a city strongroom has no clear connection to whether the lender sends an overseer to the manor."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n12",
+   "kind": "causal",
+   "description": "While “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” holds, the link is weakened. Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” holds, should “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay” hold, the pledge only slightly raises the odds of the company's man overseeing Ottery Combe's rents, as pledges held in the city are mostly managed from there by visiting clerks. Should it not, the missing pledge only slightly lowers those odds, since a pledge kept in the city strongroom gives the lender little extra reason to post its man at the manor.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” holds, the link is weakened. Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” would rise, multiplied by 1.2015; should it turn out false, they would fall, multiplied by 0.8323.",
+     "template": "While “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” holds, the link is weakened. Taking “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay”: should it turn out true, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” holds, should “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay” hold, the pledge only slightly raises the odds of the company's man overseeing Ottery Combe's rents, as pledges held in the city are mostly managed from there by visiting clerks. Should it not, the missing pledge only slightly lowers those odds, since a pledge kept in the city strongroom gives the lender little extra reason to post its man at the manor."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “Robbers murdered a city moneylender's courier carrying a satchel of pledged title deeds on the highway outside the city”: should it turn out true, the odds of “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a courier murdered on the highway for a satchel of pledged deeds makes city lenders fear the open road, considerably pushing the Lombard company to lock its pledged deeds in a strongroom inside the walls. Should it not, with no such killing on the road outside the city, the Lombard company felt far less pressure to shut its pledged deeds in a walled strongroom, substantially weakening that arrangement.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Robbers murdered a city moneylender's courier carrying a satchel of pledged title deeds on the highway outside the city”: should it turn out true, the odds of “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” would rise, multiplied by 4.9843; should it turn out false, they would fall, multiplied by 0.2006.",
+     "template": "Taking “Robbers murdered a city moneylender's courier carrying a satchel of pledged title deeds on the highway outside the city”: should it turn out true, the odds of “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a courier murdered on the highway for a satchel of pledged deeds makes city lenders fear the open road, considerably pushing the Lombard company to lock its pledged deeds in a strongroom inside the walls. Should it not, with no such killing on the road outside the city, the Lombard company felt far less pressure to shut its pledged deeds in a walled strongroom, substantially weakening that arrangement."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, knights who forfeit their chargers on falling need fresh mounts to ride on, a ready trade that moderately draws city dealers to the lists with horses for hire. Should it not, unhorsed knights keep their own chargers and need fewer hired mounts, so the dealers had moderately less trade to come for.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” would rise, multiplied by 2.8809; should it turn out false, they would fall, multiplied by 0.3471.",
+     "template": "Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, knights who forfeit their chargers on falling need fresh mounts to ride on, a ready trade that moderately draws city dealers to the lists with horses for hire. Should it not, unhorsed knights keep their own chargers and need fewer hired mounts, so the dealers had moderately less trade to come for."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "While “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” holds, the link is weakened. Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” holds, should “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him” hold, the forfeited chargers draw city dealers to the lists slightly more, since victors facing the toll tend to sell won horses back to the fallen knights instead of leading them away. Should it not, knights keeping their own chargers costs the dealers slightly less trade, since under the toll most forfeited horses would have been sold back to their owners on the field anyway.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” holds, the link is weakened. Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” would rise, multiplied by 1.0653; should it turn out false, they would fall, multiplied by 0.9387.",
+     "template": "While “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” holds, the link is weakened. Taking “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him”: should it turn out true, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” holds, should “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him” hold, the forfeited chargers draw city dealers to the lists slightly more, since victors facing the toll tend to sell won horses back to the fallen knights instead of leading them away. Should it not, knights keeping their own chargers costs the dealers slightly less trade, since under the toll most forfeited horses would have been sold back to their owners on the field anyway."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “A royal charter exempted the markets of the borough hosting the Harvest Tourney from tolls on livestock”: should it turn out true, the odds of “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a crown grant freeing the borough's livestock trade from tolls leaves its officers little standing to charge horses changing hands, a moderate check on such a levy. Should it not, without a royal exemption the borough was free to tax beasts sold within its liberty, which moderately opens the way to a toll on horses led out under new owners.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A royal charter exempted the markets of the borough hosting the Harvest Tourney from tolls on livestock”: should it turn out true, the odds of “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” would fall, multiplied by 0.3143; should it turn out false, they would rise, multiplied by 3.182.",
+     "template": "Taking “A royal charter exempted the markets of the borough hosting the Harvest Tourney from tolls on livestock”: should it turn out true, the odds of “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a crown grant freeing the borough's livestock trade from tolls leaves its officers little standing to charge horses changing hands, a moderate check on such a levy. Should it not, without a royal exemption the borough was free to tax beasts sold within its liberty, which moderately opens the way to a toll on horses led out under new owners."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” rise by a faint factor. Given this, the claim's odds rise only slightly, since liveried squires coming from the pavilions fit them bringing lances, but they could as easily come to fetch helms or carry messages.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” rise, multiplied by 1.1523.",
+     "template": "Given the report on file, the odds of “At the Harvest Tourney, each knight's own squires carried his lances from his pavilion to the lists” rise by a faint factor.",
+     "fuzzy": "Given this, the claim's odds rise only slightly, since liveried squires coming from the pavilions fit them bringing lances, but they could as easily come to fetch helms or carry messages."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” rise by a dramatic factor. Given this, a carpenter usually keeps or credits old timber, so carting it unpaid to the earl's lance-bearers has little other likely reason, and the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” rise, multiplied by 11.2264.",
+     "template": "Given the report on file, the odds of “The Harvest Tourney's splintered ash tilt-barrier rails were handed over to the earl's lance-bearers as their fee” rise by a dramatic factor.",
+     "fuzzy": "Given this, a carpenter usually keeps or credits old timber, so carting it unpaid to the earl's lance-bearers has little other likely reason, and the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” fall by a overwhelming factor. Given this, dry, sapless wood is what seasoned ash shows and green ash does not, and sworn assessors sampling many knights rarely misjudge it, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Knights at the Harvest Tourney rode lances shafted in green ash, which weighs more than seasoned ash” fall by a overwhelming factor.",
+     "fuzzy": "Given this, dry, sapless wood is what seasoned ash shows and green ash does not, and sworn assessors sampling many knights rarely misjudge it, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The wood-testers' report could be read as having examined Sir Brand's own lances and found no lead, which bears on the main question by a route the model does not have."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” rise by a overwhelming factor. Given this, a sealed royal lading entry that traces ash from the earl's woodyard onto a Gascony-bound ship is very hard to account for any other way, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” rise, multiplied by 20.1505.",
+     "template": "Given the report on file, the odds of “The king's purveyors took the earl's stock of seasoned ash timber for the Gascon war” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a sealed royal lading entry that traces ash from the earl's woodyard onto a Gascony-bound ship is very hard to account for any other way, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” fall by a weak factor. Given this, a standing supply contract would usually be enrolled there, though some lords' bargains go unenrolled or are sealed elsewhere, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” fall, multiplied by 0.636.",
+     "template": "Given the report on file, the odds of “The earl held a standing contract with the Bristol turners' guild to replace, from the guild's own yards, any seasoned ash timber lost from his castle woodyard” fall by a weak factor.",
+     "fuzzy": "Given this, a standing supply contract would usually be enrolled there, though some lords' bargains go unenrolled or are sealed elsewhere, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” rise by a moderate factor. Given this, the rival dealers' grievance moderately raises the claim's odds, though tradesmen losing custom may blame a nearby fair for slack trade with other causes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” rise, multiplied by 2.8423.",
+     "template": "Given the report on file, the odds of “Ash staves and splintered lance-stumps sold cheaply at the abbey fair at Wenlow” rise by a moderate factor.",
+     "fuzzy": "Given this, the rival dealers' grievance moderately raises the claim's odds, though tradesmen losing custom may blame a nearby fair for slack trade with other causes."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The earl's grooms, who usually held the knights' chargers at the lists, were sent to drive the castle herds off the flooded water-meadows during the Harvest Tourney” rise by a weak factor. Given this, the gear suggests herd work on wet ground, but grooms could draw it for other yard or stable chores, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The earl's grooms, who usually held the knights' chargers at the lists, were sent to drive the castle herds off the flooded water-meadows during the Harvest Tourney” rise, multiplied by 1.5282.",
+     "template": "Given the report on file, the odds of “The earl's grooms, who usually held the knights' chargers at the lists, were sent to drive the castle herds off the flooded water-meadows during the Harvest Tourney” rise by a weak factor.",
+     "fuzzy": "Given this, the gear suggests herd work on wet ground, but grooms could draw it for other yard or stable chores, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance” fall by a overwhelming factor. Given this, a sworn roll kept cry by cry, sealed as complete, would record a public penalty of fine and banishment, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Between courses at the Harvest Tourney, the earl's marshal proclaimed a heavy fine with banishment from the lists for any knight whose lance outweighed the heralds' green-ash pattern lance” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn roll kept cry by cry, sealed as complete, would record a public penalty of fine and banishment, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs” rise by a dramatic factor. Given this, a fair court's list of goods it seized is a sound record, and pieces carrying both his colours and his armourer's mark are hard to explain otherwise, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs” rise, multiplied by 15.4548.",
+     "template": "Given the report on file, the odds of “Splintered stumps of Sir Brand's winning lances, given up to the crowd by his armourer, were hawked as keepsakes by pedlars at the county's fairs” rise by a dramatic factor.",
+     "fuzzy": "Given this, a fair court's list of goods it seized is a sound record, and pieces carrying both his colours and his armourer's mark are hard to explain otherwise, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old legal and trade terms are used without explanation."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” rise by a dramatic factor. Given this, an audited roll entering one unchanging higher rate to servants beside cheaper loads bought from carters fits little else, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” rise, multiplied by 10.0441.",
+     "template": "Given the report on file, the odds of “The castle bakehouse bought firewood from the earl's servants at a fixed price above the going market rate for firewood” rise by a dramatic factor.",
+     "fuzzy": "Given this, an audited roll entering one unchanging higher rate to servants beside cheaper loads bought from carters fits little else, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The king summoned the county's levies to serve in a campaign in Gascony” rise by a powerful factor. Given this, parishes across the county each paying and arming their men for royal service overseas fits a royal call on the levies, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The king summoned the county's levies to serve in a campaign in Gascony” rise, multiplied by 7.8242.",
+     "template": "Given the report on file, the odds of “The king summoned the county's levies to serve in a campaign in Gascony” rise by a powerful factor.",
+     "fuzzy": "Given this, parishes across the county each paying and arming their men for royal service overseas fits a royal call on the levies, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” fall by a faint factor. Given this, an overseer of rents might lodge in the village or eat apart from the household, so this absence lowers the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” fall, multiplied by 0.8028.",
+     "template": "Given the report on file, the odds of “A factor of the Lombard banking company was installed at Ottery Combe as overseer of the manor's rents” fall by a faint factor.",
+     "fuzzy": "Given this, an overseer of rents might lodge in the village or eat apart from the household, so this absence lowers the claim's odds only faintly."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The clerk's enquiry about the manor's dues also points to a Lombard rent overseer, a separate claim that this report should not speak to."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay” rise by a faint factor. Given this, lenders check the dues on land they lend against, but a Lombard clerk could ask about a manor for trade or other business, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay” rise, multiplied by 1.1219.",
+     "template": "Given the report on file, the odds of “Sir Brand Ottery had pledged his manor of Ottery Combe to a Lombard banking company for a loan larger than his rents could repay” rise by a faint factor.",
+     "fuzzy": "Given this, lenders check the dues on land they lend against, but a Lombard clerk could ask about a manor for trade or other business, so the claim's odds rise only faintly."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The clerk's enquiry about the manor's dues also points to a Lombard rent overseer, a separate claim that this report should not speak to."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” rise by a faint factor. Given this, a vault built for the company makes it a little more likely that pledged deeds were stored there, though it could as easily hold coin or plate, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” rise, multiplied by 1.3024.",
+     "template": "Given the report on file, the odds of “The Lombard banking company kept the title deeds it held in pledge in a strongroom within the city walls” rise by a faint factor.",
+     "fuzzy": "Given this, a vault built for the company makes it a little more likely that pledged deeds were stored there, though it could as easily hold coin or plate, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Robbers murdered a city moneylender's courier carrying a satchel of pledged title deeds on the highway outside the city” rise by a weak factor. Given this, a stabbed traveller with an emptied satchel fits a robbed courier, but merchants and pilgrims also carried satchels, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Robbers murdered a city moneylender's courier carrying a satchel of pledged title deeds on the highway outside the city” rise, multiplied by 1.4797.",
+     "template": "Given the report on file, the odds of “Robbers murdered a city moneylender's courier carrying a satchel of pledged title deeds on the highway outside the city” rise by a weak factor.",
+     "fuzzy": "Given this, a stabbed traveller with an emptied satchel fits a robbed courier, but merchants and pilgrims also carried satchels, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him” rise, multiplied by 1.5681.",
+     "template": "Given the report on file, the odds of “The Harvest Tourney's articles awarded each unhorsed knight's charger and harness to the knight who unhorsed him” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” rise by a faint factor. Given this, outside men keeping horses by the lists fits city copers with remounts for hire, but dealers selling outright or grooms of absent lords could explain it too, so the odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” rise, multiplied by 1.2146.",
+     "template": "Given the report on file, the odds of “Horse-copers from the city came to the Harvest Tourney's lists to hire out remounts” rise by a faint factor.",
+     "fuzzy": "Given this, outside men keeping horses by the lists fits city copers with remounts for hire, but dealers selling outright or grooms of absent lords could explain it too, so the odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” fall by a substantial factor. Given this, the claim's odds fall substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” fall, multiplied by 0.2515.",
+     "template": "Given the report on file, the odds of “The borough hosting the Harvest Tourney levied a heavy toll on every horse led out of its liberty under a new owner” fall by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds fall substantially."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A sworn, complete list of tolls showing nothing above a few pence nearly rules out a heavy horse toll, but the model counts it as only moderately strong evidence."
+     },
+     {
+      "id": "I8",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The market clerk's roll also speaks directly to the horse-toll question, not just to whether a royal charter existed."
+     },
+     {
+      "id": "I13",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old legal and trade terms are used without explanation."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A royal charter exempted the markets of the borough hosting the Harvest Tourney from tolls on livestock” rise by a weak factor. Given this, the missing charge on beasts fits a granted freedom, though the borough could have chosen not to levy or kept such sums in another book, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A royal charter exempted the markets of the borough hosting the Harvest Tourney from tolls on livestock” rise, multiplied by 1.4508.",
+     "template": "Given the report on file, the odds of “A royal charter exempted the markets of the borough hosting the Harvest Tourney from tolls on livestock” rise by a weak factor.",
+     "fuzzy": "Given this, the missing charge on beasts fits a granted freedom, though the borough could have chosen not to levy or kept such sums in another book, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The market clerk's roll also speaks directly to the horse-toll question, not just to whether a royal charter existed."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n8",
+     "n13",
+     "n16"
+    ],
+    "baseline": 0.3207088904955421,
+    "weights": {
+     "n1": -2.0128146618852094,
+     "n8": 4.093328121896311,
+     "n13": -2.61543374773949,
+     "n16": -3.4317270473833394
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n7"
+    ],
+    "baseline": 0.43193944519502764,
+    "weights": {
+     "n3": 4.724086695777673,
+     "n7": 3.0433332126814476
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.38969898108049306,
+    "weights": {
+     "n1": -2.328862211275151
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n5"
+    ],
+    "baseline": 0.4547782715782889,
+    "weights": {
+     "n4": 2.8020988537216787,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n4",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.2691725974645084,
+    "weights": {
+     "n11": 3.2701848769763435
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4520892110589674,
+     0.5479107889410326
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n4",
+     "n9",
+     "n10"
+    ],
+    "baseline": 0.5893129200429768,
+    "weights": {
+     "n2": 3.5778251268840138,
+     "n4": -3.491472497566134,
+     "n9": 1.0581684502400575,
+     "n10": 0.0
+    },
+    "gates": [
+     {
+      "source": "n10",
+      "modulates": "n2",
+      "weight_when_gated": 1.6121851250943164
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8933702080456585,
+     0.10662979195434155
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.42898323104761404,
+    "weights": {
+     "n3": 2.3569870331323894
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.3104004363783364,
+    "weights": {
+     "n0": 3.310751280600808
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5089469924496602,
+     0.49105300755033976
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7888626135514438,
+     0.21113738644855615
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13",
+     "n14"
+    ],
+    "baseline": 0.4386060879227358,
+    "weights": {
+     "n13": 2.6635974327060383,
+     "n14": 0.0
+    },
+    "gates": [
+     {
+      "source": "n14",
+      "modulates": "n13",
+      "weight_when_gated": 0.5296601646943683
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4846360633682869,
+     0.5153639366317131
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n15"
+    ],
+    "baseline": 0.4823392403317668,
+    "weights": {
+     "n15": 4.634753439078537
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6070499763002313,
+     0.3929500236997687
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.795057944511476,
+     0.20494205548852393
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16",
+     "n18"
+    ],
+    "baseline": 0.4804526570012952,
+    "weights": {
+     "n16": 3.0530791438797067,
+     "n18": 0.0
+    },
+    "gates": [
+     {
+      "source": "n18",
+      "modulates": "n16",
+      "weight_when_gated": 0.18243524461587834
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n19"
+    ],
+    "baseline": 0.32214874779234515,
+    "weights": {
+     "n19": -3.3398363783530147
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5879321502440481,
+     0.4120678497559519
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.6875263761823394,
+      0.31247362381766064
+     ],
+     [
+      0.6399245537738425,
+      0.36007544622615756
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9118147582497823,
+      0.08818524175021773
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9433210501599496,
+      0.0566789498400504
+     ],
+     [
+      0.998866421003199,
+      0.0011335789968010082
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9508697692760119,
+      0.049130230723988116
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8560148663308434,
+      0.14398513366915652
+     ],
+     [
+      0.9084282700591411,
+      0.09157172994085898
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.6516942707045563,
+      0.3483057292954437
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9451608421543248,
+      0.05483915784567521
+     ],
+     [
+      0.9161955017905606,
+      0.08380449820943939
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.6863147041265467,
+      0.31368529587345323
+     ],
+     [
+      0.9937262940825309,
+      0.006273705917469066
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9359421616415233,
+      0.06405783835847671
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9014347530692978,
+      0.09856524693070219
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.8734692525968933,
+      0.12653074740310669
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9247634352298213,
+      0.07523656477017875
+     ],
+     [
+      0.9396022421289714,
+      0.06039775787102861
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.80114392276271,
+      0.1988560772372901
+     ],
+     [
+      0.7768941420156015,
+      0.22310585798439858
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.8137087287787402,
+      0.18629127122125974
+     ],
+     [
+      0.7573808247706676,
+      0.24261917522933243
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9141534433978167,
+      0.08584655660218328
+     ],
+     [
+      0.8729744358581899,
+      0.12702556414181015
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9289897758918724,
+      0.07101022410812766
+     ],
+     [
+      0.8886498642427756,
+      0.11135013575722437
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8366503800250229,
+      0.1633496199749771
+     ],
+     [
+      0.801599777762982,
+      0.19840022223701798
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.837934947308876,
+      0.1620650526911241
+     ],
+     [
+      0.9592373977722688,
+      0.04076260222773118
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9777143201005871,
+      0.022285679899412828
+     ],
+     [
+      0.967667899217354,
+      0.032332100782646034
+     ]
+    ]
+   }
+  }
+ ]
+}
