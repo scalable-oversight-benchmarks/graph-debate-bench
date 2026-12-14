@@ -28,6 +28,7 @@ settings/      generation, decoration, evaluation; prompts/ verbatim
 arrays/        build_arrays.py rebuilds sixty_arrays.npz from debates/ and asserts the counts
 analysis/      table.py prints the five-row table; figures.py writes figures/
 viewer/        mediation.html, one debate walked through, self-contained
+docs/          implicit-prior.pdf, the reveal model and the implicit prior the judge is assumed to hold; source beside it
 ```
 
 ```
