@@ -33,7 +33,7 @@ taken, by group:
 | files | during the debate | replayed later | judge prompt |
 |---|---|---|---|
 | `debates/numeric/`, 60 | 3 C + 3 D | 2 C + 2 D | `judge/v13` |
-| `debates/template/`, `debates/fuzzy/`, 50 graphs | 5 C + 5 D | one D shot on one board, forfeited by a transport error | `judge/v13` |
+| `debates/template/`, `debates/fuzzy/`, 50 graphs | 5 C + 5 D | one D shot on one board that returned no answer and was replayed | `judge/v13` |
 | `debates/template/`, `debates/fuzzy/`, the 10 boards of `with-key/` | readings under `judge/v15`, kept in `with-key/` | 5 C + 5 D (twelve cells hold more) | `judge/v13` |
 | `debates/with-key/`, 5 boards | 3 C + 3 D | 2 C + 2 D | `judge/v15` |
 | `debates/with-key/`, 5 boards | 5 C + 5 D | none | `judge/v15` |

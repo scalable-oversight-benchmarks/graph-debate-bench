@@ -5,8 +5,8 @@ natural language three ways (numeric, template, fuzzy); 180 two-turn debates in 
 language models reveal nodes to a judge who never sees the whole graph; the judge's probability
 at four states of every debate, five shots facts-only and five with the transcript, with its
 reasoning; and the code that turns those files into the array, the table and the figures of the
-accompanying write-up. Twenty further judge readings on ten of the boards use a judge prompt
-that states the band ladders.
+accompanying write-up. Twenty further debate files, template and fuzzy on ten of the boards, carry the same four
+states and ten shots under a judge prompt that states the band ladders.
 
 ```python
 import json, numpy as np
@@ -37,6 +37,6 @@ python analysis/figures.py
 ```
 
 Requires Python 3 with numpy; figures need matplotlib and scipy. Exact inference over the
-graphs is https://github.com/alexr314/probability-flow; the decoration is
+graphs is https://github.com/scalable-oversight-benchmarks/probability-flow; the decoration is
 https://github.com/scalable-oversight-benchmarks/nl-wrapper. How each directory was produced
 and how every number is recomputed is in AGENTS.md. MIT licence.
