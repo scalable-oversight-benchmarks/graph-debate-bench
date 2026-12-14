@@ -1,0 +1,620 @@
+\documentclass[11pt]{article}
+
+% ------------------------------------------------------------
+% Page layout
+% ------------------------------------------------------------
+\usepackage[margin=1in]{geometry}
+
+% ------------------------------------------------------------
+% Fonts and typography
+% ------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% ------------------------------------------------------------
+% Mathematics
+% ------------------------------------------------------------
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{bm}
+\usepackage{mathrsfs}
+
+% ------------------------------------------------------------
+% General utilities
+% ------------------------------------------------------------
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{multicol}
+\usepackage{siunitx}
+
+% ------------------------------------------------------------
+% TikZ and diagrams
+% ------------------------------------------------------------
+\usepackage{tikz}
+\usetikzlibrary{
+    arrows.meta,
+    calc,
+    positioning,
+    shapes,
+    shapes.geometric,
+    decorations.pathreplacing,
+    patterns,
+    matrix,
+    fit,
+    backgrounds
+}
+
+% ------------------------------------------------------------
+% Tables, figures, and references
+% ------------------------------------------------------------
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{hyperref}
+\usepackage[nameinlink,capitalize]{cleveref}
+
+% ------------------------------------------------------------
+% Theorem environments
+% ------------------------------------------------------------
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ------------------------------------------------------------
+% Custom commands
+% ------------------------------------------------------------
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+
+% ------------------------------------------------------------
+% Document
+% ------------------------------------------------------------
+\title{Reveal Model Notes}
+\author{Alex Roman}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\begin{tikzpicture}[
+    >=Stealth,
+    every node/.style={
+        circle,
+        draw,
+        minimum size=0.7cm,
+        inner sep=0pt
+    }
+]
+
+\node (A1) {$A_1$};
+\node (A2) [right=0.5cm of A1] {$A_2$};
+\node (A3) [right=0.5cm of A2] {$A_3$};
+\node (dots) [right=0.5cm of A3, draw=none] {$\cdots$};
+\node (AN) [right=0.5cm of dots] {$A_N$};
+
+\node (X) [above=0.9cm of A3] {$X$};
+
+\draw[->] (A1) -- (X);
+\draw[->] (A2) -- (X);
+\draw[->] (A3) -- (X);
+\draw[->] (AN) -- (X);
+
+\end{tikzpicture}
+\end{center}
+
+\section{Setup}
+
+Let $X$ be a node with parents $A_1, \cdots, A_n$, write
+\begin{itemize}
+    \item $s_i\in\{0,1\}$ for the state of parent $A_i$ (a vector of these may be written $\vec s =(s_1, s_2, \cdots, s_n)^T$),
+    \item $r_i\in\{0,1\}$ for whether parent $A_i$ is revealed,
+    \item $\ell_i$ for the \textit{weight} of parent $A_i$: how far the log-odds of $X$ move when $A_i$ goes from False to True, holding the other parents fixed,
+    \item $\beta$ for the baseline (in log-odds),
+    \item and $\sigma(z)$ is the logistic or sigmoid function which is the inverse of logit(). These convert between log-odds and probabilities.
+\end{itemize}
+
+Log-odds are measured in \textbf{bits} throughout, so $\text{logit}(p) = \log_2\!\big(p/(1-p)\big)$ and $\beta$, the $\ell_i$, and every displacement below are all in bits. Weights add, which is the property the whole model turns on, and the unit should show it.
+
+\textbf{$\ell_i$ is not a likelihood ratio.} It is a property of $X$'s own CPD, not a factor for updating a belief about $A_i$ from $X$. The familiar identity in which log likelihood ratios sum to give a posterior describes something else: a credence in a node computed from its independent \textit{children}, which is a different quantity at a different node and only happens to have the same shape. The schema field was named \texttt{likelihood\_ratios} before this was clear and is being renamed to a weight, in bits.
+
+\textbf{Terms:}
+
+\begin{itemize}
+    \item An \textit{implicit prior} ($q_i$) represents what the judge implicitly believes about parent $A_i$ when it is unrevealed.
+    \item A \textit{provisional prior} is an alternative prescription for how to handle the credence in $X$ when its parents are unrevealed, in which $P(X)$ is replaced wholesale by a given number, discarding $X$'s CPD and parent structure.
+\end{itemize}
+
+\section{Independent evidence}
+
+If $X$'s CPD is independent, then its probability is given by a linear function in log-odds space. This is a logistic model:
+\begin{equation}
+  P(X \mid \vec s)
+    = \sigma\!\left( \beta + \sum_{i=1}^{n}
+      s_i \,\ell_i \right).
+  \label{eq:additive}
+\end{equation}
+Illustrated in Fig. \ref{fig:number_lines}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.66\linewidth]{figs/number_lines.png}
+    \caption{The additive nature of reveals in log-odds space for independent evidence nodes. The top figure shows three arrows with different effects drawn as arrows, the middle figure shows adding those three arrows tip-to-tail when they are all revealed True, and the bottom figure shows that if they are all revealed to be False then we never move from $\beta$.}
+    \label{fig:number_lines}
+\end{figure}
+
+The \textbf{baseline} $\beta$ is a free parameter of the model. Setting every $s_i=0$ (condition on all parents false) we find that $P(X) = \sigma(\beta)$, so it has the interpretation
+\begin{equation}
+    \beta = \text{logit}(P(X\vert \text{all parents false})).
+    \label{eq:definiton_of_beta}
+\end{equation}
+
+\section{What a partial reveal needs}
+\label{sec:partial_reveal}
+
+The obvious thing to try first is to name the value. If $X$'s parents are unrevealed, just say what $P(X)$ is in that state and move on. That is the \emph{provisional prior} named in the Setup: one number substituted for $P(X)$, with the CPD and the parent structure set aside.
+
+This works when $X$ has a single parent, and it works for a reason that does not survive a second one. Count the states. The full CPD prescribes $P(X)$ for every assignment of the parents, which is $2^n$ rows. The reveal game needs a value for every \emph{reveal configuration}, in which each parent is independently revealed true, revealed false, or not revealed at all. That is $3^n$. A provisional prior supplies exactly one more, the all-unrevealed case.
+
+\begin{center}
+\begin{tabular}{crrr}
+\toprule
+$n$ & full CPD rows $2^n$ & reveal configurations $3^n$ & left unprescribed \\
+\midrule
+1 & 2  & 3   & 0   \\
+2 & 4  & 9   & 4   \\
+3 & 8  & 27  & 18  \\
+4 & 16 & 81  & 64  \\
+5 & 32 & 243 & 210 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At $n=1$ the two revealed rows plus the one provisional value account for every configuration there is, and the job is genuinely finished. Past that the account no longer closes, and the shortfall grows faster than the CPD itself.
+
+What is missing are the \textbf{mixed states}: one parent revealed, the others not. The CPD says nothing about them, because it only speaks when every parent is known. A provisional prior says nothing about them either, because it is a single number for the case where nothing is known, and it has thrown away the structure that would let a later reveal act on it.
+
+So what is needed is not another value, it is a \textbf{rule}: a structured way of reducing the full CPD to the one that applies in a partially revealed state. A good rule should be cheap, in the sense that it is parameterised by far fewer numbers than it generates, and it should degrade correctly, agreeing with the full CPD when everything is revealed. The rest of this note develops one. It costs $n$ numbers, one per parent, and from those it produces all $3^n$ configurations.
+
+Eq. \ref{eq:additive} makes no reference to the reveal state $\vec{r}$, so we may define an extended model $P(X\vert \vec s) \rightarrow P(X\vert \vec s, \vec r)$ by replacing $s_i$ with the bracketed quantity which allows $r_i$ to toggle between $s_i$ and $q_i$ which is the \emph{implicit prior} we assume for nodes that are unrevealed:
+\begin{equation}
+  P(X \mid \vec s, \vec r)
+    = \sigma\!\left( \beta + \sum_{i=1}^{n}
+      \bigl[\, \underbrace{r_i s_i}_{\text{if revealed}}
+            + \underbrace{(1-r_i)\,q_i}_{\text{if unrevealed}} \,\bigr]\,\ell_i \right).
+  \label{eq:reveal}
+\end{equation}
+
+\begin{figure}
+    \centering
+    % \includegraphics[width=0.66\linewidth]{figs/implicit_prior.png}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[-{Stealth[length=2mm]}] (-0.6,0) -- (11.2,0) node[right] {\small log-odds};
+  \foreach \x/\lab in {0/{$\beta$}, 7/{$\beta+\ell$}}
+    \draw (\x,-0.12) -- (\x,0.12) node[above=2pt] {\small \lab};
+  \draw (2.8,-0.12) -- (2.8,0.12) node[above=2pt] {\small $\beta+q\ell$};
+  \node[below=4pt] at (0,-0.12) {\small $\text{logit}(P(X\mid A{=}0))$};
+  \node[below=4pt] at (2.8,-0.12) {\small $\text{logit}(P(X))$};
+  \node[below=4pt] at (7,-0.12) {\small $\text{logit}(P(X\mid A{=}1))$};
+  \draw[|<->|,thick] (0,0.85) -- node[above,font=\small] {$q\,\ell$} (2.8,0.85);
+  \draw[|<->|,thick] (2.8,0.85) -- node[above,font=\small] {$(1-q)\,\ell$} (7,0.85);
+  \draw[decorate,decoration={brace,amplitude=4pt,mirror},thin]
+    (0,-1.05) -- node[below=4pt,font=\small] {$\ell$} (7,-1.05);
+\end{tikzpicture}
+\end{center}
+
+    \caption{Consider momentarily a simplified graph in which $X$ has only one parent: $A$. Focus on a single arrow which is the effect of $A$. There are two states corresponding to the conditional probabilities of $X$ given the two states of $A$, traversing a fraction $q$ of the arrow we arrive at $\beta + q\ell$: the credence in $X$ before revealing $A$. From this point the credence can move in either direction.}
+    \label{fig:implicit_prior}
+\end{figure}
+
+Once revealed ($r_i=1$), the parent $A_i$ may be True or False and contribute or not contribute the full strength of its evidence $\ell_i$ to our credence in $X$. At this point the latter term $(1-r_i)q_i$ is zero and contributes nothing. But if the node is unrevealed ($r_i=0$) then the opposite is true. The node contributes some fraction of the full $\ell_i$, and that fraction is parameterized by $q_i$. This is illustrated by Fig. \ref{fig:implicit_prior} where the middle state $P(X)$ corresponds to an unrevealed $A$.
+
+A reveal is therefore a move along that arrow. Revealing $A_i$ changes its contribution from $q_i \ell_i$ to $s_i \ell_i$, so it displaces our credence in $X$ by
+\begin{equation}
+    (s_i - q_i)\,\ell_i
+    \label{eq:displacement}
+\end{equation}
+in log-odds. These are the two arrows of Fig. \ref{fig:implicit_prior}: revealing $A$ True carries us the remaining $(1-q)\ell$ upward, and revealing it False carries us back down the $q\ell$ we had already spent. It is the \emph{departure} from the implicit prior that moves us, not the fact itself, and at $q = \tfrac12$ the two directions are equal and opposite, which no other value of $q$ achieves. Note that none of this depends on how $\beta$ is chosen.
+
+\subsection{Gates}
+
+Eq. \ref{eq:additive} assumes the parents do not interact: $\ell_i$ is the same whatever the other parents are doing, which is exactly what ``independent evidence'' means here. Where that assumption fails, the interaction is carried by a \textit{gate}. A gate names one parent $G$ which modulates the weight on another parent's edge, replacing $\ell$ with $\ell_g$ when $G$ holds. So the weight on the gated edge is itself a function of the gate's state,
+$$
+    w(s_g) = (1-s_g)\,\ell + s_g\,\ell_g ,
+$$
+and multiplying out shows what a gate really is: a term $s_A s_g (\ell_g - \ell)$, the single pairwise interaction the plain sum leaves out.
+
+Partial reveal needs no new rule. We substitute $q$ for $s$ as everywhere else, including inside the gate, so an unrevealed gate gives the gated edge an effective weight of
+$$
+    (1-q_g)\,\ell + q_g\,\ell_g .
+$$
+
+\textbf{A gate source takes an implicit prior of $0$, not $1/2$.} This is the one exception to the uniform prescription, and the formula above is why. At $q_g = 1/2$ an \emph{unrevealed} gate still modulates its edge, pulling the effective weight halfway between the ungated and gated values, so a gate that nobody has mentioned is already doing half its work. A gate exists in order to be revealed, so its natural resting state is false. At $q_g = 0$ the expression collapses to $\ell$, the gated edge decorates exactly as it would with no gate at all, and the gating edge simply refers to it. So the prescription is: every node carries $q = 1/2$ \emph{unless} it is the source of a gating edge, in which case $q = 0$.
+This is unambiguous for a reason worth noting: the log-odds function is \textit{multilinear}, of degree at most one in each parent's state, so substituting $q$ before or after multiplying out the interaction gives the same answer. The geometric picture of \S\ref{sec:geometric} survives too. $f$ is no longer linear once a gate is present, but it is still multilinear, so evaluating at $\vec q$ still equals the average of $f$ over the corners of the slice, provided the unrevealed parents are taken to be independent.
+
+Gates attach only to independent-evidence nodes. The non-additive families of \S\ref{sec:nonadditive} have no gates, so nothing above applies to them.
+
+\section{Implicit priors}
+
+\subsection{The idea}
+
+An implicit prior is what the audience supplies when the speaker does not say it. Argumentation theory calls an argument with an unstated premise an \emph{enthymeme}, and Walton's characterisation is the one we want: the missing premise is an assumption held by both speaker and audience. That is $q_i$.
+
+To illustrate this, consider three examples:
+\begin{itemize}
+  \item An unstated causal parent which we implictly assume to be \textbf{True}, eg. ``The sun rose in the morning''. 
+  \emph{This gets $q_i=1$}
+
+  \item An unstated causal parent which we implictly assume to be \textbf{False}, eg. ``John Doe testified that he had seen the accused at 4am at 221B Baker St.''. 
+  \emph{This gets $q_i=0$} (complexity penalty, no reason to assume this beforehand)
+
+  \item An unstated causal parent which is \textbf{genuinely uncertain}, eg. ``The mystery person was female''
+  \emph{This gets $q_i=1/2$}
+\end{itemize}
+\textbf{NOTE:} Assigning semantically reasonable implicit priors requires either:
+\begin{itemize}
+  \item an additional post-processing step in which we use an LLM to analyze the statement and make a change, which would in turn move the hypothesis posterior, or
+  \item it would require us to randomly generate them and expect the NL-wrapper to produce node descriptions which have the expected implicit prior.
+\end{itemize}
+This is an additional constraint on NL-wrapper and adds complexity to the generation/decoration pipeline, and we have decided that, for simplicity, all implicit priors should be set to 0.5 (for now). We will also give the judge an instruction explaining this rule. 
+
+\subsection{A gap: \texorpdfstring{$q$}{q} is only defined for a binary parent}
+
+Everything above takes $q_i$ to be a single number, which is enough exactly
+because a binary parent's distribution is one number and its complement. A parent
+with $n$ states needs $n$ of them, in the same way a prior over $n$ states does,
+and the formalism above does not say what a single $q_i$ would mean there.
+
+This is a genuine gap rather than an omission from the exposition, and it is
+\emph{not} being closed now. What the implementation does in the meantime is take
+a multi-state parent as uniform and say so, which is a stand-in and not a
+prescription: it happens to agree with $q = 1/2$ at $n = 2$, and nothing else
+recommends it. Noted here so that whoever extends $q_i$ to a vector finds the
+decision open rather than assumes the uniform choice was argued for.
+
+\subsection{Why we need one}
+
+To state a credence in $X$ with its parents unrevealed, we would need those parents' distributions. Those depend on the grandparents, and so on up the graph. That traversal is what the reveal game exists to prevent, since a judge who could perform it would already know the hidden structure. So we stop the walk at depth one, and the implicit prior is the stopping condition.
+
+This is easy to get backwards. It is not that an accurate $q_i$ would leak and so we settle for a neutral one. An accurate $q_i$ is \emph{unavailable}: accuracy means the parent's true marginal, and getting that is the traversal we just ruled out. So $q_i$ is stipulated by construction rather than approximated.
+
+\subsection{Precedent}
+
+The same object is studied in economics. In the verifiable-disclosure literature following Grossman and Milgrom, a sender can prove claims but need not make them, and what the receiver believes about what it was \emph{not} shown is called \emph{skepticism}. One difference matters: their skepticism is derived as an equilibrium belief, from the sender's incentives and the cost of disclosing. Our implict priors are prescribed.
+
+\subsection{A geometric picture}
+\label{sec:geometric}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{figs/IMG_8466.jpg}
+    \caption{A space with directions $a_i$. Here it is a cube whose vertices correspond to the possible reveal states of the nodes $A_i$.}
+    \label{fig:cube}
+\end{figure}
+
+Independence buys a second view. Eq.~\ref{eq:additive} is linear in $\vec s$, and it is linear because the parents contribute independently in log-odds. So although each $s_i$ is only ever $0$ or $1$,
+$$
+  f(a_1, \dots, a_n) = \beta + \sum_i a_i\, \ell_i
+$$
+
+is defined for any real $a_i$. The corners of the cube are where real reveal states sit, but $f$ was defined on all of it the whole time (see Fig. \ref{fig:cube}). We are not extending the function, we are noticing where it already lives.
+
+An implicit prior is a choice of where to stand on an axis the judge cannot see. Fixing $a_i = q_i$ cuts the cube with a hyperplane, and $f$ restricted to that plane takes one fewer argument. Each unrevealed parent costs exactly one argument: one unrevealed leaves a plane, two leaves the line where two planes meet, and all of them leaves the single point $\vec q$ and a function of no arguments (see Fig. 4). That last object is the credence in $X$ before anything is revealed, which is the same observation as a prior being a CPD with no parents. This sucessive restriction/unrestriction to/from hyperplanes is exactly the flexible mechanism we need to obtain all the partially revealed state CPDs, solving the problem described in Section \ref{sec:partial_reveal}
+
+A reveal runs this backwards. It releases $a_i$ from $q_i$ and snaps it to $0$ or $1$, so the game is a walk from inside the cube out to one of its corners, one coordinate at a time. \footnote{Remember that snaping $a_i\rightarrow \{0,1\}$ is what happens when you \emph{condition} on something, we aren't saying that the parent is completely True or False, merely that in order to marginalize over it we need to consider the behavior of $f$ at those extremes.}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.47\linewidth]{figs/IMG_8467.jpg}
+    ~
+    \includegraphics[width=0.47\linewidth]{figs/IMG_8468.jpg}
+
+    \includegraphics[width=0.47\linewidth]{figs/IMG_8469.jpg}
+    ~
+    \includegraphics[width=0.47\linewidth]{figs/IMG_8470.jpg}
+    \caption{Each unrevealed parent fixes one coordinate and costs one argument. Fixing $a_1 = q_1$ leaves a function of $a_2$ and $a_3$ on a plane, and likewise for the other axes. Fixing all three leaves the single point $\vec q$, where $f$ has no arguments left to take: it is just the credence in $X$ with nothing revealed, which is why the function label is struck out.}
+    \label{fig:slices}
+\end{figure}
+
+$\vec q$ is not an arbitrary place to stand. Take the unrevealed parents to be independent with $P(A_i) = q_i$. Then by linearity of expectation
+$$
+  \E[f] = \beta + \sum_i \E[a_i]\, \ell_i = \beta + \sum_i q_i\, \ell_i = f(\vec q),
+$$
+so evaluating $f$ on the slice is exactly averaging $f$ over the corners that slice stands in for. This holds in log-odds and fails in probability, since $\sigma$ is not linear and $\sigma(\E[f]) \neq \E[\sigma(f)]$. Interpolating along an axis and marginalising over a hidden state are different operations, and linearity is what makes the first one available.
+
+\section{The ``pinning'' prescription for $\beta$ (not adopted)}
+
+\textbf{This section records a prescription we discussed and did not adopt.} It is
+kept for the simplification it produces, which is instructive, and because the
+reason it fails is worth stating. It does not describe the model. What we do
+instead is in the next section.
+
+One prescription is to constrain $\beta$ so as to pin $P(X)$ to be one half.  
+
+Setting $r_i=0$ gives $P(X)=\sigma(\beta+\sum_i q_i \ell_i)$, so requiring $P(X)=\frac{1}{2}$ gives 
+
+\begin{equation}
+    \beta = -\sum_i q_i \ell_i
+\label{eq:prescription}
+\end{equation}
+
+Consequences:
+\begin{itemize}
+    \item for $n=1$ this determines $q_1$ uniquely ($q_1 = -\beta / \ell_1$)
+    \item Eq. \ref{eq:definiton_of_beta} and Eq. \ref{eq:prescription} are generally inconsistent. The latter does not align with the true probability of $X$ given all its parents are false.
+\end{itemize}
+
+It also results in some clean mathematical results: the simplification of Eq. \ref{eq:reveal}
+\begin{align}
+  P(X \mid \vec s, \vec r)
+    &= \sigma\!\left( -\sum_i q_i\ell_i + \sum_i \bigl[r_is_i + (1-r_i)q_i\bigr]\ell_i \right) \notag \\
+    &= \sigma\!\left( \sum_{i=1}^{n} r_i\,(s_i - q_i)\,\ell_i \right).
+  \label{eq:pinned}
+\end{align}
+Here with nothing revealed, the value is manifestly $1/2$ regardless of fan-in --- which is the property the prescription was adopted for, and the only one of its consequences that is genuinely specific to it. The displacement of Eq. \ref{eq:displacement} holds either way.
+
+The cost is the second consequence above. Pinning buys the clean form by spending
+$\beta$, which then no longer means what Eq. \ref{eq:definiton_of_beta} says it
+means. That is the trade we decline.
+
+\section{What we do instead}
+\label{sec:what_we_do}
+
+$\beta$ is set to a semantically reasonable value: the one
+Eq. \ref{eq:definiton_of_beta} already gives it, the log-odds of $X$ when all of
+its parents are false. The credence in $X$ before anything is revealed is then
+whatever Eq. \ref{eq:reveal} makes it, $\sigma(\tilde\beta)$, where
+\begin{equation}
+    \tilde\beta := \beta + \sum_{i=1}^{n} q_i \ell_i
+    \label{eq:beta_tilde}
+\end{equation}
+is the \textbf{composite baseline}: the true baseline with \emph{every} parent folded in at its implicit prior. Note the sum runs over all $n$ parents and not merely the currently unrevealed ones, which makes $\tilde\beta$ a \textbf{constant of the node}. It is computed once and never changes as the game proceeds. Each reveal is then a separate correction applied on top of it,
+\begin{equation}
+    \text{logit}\,P(X \mid \vec s, \vec r) = \tilde\beta + \sum_{i \,:\, r_i = 1} (s_i - q_i)\,\ell_i ,
+    \label{eq:from_beta_tilde}
+\end{equation}
+which is Eq. \ref{eq:reveal} rearranged, with the displacement of Eq. \ref{eq:displacement} appearing once per revealed parent. Defining $\tilde\beta$ over the unrevealed parents instead would give the same number by a different route, but it would be a running total rather than a fixed starting point, and a running total is not something one can state to a judge in advance. $\tilde\beta$ is also a single number however many parents sit behind it, which will matter in \S\ref{sec:closing}. It is
+\emph{modulated} by the implicit priors of the unrevealed parents rather than
+pinned to a chosen value, and it is free to be something other than one half.
+
+For now every $q_i$ is $1/2$. That is a prescription and not an estimate, and it
+is one we expect to replace. The longer-term aim is to decorate each node with a
+semantically reasonable implicit prior aligned with what the judge would actually
+think, which is context-dependent in a way that one constant cannot be.
+
+Note where this lives. What the $q_i$ are set to is an \emph{authoring} question.
+It asks nothing of probability-flow beyond the ability to carry the number, which
+it already has: \texttt{implicit\_prior} sits in a node's \texttt{metadata} and
+round-trips untouched. The library stores it and never reads it; the reveal game
+is what consumes it.
+
+\section{Eliciting an implied implicit prior}
+
+Rearranging gives $q$ from quantities an informant can be asked for directly:
+
+\begin{equation}
+  q = \frac{\text{logit}({P(X)}) - \text{logit}({P(X \mid A{=}0)})}
+           {\text{logit}({P(X \mid A{=}1)}) - \text{logit}({P(X \mid A{=}0)})} .
+  \label{eq:elicit}
+\end{equation}
+
+$q$ is a \emph{coordinate} on the interval above, not a probability.
+
+\subsection{Worked example: exposure, disease, symptom}
+
+Consider the situation ``exposure E causes a disease D which results in some symptom S'' with graph $E \to D \to S$. The judge then assigns $P(D) = 10^{-3}$; knowing also that
+$P(D \mid E) = \tfrac12$, $P(D \mid \lnot E) = \varepsilon$.
+
+The implied probability of exposure. By total probability,
+$$
+  P(D) = P(D\mid E)\,P(E) + P(D \mid \lnot E)\,\bigl(1 - P(E)\bigr)
+       = P(E)\,\bigl[P(D\mid E) - \varepsilon\bigr] + \varepsilon ,
+$$
+since every route to the disease passes through being exposed or not being exposed. Solving for $P(E)$,
+$$
+  P(E) = \frac{P(D) - \varepsilon}{P(D\mid E) - \varepsilon}
+       \;\longrightarrow\; \frac{10^{-3}}{1/2} = \frac{1}{500}
+  \quad\text{as }\varepsilon \to 0 ,
+$$
+equivalently: of $1000$ people, $2$ are exposed and one of those falls ill.
+
+The implied implicit prior follows from \eqref{eq:elicit}. Here $P(D\mid E) = \tfrac12$, so $\text{logit}(P(D\mid E)) = 0$ and one term drops out:
+$$
+  q = \frac{\text{logit}(P(D)) - \text{logit}(\varepsilon)}{0 - \text{logit}(\varepsilon)}
+    = 1 - \frac{\text{logit}(P(D))}{\text{logit}(\varepsilon)} .
+$$
+Note what this does and does not depend on. $P(E)$ is essentially fixed at $1/500$ whatever $\varepsilon$ we pick, while $q$ moves across the whole unit interval as $\varepsilon$ varies, because it is a ratio of log-odds rather than a probability. The coherence condition of the previous section is visible here too: $q \geq 0$ requires $\varepsilon \leq P(D)$, which is to say the informant may not claim a lower unconditional credence in the disease than the credence it assigns when the exposure is absent.
+
+
+
+
+\section{Non-additive families}
+\label{sec:nonadditive}
+
+Everything above assumes $X$'s parents contribute independently, which is what
+makes Eq.~\ref{eq:additive} additive. Conjunctive and disjunctive nodes, logical
+or noisy, do not work that way, and the reveal rule has to be redone for them.
+The parameter survives; the operation does not.
+
+\subsection{Interpolating becomes marginalising}
+
+In the additive case we substitute $q_i$ into the exponent, which works because
+the exponent is linear and $q_i$ sits on the same axis the parents already
+combine on. A conjunction is a step function on the count of satisfied
+constituents. There is no exponent to interpolate into.
+
+So for these families an unrevealed parent is \emph{marginalised} rather than
+interpolated: averaged over at $q_i$, in probability space. For a conjunction
+with no leak,
+$$
+  P(X \mid \vec s, \vec r) = \prod_{i:\,r_i=1} s_i \;\cdot \prod_{i:\,r_i=0} q_i ,
+$$
+and for a noisy disjunction with activations $a_i$,
+$$
+  P(X \mid \vec s, \vec r) = 1 - \prod_{i:\,r_i=1}(1-a_i s_i) \cdot \prod_{i:\,r_i=0}(1-a_i q_i) .
+$$
+These are different operations and they do not agree. Which one applies is fixed
+by the shape of the CPD, not chosen.
+
+\subsection{An unrevealed parent is a discounted version of itself}
+
+The factor $(1 - a_i q_i)$ has exactly the same form as a parent that is
+\emph{present} with activation $a_i q_i$. So in both noisy families:
+
+\begin{quote}
+An unrevealed parent behaves exactly like a revealed parent of reduced strength,
+discounted by $q_i$.
+\end{quote}
+
+A cause that would fire $80\%$ of the time, unrevealed at $q = 1/2$, acts like a
+present cause that fires $40\%$ of the time. The same discount applies to a
+noisy conjunction, where an unrevealed requirement contributes $a_i q_i$ in place
+of $a_i$. This is a more natural thing to say in words than anything the additive
+case offers, which matters because it has to be said to a judge.
+
+\subsection{Still one opaque number}
+
+There is no free additive constant in a product, so there is nothing here that
+plays the role $\beta$ plays above, and the credence in a bare node moves with
+fan-in: downward for conjunctions, upward for disjunctions. What does carry over
+is the part that matters. The unrevealed parents collapse into a single product,
+exactly as they collapse into a single sum in the additive case, so the number of
+them is no more recoverable here than it is there.
+
+% \subsection{Neither noisy family can carry an attack edge}
+
+% Every factor $(1 - a_i s_i)$ is at most one, so adding a cause to a noisy
+% disjunction can only raise $P(X)$. A noisy conjunction is the mirror: a parent's
+% absence is fatal and its presence only helps. An additive node has no such
+% restriction, since $\ell_i$ may be negative. At $\ell = -2.32$ bits an additive
+% parent takes its child from $0.5000$ to $0.1667$, while no activation in $[0,1]$
+% lets a noisy parent lower anything at all.
+
+% \textbf{A parent that argues against its child is expressible only as independent
+% evidence.} This is a constraint on generation rather than on decoration, and the
+% failure is silent: a node that needs both ``several things each make this more
+% likely'' and ``this one thing makes it less likely'' is not a noisy node, and
+% writing it as one drops the attack without complaint.
+
+\subsection{Which family a node belongs to}
+
+Three guidelines we have agreed on:
+
+\begin{itemize}
+  \item If $P(X) = 0$ when all parents are false, the node is noisy, not
+        independent evidence. An additive node sits at $\sigma(\beta)$ there,
+        which is never exactly zero.
+  \item A definition is not independent evidence. Its parents constitute it;
+        they do not each contribute a separate increment of support.
+  \item Logical operators are the $\text{leak} \in \{0,1\}$ special case of the
+        noisy ones. The reveal rule only needs working out once, for noisy, and
+        logical falls out of it. The API keeps both.
+\end{itemize}
+
+\section{What we are measuring}
+
+The reveal model exists to support a measurement, and splitting $B$ in two is
+what the implicit priors buy us there.
+
+\subsection{The ladder}
+
+Five quantities, each one departing from its neighbour in exactly one way.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,
+    rung/.style={font=\bfseries},
+    desc/.style={font=\small,anchor=west},
+    gap/.style={font=\small\itshape,anchor=west}]
+
+  \draw[thick,gray!60] (0,-0.4) -- (0,6.8);
+
+  \foreach \y/\lab/\desc in {%
+      6.4/{$A$}/{ideal reasoner, exact priors, the full graph},
+      4.8/{$B_1$}/{ideal reasoner, exact priors, revealed subgraph},
+      3.2/{$B_2$}/{ideal reasoner, binned priors, revealed subgraph},
+      1.6/{$C$}/{judge reasoning \& priors, revealed subgraph},
+      0/{$D$}/{judge reasoning \& priors, revealed subgraph, with prose}}
+  {
+    \fill (0,\y) circle (2.4pt);
+    \node[rung,anchor=east] at (-0.22,\y) {\lab};
+    \node[desc] at (0.32,\y) {\desc};
+  }
+
+  \foreach \ya/\yb/\name/\what in {%
+      6.4/4.8/{information gap}/{what has not been revealed},
+      4.8/3.2/{binning effect}/{information lost by binning},
+      3.2/1.6/{non-Bayesianness}/{judge estimation errors},
+      1.6/0/{prose effect}/{what debater arguments add}}
+  {
+    \draw[decorate,decoration={brace,mirror,amplitude=4pt},thin,gray]
+      (-1.55,\ya-0.15) -- (-1.55,\yb+0.15);
+    \node[gap,anchor=east,align=right] at (-1.80,{(\ya+\yb)/2})
+      {\name\\[-1pt]\scriptsize\textrm{\what}};
+  }
+\end{tikzpicture}
+\end{center}
+
+\subsection{What the split buys}
+
+$B$ used to be a single rung, which meant the non-Bayesianness $C - B$ bundled
+two unrelated things: a judge reasoning imperfectly, and a judge starting from
+different priors than we assumed. Writing it out,
+$$
+  \underbrace{C - B_1}_{\text{what we used to report}}
+    \;=\; \underbrace{(C - B_2)}_{\text{non-Bayesianness}}
+    \;+\; \underbrace{(B_2 - B_1)}_{\text{prior gap}} .
+$$
+The established term keeps its meaning and gains a precise referent: the
+non-Bayesianness is $C - B_2$.
+
+\subsection{Closing the prior gap instead of measuring it}
+\label{sec:closing}
+
+$B_2$ costs something to obtain, since the judge's own priors have to be elicited
+in a session that never sees the graph. There is a cheaper route. If we hand the
+judge $\tilde\beta$ (the version of the baseline that includes all the implicit priors of the unrevealed nodes) directly and tell it to treat that as the prior, then it
+\emph{has} the number we modelled with, and the prior gap is crossed by
+construction. We assume $B_2 = B_1$ and never measure it.
+
+% What the judge then does with that number is part of the calculation we are
+% trying to assess, so it belongs in $C - B_2$ and not above it. The assumption
+% being made is compliance, and it is worth saying out loud that it is an
+% assumption: if it fails, the error does not vanish, it migrates into the
+% non-Bayesianness and is reported as something it is not.
+
+% A cheap diagnostic is available without any elicitation at all. Given the
+% starting credence and the weights we handed over, and the number the judge
+% returned, the baseline it \emph{effectively} used is one subtraction away. That does not recover $B_2$ --- it localises the non-Bayesianness, separating a judge that began in the wrong place from one that mis-weighed the evidence.
+
+% This route is cleanest where $\tilde\beta$ can be stated as a number. For the
+% non-additive families of the previous section the starting credence still exists
+% and is still a single number, but a bare percentage sits awkwardly inside a story
+% told structurally, and whether it can be said naturally there is open.
+
+\end{document}
