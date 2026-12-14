@@ -4,7 +4,7 @@
     python analysis/figures.py
 
 Figure 1  information gap B1 - A on the numeric arm, per state, mean absolute over graphs
-Figure 2  numeric arm, final state: histograms of the per-debate median of C - B1 and D - B1
+Figure 2  numeric arm, final state: histograms of the per-debate median of C - B1 and D - C
 Figure 3  one board through a debate, all three arms, from the debates behind viewer/mediation.html
 Figure 4  judge side-accuracy against A at the final state, per arm, with the Bayes ceiling
 """
@@ -54,8 +54,10 @@ def fig2(S):
     plt.ylabel("Number of debates", size=8)
     plt.ylim(0.5, 25)
     plt.subplot(122)
-    plt.hist(np.median(d - b1, axis=2).flatten(), bins=bins, log=True)
-    plt.xlabel("Median prose effect ($D-B_1$) (bits)", size=8)
+    # D - C, as the write-up defines the prose effect; on the numeric arm C sits within 0.01 b
+    # of B1, so the difference from D - B1 is below the resolution of these bins.
+    plt.hist(np.median(d - c, axis=2).flatten(), bins=bins, log=True)
+    plt.xlabel("Median prose effect ($D-C$) (bits)", size=8)
     plt.ylim(0.5, 25); plt.yticks([])
     plt.tight_layout(); plt.savefig(OUT / "fig2_numeric_histograms.png"); plt.close()
 
@@ -106,8 +108,8 @@ def fig4(S, modes, n_bins=5, lo=0.1, hi=0.9, state=-1, metric=D, how="shots", n_
     """Judge side-accuracy against A: is the judge on the correct side of 0.5, where the correct
     side is that graph's own A. how='shots' scores every shot; 'beta' is the exact Binomial score
     for the median; 'hard' is the median's side. Error bars: seeded percentile bootstrap over
-    graphs in the bin. The dotted line is the fraction of boards whose own exact posterior at
-    this state is on the correct side: the reveal budget's limit, not the judge's."""
+    graphs in the bin. The dotted line, "Ideal judge", is the fraction of boards whose B2 on the
+    numeric arm at this state is on the correct side."""
     A_vals = S[:, NUM, 0, 0, A]
     truth = np.sign(A_vals - 0.5)
     edges = np.linspace(lo, hi, n_bins + 1)
@@ -136,7 +138,7 @@ def fig4(S, modes, n_bins=5, lo=0.1, hi=0.9, state=-1, metric=D, how="shots", n_
             ys.append(v.mean()); los.append(lo_b); his.append(hi_b)
         ys, los, his = map(np.array, (ys, los, his))
         ax.errorbar(mids, ys, yerr=[ys - los, his - ys], marker="o", capsize=3, label=m.capitalize())
-    ceiling = (np.sign(S[:, NUM, state, 0, B1] - 0.5) == truth).astype(float)
+    ceiling = (np.sign(S[:, NUM, state, 0, B2] - 0.5) == truth).astype(float)
     ax.plot(mids, [ceiling[idx == bi].mean() for bi in range(n_bins)], color="gray", ls=":",
             marker="_", label="Ideal judge")
     for e in edges:

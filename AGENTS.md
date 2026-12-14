@@ -81,12 +81,16 @@ template files, one of the fuzzy); no-key rows keep every state.
 `python analysis/figures.py` writes four PNG files to `figures/` (ignored by git) from the array
 and the three viewer debates. Figure 1: mean absolute B1 - A on the numeric arm per state, in
 probability. Figure 2: numeric arm, final state, histograms over debates of the per-debate
-median of C - B1 and of D - B1 in bits. Figure 3: A, B1, B2, median C and median D by state on
+median of C - B1 and of D - C in bits (on numeric, D - C and D - B1 differ by less than the bin
+width). Figure 3: A, B1, B2, median C and median D by state on
 the viewer's board, three arms, error bars half the spread between the second and fourth of the
 five shots. Figure 4: per arm, the fraction of final-state D shots on the correct side of 0.5
 (the side of that graph's A), binned by A, with a bootstrap over graphs in the bin; the dotted
-line is the fraction of boards whose own B1 is on the correct side, the limit of the reveal
-budget rather than of the judge.
+"Ideal judge" line is the fraction of boards whose numeric-arm B2 at that state is on the
+correct side.
+
+The export from the source records is not part of this repository: the script that wrote
+`graphs/` and `debates/` reads the private run records and cannot run here.
 
 ## Rules of the measurement
 
