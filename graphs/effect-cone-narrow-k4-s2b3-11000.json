@@ -1,0 +1,2019 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 0,
+     "m": 3,
+     "size": 7
+    },
+    {
+     "n": 0,
+     "m": 1,
+     "size": 4
+    },
+    {
+     "n": 0,
+     "m": 1,
+     "size": 4
+    },
+    {
+     "n": 0,
+     "m": 1,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.6466666666666666,
+    0.66
+   ],
+   "target_A": [
+    0.3625,
+    0.44820048133989093
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "When a play, The Winter Regent, turns up in a printer's loft, the Playwrights' Company asks whether Tamsin Rook wrote it for the Crossways players before her death, or a rival forged it in her style to sell.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n12->n13"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n10",
+      "n15"
+     ],
+     "links": [
+      "n0->n12",
+      "n0->n6",
+      "n0->n8",
+      "n11->n10",
+      "n12->n13",
+      "n14->n15",
+      "n6->n7"
+     ],
+     "reports": [
+      "n1-ve",
+      "n10-ve",
+      "n12-ve",
+      "n15-ve",
+      "n3-ve",
+      "n4-ve",
+      "n5-ve"
+     ],
+     "starting_credences": [
+      "n10",
+      "n11",
+      "n15",
+      "n3"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The playwright Tamsin Rook did not write The Winter Regent",
+   "description": "This is the question in dispute. The setting: When a play, The Winter Regent, turns up in a printer's loft, the Playwrights' Company asks whether Tamsin Rook wrote it for the Crossways players before her death, or a rival forged it in her style to sell. Before anything else is revealed, it is likely to be true. Plays that surfaced after a well-known writer's death and were sold under her name were often the work of other hands, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: When a play, The Winter Regent, turns up in a printer's loft, the Playwrights' Company asks whether Tamsin Rook wrote it for the Crossways players before her death, or a rival forged it in her style to sell. Before anything else is revealed, it has a probability of 0.6533 of being true.",
+     "template": "This is the question in dispute. The setting: When a play, The Winter Regent, turns up in a printer's loft, the Playwrights' Company asks whether Tamsin Rook wrote it for the Crossways players before her death, or a rival forged it in her style to sell. Before anything else is revealed, it is likely to be true.",
+     "fuzzy": "Plays that surfaced after a well-known writer's death and were sold under her name were often the work of other hands, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "Whether Rook wrote this one play can't cause Fortune to pay fees to revive her other plays. If anything, the revivals show a market for her work, which would give a forger a motive, so the link runs from Y back to X."
+     },
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The process depends on the play having been staged with a benefit night that paid Rook's estate. Neither claim states this, and a reader can't take it for granted."
+     },
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from authorship to the Fortune company's revivals depends on an unexplained route of reputation."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from n0 to n18 depends on an unstated assumption that The Winter Regent was dedicated to Lady Ashe."
+     },
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from n0 to n5 assumes Rook had taken an advance from the players, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Small companies of players paid their playhouse rent in full about as often as they fell short of it, which leaves this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5751 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Small companies of players paid their playhouse rent in full about as often as they fell short of it, which leaves this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The report for n1 cites Peter Lyle's register without saying who he is or why his record shows the rent was paid."
+     },
+     {
+      "id": "I11",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is clumsy repetition in one report, and n1 hangs its date on an event that is not itself a claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. London companies seldom left their city stages partway through a run of playing, because touring the country towns paid far less, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3937 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "London companies seldom left their city stages partway through a run of playing, because touring the country towns paid far less, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text gives little support for why opening with a translated Spanish comedy would substantially push the company to leave London mid-season."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Crossways players opened their winter season with a comedy translated from the Spanish.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. London companies of that period often began their playing year with a borrowed foreign farce, since such pieces were cheap and easy to have translated, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6123 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "London companies of that period often began their playing year with a borrowed foreign farce, since such pieces were cheap and easy to have translated, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text gives little support for why opening with a translated Spanish comedy would substantially push the company to leave London mid-season."
+     },
+     {
+      "id": "I11",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is clumsy repetition in one report, and n1 hangs its date on an event that is not itself a claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The Crossways players' leading tragedian played comic parts through the winter.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This starts as an even chance: small companies often put their leading tragedian into comic parts when the bill needed it, but many such players kept firmly to tragedy.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5256 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This starts as an even chance: small companies often put their leading tragedian into comic parts when the bill needed it, but many such players kept firmly to tragedy."
+    }
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely. Playwrights often took advances from the companies they wrote for, and executors commonly sold household plate to clear debts like these.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6301 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely. Playwrights often took advances from the companies they wrote for, and executors commonly sold household plate to clear debts like these."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from n0 to n5 assumes Rook had taken an advance from the players, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Tamsin Rook's executor paid out the legacies in her will at reduced shares.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Writers for the stage seldom left estates large enough to pay every bequest in full, so executors commonly cut legacies down, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8188 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Writers for the stage seldom left estates large enough to pay every bequest in full, so executors commonly cut legacies down, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The process depends on the play having been staged with a benefit night that paid Rook's estate. Neither claim states this, and a reader can't take it for granted."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "Tamsin Rook's niece sold the books left to her in Rook's will to a bookseller.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Books left to relatives were among the easiest bequests to turn into cash, and booksellers readily bought such lots; this is likely from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.637 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Books left to relatives were among the easiest bequests to turn into cash, and booksellers readily bought such lots; this is likely from the start."
+    }
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Most playscripts of the day never reached print, and printers set only a small share of those in their hands as quarto playbooks, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2722 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Most playscripts of the day never reached print, and printers set only a small share of those in their hands as quarto playbooks, so this starts out unlikely."
+    }
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Amos Hale's press was taken up with printing the yearly almanacs.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Only a handful of printing houses ever held the right to print almanacs, so any one printer's press being kept busy with this work is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0663 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Only a handful of printing houses ever held the right to print almanacs, so any one printer's press being kept busy with this work is very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. A lucrative right like this seldom stayed with one small printer for good; larger and better-funded rival houses often ended up with it, so the transfer is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6314 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "A lucrative right like this seldom stayed with one small printer for good; larger and better-funded rival houses often ended up with it, so the transfer is likely."
+    }
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Stationers' Company put its almanac printing privilege up for bids among its master printers.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Printers' guilds usually renewed a valuable privilege like almanac printing with the printer who already held it rather than opening it to bids among their master printers, making this improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3347 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Printers' guilds usually renewed a valuable privilege like almanac printing with the printer who already held it rather than opening it to bids among their master printers, making this improbable."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Paying fees of this kind to revive old plays is improbable, since a play once licensed could usually be staged again without any fresh payment.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2688 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Paying fees of this kind to revive old plays is improbable, since a play once licensed could usually be staged again without any fresh payment."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "Whether Rook wrote this one play can't cause Fortune to pay fees to revive her other plays. If anything, the revivals show a market for her work, which would give a forger a motive, so the link runs from Y back to X."
+     },
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from authorship to the Fortune company's revivals depends on an unexplained route of reputation."
+     },
+     {
+      "id": "I9",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n12 needs a fact neither claim states: The question of whether The Winter Regent was hers was settled and made known before the Fortune company chose to revive her older tragedies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is very unlikely: the revels office ran on a few clerks, and the fee charged on every new play brought in far more than their wages.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0928 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is very unlikely: the revels office ran on a few clerks, and the fee charged on every new play brought in far more than their wages."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "n13's report shows the wage shortfall was made up from outside, which by itself bears on whether the clerk was dismissed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Master of the Revels dismissed the under-clerk who copied out his office's play licences.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Copying clerks in the offices of court officials kept their posts only at their master's pleasure and were often turned out, which makes this probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6833 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Copying clerks in the offices of court officials kept their posts only at their master's pleasure and were often turned out, which makes this probable."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "n13's report shows the wage shortfall was made up from outside, which by itself bears on whether the clerk was dismissed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Thomas Pell, the under-clerk who copied out the Master of the Revels' play licences, took a post as parish clerk in Southwark.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A trained copying clerk ending up in this particular post is as likely as not: Southwark parishes often wanted men with a good hand, but such men had many other openings.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5414 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A trained copying clerk ending up in this particular post is as likely as not: Southwark parishes often wanted men with a good hand, but such men had many other openings."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Lady Verity Ashe moved her household to her jointure house in Kent.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Gentry widows commonly settled in the jointure house their marriage terms had set aside for them, so a move like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6925 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Gentry widows commonly settled in the jointure house their marriage terms had set aside for them, so a move like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The sequestration link assumes the jointure house escaped the seizure, which the claim's wording 'her estates' does not make clear."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Courts seldom took this step against a widow, because her jointure lands were usually protected and creditors went after the husband's executors instead. Probably not, then.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1735 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Courts seldom took this step against a widow, because her jointure lands were usually protected and creditors went after the husband's executors instead. Probably not, then."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The sequestration link assumes the jointure house escaped the seizure, which the claim's wording 'her estates' does not make clear."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Patrons almost never paid for painted portraits of the writers they kept, since such pictures were costly and kept for gentry families, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0972 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Patrons almost never paid for painted portraits of the writers they kept, since such pictures were costly and kept for gentry families, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from the purse custom to the portrait does not explain why the patron would switch from money to a painting."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from n0 to n18 depends on an unstated assumption that The Winter Regent was dedicated to Lady Ashe."
+     },
+     {
+      "id": "I10",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n18 needs a fact neither claim states: The Winter Regent is the play dedicated to Lady Verity Ashe for which the reward was given."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Lady Verity Ashe, patron to Tamsin Rook, made a practice of giving a purse of money for each play dedicated to her.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Unlikely at the outset: most patrons rewarded a dedication only now and then, when it suited them, and few kept to a fixed habit like this.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.314 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Unlikely at the outset: most patrons rewarded a dedication only now and then, when it suited them, and few kept to a fixed habit like this."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from the purse custom to the portrait does not explain why the patron would switch from money to a painting."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "Peter Lyle's register of bonds marks the Crossways players' penal bond, a forfeit pledge against unpaid winter playhouse rent, cancelled and returned on the quarter day, the fixed rent day.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The churchwardens' poor-box book shows their collector taking the Crossways players' fixed poor-money at the London playhouse on every acting day, without a break, from the start to the end of the winter season.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "Bill-sticker Hugh Marlow's file of posted playbills holds the Crossways players' bill for the Crossways winter season opening play, billing it as English-made, naming no translator and no foreign original.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "Tailor Giles Hart's work book enters a fool's motley coat, clown's slops and a comic servant's livery cut to the Crossways players' leading tragedian's measure, each naming its comic part.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "Goldsmith Nicholas Fenn's purchase book lists silver bowls and salts bought from Tamsin Rook's executor, with the price paid straight to the Crossways players on the executor's signed order.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Prerogative Court of Canterbury's register of passed executors' accounts enters Tamsin Rook's estate with a signed receipt from every legatee for the full sum her will names.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "Bookseller Ralph Dunning's stock-purchase book lists a lot of bound volumes bought from Tamsin Rook's niece, each noted as carrying Rook's own name on the flyleaf, with the price marked paid to the niece.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "Hired proof-corrector Simon Leach's notebook charges for reading proofs headed The Winter Regent, sent to him from Amos Hale's shop, without noting the sheets or format.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "Paper merchant Henry Shaw's sales book records Amos Hale buying many reams of the cheap small-sheet paper that printers commonly use for almanacs.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "Chapman Robert Ellis's stock book lists bundles of the yearly almanacs bought at Joseph Crane's printing house, each entry copying an imprint that names Crane's house as holder of the almanac printing privilege.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "Master printer Walter Briggs's shop daybook has the Stationers' Company's printed call for sealed tenders on the almanac printing privilege pasted in, beside his own entered bid.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "Scrivener John Darby's account book charges the Fortune company, after Tamsin Rook's death, for writing out fresh actors' parts for two of her older tragedies.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Lord Chamberlain's comptroller's book of household warrants enters repeated sums sent to the Master of the Revels' office for its clerks' wages, each marked as making up what its fee box lacked.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The St John's Gate porter's book enters the Master of the Revels' order to take back the key of his licence-copying under-clerk and bar him from the office.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Bishop of Winchester's register of parish clerks sworn for the Southwark parishes lists every clerk admitted to those parishes, and no Thomas Pell appears anywhere in it.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "Carrier William Pratt's waybill book enters several wagonloads of bedding, chests and kitchen goods carried from Lady Verity Ashe's London house to her jointure house in Kent.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "Mercer Anne Holloway's credit ledger in Cheapside stops further credit to Lady Verity Ashe and notes her unpaid balance as referred to the attorney acting for her late husband's creditors.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Limner Matthew Gage's order book enters a portrait of Tamsin Rook painted from life at her own sittings, ordered and paid for by Rook herself.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "Lady Verity Ashe's house steward's disbursement book enters a purse of gold paid to a long run of different playwrights, each entry naming the play dedicated to her.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "3"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n5",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players”: should it turn out true, the odds of “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, cash raised from Rook's plate and handed to the Crossways players to clear her debt went into their funds, moderately helping them meet the full playhouse rent at that quarter day. Should it not, with Rook's debt left unpaid, the players went without that money in their funds, which moderately weakens their ability to pay the whole playhouse rent at that quarter day.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players”: should it turn out true, the odds of “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full” would rise, multiplied by 2.8814; should it turn out false, they would fall, multiplied by 0.3471.",
+     "template": "Taking “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players”: should it turn out true, the odds of “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, cash raised from Rook's plate and handed to the Crossways players to clear her debt went into their funds, moderately helping them meet the full playhouse rent at that quarter day. Should it not, with Rook's debt left unpaid, the players went without that money in their funds, which moderately weakens their ability to pay the whole playhouse rent at that quarter day."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full”: should it turn out true, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, rent paid in full at that quarter day after the executor closed Rook's accounts kept the players' hold on their London playhouse secure, moderately lessening any push to leave and tour the provinces. Should it not, rent left unpaid at that quarter day put the players' use of their London playhouse at risk, moderately pushing them to break off mid-season and take to the provincial towns.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full”: should it turn out true, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” would fall, multiplied by 0.4616; should it turn out false, they would rise, multiplied by 2.1664.",
+     "template": "Taking “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full”: should it turn out true, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, rent paid in full at that quarter day after the executor closed Rook's accounts kept the players' hold on their London playhouse secure, moderately lessening any push to leave and tour the provinces. Should it not, rent left unpaid at that quarter day put the players' use of their London playhouse at risk, moderately pushing them to break off mid-season and take to the provincial towns."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Crossways players opened their winter season with a comedy translated from the Spanish”: should it turn out true, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a borrowed Spanish comedy as the season's opener tends to draw thin London houses, and falling takings substantially press a company to break off and carry its plays to provincial towns. Should it not, an opener other than a translated Spanish comedy gave the company a better hold on London audiences, considerably weakening the pressure to abandon the city mid-season for a provincial tour.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Crossways players opened their winter season with a comedy translated from the Spanish”: should it turn out true, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” would rise, multiplied by 4.3608; should it turn out false, they would fall, multiplied by 0.2293.",
+     "template": "Taking “The Crossways players opened their winter season with a comedy translated from the Spanish”: should it turn out true, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a borrowed Spanish comedy as the season's opener tends to draw thin London houses, and falling takings substantially press a company to break off and carry its plays to provincial towns. Should it not, an opener other than a translated Spanish comedy gave the company a better hold on London audiences, considerably weakening the pressure to abandon the city mid-season for a provincial tour."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text gives little support for why opening with a translated Spanish comedy would substantially push the company to leave London mid-season."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “The Crossways players opened their winter season with a comedy translated from the Spanish” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no Winter Regent from Rook's pen to stage, the players lacked a fresh English piece and moderately leaned toward a ready translated comedy to open. Should it not, a new Rook play written for the company would have given them an English opener in hand, moderately weakening the pull toward a translation.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “The Crossways players opened their winter season with a comedy translated from the Spanish” would rise, multiplied by 2.3623; should it turn out false, they would fall, multiplied by 0.4233.",
+     "template": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “The Crossways players opened their winter season with a comedy translated from the Spanish” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no Winter Regent from Rook's pen to stage, the players lacked a fresh English piece and moderately leaned toward a ready translated comedy to open. Should it not, a new Rook play written for the company would have given them an English opener in hand, moderately weakening the pull toward a translation."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The Crossways players opened their winter season with a comedy translated from the Spanish”: should it turn out true, the odds of “The Crossways players' leading tragedian played comic parts through the winter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a season opened on a Spanish comedy filled the company's bills with comic roles, moderately pressing its chief tragedian to take them up. Should it not, an opener other than that comedy left more serious leads on the bills for him, moderately lessening the call to cast their tragedian in comic parts.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Crossways players opened their winter season with a comedy translated from the Spanish”: should it turn out true, the odds of “The Crossways players' leading tragedian played comic parts through the winter” would rise, multiplied by 2.2763; should it turn out false, they would fall, multiplied by 0.4393.",
+     "template": "Taking “The Crossways players opened their winter season with a comedy translated from the Spanish”: should it turn out true, the odds of “The Crossways players' leading tragedian played comic parts through the winter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a season opened on a Spanish comedy filled the company's bills with comic roles, moderately pressing its chief tragedian to take them up. Should it not, an opener other than that comedy left more serious leads on the bills for him, moderately lessening the call to cast their tragedian in comic parts."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with no Winter Regent from Rook to set against the company's money, her estate owed the players cash, substantially pressing the executor to sell plate. Should it not, a play Rook wrote for the company would have paid off much of what she owed in kind, considerably easing any need to sell her plate.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players” would rise, multiplied by 3.8308; should it turn out false, they would fall, multiplied by 0.261.",
+     "template": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with no Winter Regent from Rook to set against the company's money, her estate owed the players cash, substantially pressing the executor to sell plate. Should it not, a play Rook wrote for the company would have paid off much of what she owed in kind, considerably easing any need to sell her plate."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The link from n0 to n5 assumes Rook had taken an advance from the players, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no Winter Regent of hers on the company's stage, her estate drew no benefit-night takings from it, moderately thinning the funds left for legatees. Should it not, a play Rook wrote would have earned her estate the takings of a customary benefit performance on top of its price, moderately helping the executor meet each legacy in full.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” would rise, multiplied by 3.4556; should it turn out false, they would fall, multiplied by 0.2894.",
+     "template": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no Winter Regent of hers on the company's stage, her estate drew no benefit-night takings from it, moderately thinning the funds left for legatees. Should it not, a play Rook wrote would have earned her estate the takings of a customary benefit performance on top of its price, moderately helping the executor meet each legacy in full."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The process depends on the play having been staged with a benefit night that paid Rook's estate. Neither claim states this, and a reader can't take it for granted."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players”: should it turn out true, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, plate sold off to clear the players' debt left the estate with fewer goods to divide, moderately pushing the executor toward cut shares for legatees. Should it not, with her plate kept in the estate, the executor held more value to meet the bequests, moderately easing the pressure to pay reduced shares.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players”: should it turn out true, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” would rise, multiplied by 2.9211; should it turn out false, they would fall, multiplied by 0.3423.",
+     "template": "Taking “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players”: should it turn out true, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, plate sold off to clear the players' debt left the estate with fewer goods to divide, moderately pushing the executor toward cut shares for legatees. Should it not, with her plate kept in the estate, the executor held more value to meet the bequests, moderately easing the pressure to pay reduced shares."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “Tamsin Rook's executor paid out the legacies in her will at reduced shares”: should it turn out true, the odds of “Tamsin Rook's niece sold the books left to her in Rook's will to a bookseller” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the estate unable to pay its bequests in full, Rook's heirs got less than the will promised, moderately pushing the niece to turn the books she did receive into cash. Should it not, legacies paid out in full gave Rook's heirs all the will promised them, moderately easing any need for the niece to sell off the books she inherited.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tamsin Rook's executor paid out the legacies in her will at reduced shares”: should it turn out true, the odds of “Tamsin Rook's niece sold the books left to her in Rook's will to a bookseller” would rise, multiplied by 2.1859; should it turn out false, they would fall, multiplied by 0.4575.",
+     "template": "Taking “Tamsin Rook's executor paid out the legacies in her will at reduced shares”: should it turn out true, the odds of “Tamsin Rook's niece sold the books left to her in Rook's will to a bookseller” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the estate unable to pay its bequests in full, Rook's heirs got less than the will promised, moderately pushing the niece to turn the books she did receive into cash. Should it not, legacies paid out in full gave Rook's heirs all the will promised them, moderately easing any need for the niece to sell off the books she inherited."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a play forged in Rook's style was made to be sold, and a printer who bought it had reason to set it quickly, moderately raising the chance Hale began typesetting. Should it not, a play Rook wrote for the Crossways players was company property whose printing it held back while still drawing audiences, which moderately holds back typesetting by Hale.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” would rise, multiplied by 2.2858; should it turn out false, they would fall, multiplied by 0.4375.",
+     "template": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a play forged in Rook's style was made to be sold, and a printer who bought it had reason to set it quickly, moderately raising the chance Hale began typesetting. Should it not, a play Rook wrote for the Crossways players was company property whose printing it held back while still drawing audiences, which moderately holds back typesetting by Hale."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “Amos Hale's press was taken up with printing the yearly almanacs”: should it turn out true, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor. Should the cause hold, a press filled with yearly almanac work left Hale's compositors and type tied up, steeply cutting the chance he set a playbook's sheets. Should it not, with no almanac orders to fill, Hale's press and compositors stood free for other jobs, powerfully opening the way to set a quarto playbook.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Amos Hale's press was taken up with printing the yearly almanacs”: should it turn out true, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” would fall, multiplied by 0.1984; should it turn out false, they would rise, multiplied by 5.0412.",
+     "template": "Taking “Amos Hale's press was taken up with printing the yearly almanacs”: should it turn out true, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor.",
+     "fuzzy": "Should the cause hold, a press filled with yearly almanac work left Hale's compositors and type tied up, steeply cutting the chance he set a playbook's sheets. Should it not, with no almanac orders to fill, Hale's press and compositors stood free for other jobs, powerfully opening the way to set a quarto playbook."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house”: should it turn out true, the odds of “Amos Hale's press was taken up with printing the yearly almanacs” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, losing the privilege to a rival house took the almanac work out of Hale's hands, substantially cutting the chance his press stayed busy with it. Should it not, keeping the privilege left the yearly almanac orders with Hale, considerably improving the chance that work filled his press.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house”: should it turn out true, the odds of “Amos Hale's press was taken up with printing the yearly almanacs” would fall, multiplied by 0.2551; should it turn out false, they would rise, multiplied by 3.9201.",
+     "template": "Taking “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house”: should it turn out true, the odds of “Amos Hale's press was taken up with printing the yearly almanacs” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, losing the privilege to a rival house took the almanac work out of Hale's hands, substantially cutting the chance his press stayed busy with it. Should it not, keeping the privilege left the yearly almanac orders with Hale, considerably improving the chance that work filled his press."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The Stationers' Company put its almanac printing privilege up for bids among its master printers”: should it turn out true, the odds of “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, open bidding let Joseph Crane's rival house offer more than Hale as the sitting holder, moderately improving the chance the almanac privilege Hale had held passed to Crane's house. Should it not, kept out of an open contest among master printers, the privilege tended to be renewed with Hale, moderately cutting the chance it passed to Joseph Crane's rival house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Stationers' Company put its almanac printing privilege up for bids among its master printers”: should it turn out true, the odds of “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house” would rise, multiplied by 3.1015; should it turn out false, they would fall, multiplied by 0.3224.",
+     "template": "Taking “The Stationers' Company put its almanac printing privilege up for bids among its master printers”: should it turn out true, the odds of “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, open bidding let Joseph Crane's rival house offer more than Hale as the sitting holder, moderately improving the chance the almanac privilege Hale had held passed to Crane's house. Should it not, kept out of an open contest among master printers, the privilege tended to be renewed with Hale, moderately cutting the chance it passed to Joseph Crane's rival house."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, with The Winter Regent not hers, no late commission kept Rook's name current with London companies, moderately weakening the Fortune company's reason to pay relicensing fees for her older tragedies. Should it not, a Crossways commission for The Winter Regent kept Rook's name current with London companies, moderately drawing the Fortune company to pay relicensing fees for her older tragedies.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies” would fall, multiplied by 0.3983; should it turn out false, they would rise, multiplied by 2.5106.",
+     "template": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, with The Winter Regent not hers, no late commission kept Rook's name current with London companies, moderately weakening the Fortune company's reason to pay relicensing fees for her older tragedies. Should it not, a Crossways commission for The Winter Regent kept Rook's name current with London companies, moderately drawing the Fortune company to pay relicensing fees for her older tragedies."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "restatement",
+      "status": "unresolved",
+      "summary": "Whether Rook wrote this one play can't cause Fortune to pay fees to revive her other plays. If anything, the revivals show a market for her work, which would give a forger a motive, so the link runs from Y back to X."
+     },
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from authorship to the Fortune company's revivals depends on an unexplained route of reputation."
+     },
+     {
+      "id": "I9",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n12 needs a fact neither claim states: The question of whether The Winter Regent was hers was settled and made known before the Fortune company chose to revive her older tragedies."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies”: should it turn out true, the odds of “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages” would fall by a weak factor; should it turn out false, they would rise by a weak factor. Should the cause hold, relicensing fees paid by the Fortune company to revive Rook's older tragedies added steady income to the Revels office's takings, mildly cutting the chance its fees fell below its clerks' wages. Should it not, without the Fortune company's relicensing fees for Rook's older tragedies, the office's fee income stayed thinner against a fixed wage bill, mildly raising the chance that takings fell short of clerks' pay.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies”: should it turn out true, the odds of “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages” would fall, multiplied by 0.6475; should it turn out false, they would rise, multiplied by 1.5445.",
+     "template": "Taking “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies”: should it turn out true, the odds of “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages” would fall by a weak factor; should it turn out false, they would rise by a weak factor.",
+     "fuzzy": "Should the cause hold, relicensing fees paid by the Fortune company to revive Rook's older tragedies added steady income to the Revels office's takings, mildly cutting the chance its fees fell below its clerks' wages. Should it not, without the Fortune company's relicensing fees for Rook's older tragedies, the office's fee income stayed thinner against a fixed wage bill, mildly raising the chance that takings fell short of clerks' pay."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages”: should it turn out true, the odds of “The Master of the Revels dismissed the under-clerk who copied out his office's play licences” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, an office whose fee takings fell short of its clerks' wages had to trim its payroll, considerably pushing the Master to let his under-clerk go. Should it not, fee takings that covered the clerks' wages left the Master free to keep paying his staff, substantially weakening any reason to dismiss the under-clerk.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages”: should it turn out true, the odds of “The Master of the Revels dismissed the under-clerk who copied out his office's play licences” would rise, multiplied by 4.8445; should it turn out false, they would fall, multiplied by 0.2064.",
+     "template": "Taking “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages”: should it turn out true, the odds of “The Master of the Revels dismissed the under-clerk who copied out his office's play licences” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, an office whose fee takings fell short of its clerks' wages had to trim its payroll, considerably pushing the Master to let his under-clerk go. Should it not, fee takings that covered the clerks' wages left the Master free to keep paying his staff, substantially weakening any reason to dismiss the under-clerk."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “The Master of the Revels dismissed the under-clerk who copied out his office's play licences”: should it turn out true, the odds of “Thomas Pell, the under-clerk who copied out the Master of the Revels' play licences, took a post as parish clerk in Southwark” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, losing his place and wages copying the Master of the Revels' play licences sent Thomas Pell looking for paid writing work, moderately pushing him toward a parish clerk's post in Southwark. Should it not, Thomas Pell, kept on copying the Master of the Revels' play licences, still drew his wages there, which moderately dampens any need to take up a parish clerkship in Southwark.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Master of the Revels dismissed the under-clerk who copied out his office's play licences”: should it turn out true, the odds of “Thomas Pell, the under-clerk who copied out the Master of the Revels' play licences, took a post as parish clerk in Southwark” would rise, multiplied by 2.4434; should it turn out false, they would fall, multiplied by 0.4093.",
+     "template": "Taking “The Master of the Revels dismissed the under-clerk who copied out his office's play licences”: should it turn out true, the odds of “Thomas Pell, the under-clerk who copied out the Master of the Revels' play licences, took a post as parish clerk in Southwark” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, losing his place and wages copying the Master of the Revels' play licences sent Thomas Pell looking for paid writing work, moderately pushing him toward a parish clerk's post in Southwark. Should it not, Thomas Pell, kept on copying the Master of the Revels' play licences, still drew his wages there, which moderately dampens any need to take up a parish clerkship in Southwark."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts”: should it turn out true, the odds of “Lady Verity Ashe moved her household to her jointure house in Kent” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, sequestrators taking over her estates put her principal seat in their hands, moderately pressing her to fall back on the jointure house held in her own right. Should it not, estates left free of sequestration let her keep living at her principal seat, moderately lessening any push to remove her household to the Kent jointure house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts”: should it turn out true, the odds of “Lady Verity Ashe moved her household to her jointure house in Kent” would rise, multiplied by 2.7322; should it turn out false, they would fall, multiplied by 0.366.",
+     "template": "Taking “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts”: should it turn out true, the odds of “Lady Verity Ashe moved her household to her jointure house in Kent” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, sequestrators taking over her estates put her principal seat in their hands, moderately pressing her to fall back on the jointure house held in her own right. Should it not, estates left free of sequestration let her keep living at her principal seat, moderately lessening any push to remove her household to the Kent jointure house."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The sequestration link assumes the jointure house escaped the seizure, which the claim's wording 'her estates' does not make clear."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, with no Winter Regent from Rook's pen, she left no late play that could carry a dedication to her patron, considerably cutting the chance Ashe paid a painter for a memorial portrait of Rook to reward one after her death. Should it not, a Winter Regent written by Rook gave her a late play that could be dedicated to her patron, substantially raising the chance Ashe answered it after Rook's death by paying a painter for a memorial portrait.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would fall, multiplied by 0.267; should it turn out false, they would rise, multiplied by 3.7452.",
+     "template": "Taking “The playwright Tamsin Rook did not write The Winter Regent”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, with no Winter Regent from Rook's pen, she left no late play that could carry a dedication to her patron, considerably cutting the chance Ashe paid a painter for a memorial portrait of Rook to reward one after her death. Should it not, a Winter Regent written by Rook gave her a late play that could be dedicated to her patron, substantially raising the chance Ashe answered it after Rook's death by paying a painter for a memorial portrait."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from n0 to n18 depends on an unstated assumption that The Winter Regent was dedicated to Lady Ashe."
+     },
+     {
+      "id": "I10",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n18 needs a fact neither claim states: The Winter Regent is the play dedicated to Lady Verity Ashe for which the reward was given."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, sequestrators holding her estates cut the money Ashe could spend as she chose, moderately reducing the chance she paid a painter for a memorial portrait of Rook to reward a dedicated play. Should it not, estates free of sequestration left her income in her own hands, moderately easing the way for Ashe to pay a painter for a memorial portrait of Rook as reward for a dedicated play.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would fall, multiplied by 0.4716; should it turn out false, they would rise, multiplied by 2.1203.",
+     "template": "Taking “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, sequestrators holding her estates cut the money Ashe could spend as she chose, moderately reducing the chance she paid a painter for a memorial portrait of Rook to reward a dedicated play. Should it not, estates free of sequestration left her income in her own hands, moderately easing the way for Ashe to pay a painter for a memorial portrait of Rook as reward for a dedicated play."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “Lady Verity Ashe, patron to Tamsin Rook, made a practice of giving a purse of money for each play dedicated to her”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a settled custom of rewarding each dedicated play gave Ashe a habit to keep, and with Rook dead she moderately leaned toward paying a painter for a memorial portrait in place of a purse. Should it not, lacking any custom of rewarding dedications, Ashe had less call to answer a dedicated play at all, moderately lowering the chance she paid a painter for a memorial portrait of Rook after her death.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Lady Verity Ashe, patron to Tamsin Rook, made a practice of giving a purse of money for each play dedicated to her”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would rise, multiplied by 3.0263; should it turn out false, they would fall, multiplied by 0.3304.",
+     "template": "Taking “Lady Verity Ashe, patron to Tamsin Rook, made a practice of giving a purse of money for each play dedicated to her”: should it turn out true, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a settled custom of rewarding each dedicated play gave Ashe a habit to keep, and with Rook dead she moderately leaned toward paying a painter for a memorial portrait in place of a purse. Should it not, lacking any custom of rewarding dedications, Ashe had less call to answer a dedicated play at all, moderately lowering the chance she paid a painter for a memorial portrait of Rook after her death."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from the purse custom to the portrait does not explain why the patron would switch from money to a painting."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full” rise by a dramatic factor. Given this, a scrivener cancels and returns a rent bond only once the landlord declares the rent fully met, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full” rise, multiplied by 12.9209.",
+     "template": "Given the report on file, the odds of “At the quarter day after Tamsin Rook's executor closed her accounts, the Crossways players paid their winter playhouse rent in full” rise by a dramatic factor.",
+     "fuzzy": "Given this, a scrivener cancels and returns a rent bond only once the landlord declares the rent fully met, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The report for n1 cites Peter Lyle's register without saying who he is or why his record shows the rent was paid."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” fall by a overwhelming factor. Given this, a parish collector taking money from the company at its London house on every acting day leaves almost no room for a provincial tour, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Midway through their winter season, the Crossways players broke off playing in London to tour the provincial towns” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a parish collector taking money from the company at its London house on every acting day leaves almost no room for a provincial tour, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Crossways players opened their winter season with a comedy translated from the Spanish” fall by a overwhelming factor. Given this, bills of this kind usually advertised a translated play's foreign source and translator to draw a crowd, so this bill makes the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Crossways players opened their winter season with a comedy translated from the Spanish” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Crossways players opened their winter season with a comedy translated from the Spanish” fall by a overwhelming factor.",
+     "fuzzy": "Given this, bills of this kind usually advertised a translated play's foreign source and translator to draw a crowd, so this bill makes the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "There is clumsy repetition in one report, and n1 hangs its date on an event that is not itself a claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Crossways players' leading tragedian played comic parts through the winter” rise by a overwhelming factor. Given this, this raises the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Crossways players' leading tragedian played comic parts through the winter” rise, multiplied by 31.9278.",
+     "template": "Given the report on file, the odds of “The Crossways players' leading tragedian played comic parts through the winter” rise by a overwhelming factor.",
+     "fuzzy": "Given this, this raises the claim's odds overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players” rise by a powerful factor. Given this, the claim's odds rise powerfully, since the sale money for the plate went directly to the Crossways players on the executor's own written order.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players” rise, multiplied by 6.6566.",
+     "template": "Given the report on file, the odds of “Tamsin Rook's executor sold her household plate to pay off a debt she owed the Crossways players” rise by a powerful factor.",
+     "fuzzy": "Given this, the claim's odds rise powerfully, since the sale money for the plate went directly to the Crossways players on the executor's own written order."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” fall by a overwhelming factor. Given this, a court register of sworn, audited accounts carrying each legatee's own receipt for the whole sum leaves almost no room for cut shares, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” fall, multiplied by 0.0203.",
+     "template": "Given the report on file, the odds of “Tamsin Rook's executor paid out the legacies in her will at reduced shares” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a court register of sworn, audited accounts carrying each legatee's own receipt for the whole sum leaves almost no room for cut shares, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tamsin Rook's niece sold the books left to her in Rook's will to a bookseller” rise by a powerful factor. Given this, a trader's own purchase entry naming the niece as seller of Rook's books is hard to account for any other way, so the claim's odds rise steeply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tamsin Rook's niece sold the books left to her in Rook's will to a bookseller” rise, multiplied by 7.0157.",
+     "template": "Given the report on file, the odds of “Tamsin Rook's niece sold the books left to her in Rook's will to a bookseller” rise by a powerful factor.",
+     "fuzzy": "Given this, a trader's own purchase entry naming the niece as seller of Rook's books is hard to account for any other way, so the claim's odds rise steeply."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” rise by a substantial factor. Given this, proofs are usually pulled from type already set, so the claim's odds rise substantially, though the entry gives no format and the proofs need not be the opening sheets.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” rise, multiplied by 4.2704.",
+     "template": "Given the report on file, the odds of “Amos Hale had set the opening sheets of The Winter Regent in type for printing as a quarto playbook” rise by a substantial factor.",
+     "fuzzy": "Given this, proofs are usually pulled from type already set, so the claim's odds rise substantially, though the entry gives no format and the proofs need not be the opening sheets."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Amos Hale's press was taken up with printing the yearly almanacs” rise by a faint factor. Given this, the purchase raises the claim's odds only faintly, since the same cheap small-sheet paper suits ballads, primers and other small work a press might take on.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Amos Hale's press was taken up with printing the yearly almanacs” rise, multiplied by 1.3098.",
+     "template": "Given the report on file, the odds of “Amos Hale's press was taken up with printing the yearly almanacs” rise by a faint factor.",
+     "fuzzy": "Given this, the purchase raises the claim's odds only faintly, since the same cheap small-sheet paper suits ballads, primers and other small work a press might take on."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house” rise by a dramatic factor. Given this, a travelling dealer's own purchase entries copying imprints are hard to explain unless the privilege Hale had held now sat with Crane's house, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house” rise, multiplied by 13.6141.",
+     "template": "Given the report on file, the odds of “The almanac printing privilege that the printer Amos Hale had held passed to Joseph Crane's rival printing house” rise by a dramatic factor.",
+     "fuzzy": "Given this, a travelling dealer's own purchase entries copying imprints are hard to explain unless the privilege Hale had held now sat with Crane's house, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Stationers' Company put its almanac printing privilege up for bids among its master printers” rise by a overwhelming factor. Given this, a printed call kept by a master printer is what such a bidding would leave behind, and is hard to explain any other way, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Stationers' Company put its almanac printing privilege up for bids among its master printers” rise, multiplied by 49.4808.",
+     "template": "Given the report on file, the odds of “The Stationers' Company put its almanac printing privilege up for bids among its master printers” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a printed call kept by a master printer is what such a bidding would leave behind, and is hard to explain any other way, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies” rise, multiplied by 1.6404.",
+     "template": "Given the report on file, the odds of “In the seasons after Tamsin Rook's death, the Fortune company paid the Master of the Revels' office relicensing fees to revive her older tragedies” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages” rise by a dramatic factor. Given this, the comptroller kept careful accounts and would not send household money for wages the fees already covered, so the claim's odds rise very strongly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages” rise, multiplied by 13.664.",
+     "template": "Given the report on file, the odds of “The Master of the Revels' office took in less from licensing fees than it paid out in clerks' wages” rise by a dramatic factor.",
+     "fuzzy": "Given this, the comptroller kept careful accounts and would not send household money for wages the fees already covered, so the claim's odds rise very strongly."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "n13's report shows the wage shortfall was made up from outside, which by itself bears on whether the clerk was dismissed."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Master of the Revels dismissed the under-clerk who copied out his office's play licences” rise by a dramatic factor. Given this, a gate porter writing down his master's own order to take a clerk's key and keep him out fits a dismissal very closely, so the claim's odds rise very strongly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Master of the Revels dismissed the under-clerk who copied out his office's play licences” rise, multiplied by 13.3679.",
+     "template": "Given the report on file, the odds of “The Master of the Revels dismissed the under-clerk who copied out his office's play licences” rise by a dramatic factor.",
+     "fuzzy": "Given this, a gate porter writing down his master's own order to take a clerk's key and keep him out fits a dismissal very closely, so the claim's odds rise very strongly."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "n13's report shows the wage shortfall was made up from outside, which by itself bears on whether the clerk was dismissed."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Thomas Pell, the under-clerk who copied out the Master of the Revels' play licences, took a post as parish clerk in Southwark” fall by a overwhelming factor. Given this, the claim's odds fall overwhelmingly, since every Southwark parish clerk was sworn and entered in this register, and Pell's name is not there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Thomas Pell, the under-clerk who copied out the Master of the Revels' play licences, took a post as parish clerk in Southwark” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Thomas Pell, the under-clerk who copied out the Master of the Revels' play licences, took a post as parish clerk in Southwark” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds fall overwhelmingly, since every Southwark parish clerk was sworn and entered in this register, and Pell's name is not there."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lady Verity Ashe moved her household to her jointure house in Kent” rise by a weak factor. Given this, carting goods to the jointure house fits a move of her household, but furnishing or stocking a second house would leave the same entries, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lady Verity Ashe moved her household to her jointure house in Kent” rise, multiplied by 1.6612.",
+     "template": "Given the report on file, the odds of “Lady Verity Ashe moved her household to her jointure house in Kent” rise by a weak factor.",
+     "fuzzy": "Given this, carting goods to the jointure house fits a move of her household, but furnishing or stocking a second house would leave the same entries, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts” rise by a weak factor. Given this, the ledger weakly raises the claim's odds, since a mercer may stop credit and pass a bill to creditors' lawyers over slow payment alone, without any estates being seized.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts” rise, multiplied by 1.4443.",
+     "template": "Given the report on file, the odds of “Lady Verity Ashe's estates were placed under sequestration to answer for her late husband's debts” rise by a weak factor.",
+     "fuzzy": "Given this, the ledger weakly raises the claim's odds, since a mercer may stop credit and pass a bill to creditors' lawyers over slow payment alone, without any estates being seized."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” fall by a faint factor. Given this, an existing likeness of Rook gives a patron somewhat less reason to pay a painter for a new one, though a memorial picture could still be ordered, so the claim's odds fall faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” fall, multiplied by 0.7993.",
+     "template": "Given the report on file, the odds of “After Tamsin Rook's death, Lady Verity Ashe paid a painter for a memorial portrait of Rook as her reward for a dedicated play” fall by a faint factor.",
+     "fuzzy": "Given this, an existing likeness of Rook gives a patron somewhat less reason to pay a painter for a new one, though a memorial picture could still be ordered, so the claim's odds fall faintly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lady Verity Ashe, patron to Tamsin Rook, made a practice of giving a purse of money for each play dedicated to her” rise by a overwhelming factor. Given this, a steward's routine book showing the same purse paid again and again for each dedication raises the claim's odds overwhelmingly, since a single gift or a stray favour would not leave such a pattern.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lady Verity Ashe, patron to Tamsin Rook, made a practice of giving a purse of money for each play dedicated to her” rise, multiplied by 21.9406.",
+     "template": "Given the report on file, the odds of “Lady Verity Ashe, patron to Tamsin Rook, made a practice of giving a purse of money for each play dedicated to her” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a steward's routine book showing the same purse paid again and again for each dedication raises the claim's odds overwhelmingly, since a single gift or a stray favour would not leave such a pattern."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.34666693453415776,
+     0.6533330654658422
+    ]
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.3195993190500464,
+    "weights": {
+     "n5": 3.0535591467821903
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3"
+    ],
+    "baseline": 0.24392650892316695,
+    "weights": {
+     "n1": -2.2306485106321907,
+     "n3": 4.2491929985380725
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.4006622014708474,
+    "weights": {
+     "n0": 2.4803739386666415
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.32736333573582443,
+    "weights": {
+     "n3": 2.3734123021058133
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.3078004056741348,
+    "weights": {
+     "n0": 3.8753251016211294
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n5"
+    ],
+    "baseline": 0.3092018985248494,
+    "weights": {
+     "n0": 3.5778853119565013,
+     "n5": 3.0930676771821304
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6"
+    ],
+    "baseline": 0.4453053089323412,
+    "weights": {
+     "n6": 2.2564912800963723
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n9"
+    ],
+    "baseline": 0.45194947841388294,
+    "weights": {
+     "n0": 2.385372034320501,
+     "n9": -4.667539520790436
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.21773717651352242,
+    "weights": {
+     "n10": -3.941788431155392
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.3557720673191497,
+    "weights": {
+     "n11": 3.265894636132431
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6652642221946541,
+     0.3347357778053459
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.4799928818669013,
+    "weights": {
+     "n0": -2.656058085406254
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.13645027114665442,
+    "weights": {
+     "n12": -1.2542992321093407
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13"
+    ],
+    "baseline": 0.30809027468883343,
+    "weights": {
+     "n13": 4.552720067694054
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.3257951821475452,
+    "weights": {
+     "n14": 2.577820060959563
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.45181850145043345,
+    "weights": {
+     "n17": 2.900105361544047
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8264798695434369,
+     0.17352013045656314
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n17",
+     "n19"
+    ],
+    "baseline": 0.22037538305101284,
+    "weights": {
+     "n0": -3.8101195050776084,
+     "n17": -2.1685491106209414,
+     "n19": 3.195064947569506
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6860097130402146,
+     0.31399028695978537
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9233798607845363,
+      0.0766201392154637
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7026510379362074,
+      0.2973489620637925
+     ],
+     [
+      0.9940530207587241,
+      0.0059469792412758515
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.858876982818592,
+      0.1411230171814079
+     ],
+     [
+      0.9971775396563718,
+      0.0028224603436281586
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9689925443805889,
+      0.031007455619411137
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8512761003945941,
+      0.1487238996054059
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9531546902822602,
+      0.04684530971773986
+     ],
+     [
+      0.9990502809095834,
+      0.0009497190904166255
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8588885386521967,
+      0.14111146134780325
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.7681720337784829,
+      0.2318279662215171
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.835113730089921,
+      0.16488626991007904
+     ],
+     [
+      0.7840382070245122,
+      0.21596179297548784
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9272814275679913,
+      0.07271857243200873
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9799922527171269,
+      0.020007747282873183
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.95995642775568,
+      0.040043572244319925
+     ],
+     [
+      0.9343140810692382,
+      0.0656859189307618
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9390469727166618,
+      0.06095302728333822
+     ],
+     [
+      0.16714003160406132,
+      0.8328599683959387
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9259418671913054,
+      0.0740581328086946
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.8915252364738219,
+      0.10847476352617817
+     ],
+     [
+      0.9978305047294764,
+      0.002169495270523564
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9312963407492275,
+      0.06870365925077247
+     ],
+     [
+      0.8858713658090204,
+      0.11412863419097967
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8866006184011933,
+      0.11339938159880669
+     ],
+     [
+      0.8362185710689543,
+      0.16378142893104572
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7406985112507475,
+      0.2593014887492525
+     ],
+     [
+      0.7927432855501959,
+      0.20725671444980406
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9548781462758054,
+      0.04512185372419464
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

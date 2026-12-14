@@ -1,0 +1,2143 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11002",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11002,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "degree",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.38,
+    0.39333333333333337
+   ],
+   "target_A": [
+    0.275,
+    0.3625
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "On the frontier colony of New Brecca, the stockmen's board asks whether the trembling sickness in the woolbeast herds comes from last spring's silverleaf fodder, or from ticks brought in with new stock.",
+  "review": {
+   "changes": {
+    "reports_renumbered": [
+     "n1-ve",
+     "n16-ve",
+     "n17-ve",
+     "n3-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n19"
+     ],
+     "gates": [
+      "n19|n18->n17",
+      "n7|n1->n6"
+     ],
+     "links": [
+      "n0->n6",
+      "n1->n6",
+      "n10->n0",
+      "n12->n11",
+      "n13->n9",
+      "n16->n17",
+      "n2->n6",
+      "n9->n3"
+     ],
+     "reports": [
+      "n1-ve",
+      "n16-ve",
+      "n17-ve",
+      "n19-ve",
+      "n3-ve"
+     ],
+     "starting_credences": [
+      "n19",
+      "n3",
+      "n6",
+      "n9"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder",
+   "description": "This is the question in dispute. The setting: On the frontier colony of New Brecca, the stockmen's board asks whether the trembling sickness in the woolbeast herds comes from last spring's silverleaf fodder, or from ticks brought in with new stock. Before anything else is revealed, it is unlikely to be true, but is plausible. This is unlikely, because trembling sickness in frontier grazing herds often traces back to some plant the beasts were fed.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: On the frontier colony of New Brecca, the stockmen's board asks whether the trembling sickness in the woolbeast herds comes from last spring's silverleaf fodder, or from ticks brought in with new stock. Before anything else is revealed, it has a probability of 0.3867 of being true.",
+     "template": "This is the question in dispute. The setting: On the frontier colony of New Brecca, the stockmen's board asks whether the trembling sickness in the woolbeast herds comes from last spring's silverleaf fodder, or from ticks brought in with new stock. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely, because trembling sickness in frontier grazing herds often traces back to some plant the beasts were fed."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says the herds on either side of the fence shared grazing, while the link from the hypothesis assumes Ferrow's beasts never ate the silverleaf, a point the case never settles."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The shearing route to the sickness assumes the lowland beasts were already carrying it, which the case never states."
+     },
+     {
+      "id": "I15",
+      "kind": "restatement",
+      "status": "disputed",
+      "summary": "X is a negative ruling on what causes the sickness. The Ferrow cases are evidence you would reason from toward X. X does nothing in the world that could make the Ferrow herds sick."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Most new beasts in a frontier colony came either from the nearest lowland market or from a neighbouring settlement. This allows for either source, so it is likely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.75 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Most new beasts in a frontier colony came either from the nearest lowland market or from a neighbouring settlement. This allows for either source, so it is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "The idea that newcomers bawling at the fence makes Ferrow's beasts much more likely to take the trembling sickness is too flimsy for the strong effect the model gives it."
+     },
+     {
+      "id": "I5",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "The wording of the combined claim n1 hints that these were the only ways in, so one route being true may not plainly settle it."
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The bell custom is said to weaken the link from new arrivals to Ferrow's sickness by stopping the herds mixing, but that link works through noise at the fence, which bells would not reduce and might increase."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Frontier colonies mostly bred up their own herds or bought from near neighbours, because a long drive home from a lowland market cost beasts and wages. Buying this way was unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3677 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Frontier colonies mostly bred up their own herds or bought from near neighbours, because a long drive home from a lowland market cost beasts and wages. Buying this way was unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "The idea that newcomers bawling at the fence makes Ferrow's beasts much more likely to take the trembling sickness is too flimsy for the strong effect the model gives it."
+     },
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The bell custom covers every new beast, so it also weakens the fair-purchase link to the Ferrow sickness, which it is not meant to control."
+     },
+     {
+      "id": "I4",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The shearing claim assumes lowland beasts are already in the colony, which is the very thing its cause, the Sallow fair purchase, provides."
+     },
+     {
+      "id": "I5",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "The wording of the combined claim n1 hints that these were the only ways in, so one route being true may not plainly settle it."
+     },
+     {
+      "id": "I9",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Beasts bought already shorn would still need shearing later in the common shed, so the stated weakening is hard to believe."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Lowland ticks took hold and bred in the woolbeast folds of New Brecca.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Lowland ticks were a common pest that spread into frontier herds, and beasts penned close together nearly always ended up carrying a breeding population. That makes this very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9566 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Lowland ticks were a common pest that spread into frontier herds, and beasts penned close together nearly always ended up carrying a breeding population. That makes this very likely."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A few unexplained trade terms ('fold-reeve', 'clean grain', 'hock', 'close-pen fee') may slow a lay reader."
+     },
+     {
+      "id": "I14",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "Clean hides with no tick scarring read as stronger evidence against breeding ticks than the weak effect the model assigns."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "New Brecca's colony treasurer paid off the colony's mill debt out of the stock fund.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Frontier stock funds were normally kept apart for the herds, and treasurers seldom moved that money to clear other colony debts. That makes this improbable at the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1865 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Frontier stock funds were normally kept apart for the herds, and treasurers seldom moved that money to clear other colony debts. That makes this improbable at the start."
+    }
+   }
+  },
+  {
+   "id": "n5",
+   "name": "New Brecca's colony let its Long Meadow grazing to the Tolley mining company's mule teams.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Frontier colonies kept their best meadows for their own herds and rarely let grazing to outside haulers, so this starts out very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0549 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Frontier colonies kept their best meadows for their own herds and rarely let grazing to outside haulers, so this starts out very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Herds either side of a frontier fence mostly shared the same grazing and weather, and neighbouring settlements usually saw cases too. This is very likely from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9555 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Herds either side of a frontier fence mostly shared the same grazing and weather, and neighbouring settlements usually saw cases too. This is very likely from the start."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "The idea that newcomers bawling at the fence makes Ferrow's beasts much more likely to take the trembling sickness is too flimsy for the strong effect the model gives it."
+     },
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The bell custom covers every new beast, so it also weakens the fair-purchase link to the Ferrow sickness, which it is not meant to control."
+     },
+     {
+      "id": "I6",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says the herds on either side of the fence shared grazing, while the link from the hypothesis assumes Ferrow's beasts never ate the silverleaf, a point the case never settles."
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The bell custom is said to weaken the link from new arrivals to Ferrow's sickness by stopping the herds mixing, but that link works through noise at the fence, which bells would not reduce and might increase."
+     },
+     {
+      "id": "I15",
+      "kind": "restatement",
+      "status": "disputed",
+      "summary": "X is a negative ruling on what causes the sickness. The Ferrow cases are evidence you would reason from toward X. X does nothing in the world that could make the Ferrow herds sick."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some frontier herding communities belled their newly arrived stock and others never bothered, so a custom like this one holding here is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5027 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some frontier herding communities belled their newly arrived stock and others never bothered, so a custom like this one holding here is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The bell custom covers every new beast, so it also weakens the fair-purchase link to the Ferrow sickness, which it is not meant to control."
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The bell custom is said to weaken the link from new arrivals to Ferrow's sickness by stopping the herds mixing, but that link works through noise at the fence, which bells would not reduce and might increase."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "New Brecca's woolbeasts were of the long-fleeced Marrow breed, with deep wool growing down to the hock.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Frontier colonies kept deep-wooled breeds for their fleece about as often as plainer short-coated ones that were easier to keep, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5761 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Frontier colonies kept deep-wooled breeds for their fleece about as often as plainer short-coated ones that were easier to keep, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A few unexplained trade terms ('fold-reeve', 'clean grain', 'hock', 'close-pen fee') may slow a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "New Brecca's winter woolbeast folds were bedded with reed straw.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Frontier stockmen usually bedded winter folds with whatever coarse straw grew close by, and reed was a common choice wherever it grew near a settlement. That makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6453 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Frontier stockmen usually bedded winter folds with whatever coarse straw grew close by, and reed was a common choice wherever it grew near a settlement. That makes this likely."
+    }
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. A small frontier colony seldom ran more than one shearing shed, and every flock it held normally went through the same pens there, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7114 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "A small frontier colony seldom ran more than one shearing shed, and every flock it held normally went through the same pens there, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The shearing claim assumes lowland beasts are already in the colony, which is the very thing its cause, the Sallow fair purchase, provides."
+     },
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Beasts bought already shorn would still be shorn in the common shed the following season, so this gate's weakening effect is poorly explained."
+     },
+     {
+      "id": "I9",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Beasts bought already shorn would still need shearing later in the common shed, so the stated weakening is hard to believe."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The shearing route to the sickness assumes the lowland beasts were already carrying it, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Lowland drovers commonly sheared before a fair, since a bare beast was easier to judge and handle in the pens, so this is the likely way they sold.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6294 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Lowland drovers commonly sheared before a fair, since a bare beast was easier to judge and handle in the pens, so this is the likely way they sold."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Beasts bought already shorn would still be shorn in the common shed the following season, so this gate's weakening effect is poorly explained."
+     },
+     {
+      "id": "I9",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Beasts bought already shorn would still need shearing later in the common shed, so the stated weakening is hard to believe."
+     },
+     {
+      "id": "I12",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A few unexplained trade terms ('fold-reeve', 'clean grain', 'hock', 'close-pen fee') may slow a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Sallow fleece-merchants' guild bought its fleeces shorn straight off the beast on the grounds of the Sallow lowland fair.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Lowland wool guilds bought fresh-shorn fleece at fair pens about as often as they took baled wool from farms or stores, so this has an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4027 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Lowland wool guilds bought fresh-shorn fleece at fair pens about as often as they took baled wool from farms or stores, so this has an even chance."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "New Brecca's thatchers sold their spare straw from the Corrin river reed beds at a low price.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some frontier thatchers let surplus straw go cheaply to clear it, while others kept prices up or held it for roofing work; this sits at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5259 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some frontier thatchers let surplus straw go cheaply to clear it, while others kept prices up or held it for roofing work; this sits at an even chance."
+    }
+   }
+  },
+  {
+   "id": "n14",
+   "name": "New Brecca's colony traded woolbeasts with the Carrow hill settlement, one beast given for each beast received.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Stock dealings between frontier settlements were mostly paid in coin, wool or labour, and a strict head-for-head swap was a rarer bargain, so this is probably not so.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3534 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Stock dealings between frontier settlements were mostly paid in coin, wool or labour, and a strict head-for-head swap was a rarer bargain, so this is probably not so."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "The wording of the combined claim n1 hints that these were the only ways in, so one route being true may not plainly settle it."
+     },
+     {
+      "id": "I12",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A few unexplained trade terms ('fold-reeve', 'clean grain', 'hock', 'close-pen fee') may slow a lay reader."
+     },
+     {
+      "id": "I13",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The Carrow head-count report is scored as near-proof of the swap, but its text reads only as strong evidence."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Ferrow settlers drove their woolbeasts up to the high summer pastures on Ferrow Ridge.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is very unlikely: small frontier settlements mostly kept their herds on grazing near home, because a drive to distant high ground cost hands and lost beasts.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.103 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is very unlikely: small frontier settlements mostly kept their herds on grazing near home, because a drive to distant high ground cost hands and lost beasts."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Frontier stockmen mostly fed fodder green or stacked it, rather than spend the labour on drying racks, so this practice starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3539 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Frontier stockmen mostly fed fodder green or stacked it, rather than spend the labour on drying racks, so this practice starts out unlikely."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Sacking on baled forage in frontier colonies commonly ended up holed or torn by the time the bales were fed out, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.907 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Sacking on baled forage in frontier colonies commonly ended up holed or torn by the time the bales were fed out, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A record saying the wrappers came back whole and were reused nearly disproves the claim that they wore through, yet it is given only a moderate effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This stands at an even chance: frontier carters hauled fodder over whichever of a few rough tracks reached the grazing, and a stony road was used about as often as a softer one.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5108 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This stands at an even chance: frontier carters hauled fodder over whichever of a few rough tracks reached the grazing, and a stony road was used about as often as a softer one."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely for a working cart: frontier wrights mostly built fodder carts on plain rigid axles and left costly sprung gear to passenger coaches.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3098 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely for a working cart: frontier wrights mostly built fodder carts on plain rigid axles and left costly sprung gear to passenger coaches."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The smithy record uses an unexplained phrase, 'setting for stony hauls'."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The colony brand-burner's tally lists some full-grown woolbeasts given New Brecca's brand for the first time, entered as come in from outside, with no place named.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The lowland road ferrymen's crossing roll lists a party of New Brecca men taking a small herd of woolbeasts over the river, heading upland, with no seller or market named.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The colony tannery's hide grading book marks the woolbeast hides brought in from New Brecca's folds as clean grain, with no deductions entered for tick scarring.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The colony miller's grinding-toll book stops setting aside a share of tolls for the millwrights' lending house, and starts entering a share as paid back into the stock fund.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Tolley stable-master's cost book charges a per-head sum payable to New Brecca's colony for each mule of the Tolley mule teams marked 'out at Long Meadow', with bought hay struck off for them.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "A travelling beast-doctor's call book lists one visit to a Ferrow settlement fold for a single shaking woolbeast, with \"chill or sickness, unclear\" written against it.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The colony tinker's work book charges New Brecca's herdsmen for batches of small woolbeast bells with neck straps, with no beasts or pastures named against them.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The colony hatter's felt order book lists felt hats made up from leg-trimmings of wool taken off New Brecca's woolbeasts.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The colony storekeeper's issue ledger lists bundles of dried reed sent out to New Brecca's winter woolbeast folds, with no purpose written against them.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The colony wool-press master's bale register lists one lot of fleeces sent over from New Brecca's common shearing shed as graded fine lowland-type wool.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Sallow fair pen-master's sale book charges Sallow drovers the close-pen fee set for shorn beasts on each woolbeast lot they pen for sale, with no wool-pen fee entered.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Sallow fair grounds-keeper's stall-rent roll lets a shearing stall with boards and fleece scales on the fairground to the Sallow fleece-merchants' guild, rent paid in fresh-cut fleeces weighed there.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The colony market warden's price book enters New Brecca's thatchers as buyers of bundled thatching reed brought in by outside carters, with the price they paid written beside each lot.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Carrow fold-reeve's brand tally enters woolbeasts in Carrow folds with New Brecca's brand burned over, and its running head count stays level on every such line.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Ferrow Ridge track toll-keeper's head-count book lists Ferrow settlement drovers taking whole flocks of their woolbeasts up past the toll post, with matching counts entered on the drive back down.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The colony joiner's work book enters no drying racks built or mended for open-air use around the fodder yard, listing only roof and pen repairs there.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The herd-station sack-mender's account book charges no patching for silverleaf bale wrappers sent back from the herds, and lists them reissued whole for wool packing.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Quarry Road well-keeper's watering tally lists colony fodder carts stopping to water their teams while loaded with baled fodder, with no crop named.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The colony smithy's forge order book charges for forging leaf-spring sets for colony fodder cart axles, each entry written up under the smithy's setting for stony hauls.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n3",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Lowland ticks took hold and bred in the woolbeast folds of New Brecca”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, ticks feeding through the folds can carry a nerve-wasting fever into the flocks, giving the trembling a moderate rival source to the fodder. Should it not, folds kept clear of ticks leave no tick-borne fever to bring on trembling, which moderately strengthens the fodder's place as the likely source.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Lowland ticks took hold and bred in the woolbeast folds of New Brecca”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise, multiplied by 2.2489; should it turn out false, they would fall, multiplied by 0.4447.",
+     "template": "Taking “Lowland ticks took hold and bred in the woolbeast folds of New Brecca”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, ticks feeding through the folds can carry a nerve-wasting fever into the flocks, giving the trembling a moderate rival source to the fodder. Should it not, folds kept clear of ticks leave no tick-borne fever to bring on trembling, which moderately strengthens the fodder's place as the likely source."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, shears passed from lowland-bred beasts straight to home-bred ones carry blood into fresh shearing nicks, a common way sickness spreads between flocks, opening a moderate route for trembling besides the fodder. Should it not, blades used on home-bred beasts apart from lowland-bred stock carry no outside blood into shearing nicks, which moderately narrows the trembling's likely source back toward the silverleaf fodder.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise, multiplied by 3.0122; should it turn out false, they would fall, multiplied by 0.332.",
+     "template": "Taking “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, shears passed from lowland-bred beasts straight to home-bred ones carry blood into fresh shearing nicks, a common way sickness spreads between flocks, opening a moderate route for trembling besides the fodder. Should it not, blades used on home-bred beasts apart from lowland-bred stock carry no outside blood into shearing nicks, which moderately narrows the trembling's likely source back toward the silverleaf fodder."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The shearing route to the sickness assumes the lowland beasts were already carrying it, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, open-air drying on racks lets some of the leaf's harsher sap break down before feeding, a mild push toward the sickness having some other source. Should it not, silverleaf fed green keeps all of its fresh sap, which leaves the fodder a little more able to bring on trembling and weakly favours it as the source.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise, multiplied by 2.0033; should it turn out false, they would fall, multiplied by 0.4992.",
+     "template": "Taking “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts”: should it turn out true, the odds of “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, open-air drying on racks lets some of the leaf's harsher sap break down before feeding, a mild push toward the sickness having some other source. Should it not, silverleaf fed green keeps all of its fresh sap, which leaves the fodder a little more able to bring on trembling and weakly favours it as the source."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "constitutive",
+   "description": "“New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” is sufficient for “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: if it holds, so does that claim, which can still hold without it. Colony buyers purchasing woolbeasts at the Sallow lowland fair and driving them home on its own guarantees that new woolbeasts joined New Brecca's herds by a listed route.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” is sufficient for “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” is sufficient for “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "Colony buyers purchasing woolbeasts at the Sallow lowland fair and driving them home on its own guarantees that new woolbeasts joined New Brecca's herds by a listed route."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "The wording of the combined claim n1 hints that these were the only ways in, so one route being true may not plainly settle it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n1",
+   "kind": "constitutive",
+   "description": "“New Brecca's colony traded woolbeasts with the Carrow hill settlement, one beast given for each beast received” is sufficient for “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: if it holds, so does that claim, which can still hold without it. The colony trading woolbeasts with the Carrow hill settlement, beast given for beast received, on its own guarantees that new woolbeasts joined New Brecca's herds by a listed route.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“New Brecca's colony traded woolbeasts with the Carrow hill settlement, one beast given for each beast received” is sufficient for “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“New Brecca's colony traded woolbeasts with the Carrow hill settlement, one beast given for each beast received” is sufficient for “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "The colony trading woolbeasts with the Carrow hill settlement, beast given for beast received, on its own guarantees that new woolbeasts joined New Brecca's herds by a listed route."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "The wording of the combined claim n1 hints that these were the only ways in, so one route being true may not plainly settle it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, beasts bought at a lowland fair arrive with lowland ticks in their fleeces, which drop into the folds and considerably improve the ticks' chance of settling and breeding. Should it not, with no lowland fair stock driven in, the folds lose their main carrier of lowland ticks, a considerable drop in the chance that the ticks took hold.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise, multiplied by 3.482; should it turn out false, they would fall, multiplied by 0.2872.",
+     "template": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, beasts bought at a lowland fair arrive with lowland ticks in their fleeces, which drop into the folds and considerably improve the ticks' chance of settling and breeding. Should it not, with no lowland fair stock driven in, the folds lose their main carrier of lowland ticks, a considerable drop in the chance that the ticks took hold."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “New Brecca's woolbeasts were of the long-fleeced Marrow breed, with deep wool growing down to the hock”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, deep wool down to the hock gives ticks shelter from grooming and weather on the legs they climb onto, a moderate help to their settling and breeding. Should it not, thin wool on short-fleeced legs leaves ticks exposed to rubbing and drying as they climb, which moderately cuts their chance of settling in the folds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's woolbeasts were of the long-fleeced Marrow breed, with deep wool growing down to the hock”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise, multiplied by 2.6279; should it turn out false, they would fall, multiplied by 0.3805.",
+     "template": "Taking “New Brecca's woolbeasts were of the long-fleeced Marrow breed, with deep wool growing down to the hock”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, deep wool down to the hock gives ticks shelter from grooming and weather on the legs they climb onto, a moderate help to their settling and breeding. Should it not, thin wool on short-fleeced legs leaves ticks exposed to rubbing and drying as they climb, which moderately cuts their chance of settling in the folds."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “New Brecca's winter woolbeast folds were bedded with reed straw”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, deep reed straw holds damp and warmth where fallen ticks can shelter and lay their eggs, a considerable help to ticks settling and breeding in the folds. Should it not, folds bedded without reed straw give dropped ticks and their eggs less damp cover, a considerable cut in their chance of breeding in the folds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's winter woolbeast folds were bedded with reed straw”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise, multiplied by 3.7918; should it turn out false, they would fall, multiplied by 0.2637.",
+     "template": "Taking “New Brecca's winter woolbeast folds were bedded with reed straw”: should it turn out true, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, deep reed straw holds damp and warmth where fallen ticks can shelter and lay their eggs, a considerable help to ticks settling and breeding in the folds. Should it not, folds bedded without reed straw give dropped ticks and their eggs less damp cover, a considerable cut in their chance of breeding in the folds."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “New Brecca's colony treasurer paid off the colony's mill debt out of the stock fund” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, paying for fair purchases and the drive home draws money out of the stock fund, leaving moderately less in it to clear the mill debt. Should it not, with no fair buying to pay for, the stock fund keeps its money, a moderate lift to the chance the treasurer used it on the mill debt.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “New Brecca's colony treasurer paid off the colony's mill debt out of the stock fund” would fall, multiplied by 0.3875; should it turn out false, they would rise, multiplied by 2.5804.",
+     "template": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “New Brecca's colony treasurer paid off the colony's mill debt out of the stock fund” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, paying for fair purchases and the drive home draws money out of the stock fund, leaving moderately less in it to clear the mill debt. Should it not, with no fair buying to pay for, the stock fund keeps its money, a moderate lift to the chance the treasurer used it on the mill debt."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “New Brecca's colony let its Long Meadow grazing to the Tolley mining company's mule teams” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a drove of fair-bought beasts arriving home needs grass at once, which considerably weakens any case for leasing Long Meadow out to outside mule teams. Should it not, with no new beasts driven in, the colony's herds need less grass than they have, a considerable lift to the chance of letting Long Meadow for rent.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “New Brecca's colony let its Long Meadow grazing to the Tolley mining company's mule teams” would fall, multiplied by 0.2257; should it turn out false, they would rise, multiplied by 4.4315.",
+     "template": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “New Brecca's colony let its Long Meadow grazing to the Tolley mining company's mule teams” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a drove of fair-bought beasts arriving home needs grass at once, which considerably weakens any case for leasing Long Meadow out to outside mule teams. Should it not, with no new beasts driven in, the colony's herds need less grass than they have, a considerable lift to the chance of letting Long Meadow for rent."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a trembling with a source other than New Brecca's fodder is not limited to beasts eating that feed, so it can act on Ferrow's herds too, a considerable lift. Should it not, a trembling brought on by silverleaf fodder reaches only beasts that eat it, and Ferrow's beasts graze their own side without it, a considerable cut in their chance of trembling.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise, multiplied by 4.0325; should it turn out false, they would fall, multiplied by 0.248.",
+     "template": "Taking “The trembling sickness in New Brecca's woolbeasts does not come from the silverleaf fodder”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a trembling with a source other than New Brecca's fodder is not limited to beasts eating that feed, so it can act on Ferrow's herds too, a considerable lift. Should it not, a trembling brought on by silverleaf fodder reaches only beasts that eat it, and Ferrow's beasts graze their own side without it, a considerable cut in their chance of trembling."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says the herds on either side of the fence shared grazing, while the link from the hypothesis assumes Ferrow's beasts never ate the silverleaf, a point the case never settles."
+     },
+     {
+      "id": "I15",
+      "kind": "restatement",
+      "status": "disputed",
+      "summary": "X is a negative ruling on what causes the sickness. The Ferrow cases are evidence you would reason from toward X. X does nothing in the world that could make the Ferrow herds sick."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, newcomers from the Sallow fair or the Carrow exchange crowd and bawl along the boundary fence, keeping Ferrow's beasts beside it stirred and run hard, which considerably weakens them toward the trembling. Should it not, with no beasts joining from either the Sallow fair or the Carrow exchange, the boundary fence stays quieter and Ferrow's beasts are less often stirred and run, a considerable cut in their proneness to trembling.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise, multiplied by 4.62; should it turn out false, they would fall, multiplied by 0.2165.",
+     "template": "Taking “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, newcomers from the Sallow fair or the Carrow exchange crowd and bawl along the boundary fence, keeping Ferrow's beasts beside it stirred and run hard, which considerably weakens them toward the trembling. Should it not, with no beasts joining from either the Sallow fair or the Carrow exchange, the boundary fence stays quieter and Ferrow's beasts are less often stirred and run, a considerable cut in their proneness to trembling."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "The idea that newcomers bawling at the fence makes Ferrow's beasts much more likely to take the trembling sickness is too flimsy for the strong effect the model gives it."
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The bell custom is said to weaken the link from new arrivals to Ferrow's sickness by stopping the herds mixing, but that link works through noise at the fence, which bells would not reduce and might increase."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, fair-pen beasts driven home carry coughs and scours gathered from many lowland herds, which can reach Ferrow's beasts over the fence and leave them run-down, mildly more prone to trembling. Should it not, with no Sallow fair stock driven home, Ferrow's beasts are spared the fair-pen ailments that wear down their health, a weak drop in their proneness to the trembling.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise, multiplied by 2.013; should it turn out false, they would fall, multiplied by 0.4968.",
+     "template": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, fair-pen beasts driven home carry coughs and scours gathered from many lowland herds, which can reach Ferrow's beasts over the fence and leave them run-down, mildly more prone to trembling. Should it not, with no Sallow fair stock driven home, Ferrow's beasts are spared the fair-pen ailments that wear down their health, a weak drop in their proneness to the trembling."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "cause_order",
+      "status": "unresolved",
+      "summary": "The idea that newcomers bawling at the fence makes Ferrow's beasts much more likely to take the trembling sickness is too flimsy for the strong effect the model gives it."
+     },
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The bell custom covers every new beast, so it also weakens the fair-purchase link to the Ferrow sickness, which it is not meant to control."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” holds, the link is weakened. Taking “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” holds, should “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement” hold, outside beasts still arrive, but bells let herdsmen find them quickly and keep them from mixing with Ferrow's beasts, so Ferrow's trembling sickness rises only mildly. Should it not, no beasts come in by those routes, though any newcomers would mostly have been kept back from Ferrow's beasts by their bells anyway, so Ferrow's trembling sickness falls only mildly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” holds, the link is weakened. Taking “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise, multiplied by 1.4185; should it turn out false, they would fall, multiplied by 0.705.",
+     "template": "While “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” holds, the link is weakened. Taking “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement”: should it turn out true, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” holds, should “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement” hold, outside beasts still arrive, but bells let herdsmen find them quickly and keep them from mixing with Ferrow's beasts, so Ferrow's trembling sickness rises only mildly. Should it not, no beasts come in by those routes, though any newcomers would mostly have been kept back from Ferrow's beasts by their bells anyway, so Ferrow's trembling sickness falls only mildly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “New Brecca's thatchers sold their spare straw from the Corrin river reed beds at a low price”: should it turn out true, the odds of “New Brecca's winter woolbeast folds were bedded with reed straw” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, cheap reed straw close at hand becomes the easiest bedding for stockmen to buy in bulk for the winter folds, a powerful pull toward bedding them with it. Should it not, with reed straw dear, stockmen turn to cheaper bedding for the folds, so reed straw in them becomes steeply less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's thatchers sold their spare straw from the Corrin river reed beds at a low price”: should it turn out true, the odds of “New Brecca's winter woolbeast folds were bedded with reed straw” would rise, multiplied by 5.31; should it turn out false, they would fall, multiplied by 0.1883.",
+     "template": "Taking “New Brecca's thatchers sold their spare straw from the Corrin river reed beds at a low price”: should it turn out true, the odds of “New Brecca's winter woolbeast folds were bedded with reed straw” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, cheap reed straw close at hand becomes the easiest bedding for stockmen to buy in bulk for the winter folds, a powerful pull toward bedding them with it. Should it not, with reed straw dear, stockmen turn to cheaper bedding for the folds, so reed straw in them becomes steeply less likely."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, lowland beasts brought into the colony have to be shorn somewhere, and the common shed is where colony fleeces go, a steep lift toward joint shearing. Should it not, without fair purchases the colony has few lowland-bred beasts to send to the shed at all, so joint shearing with home herds becomes steeply less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” would rise, multiplied by 5.4516; should it turn out false, they would fall, multiplied by 0.1834.",
+     "template": "Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, lowland beasts brought into the colony have to be shorn somewhere, and the common shed is where colony fleeces go, a steep lift toward joint shearing. Should it not, without fair purchases the colony has few lowland-bred beasts to send to the shed at all, so joint shearing with home herds becomes steeply less likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The shearing claim assumes lowland beasts are already in the colony, which is the very thing its cause, the Sallow fair purchase, provides."
+     },
+     {
+      "id": "I9",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Beasts bought already shorn would still need shearing later in the common shed, so the stated weakening is hard to believe."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n10",
+   "kind": "causal",
+   "description": "While “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” holds, the link is weakened. Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” holds, should “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” hold, the purchased beasts arrive already shorn and need no shearing on arrival, so the lift toward joint shearing with home herds in the common shed is only mild. Should it not, the colony misses fair beasts that would have come in already shorn and needed no shed work on arrival, so joint shearing becomes only mildly less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” holds, the link is weakened. Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” would rise, multiplied by 1.853; should it turn out false, they would fall, multiplied by 0.5397.",
+     "template": "While “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” holds, the link is weakened. Taking “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony”: should it turn out true, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” holds, should “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” hold, the purchased beasts arrive already shorn and need no shearing on arrival, so the lift toward joint shearing with home herds in the common shed is only mild. Should it not, the colony misses fair beasts that would have come in already shorn and needed no shed work on arrival, so joint shearing becomes only mildly less likely."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Beasts bought already shorn would still be shorn in the common shed the following season, so this gate's weakening effect is poorly explained."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The Sallow fleece-merchants' guild bought its fleeces shorn straight off the beast on the grounds of the Sallow lowland fair”: should it turn out true, the odds of “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a fleece buyer standing at the fair lets drovers sell the wool and the beast in one trip by shearing on the spot, a considerable pull toward selling ready-shorn. Should it not, with the guild buying its fleece away from the fair, already baled at farms or stores, drovers have no wool buyer at the fair and considerably more often sell their beasts in full fleece.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Sallow fleece-merchants' guild bought its fleeces shorn straight off the beast on the grounds of the Sallow lowland fair”: should it turn out true, the odds of “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” would rise, multiplied by 4.8728; should it turn out false, they would fall, multiplied by 0.2052.",
+     "template": "Taking “The Sallow fleece-merchants' guild bought its fleeces shorn straight off the beast on the grounds of the Sallow lowland fair”: should it turn out true, the odds of “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a fleece buyer standing at the fair lets drovers sell the wool and the beast in one trip by shearing on the spot, a considerable pull toward selling ready-shorn. Should it not, with the guild buying its fleece away from the fair, already baled at farms or stores, drovers have no wool buyer at the fair and considerably more often sell their beasts in full fleece."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness”: should it turn out true, the odds of “The Ferrow settlers drove their woolbeasts up to the high summer pastures on Ferrow Ridge” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, trembling beasts stumble on rough hill tracks and need tending near home, which considerably cuts the chance the Ferrow settlers drove them up to Ferrow Ridge's high summer pastures. Should it not, sound-legged herds handle the climb and need no close tending at home, a considerable lift to the chance the Ferrow settlers drove them up to Ferrow Ridge's high summer pastures.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness”: should it turn out true, the odds of “The Ferrow settlers drove their woolbeasts up to the high summer pastures on Ferrow Ridge” would fall, multiplied by 0.2696; should it turn out false, they would rise, multiplied by 3.7088.",
+     "template": "Taking “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness”: should it turn out true, the odds of “The Ferrow settlers drove their woolbeasts up to the high summer pastures on Ferrow Ridge” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, trembling beasts stumble on rough hill tracks and need tending near home, which considerably cuts the chance the Ferrow settlers drove them up to Ferrow Ridge's high summer pastures. Should it not, sound-legged herds handle the climb and need no close tending at home, a considerable lift to the chance the Ferrow settlers drove them up to Ferrow Ridge's high summer pastures."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts”: should it turn out true, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, leaf dried hard on open racks turns brittle, with stiff stalks and sharp crumbled edges that work through sacking as bales shift, a steep lift toward holed wrappers. Should it not, silverleaf not dried hard in open wind and sun stays less brittle, with fewer sharp stalk ends to rub through the sacking, so holed wrappers become steeply less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts”: should it turn out true, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” would rise, multiplied by 5.5549; should it turn out false, they would fall, multiplied by 0.18.",
+     "template": "Taking “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts”: should it turn out true, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, leaf dried hard on open racks turns brittle, with stiff stalks and sharp crumbled edges that work through sacking as bales shift, a steep lift toward holed wrappers. Should it not, silverleaf not dried hard in open wind and sun stays less brittle, with fewer sharp stalk ends to rub through the sacking, so holed wrappers become steeply less likely."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road”: should it turn out true, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, jolting over loose stones grinds bales against cart boards and each other mile after mile, a powerful push toward sacking worn through. Should it not, bales hauled by a smoother way rub far less against cart boards and each other, which steeply cuts the chance their sacking wore into holes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road”: should it turn out true, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” would rise, multiplied by 5.1679; should it turn out false, they would fall, multiplied by 0.1935.",
+     "template": "Taking “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road”: should it turn out true, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, jolting over loose stones grinds bales against cart boards and each other mile after mile, a powerful push toward sacking worn through. Should it not, bales hauled by a smoother way rub far less against cart boards and each other, which steeply cuts the chance their sacking wore into holes."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n17",
+   "kind": "causal",
+   "description": "While “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” holds, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” are unchanged whether or not “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” holds. While “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” holds, should “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” hold, the springs take up the stones' hard jolts before they reach the bales, so they rub no more than on a smoother way, leaving the odds of worn sacking unchanged. Should it not, bales hauled by another way meet no loose stones for the springs to act on and rub about as much, so the odds of sacking worn into holes stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” holds, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” are unchanged, multiplied by 1, whether or not “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” holds.",
+     "template": "While “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” holds, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” are unchanged whether or not “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” holds.",
+     "fuzzy": "While “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” holds, should “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” hold, the springs take up the stones' hard jolts before they reach the bales, so they rub no more than on a smoother way, leaving the odds of worn sacking unchanged. Should it not, bales hauled by another way meet no loose stones for the springs to act on and rub about as much, so the odds of sacking worn into holes stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement” rise, multiplied by 1.4667.",
+     "template": "Given the report on file, the odds of “New woolbeasts joined New Brecca's herds by one of two routes: purchase at the Sallow lowland fair, or beast-for-beast exchange with the Carrow hill settlement” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” rise by a faint factor. Given this, the herd could as easily be the colony's own beasts moved between grazings or bought elsewhere, so the roll raises the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” rise, multiplied by 1.3255.",
+     "template": "Given the report on file, the odds of “New Brecca's colony buyers purchased woolbeasts at the Sallow lowland fair and drove them home to the colony” rise by a faint factor.",
+     "fuzzy": "Given this, the herd could as easily be the colony's own beasts moved between grazings or bought elsewhere, so the roll raises the claim's odds only faintly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” fall by a weak factor. Given this, the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” fall, multiplied by 0.6521.",
+     "template": "Given the report on file, the odds of “Lowland ticks took hold and bred in the woolbeast folds of New Brecca” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A few unexplained trade terms ('fold-reeve', 'clean grain', 'hock', 'close-pen fee') may slow a lay reader."
+     },
+     {
+      "id": "I14",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "Clean hides with no tick scarring read as stronger evidence against breeding ticks than the weak effect the model assigns."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New Brecca's colony treasurer paid off the colony's mill debt out of the stock fund” rise by a moderate factor. Given this, tolls flowing back into the stock fund fit that fund having covered the mill's debts, though some other loan from the fund could also explain them, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New Brecca's colony treasurer paid off the colony's mill debt out of the stock fund” rise, multiplied by 3.1353.",
+     "template": "Given the report on file, the odds of “New Brecca's colony treasurer paid off the colony's mill debt out of the stock fund” rise by a moderate factor.",
+     "fuzzy": "Given this, tolls flowing back into the stock fund fit that fund having covered the mill's debts, though some other loan from the fund could also explain them, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New Brecca's colony let its Long Meadow grazing to the Tolley mining company's mule teams” rise by a overwhelming factor. Given this, a company does not book money owed to another party unless it owes it, and its own hay bill falling away fits only grazing on hire, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New Brecca's colony let its Long Meadow grazing to the Tolley mining company's mule teams” rise, multiplied by 24.2265.",
+     "template": "Given the report on file, the odds of “New Brecca's colony let its Long Meadow grazing to the Tolley mining company's mule teams” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a company does not book money owed to another party unless it owes it, and its own hay bill falling away fits only grazing on hire, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” rise by a faint factor. Given this, one shaking beast could come from chill, lameness or old age as easily as from the trembling sickness, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” rise, multiplied by 1.3484.",
+     "template": "Given the report on file, the odds of “Woolbeasts in the Ferrow settlement's herds beyond the boundary fence took the trembling sickness” rise by a faint factor.",
+     "fuzzy": "Given this, one shaking beast could come from chill, lameness or old age as easily as from the trembling sickness, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” rise by a weak factor. Given this, herdsmen buying woolbeast bells fits such a custom, but bells could be hung on any beast for other reasons, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” rise, multiplied by 1.3893.",
+     "template": "Given the report on file, the odds of “By New Brecca herdsmen's custom, every woolbeast new to the colony's pastures wore a bell for tracking down strays near the boundary fence” rise by a weak factor.",
+     "fuzzy": "Given this, herdsmen buying woolbeast bells fits such a custom, but bells could be hung on any beast for other reasons, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New Brecca's woolbeasts were of the long-fleeced Marrow breed, with deep wool growing down to the hock” rise by a faint factor. Given this, wool trimmed from the legs fits beasts woolled low on the limb, but many kinds carry some leg wool, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New Brecca's woolbeasts were of the long-fleeced Marrow breed, with deep wool growing down to the hock” rise, multiplied by 1.1565.",
+     "template": "Given the report on file, the odds of “New Brecca's woolbeasts were of the long-fleeced Marrow breed, with deep wool growing down to the hock” rise by a faint factor.",
+     "fuzzy": "Given this, wool trimmed from the legs fits beasts woolled low on the limb, but many kinds carry some leg wool, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New Brecca's winter woolbeast folds were bedded with reed straw” rise by a faint factor. Given this, the reed could just as well have gone to patching fold roofs or building windbreaks as to bedding, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New Brecca's winter woolbeast folds were bedded with reed straw” rise, multiplied by 1.2461.",
+     "template": "Given the report on file, the odds of “New Brecca's winter woolbeast folds were bedded with reed straw” rise by a faint factor.",
+     "fuzzy": "Given this, the reed could just as well have gone to patching fold roofs or building windbreaks as to bedding, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” rise by a weak factor. Given this, lowland-type fleece coming from the shed suggests lowland-bred beasts were shorn there, but wool grading by eye is loose, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” rise, multiplied by 1.4607.",
+     "template": "Given the report on file, the odds of “Lowland-bred woolbeasts were shorn in New Brecca's common shearing shed alongside the colony's home-bred herds” rise by a weak factor.",
+     "fuzzy": "Given this, lowland-type fleece coming from the shed suggests lowland-bred beasts were shorn there, but wool grading by eye is loose, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” rise by a dramatic factor. Given this, the pen-master sets the pen fee by looking at the beasts as they are penned, and a drover selling woolly beasts would pay the wool-pen fee, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” rise, multiplied by 13.9178.",
+     "template": "Given the report on file, the odds of “Sallow drovers sold their woolbeasts at the Sallow lowland fair ready-shorn” rise by a dramatic factor.",
+     "fuzzy": "Given this, the pen-master sets the pen fee by looking at the beasts as they are penned, and a drover selling woolly beasts would pay the wool-pen fee, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A few unexplained trade terms ('fold-reeve', 'clean grain', 'hock', 'close-pen fee') may slow a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Sallow fleece-merchants' guild bought its fleeces shorn straight off the beast on the grounds of the Sallow lowland fair” rise by a dramatic factor. Given this, the fair's own grounds office keeps its rents with care, and a fleece-buying guild has little reason to hire shearing boards on the fairground except to shear there, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Sallow fleece-merchants' guild bought its fleeces shorn straight off the beast on the grounds of the Sallow lowland fair” rise, multiplied by 9.3636.",
+     "template": "Given the report on file, the odds of “The Sallow fleece-merchants' guild bought its fleeces shorn straight off the beast on the grounds of the Sallow lowland fair” rise by a dramatic factor.",
+     "fuzzy": "Given this, the fair's own grounds office keeps its rents with care, and a fleece-buying guild has little reason to hire shearing boards on the fairground except to shear there, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New Brecca's thatchers sold their spare straw from the Corrin river reed beds at a low price” fall by a weak factor. Given this, thatchers buying in reed suggests they had little spare from the Corrin river reed beds to sell cheaply, though bought reed may have served other work, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New Brecca's thatchers sold their spare straw from the Corrin river reed beds at a low price” fall, multiplied by 0.7001.",
+     "template": "Given the report on file, the odds of “New Brecca's thatchers sold their spare straw from the Corrin river reed beds at a low price” fall by a weak factor.",
+     "fuzzy": "Given this, thatchers buying in reed suggests they had little spare from the Corrin river reed beds to sell cheaply, though bought reed may have served other work, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “New Brecca's colony traded woolbeasts with the Carrow hill settlement, one beast given for each beast received” rise by a overwhelming factor. Given this, a careful count kept by the other settlement's own reeve, showing beasts arriving while its total never rises, fits a beast-for-beast trade closely, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “New Brecca's colony traded woolbeasts with the Carrow hill settlement, one beast given for each beast received” rise, multiplied by 41.7479.",
+     "template": "Given the report on file, the odds of “New Brecca's colony traded woolbeasts with the Carrow hill settlement, one beast given for each beast received” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a careful count kept by the other settlement's own reeve, showing beasts arriving while its total never rises, fits a beast-for-beast trade closely, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "A few unexplained trade terms ('fold-reeve', 'clean grain', 'hock', 'close-pen fee') may slow a lay reader."
+     },
+     {
+      "id": "I13",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The Carrow head-count report is scored as near-proof of the swap, but its text reads only as strong evidence."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ferrow settlers drove their woolbeasts up to the high summer pastures on Ferrow Ridge” rise by a dramatic factor. Given this, a head-count kept for charging tolls is a careful record, and whole flocks taken up and back down that track have little other likely purpose, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ferrow settlers drove their woolbeasts up to the high summer pastures on Ferrow Ridge” rise, multiplied by 10.7838.",
+     "template": "Given the report on file, the odds of “The Ferrow settlers drove their woolbeasts up to the high summer pastures on Ferrow Ridge” rise by a dramatic factor.",
+     "fuzzy": "Given this, a head-count kept for charging tolls is a careful record, and whole flocks taken up and back down that track have little other likely purpose, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts” fall by a weak factor. Given this, open-air racks would usually pass through the joiner's hands, yet old racks or ones knocked up by herd hands could go unentered, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts” fall, multiplied by 0.6377.",
+     "template": "Given the report on file, the odds of “Last spring's silverleaf was rack-dried in the open air before it was fed to New Brecca's woolbeasts” fall by a weak factor.",
+     "fuzzy": "Given this, open-air racks would usually pass through the joiner's hands, yet old racks or ones knocked up by herd hands could go unentered, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” fall, multiplied by 0.3152.",
+     "template": "Given the report on file, the odds of “Last spring's silverleaf bales wore holes through their sacking wrappers before they reached New Brecca's woolbeast herds” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A record saying the wrappers came back whole and were reused nearly disproves the claim that they wore through, yet it is given only a moderate effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” rise by a faint factor. Given this, the tally puts fodder carts on the Quarry Road, but the bales could be hay or another crop bound elsewhere, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” rise, multiplied by 1.2869.",
+     "template": "Given the report on file, the odds of “The colony's fodder carts hauled last spring's silverleaf bales to the herds over the stony Quarry Road” rise by a faint factor.",
+     "fuzzy": "Given this, the tally puts fodder carts on the Quarry Road, but the bales could be hay or another crop bound elsewhere, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” rise by a powerful factor. Given this, the smith's charges dependably record that springs were forged for the fodder carts at a stony-haul setting, so the claim's odds rise powerfully, though not every cart need have carried them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” rise, multiplied by 7.1395.",
+     "template": "Given the report on file, the odds of “The colony's fodder carts rode on leaf-spring axles that were set to take up the hard jolts of loose stones” rise by a powerful factor.",
+     "fuzzy": "Given this, the smith's charges dependably record that springs were forged for the fodder carts at a stony-haul setting, so the claim's odds rise powerfully, though not every cart need have carried them."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The smithy record uses an unexplained phrase, 'setting for stony hauls'."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n10",
+     "n16"
+    ],
+    "baseline": 0.04439341564690661,
+    "weights": {
+     "n3": 2.3384268014541276,
+     "n10": 3.181658760777445,
+     "n16": 2.004756190387163
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n2"
+     },
+     {
+      "node": "n14"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6323262911356633,
+     0.3676737088643367
+    ]
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n8",
+     "n9"
+    ],
+    "baseline": 0.3883468085656534,
+    "weights": {
+     "n2": 3.5998476121639347,
+     "n8": 2.7877920356257615,
+     "n9": 3.8457545367105053
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.37173452180134553,
+    "weights": {
+     "n2": -2.7352273397218134
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.20473357858888627,
+    "weights": {
+     "n2": -4.295579402160626
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n1",
+     "n2",
+     "n7"
+    ],
+    "baseline": 0.36434843953573826,
+    "weights": {
+     "n0": 4.023359038025549,
+     "n1": 4.41576285834408,
+     "n2": 2.018653191628961,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n1",
+      "weight_when_gated": 1.0087203592728848
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.49728841023123704,
+     0.502711589768763
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4239155675430476,
+     0.5760844324569524
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13"
+    ],
+    "baseline": 0.2551979102401853,
+    "weights": {
+     "n13": 4.817409071571677
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n11"
+    ],
+    "baseline": 0.3113548391233252,
+    "weights": {
+     "n2": 4.893340045501132,
+     "n11": 0.0
+    },
+    "gates": [
+     {
+      "source": "n11",
+      "modulates": "n2",
+      "weight_when_gated": 1.7797156513018004
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.25844220512947647,
+    "weights": {
+     "n12": 4.569506483858933
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5973426608366951,
+     0.40265733916330493
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4740574621433994,
+     0.5259425378566006
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6466004321776262,
+     0.3533995678223738
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6"
+    ],
+    "baseline": 0.2986066314673266,
+    "weights": {
+     "n6": -3.7818864957614866
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6461276383882798,
+     0.3538723616117202
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16",
+     "n18",
+     "n19"
+    ],
+    "baseline": 0.2536034959422657,
+    "weights": {
+     "n16": 4.947527376092314,
+     "n18": 4.739143607663325,
+     "n19": 0.0
+    },
+    "gates": [
+     {
+      "source": "n19",
+      "modulates": "n18",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.48918558468869455,
+     0.5108144153113054
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6902492685826137,
+     0.3097507314173863
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8435067582561756,
+      0.15649324174382442
+     ],
+     [
+      0.7704772855242998,
+      0.2295227144757001
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.8971379416257537,
+      0.10286205837424638
+     ],
+     [
+      0.863655054644975,
+      0.13634494535502495
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8047504247192565,
+      0.1952495752807435
+     ],
+     [
+      0.8726850891616986,
+      0.12731491083830138
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.6842357628692683,
+      0.31576423713073165
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9591357233584296,
+      0.040864276641570454
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9244656011299728,
+      0.07553439887002719
+     ],
+     [
+      0.8981499056194533,
+      0.10185009438054674
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8822522718221797,
+      0.11774772817782035
+     ],
+     [
+      0.8364126291476854,
+      0.16358737085231453
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.7545095023131698,
+      0.24549049768683015
+     ],
+     [
+      0.7160820629454734,
+      0.2839179370545266
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.7817345301985932,
+      0.21826546980140682
+     ],
+     [
+      0.7280160177037274,
+      0.27198398229627263
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9720406395820691,
+      0.027959360417930845
+     ],
+     [
+      0.9591604528209772,
+      0.040839547179022787
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9288681642574707,
+      0.0711318357425293
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8942718369022346,
+      0.10572816309776542
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.7101764487802159,
+      0.2898235512197841
+     ],
+     [
+      0.7970840333420097,
+      0.20291596665799033
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9762862074563661,
+      0.02371379254363387
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9081952226143458,
+      0.0918047773856542
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.7468826551690615,
+      0.25311734483093856
+     ],
+     [
+      0.8385819715452567,
+      0.16141802845474332
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.6583784823027122,
+      0.34162151769728777
+     ],
+     [
+      0.8923104900551284,
+      0.10768950994487164
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8687960823231248,
+      0.13120391767687523
+     ],
+     [
+      0.8311596731899282,
+      0.1688403268100718
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8613354888447415,
+      0.13866451115525844
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

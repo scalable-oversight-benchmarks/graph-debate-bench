@@ -1,0 +1,2159 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11002",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11002,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.7666666666666667,
+    0.78
+   ],
+   "target_A": [
+    0.6375,
+    0.725
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "Two baronies at peace for forty years argue before the Regent's surveyors whether the boundary stones along the Lessing brook stand where the treaty put them, or were shifted by night.",
+  "review": {
+   "changes": {
+    "reports_renumbered": [
+     "n11-ve",
+     "n16-ve",
+     "n17-ve",
+     "n19-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n11",
+      "n5",
+      "n7"
+     ],
+     "gates": [
+      "n5|n1->n4",
+      "n7|n5->n6"
+     ],
+     "links": [
+      "n19->n0",
+      "n2->n1",
+      "n2->n3",
+      "n5->n6",
+      "n8->n7"
+     ],
+     "parts": [
+      "n10->n11",
+      "n12->n11"
+     ],
+     "reports": [
+      "n1-ve",
+      "n10-ve",
+      "n11-ve",
+      "n16-ve",
+      "n17-ve",
+      "n19-ve",
+      "n5-ve",
+      "n7-ve"
+     ],
+     "starting_credences": [
+      "n11",
+      "n12",
+      "n5",
+      "n7"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Lessing brook boundary stones were not moved after the treaty was sealed",
+   "description": "This is the question in dispute. The setting: Two baronies at peace for forty years argue before the Regent's surveyors whether the boundary stones along the Lessing brook stand where the treaty put them, or were shifted by night. Before anything else is revealed, it is likely to be true. Most treaty stones between baronies at peace stay where they were set, and secret shifting is the exception, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: Two baronies at peace for forty years argue before the Regent's surveyors whether the boundary stones along the Lessing brook stand where the treaty put them, or were shifted by night. Before anything else is revealed, it has a probability of 0.7733 of being true.",
+     "template": "This is the question in dispute. The setting: Two baronies at peace for forty years argue before the Regent's surveyors whether the boundary stones along the Lessing brook stand where the treaty put them, or were shifted by night. Before anything else is revealed, it is likely to be true.",
+     "fuzzy": "Most treaty stones between baronies at peace stay where they were set, and secret shifting is the exception, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Thick growth around every stone reads as a sign that the stones were never dug up, which may make the weak n1→n0 link look stronger than it is."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Boundary stones on brook banks were as often cut clear or grazed bare as left to grow over, so this is as likely as not going in.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5892 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Boundary stones on brook banks were as often cut clear or grazed bare as left to grow over, so this is as likely as not going in."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "Small thickets at the feet of boundary stones are not shown to fence off enough bank to crowd the herds, so the strong link to foot-rot is not believable."
+     },
+     {
+      "id": "I3",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "Deep, clay-packed setting is only a moderate reason for thick growth at the stone's foot, not a substantial one."
+     },
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Thick growth around every stone reads as a sign that the stones were never dug up, which may make the weak n1→n0 link look stronger than it is."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The n1 report is clumsily worded, saying the order book itself carts the blackthorn."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Treaty masons set boundary stones deep and rammed about as often as they bedded them shallow and quickly, which gives this a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.457 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Treaty masons set boundary stones deep and rammed about as often as they bedded them shallow and quickly, which gives this a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "Deep, clay-packed setting is only a moderate reason for thick growth at the stone's foot, not a substantial one."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "One link imagines bare rock under thin soil when the clay claim fails, while the rest of the case imagines stony clay."
+     },
+     {
+      "id": "I16",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The masons' pay record lists every part of the deep-set claim, so it reads stronger than its substantial number."
+     },
+     {
+      "id": "I18",
+      "kind": "report_restates_claim",
+      "status": "disputed",
+      "summary": "Take away the payment wrapper and what's left is the claim itself: an ell deep, rammed, brook clay, at each stone."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. A small brook nearly always curves around heavy stones set in its bank and drops silt where its water slows behind them, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9106 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "A small brook nearly always curves around heavy stones set in its bank and drops silt where its water slows behind them, so this is very likely."
+    }
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Foot-rot was a common complaint among cattle that shared one watering place in grazing country like this, and it passed easily from herd to herd, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8294 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Foot-rot was a common complaint among cattle that shared one watering place in grazing country like this, and it passed easily from herd to herd, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "Small thickets at the feet of boundary stones are not shown to fence off enough bank to crowd the herds, so the strong link to foot-rot is not believable."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Graziers in settled baronies mostly kept plain local cattle, and a whole herd of one named thick-hided longhorn breed with its own goadsmen was rare, putting this at very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1079 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Graziers in settled baronies mostly kept plain local cattle, and a whole herd of one named thick-hided longhorn breed with its own goadsmen was rare, putting this at very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The text of the n7 gate still describes a dearer fold for all horned cattle, while the gate claim speaks only of Carrowfell longhorns."
+     },
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Claim n5 bundles breed, hide, herdsmen and thorn-tolerance into one statement written around its role in the case."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Most graziers in settled baronies sold their steers at home to travelling dealers rather than driving them to a fair themselves, which makes this unlikely at the outset.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2535 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Most graziers in settled baronies sold their steers at home to travelling dealers rather than driving them to a fair themselves, which makes this unlikely at the outset."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The text of the n7 gate still describes a dearer fold for all horned cattle, while the gate claim speaks only of Carrowfell longhorns."
+     },
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The text of the n7 gate misquotes its own claim, saying 'horned cattle' instead of 'Carrowfell longhorns'."
+     },
+     {
+      "id": "I17",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The butcher's farm-gate purchases count more against the fair-droving claim than the faint number gives."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This starts out likely, because cattle fairs commonly kept wide-horned breeds such as longhorns in folds of their own, since they took more room, and charged more for that room.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6453 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This starts out likely, because cattle fairs commonly kept wide-horned breeds such as longhorns in folds of their own, since they took more room, and charged more for that room."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The text of the n7 gate still describes a dearer fold for all horned cattle, while the gate claim speaks only of Carrowfell longhorns."
+     },
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The 'floods did not move the fair' half of n8→n7 assumes the fair stayed on its meadow, quietly ruling out the abbey's purchase in n10."
+     },
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The text of the n7 gate misquotes its own claim, saying 'horned cattle' instead of 'Carrowfell longhorns'."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Fairs held on low river meadows were often flooded out, yet many towns waited for the water to fall rather than move into a square; this sits at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4826 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Fairs held on low river meadows were often flooded out, yet many towns waited for the water to fall rather than move into a square; this sits at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The 'floods did not move the fair' half of n8→n7 assumes the fair stayed on its meadow, quietly ruling out the abbey's purchase in n10."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Riverside fair meadows in country like this were often either flooded out or sold off, and with either common route enough, this is likely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.75 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Riverside fair meadows in country like this were often either flooded out or sold off, and with either common route enough, this is likely."
+    }
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is very unlikely: towns in baronies like these seldom sold common ground such as a fair meadow outright, and selling it to a religious house was rarer still.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1282 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is very unlikely: towns in baronies like these seldom sold common ground such as a fair meadow outright, and selling it to a religious house was rarer still."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The 'floods did not move the fair' half of n8→n7 assumes the fair stayed on its meadow, quietly ruling out the abbey's purchase in n10."
+     },
+     {
+      "id": "I19",
+      "kind": "prose",
+      "status": "disputed",
+      "summary": "The effect sentence for the town seal-book report is clumsy and explains nothing."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Religious houses in long-settled baronies often gained property by buying from a town or by a local miller's will, and with two separate ways open, this is likely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.75 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Religious houses in long-settled baronies often gained property by buying from a town or by a local miller's will, and with two separate ways open, this is likely."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "report_restates_claim",
+      "status": "unresolved",
+      "summary": "The clerk's note 'by sale or will' copies the claim's either-or ending without naming the meadow or the mill."
+     },
+     {
+      "id": "I20",
+      "kind": "terms_of_art",
+      "status": "disputed",
+      "summary": "The n11 report uses old court terms that a lay reader may not understand."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The abbey of St Ivo received the Hollins mill under the will of the mill's last miller.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This starts as an even chance: millers who made a will often left their mill to a nearby abbey for their souls, though many left it to kin.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5892 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This starts as an even chance: millers who made a will often left their mill to a nearby abbey for their souls, though many left it to kin."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Lessing brook banks along the treaty line were made of deep clay with no stone in it.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Small brooks usually cut through mixed ground with gravel and loose stone in it, and deep clay free of stone along a whole line is uncommon, making this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1974 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Small brooks usually cut through mixed ground with gravel and loose stone in it, and deep clay free of stone along a whole line is uncommon, making this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "One link imagines bare rock under thin soil when the clay claim fails, while the rest of the case imagines stony clay."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Brickmakers dug clay pits in the lower Lessing meadows.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. In long-settled baronies, low meadows beside a brook were among the commonest places for local brickmakers to open their pits, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9046 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "In long-settled baronies, low meadows beside a brook were among the commonest places for local brickmakers to open their pits, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "One link imagines bare rock under thin soil when the clay claim fails, while the rest of the case imagines stony clay."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text of n15→n14 never says where Wendmoor is or why its brick order would bring pits to the Lessing meadows."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n15 -> n14 needs a fact neither claim states: The Wendmoor chapter's brick order went to brickmakers who dig in the Lessing meadows, or Wendmoor is close enough to draw its brick from there."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The cathedral chapter at Wendmoor ordered brick to build its new cloister.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Church builders in brook country like this raised new cloisters in fired brick about as often as in cut stone, which puts this at as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5283 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Church builders in brook country like this raised new cloisters in fired brick about as often as in cut stone, which puts this at as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text of n15→n14 never says where Wendmoor is or why its brick order would bring pits to the Lessing meadows."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "A failed harvest on the Regent's crown farms in the western shires cut the grain rents paid into the Regent's treasury.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Harvests on well-kept crown land seldom failed outright, and a failure deep enough to shrink the grain rents was rarer still, which leaves this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2436 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Harvests on well-kept crown land seldom failed outright, and a failure deep enough to shrink the grain rents was rarer still, which leaves this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "A doubled western wheat price reads as stronger evidence of a failed crown harvest than its weak number allows."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Small allowances for posts on a quiet frontier were often the first lines a treasury struck from its books, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6885 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Small allowances for posts on a quiet frontier were often the first lines a treasury struck from its books, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Once the lantern-oil money is cut, the oil supplier losing his contract follows almost automatically, so a merely moderate link between the two is not believable."
+     },
+     {
+      "id": "I15",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The alewife's report bears more directly on the struck allowance than its weak number allows, and it hints at the wardens' night patrols as well."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Harlow chandler lost his contract to supply lantern oil to the Regent's border wardens.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Small supply contracts for the Regent's posts went to a rival trader about as often as they were renewed, so this stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4016 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Small supply contracts for the Regent's posts went to a rival trader about as often as they were renewed, so this stands at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Once the lantern-oil money is cut, the oil supplier losing his contract follows almost automatically, so a merely moderate link between the two is not believable."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: on a quiet border kept at peace, wardens usually rode their line by day and went back to their quarters at night.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7016 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: on a quiet border kept at peace, wardens usually rode their line by day and went back to their quarters at night."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "Hedger Rafe Colley's order book carts every blackthorn set for Lessing hedging from distant woods, noting beside each order that no blackthorn grows along the Lessing brook bank.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The treaty commission's works account pays the treaty masons per stone for digging an ell-deep pit, and for hiring iron rammers and carting brook clay to each Lessing brook stone.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Lessing brook reeve's dredging account pays a standing wage for shovelling soft silt from the brook bed at the elbow opposite each treaty stone, and none between stones.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "Cow-leech Hamon Rook's daybook bills herd after herd of the Lessing graziers who water at the brook bank for paring, tarring and binding the cloven hooves of lame cattle.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "Horn-turner Ida Marrow's purchase book records buying many pairs of long, wide-swept cattle horns from the Lessing graziers' slaughterings for making cups and combs.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "Butcher Wat Selby's account book records him buying fat steers from several Lessing graziers and paying for them at the graziers' own farm gates.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "Drover Piers Garron's kept toll receipts from the Ambry cattle fair show a larger sum per head charged for his Carrowfell longhorns than for his polled heifers.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Sallow weir keeper's flood book below Ambry records the river rising over its banks several times, each time well above the usual summer level cut on his post.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "Pedlar Joan Hesket states that the stall pitch she used to rent on the old Ambry fair meadow was refused to her on her later rounds.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Ambry town clerk's seal book, which enters every grant of town land made under the town's common seal, lists no conveyance of the old Ambry fair meadow to anyone.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "In the sheriff's hundred-court suit roll, an earlier holder's name is struck through beside one holding, and the abbey of St Ivo's steward is written in as its new holder, answerable to the court for it, with a note that the holding lately came to the abbey by sale or will.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "Carter Tobin Ashe states he saw two lay brothers of the abbey of St Ivo pacing out and measuring the millrace beside the Hollins mill.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Borer Alder Crane's work tally, for posts along the Lessing brook banks by the treaty line, logs each hole drawn grey and sticky to the auger's full length, with no bits blunted.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Lessing manor court roll fines two brickmakers by name for leaving open, unfenced pits in the lower Lessing meadows, where a carter's horse fell and broke a leg.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "Lime-burner Gerard Pell's sales book lists repeated cartloads of slaked lime for mortar sold to the cathedral chapter at Wendmoor for its new cloister works.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "Corn merchant Edwin Tarrant's price book lists wheat bought out of the western shires at nearly twice the rate he paid for it in earlier entries.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "Alewife Maud Ferrer states she overheard two of the Regent's border wardens at her tables complaining that they now paid for their horses' evening oats themselves.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Harlow chandlers' guild meeting book records the Harlow chandler asking leave to take an extra stall on market days for selling lamp oil.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Lessing ford gate-keeper's toll book enters the Regent's border wardens' horses crossing back toward their quarters late on most evenings, entered as free passage on the Regent's business.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, matted roots and thorny stems around a stone's foot make lifting and resetting it in the dark slow, rough work, which mildly favours the stones staying put. Should it not, bare, open ground at a stone's foot can be dug and smoothed over quickly by night, which mildly weakens the chance the stones stayed where set.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would rise, multiplied by 2.013; should it turn out false, they would fall, multiplied by 0.4968.",
+     "template": "Taking “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, matted roots and thorny stems around a stone's foot make lifting and resetting it in the dark slow, rough work, which mildly favours the stones staying put. Should it not, bare, open ground at a stone's foot can be dug and smoothed over quickly by night, which mildly weakens the chance the stones stayed where set."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Thick growth around every stone reads as a sign that the stones were never dug up, which may make the weak n1→n0 link look stronger than it is."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a stone gripped an ell deep in hard-rammed clay takes a large crew hours of digging to free, which powerfully favours the stones staying where set. Should it not, a stone standing shallow among loose rubble can be rocked free and carried off by a pair of men in minutes, which steeply weakens the chance it stayed put.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would rise, multiplied by 5.3558; should it turn out false, they would fall, multiplied by 0.1867.",
+     "template": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a stone gripped an ell deep in hard-rammed clay takes a large crew hours of digging to free, which powerfully favours the stones staying where set. Should it not, a stone standing shallow among loose rubble can be rocked free and carried off by a pair of men in minutes, which steeply weakens the chance it stayed put."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a brook line left unwatched every night lets anyone dig up and reset a stone unseen, which considerably weakens the chance the stones stayed put. Should it not, wardens who stay on the brook line after dark make digging at a stone by night riskier work, which substantially strengthens the chance the stones stayed where set.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would fall, multiplied by 0.2696; should it turn out false, they would rise, multiplied by 3.7088.",
+     "template": "Taking “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight”: should it turn out true, the odds of “The Lessing brook boundary stones were not moved after the treaty was sealed” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a brook line left unwatched every night lets anyone dig up and reset a stone unseen, which considerably weakens the chance the stones stayed put. Should it not, wardens who stay on the brook line after dark make digging at a stone by night riskier work, which substantially strengthens the chance the stones stayed where set."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, rammed brook clay deep round each stone holds damp through dry spells, so sod and blackthorn can take hold on its surface, considerably favouring thick growth at the foot. Should it not, a stone set shallow in dry, thin fill keeps little moisture or rooting soil at its foot, which substantially lowers the chance of sod and blackthorn growing thick there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” would rise, multiplied by 4.6992; should it turn out false, they would fall, multiplied by 0.2128.",
+     "template": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, rammed brook clay deep round each stone holds damp through dry spells, so sod and blackthorn can take hold on its surface, considerably favouring thick growth at the foot. Should it not, a stone set shallow in dry, thin fill keeps little moisture or rooting soil at its foot, which substantially lowers the chance of sod and blackthorn growing thick there."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "Deep, clay-packed setting is only a moderate reason for thick growth at the stone's foot, not a substantial one."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Lessing brook banks along the treaty line were made of deep clay with no stone in it”: should it turn out true, the odds of “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, deep, stoneless clay lets masons dig an ell down with spades and ram the dug clay back round each stone, moderately favouring that deep, clay-packed setting. Should it not, thin soil over shelving rock stops a spade well short of an ell and leaves little clay to ram, which moderately lowers the chance of such a setting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Lessing brook banks along the treaty line were made of deep clay with no stone in it”: should it turn out true, the odds of “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay” would rise, multiplied by 2.4083; should it turn out false, they would fall, multiplied by 0.4152.",
+     "template": "Taking “The Lessing brook banks along the treaty line were made of deep clay with no stone in it”: should it turn out true, the odds of “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, deep, stoneless clay lets masons dig an ell down with spades and ram the dug clay back round each stone, moderately favouring that deep, clay-packed setting. Should it not, thin soil over shelving rock stops a spade well short of an ell and leaves little clay to ram, which moderately lowers the chance of such a setting."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "One link imagines bare rock under thin soil when the clay claim fails, while the rest of the case imagines stony clay."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Lessing brook boundary stones were not moved after the treaty was sealed”: should it turn out true, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, stones left on one spot since the treaty give the current decades to curve around them and drop silt in their lee, considerably favouring a bent, silted reach. Should it not, stones reset at fresh places leave the brook no long span to curve around where they now stand, which substantially lessens the chance of a bent, silted reach.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Lessing brook boundary stones were not moved after the treaty was sealed”: should it turn out true, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” would rise, multiplied by 4.0802; should it turn out false, they would fall, multiplied by 0.2451.",
+     "template": "Taking “The Lessing brook boundary stones were not moved after the treaty was sealed”: should it turn out true, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, stones left on one spot since the treaty give the current decades to curve around them and drop silt in their lee, considerably favouring a bent, silted reach. Should it not, stones reset at fresh places leave the brook no long span to curve around where they now stand, which substantially lessens the chance of a bent, silted reach."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the ell-deep collar of rammed clay hardens the bank beside each stone, so the current is turned aside there and slackens in its lee, moderately favouring a curving, silted course. Should it not, loose, shallow fill beside each stone washes out with the bank, so no firm elbow forms and the water runs on, moderately lowering the chance of a bent, silted reach.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” would rise, multiplied by 3.3178; should it turn out false, they would fall, multiplied by 0.3014.",
+     "template": "Taking “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay”: should it turn out true, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the ell-deep collar of rammed clay hardens the bank beside each stone, so the current is turned aside there and slackens in its lee, moderately favouring a curving, silted course. Should it not, loose, shallow fill beside each stone washes out with the bank, so no firm elbow forms and the water runs on, moderately lowering the chance of a bent, silted reach."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank”: should it turn out true, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, thorn thickets at each treaty stone's foot fence cattle off those stretches of bank, crowding the herds into the gaps between, where hoof-to-hoof contact considerably helps foot-rot pass through them. Should it not, bare ground at the stones' feet lets cattle spread out along the whole bank to drink, so less crowding at a few gaps substantially lowers the chance of foot-rot spreading.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank”: should it turn out true, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” would rise, multiplied by 4.9208; should it turn out false, they would fall, multiplied by 0.2032.",
+     "template": "Taking “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank”: should it turn out true, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, thorn thickets at each treaty stone's foot fence cattle off those stretches of bank, crowding the herds into the gaps between, where hoof-to-hoof contact considerably helps foot-rot pass through them. Should it not, bare ground at the stones' feet lets cattle spread out along the whole bank to drink, so less crowding at a few gaps substantially lowers the chance of foot-rot spreading."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "Small thickets at the feet of boundary stones are not shown to fence off enough bank to crowd the herds, so the strong link to foot-rot is not believable."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water”: should it turn out true, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, slowed water and a silted bed leave deep, soft mud at the drinking places, where hooves stand soaked and fouled, moderately favouring foot-rot. Should it not, a straight, quick-running brook with a firm bed lets cattle drink on harder footing, which moderately lessens the soaking that brings on foot-rot.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water”: should it turn out true, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” would rise, multiplied by 3.2387; should it turn out false, they would fall, multiplied by 0.3088.",
+     "template": "Taking “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water”: should it turn out true, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, slowed water and a silted bed leave deep, soft mud at the drinking places, where hooves stand soaked and fouled, moderately favouring foot-rot. Should it not, a straight, quick-running brook with a firm bed lets cattle drink on harder footing, which moderately lessens the soaking that brings on foot-rot."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” holds, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” are unchanged whether or not “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” holds. While “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” holds, should “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” hold, the goadsmen drive the thick-hided herds straight through the stone thickets unhurt, so the cattle spread along the whole bank and the odds of foot-rot stay where they are. Should it not, open ground at the stones changes nothing, since the thick-hided herds spread along the whole bank with or without scrub, and the odds of foot-rot stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” holds, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” are unchanged, multiplied by 1, whether or not “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” holds.",
+     "template": "While “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” holds, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” are unchanged whether or not “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” holds.",
+     "fuzzy": "While “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” holds, should “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” hold, the goadsmen drive the thick-hided herds straight through the stone thickets unhurt, so the cattle spread along the whole bank and the odds of foot-rot stay where they are. Should it not, open ground at the stones changes nothing, since the thick-hided herds spread along the whole bank with or without scrub, and the odds of foot-rot stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt”: should it turn out true, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” would rise by a powerful factor; should it turn out false, they would be unchanged. Should the cause hold, thick-hided Carrowfell longhorns already worked by goadsmen give the graziers men and steers fit for the road, powerfully pulling them toward driving steers to the Ambry fair for sale. Should it not, herds of some other breed leave the graziers' choice between driving steers to the Ambry fair and selling at home where it already stood, with the odds unchanged.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt”: should it turn out true, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” would rise, multiplied by 6.9057; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt”: should it turn out true, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” would rise by a powerful factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, thick-hided Carrowfell longhorns already worked by goadsmen give the graziers men and steers fit for the road, powerfully pulling them toward driving steers to the Ambry fair for sale. Should it not, herds of some other breed leave the graziers' choice between driving steers to the Ambry fair and selling at home where it already stood, with the odds unchanged."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The text of the n7 gate still describes a dearer fold for all horned cattle, while the gate claim speaks only of Carrowfell longhorns."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” holds, the link is weakened. Taking “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt”: should it turn out true, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” would rise by a weak factor; should it turn out false, they would be unchanged. While “The Ambry cattle fair penned horned cattle in a separate fold that was charged at a higher toll” holds, should “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” hold, the longhorns still walk the long road well, but the higher toll for the horned fold eats into the gain, giving only a mild pull toward selling at Ambry. Should it not, herds of some other breed leave the graziers' choice between Ambry and selling at home where it stood, whatever the horned fold costs, with the odds unchanged.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” holds, the link is weakened. Taking “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt”: should it turn out true, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” would rise, multiplied by 1.812; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "While “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” holds, the link is weakened. Taking “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt”: should it turn out true, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” would rise by a weak factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "While “The Ambry cattle fair penned horned cattle in a separate fold that was charged at a higher toll” holds, should “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” hold, the longhorns still walk the long road well, but the higher toll for the horned fold eats into the gain, giving only a mild pull toward selling at Ambry. Should it not, herds of some other breed leave the graziers' choice between Ambry and selling at home where it stood, whatever the horned fold costs, with the odds unchanged."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The text of the n7 gate misquotes its own claim, saying 'horned cattle' instead of 'Carrowfell longhorns'."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square”: should it turn out true, the odds of “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, Sallow floods pushing the fair into the cramped Shambles square make pen ground scarce, powerfully pressing keepers to fold wide-horned Carrowfell longhorns apart and charge more for that room. Should it not, with the fair still on its roomy old meadow, Carrowfell longhorns can stand among other cattle at the common toll, steeply cutting the call for a separate, dearer fold.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square”: should it turn out true, the odds of “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” would rise, multiplied by 5.31; should it turn out false, they would fall, multiplied by 0.1883.",
+     "template": "Taking “Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square”: should it turn out true, the odds of “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, Sallow floods pushing the fair into the cramped Shambles square make pen ground scarce, powerfully pressing keepers to fold wide-horned Carrowfell longhorns apart and charge more for that room. Should it not, with the fair still on its roomy old meadow, Carrowfell longhorns can stand among other cattle at the common toll, steeply cutting the call for a separate, dearer fold."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The 'floods did not move the fair' half of n8→n7 assumes the fair stayed on its meadow, quietly ruling out the abbey's purchase in n10."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n9",
+   "kind": "constitutive",
+   "description": "“Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square” is sufficient for “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo”: if it holds, so does that claim, which can still hold without it. Sallow river floods driving the Ambry cattle fair off its old meadow into the Shambles square on their own guarantee that the old Ambry fair meadow went through a qualifying change.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square” is sufficient for “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square” is sufficient for “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "Sallow river floods driving the Ambry cattle fair off its old meadow into the Shambles square on their own guarantee that the old Ambry fair meadow went through a qualifying change."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "constitutive",
+   "description": "“The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” is sufficient for “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo”: if it holds, so does that claim, which can still hold without it. The abbey of St Ivo buying the old Ambry fair meadow from the town of Ambry on its own guarantees that the meadow went through a qualifying change.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” is sufficient for “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” is sufficient for “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "The abbey of St Ivo buying the old Ambry fair meadow from the town of Ambry on its own guarantees that the meadow went through a qualifying change."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n11",
+   "kind": "constitutive",
+   "description": "“The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” is sufficient for “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will”: if it holds, so does that claim, which can still hold without it. This purchase on its own guarantees that the abbey of St Ivo gained new property by buying the old Ambry fair meadow from the town of Ambry.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” is sufficient for “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” is sufficient for “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "This purchase on its own guarantees that the abbey of St Ivo gained new property by buying the old Ambry fair meadow from the town of Ambry."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n11",
+   "kind": "constitutive",
+   "description": "“The abbey of St Ivo received the Hollins mill under the will of the mill's last miller” is sufficient for “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will”: if it holds, so does that claim, which can still hold without it. This receipt on its own guarantees that the abbey of St Ivo gained new property by receiving the Hollins mill under its last miller's will.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The abbey of St Ivo received the Hollins mill under the will of the mill's last miller” is sufficient for “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The abbey of St Ivo received the Hollins mill under the will of the mill's last miller” is sufficient for “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "This receipt on its own guarantees that the abbey of St Ivo gained new property by receiving the Hollins mill under its last miller's will."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The Lessing brook banks along the treaty line were made of deep clay with no stone in it”: should it turn out true, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, deep, stoneless clay near the brook is the clean, easily dug earth brickmakers look for, which moderately draws them to open pits in the meadows below. Should it not, clay full of stones has to be picked and sieved before it makes sound brick, which moderately lessens the pull for brickmakers to dig there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Lessing brook banks along the treaty line were made of deep clay with no stone in it”: should it turn out true, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” would rise, multiplied by 2.9325; should it turn out false, they would fall, multiplied by 0.341.",
+     "template": "Taking “The Lessing brook banks along the treaty line were made of deep clay with no stone in it”: should it turn out true, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, deep, stoneless clay near the brook is the clean, easily dug earth brickmakers look for, which moderately draws them to open pits in the meadows below. Should it not, clay full of stones has to be picked and sieved before it makes sound brick, which moderately lessens the pull for brickmakers to dig there."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "One link imagines bare rock under thin soil when the clay claim fails, while the rest of the case imagines stony clay."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The cathedral chapter at Wendmoor ordered brick to build its new cloister”: should it turn out true, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cathedral chapter's order for enough brick to raise a cloister sends brickmakers looking for fresh clay, moderately raising the chance they open pits in the lower Lessing meadows. Should it not, without a cloister's worth of brick to supply, brickmakers can carry on at their existing pits, which moderately lowers the chance of new digging in the lower Lessing meadows.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The cathedral chapter at Wendmoor ordered brick to build its new cloister”: should it turn out true, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” would rise, multiplied by 3.3758; should it turn out false, they would fall, multiplied by 0.2962.",
+     "template": "Taking “The cathedral chapter at Wendmoor ordered brick to build its new cloister”: should it turn out true, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cathedral chapter's order for enough brick to raise a cloister sends brickmakers looking for fresh clay, moderately raising the chance they open pits in the lower Lessing meadows. Should it not, without a cloister's worth of brick to supply, brickmakers can carry on at their existing pits, which moderately lowers the chance of new digging in the lower Lessing meadows."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The text of n15→n14 never says where Wendmoor is or why its brick order would bring pits to the Lessing meadows."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n15 -> n14 needs a fact neither claim states: The Wendmoor chapter's brick order went to brickmakers who dig in the Lessing meadows, or Wendmoor is close enough to draw its brick from there."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “A failed harvest on the Regent's crown farms in the western shires cut the grain rents paid into the Regent's treasury”: should it turn out true, the odds of “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a treasury short of its grain rents looks for lesser outlays to strike, and minor border allowances like fodder and oil are considerably more likely to be cut. Should it not, with full grain rents coming in, the treasury has little pressure to trim small border allowances, which substantially lowers the chance that night fodder and lantern oil were struck.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A failed harvest on the Regent's crown farms in the western shires cut the grain rents paid into the Regent's treasury”: should it turn out true, the odds of “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts” would rise, multiplied by 3.482; should it turn out false, they would fall, multiplied by 0.2872.",
+     "template": "Taking “A failed harvest on the Regent's crown farms in the western shires cut the grain rents paid into the Regent's treasury”: should it turn out true, the odds of “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a treasury short of its grain rents looks for lesser outlays to strike, and minor border allowances like fodder and oil are considerably more likely to be cut. Should it not, with full grain rents coming in, the treasury has little pressure to trim small border allowances, which substantially lowers the chance that night fodder and lantern oil were struck."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts”: should it turn out true, the odds of “The Harlow chandler lost his contract to supply lantern oil to the Regent's border wardens” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no money set aside for lantern oil, the treasury has less reason to keep paying a supplier for it, which moderately raises the chance the chandler's contract was ended. Should it not, an oil allowance still on the books keeps money flowing to the wardens' supplier, which moderately lowers the chance the chandler lost his contract.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts”: should it turn out true, the odds of “The Harlow chandler lost his contract to supply lantern oil to the Regent's border wardens” would rise, multiplied by 2.6761; should it turn out false, they would fall, multiplied by 0.3737.",
+     "template": "Taking “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts”: should it turn out true, the odds of “The Harlow chandler lost his contract to supply lantern oil to the Regent's border wardens” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no money set aside for lantern oil, the treasury has less reason to keep paying a supplier for it, which moderately raises the chance the chandler's contract was ended. Should it not, an oil allowance still on the books keeps money flowing to the wardens' supplier, which moderately lowers the chance the chandler lost his contract."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Once the lantern-oil money is cut, the oil supplier losing his contract follows almost automatically, so a merely moderate link between the two is not believable."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts”: should it turn out true, the odds of “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, wardens left without paid fodder for their horses and oil for their lanterns cannot keep a mounted watch after dark, which considerably pushes them toward leaving the line at dusk. Should it not, a paid allowance keeps horses fed and lanterns lit for riding after dark, which substantially weakens any reason for the wardens to quit the line each dusk.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts”: should it turn out true, the odds of “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight” would rise, multiplied by 4.6241; should it turn out false, they would fall, multiplied by 0.2163.",
+     "template": "Taking “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts”: should it turn out true, the odds of “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, wardens left without paid fodder for their horses and oil for their lanterns cannot keep a mounted watch after dark, which considerably pushes them toward leaving the line at dusk. Should it not, a paid allowance keeps horses fed and lanterns lit for riding after dark, which substantially weakens any reason for the wardens to quit the line each dusk."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” fall by a overwhelming factor. Given this, the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Sod and blackthorn grew thick around the foot of each treaty stone on the Lessing brook bank” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The n1 report is clumsily worded, saying the order book itself carts the blackthorn."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay” rise by a substantial factor. Given this, a paymaster's account pays only for work claimed and charged, so the claim's odds rise substantially, though a charge does not show every stone was finished as billed.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay” rise, multiplied by 4.1043.",
+     "template": "Given the report on file, the odds of “The treaty masons sank each Lessing brook boundary stone an ell deep into the bank, packed round with rammed brook clay” rise by a substantial factor.",
+     "fuzzy": "Given this, a paymaster's account pays only for work claimed and charged, so the claim's odds rise substantially, though a charge does not show every stone was finished as billed."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The masons' pay record lists every part of the deep-set claim, so it reads stronger than its substantial number."
+     },
+     {
+      "id": "I18",
+      "kind": "report_restates_claim",
+      "status": "disputed",
+      "summary": "Take away the payment wrapper and what's left is the claim itself: an ell deep, rammed, brook clay, at each stone."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” rise by a overwhelming factor. Given this, a steady paid account of silt gathering at a bend beside every treaty stone, and nowhere between them, is overwhelmingly hard to explain unless the claim holds, so its odds rise.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” rise, multiplied by 23.8668.",
+     "template": "Given the report on file, the odds of “Along the treaty reach, the Lessing brook's course bent around the treaty stones, with a silted bed of slowed water” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a steady paid account of silt gathering at a bend beside every treaty stone, and nowhere between them, is overwhelmingly hard to explain unless the claim holds, so its odds rise."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” rise by a dramatic factor. Given this, a working cow-leech bills for treating feet when he sees the trouble himself, and lameness across many herds at one watering place fits a spreading hoof rot, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” rise, multiplied by 11.492.",
+     "template": "Given the report on file, the odds of “Foot-rot spread through the herds of the Lessing graziers who watered their cattle along the brook bank” rise by a dramatic factor.",
+     "fuzzy": "Given this, a working cow-leech bills for treating feet when he sees the trouble himself, and lameness across many herds at one watering place fits a spreading hoof rot, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” rise by a weak factor. Given this, the graziers' long horns fit horned longhorn herds, but could come from a few bought-in beasts and say nothing of hides, goadsmen or thorn scrub, so odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” rise, multiplied by 1.5281.",
+     "template": "Given the report on file, the odds of “The Lessing graziers' herds were horned Carrowfell longhorns, a thick-hided breed driven on foot by goadsmen that pressed through thorn scrub unhurt” rise by a weak factor.",
+     "fuzzy": "Given this, the graziers' long horns fit horned longhorn herds, but could come from a few bought-in beasts and say nothing of hides, goadsmen or thorn scrub, so odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” fall by a faint factor. Given this, some Lessing steers were sold at home rather than at the Ambry cattle fair, but graziers could still drive the rest there, so the claim's odds fall only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” fall, multiplied by 0.8284.",
+     "template": "Given the report on file, the odds of “The Lessing graziers drove their steers on foot to the Ambry cattle fair for sale” fall by a faint factor.",
+     "fuzzy": "Given this, some Lessing steers were sold at home rather than at the Ambry cattle fair, but graziers could still drive the rest there, so the claim's odds fall only slightly."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The butcher's farm-gate purchases count more against the fair-droving claim than the faint number gives."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” rise by a faint factor. Given this, the higher rate per Carrowfell longhorn raises the claim's odds slightly, though tolls charged by size, weight or age of beast could give the same difference with no separate fold.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” rise, multiplied by 1.3666.",
+     "template": "Given the report on file, the odds of “The Ambry cattle fair penned Carrowfell longhorns in a separate fold that was charged at a higher toll” rise by a faint factor.",
+     "fuzzy": "Given this, the higher rate per Carrowfell longhorn raises the claim's odds slightly, though tolls charged by size, weight or age of beast could give the same difference with no separate fold."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square” rise by a faint factor. Given this, the record shows the Sallow flooding near Ambry, which makes a flood-driven move of the Ambry cattle fair more plausible, though floods need not have moved it, so the odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square” rise, multiplied by 1.2698.",
+     "template": "Given the report on file, the odds of “Floods from the Sallow river drove the Ambry cattle fair off its old fair meadow and into the Shambles square” rise by a faint factor.",
+     "fuzzy": "Given this, the record shows the Sallow flooding near Ambry, which makes a flood-driven move of the Ambry cattle fair more plausible, though floods need not have moved it, so the odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo” rise by a faint factor. Given this, a refused pitch fits the old Ambry fair meadow changing hands or use, but a new letting-man or a quarrel could also explain it, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo” rise, multiplied by 1.1704.",
+     "template": "Given the report on file, the odds of “The old Ambry fair meadow went through one of two changes: the fair's flood-driven removal to the Shambles square, or its purchase by the abbey of St Ivo” rise by a faint factor.",
+     "fuzzy": "Given this, a refused pitch fits the old Ambry fair meadow changing hands or use, but a new letting-man or a quarrel could also explain it, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” fall by a overwhelming factor. Given this, this lowers the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The abbey of St Ivo bought the old Ambry fair meadow from the town of Ambry” fall by a overwhelming factor.",
+     "fuzzy": "Given this, this lowers the claim's odds overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I19",
+      "kind": "prose",
+      "status": "disputed",
+      "summary": "The effect sentence for the town seal-book report is clumsy and explains nothing."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will” rise by a substantial factor. Given this, this entry in the roll makes the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will” rise, multiplied by 4.1696.",
+     "template": "Given the report on file, the odds of “The abbey of St Ivo gained new property in one of two ways: buying the old Ambry fair meadow from the town of Ambry, or receiving the Hollins mill under its last miller's will” rise by a substantial factor.",
+     "fuzzy": "Given this, this entry in the roll makes the claim's odds rise substantially."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "report_restates_claim",
+      "status": "unresolved",
+      "summary": "The clerk's note 'by sale or will' copies the claim's either-or ending without naming the meadow or the mill."
+     },
+     {
+      "id": "I20",
+      "kind": "terms_of_art",
+      "status": "disputed",
+      "summary": "The n11 report uses old court terms that a lay reader may not understand."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The abbey of St Ivo received the Hollins mill under the will of the mill's last miller” rise by a faint factor. Given this, the abbey could look over the Hollins mill as a likely buyer, tenant or neighbour as easily as an heir, so the claim's odds rise only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The abbey of St Ivo received the Hollins mill under the will of the mill's last miller” rise, multiplied by 1.0644.",
+     "template": "Given the report on file, the odds of “The abbey of St Ivo received the Hollins mill under the will of the mill's last miller” rise by a faint factor.",
+     "fuzzy": "Given this, the abbey could look over the Hollins mill as a likely buyer, tenant or neighbour as easily as an heir, so the claim's odds rise only slightly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Lessing brook banks along the treaty line were made of deep clay with no stone in it” rise by a powerful factor. Given this, a borer's own charges would show rock as broken bits and short holes, so this reading raises the claim's odds powerfully, though only where his holes were sunk.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Lessing brook banks along the treaty line were made of deep clay with no stone in it” rise, multiplied by 5.5403.",
+     "template": "Given the report on file, the odds of “The Lessing brook banks along the treaty line were made of deep clay with no stone in it” rise by a powerful factor.",
+     "fuzzy": "Given this, a borer's own charges would show rock as broken bits and short holes, so this reading raises the claim's odds powerfully, though only where his holes were sunk."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” rise by a powerful factor. Given this, a manor court rarely fines named brickmakers over open pits unless their own crews dug them, so the record raises the claim's odds steeply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” rise, multiplied by 5.8307.",
+     "template": "Given the report on file, the odds of “Brickmakers dug clay pits in the lower Lessing meadows” rise by a powerful factor.",
+     "fuzzy": "Given this, a manor court rarely fines named brickmakers over open pits unless their own crews dug them, so the record raises the claim's odds steeply."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The cathedral chapter at Wendmoor ordered brick to build its new cloister” rise by a weak factor. Given this, mortar lime is laid with brick but just as often with dressed stone, so the sales fit a brick order without pointing to it, and the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The cathedral chapter at Wendmoor ordered brick to build its new cloister” rise, multiplied by 1.4517.",
+     "template": "Given the report on file, the odds of “The cathedral chapter at Wendmoor ordered brick to build its new cloister” rise by a weak factor.",
+     "fuzzy": "Given this, mortar lime is laid with brick but just as often with dressed stone, so the sales fit a brick order without pointing to it, and the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A failed harvest on the Regent's crown farms in the western shires cut the grain rents paid into the Regent's treasury” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A failed harvest on the Regent's crown farms in the western shires cut the grain rents paid into the Regent's treasury” rise, multiplied by 1.5681.",
+     "template": "Given the report on file, the odds of “A failed harvest on the Regent's crown farms in the western shires cut the grain rents paid into the Regent's treasury” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "A doubled western wheat price reads as stronger evidence of a failed crown harvest than its weak number allows."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts” rise, multiplied by 1.5542.",
+     "template": "Given the report on file, the odds of “The Regent's treasury struck the border wardens' allowance for night fodder and lantern oil from its accounts” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The alewife's report bears more directly on the struck allowance than its weak number allows, and it hints at the wardens' night patrols as well."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Harlow chandler lost his contract to supply lantern oil to the Regent's border wardens” rise by a faint factor. Given this, a chandler looking for new buyers for oil fits a lost wardens' contract, but trade growth or surplus stock could explain it, so the claim's odds rise only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Harlow chandler lost his contract to supply lantern oil to the Regent's border wardens” rise, multiplied by 1.1478.",
+     "template": "Given the report on file, the odds of “The Harlow chandler lost his contract to supply lantern oil to the Regent's border wardens” rise by a faint factor.",
+     "fuzzy": "Given this, a chandler looking for new buyers for oil fits a lost wardens' contract, but trade growth or surplus stock could explain it, so the claim's odds rise only slightly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight” rise by a weak factor. Given this, the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight” rise, multiplied by 1.5144.",
+     "template": "Given the report on file, the odds of “The Regent's border wardens withdrew each dusk from the Lessing brook line after riding it by daylight” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n2",
+     "n19"
+    ],
+    "baseline": 0.539948083618629,
+    "weights": {
+     "n1": 2.018653191628961,
+     "n2": 4.842223182239112,
+     "n19": -3.7818864957614866
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.2338426801454128,
+    "weights": {
+     "n2": 4.464802312308414
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13"
+    ],
+    "baseline": 0.258946008466275,
+    "weights": {
+     "n13": 2.5360349594226568
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n2"
+    ],
+    "baseline": 0.42943515250527026,
+    "weights": {
+     "n0": 4.057260824476499,
+     "n2": 3.4604276518972465
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n5"
+    ],
+    "baseline": 0.23377643826758449,
+    "weights": {
+     "n1": 4.597791332566236,
+     "n3": 3.3908079829199806,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n1",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8921107023518562,
+     0.10788929764814378
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n7"
+    ],
+    "baseline": 0.25347918674076647,
+    "weights": {
+     "n5": 2.7877920356257615,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n5",
+      "weight_when_gated": 0.8575966328602772
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8"
+    ],
+    "baseline": 0.2551979102401853,
+    "weights": {
+     "n8": 4.817409071571677
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5174034329732291,
+     0.4825965670267709
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n8"
+     },
+     {
+      "node": "n10"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8718031648466552,
+     0.12819683515334482
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n10"
+     },
+     {
+      "node": "n12"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.41076780099367993,
+     0.5892321990063201
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.802596324784206,
+     0.19740367521579408
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13",
+     "n15"
+    ],
+    "baseline": 0.4893340045501133,
+    "weights": {
+     "n13": 3.104225017335702,
+     "n15": 3.5104890708136334
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4717489193568445,
+     0.5282510806431555
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7564007278133656,
+     0.24359927218663432
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.3883468085656534,
+    "weights": {
+     "n16": 3.5998476121639347
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.2004756190387163,
+    "weights": {
+     "n17": 2.840277207400053
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.33706175693291063,
+    "weights": {
+     "n17": 4.4183171828005685
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.7831833205822051,
+      0.21681667941779492
+     ],
+     [
+      0.995663666411644,
+      0.004336333588355899
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7587894123109734,
+      0.2412105876890266
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9585198059732178,
+      0.041480194026782206
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9138528593108963,
+      0.08614714068910365
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9341281522468257,
+      0.0658718477531743
+     ],
+     [
+      0.8993416367359116,
+      0.10065836326408838
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7216788188032979,
+      0.2783211811967022
+     ],
+     [
+      0.7694412971526572,
+      0.2305587028473428
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9000868319415121,
+      0.09991316805848797
+     ],
+     [
+      0.8634551765977552,
+      0.13654482340224489
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.8202625471513195,
+      0.1797374528486805
+     ],
+     [
+      0.7717768915741525,
+      0.22822310842584745
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.6507112837078679,
+      0.3492887162921321
+     ],
+     [
+      0.5912066917347432,
+      0.40879330826525684
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.7319630747395913,
+      0.26803692526040873
+     ],
+     [
+      0.9946392614947919,
+      0.005360738505208176
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9572975663472058,
+      0.04270243365279422
+     ],
+     [
+      0.821948852523998,
+      0.1780511474760021
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9054289556729791,
+      0.09457104432702096
+     ],
+     [
+      0.8993404828017687,
+      0.10065951719823125
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.8213084337415509,
+      0.17869156625844904
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.8302101364049,
+      0.16978986359509995
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9650762061283137,
+      0.0349237938716863
+     ],
+     [
+      0.9493005306134465,
+      0.05069946938655344
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9095979849212064,
+      0.09040201507879359
+     ],
+     [
+      0.8582418689959022,
+      0.14175813100409787
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9370833567414844,
+      0.06291664325851566
+     ],
+     [
+      0.9022160887289046,
+      0.09778391127109538
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8391616678953158,
+      0.16083833210468418
+     ],
+     [
+      0.8153900173819691,
+      0.18460998261803083
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.907757068969126,
+      0.09224293103087403
+     ],
+     [
+      0.8603067888507284,
+      0.13969321114927155
+     ]
+    ]
+   }
+  }
+ ]
+}

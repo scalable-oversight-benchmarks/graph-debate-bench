@@ -1,0 +1,2336 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 0,
+     "m": 5,
+     "size": 13
+    },
+    {
+     "n": 0,
+     "m": 1,
+     "size": 4
+    },
+    {
+     "n": 0,
+     "m": 1,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "degree",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.46,
+    0.47333333333333333
+   ],
+   "target_A": [
+    0.6375,
+    0.725
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "The heirs of the Duke of Morra want to sell the marble Sleeping Hound as Ilario Venn's; the Sculptors' Academy asks whether Venn carved it under the Duke's commission, or his foreman finished it after Venn died.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n0->n1",
+     "n1->n9",
+     "n4->n9"
+    ],
+    "reports_renumbered": [
+     "n19-ve",
+     "n9-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n10",
+      "n17",
+      "n21"
+     ],
+     "gates": [
+      "n17|n15->n16"
+     ],
+     "links": [
+      "n0->n1",
+      "n0->n10",
+      "n0->n13",
+      "n0->n14",
+      "n0->n19",
+      "n1->n2",
+      "n1->n4",
+      "n1->n9",
+      "n19->n20",
+      "n2->n12",
+      "n21->n19",
+      "n4->n9",
+      "n5->n13",
+      "n5->n4",
+      "n7->n1"
+     ],
+     "reports": [
+      "n1-ve",
+      "n10-ve",
+      "n17-ve",
+      "n19-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n10",
+      "n17",
+      "n19",
+      "n21",
+      "n4"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The sculptor Ilario Venn carved the marble Sleeping Hound himself",
+   "description": "This is the question in dispute. The setting: The heirs of the Duke of Morra want to sell the marble Sleeping Hound as Ilario Venn's; the Sculptors' Academy asks whether Venn carved it under the Duke's commission, or his foreman finished it after Venn died. Before anything else is revealed, it is as likely as not to be true. In studios of this kind, a marble sold under a master's name was about as often cut by his own hand as not, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: The heirs of the Duke of Morra want to sell the marble Sleeping Hound as Ilario Venn's; the Sculptors' Academy asks whether Venn carved it under the Duke's commission, or his foreman finished it after Venn died. Before anything else is revealed, it has a probability of 0.4667 of being true.",
+     "template": "This is the question in dispute. The setting: The heirs of the Duke of Morra want to sell the marble Sleeping Hound as Ilario Venn's; the Sculptors' Academy asks whether Venn carved it under the Duke's commission, or his foreman finished it after Venn died. Before anything else is revealed, it is as likely as not to be true.",
+     "fuzzy": "In studios of this kind, a marble sold under a master's name was about as often cut by his own hand as not, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If Venn died before the hound was finished, he could hardly have taken its final payment in person, so a merely 'powerful' drop understates a link that is close to logically certain."
+     },
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The account of why a dead master's estate would stop ducal officers from taking his oxen is thin for the strength it is given."
+     },
+     {
+      "id": "I8",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text does not make clear why a foreman would be more likely to buy his own yard while his master is still alive, so a reader may push the link the wrong way."
+     },
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The 'false' half treats the commission as left unfinished, even though in that case the foreman finished it, so the claimed debt pressure on the widow is shaky."
+     },
+     {
+      "id": "I15",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The idea that Venn carving the hound himself made Genoa much likelier to hire Ruspi is too far-fetched to carry the 'substantial' strength the model gives it."
+     },
+     {
+      "id": "I18",
+      "kind": "restatement",
+      "status": "disputed",
+      "summary": "Who carved the statue does nothing to make the Duke's officials seize the workshop's draught animals and cart. At most, the seizure is a clue one might reason from, not an effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely, since ducal commission fees were usually settled with the master who signed the contract rather than with his assistants or an agent.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6219 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely, since ducal commission fees were usually settled with the master who signed the contract rather than with his assistants or an agent."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If Venn died before the hound was finished, he could hardly have taken its final payment in person, so a merely 'powerful' drop understates a link that is close to logically certain."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links from n1 assume Venn was alive but paid through an agent, while another link explains the same outcome by Venn being dead, leaving the judge unsure which situation applies."
+     },
+     {
+      "id": "I13",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n7 -> n1 needs a fact neither claim states: The war with Lucca took place while the final instalment of the Sleeping Hound's fee was due."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Bishops often went to established marble sculptors for their tombs, and a master seldom refused such well-paid church work, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8239 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Bishops often went to established marble sculptors for their tombs, and a master seldom refused such well-paid church work, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links from n1 assume Venn was alive but paid through an agent, while another link explains the same outcome by Venn being dead, leaving the judge unsure which situation applies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Ducal treasurers paid craftsmen in person at a public hall about as often as they sent clerks to pay at the palace, which leaves this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4946 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Ducal treasurers paid craftsmen in person at a public hall about as often as they sent clerks to pay at the palace, which leaves this an even chance."
+    }
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Ilario Venn took a lease on a house along the Via Nuova in Morra.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. A master sculptor working for a duke nearly always rented a house on the new street that such towns laid out for incoming craftsmen, which makes this very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8774 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "A master sculptor working for a duke nearly always rented a house on the new street that such towns laid out for incoming craftsmen, which makes this very likely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting texts for Sesti's purchase and Venn's lease explain a general habit, not why this particular street or lot is very likely."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links from n1 assume Venn was alive but paid through an agent, while another link explains the same outcome by Venn being dead, leaving the judge unsure which situation applies."
+     },
+     {
+      "id": "I16",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "The starting text for n4 makes up a fact about what the Via Nuova was for."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The commune of Morra sold the old granary lots along the Via Nuova to private buyers.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Towns like this one usually kept common granary land in public hands and leased it rather than selling it outright, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1998 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Towns like this one usually kept common granary land in public hands and leased it rather than selling it outright, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Sesti cannot have bought a granary lot the commune never sold, so the link from n5 to n13 is close to a matter of definition, yet it carries only a modest number."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The cloth hall of Morra was built with a strongroom for holding the wool tax.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Wool tax was usually counted and carried off to a ducal treasury rather than kept on site, so a cloth hall built with this kind of strongroom is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2282 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Wool tax was usually counted and carried off to a ducal treasury rather than kept on site, so a cloth hall built with this kind of strongroom is unlikely."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A war of this kind is unlikely to begin with: small duchies usually settled quarrels over mountain passes and tolls by treaty or arbitration, not by fighting.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2064 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A war of this kind is unlikely to begin with: small duchies usually settled quarrels over mountain passes and tolls by treaty or arbitration, not by fighting."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The money-changer's register on the soldiers' pay also hints that a war was going on, which is a different claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Small duchies mostly paid their soldiers in coin from their own treasury and seldom kept standing credit with a foreign bank for this, so it starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3614 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Small duchies mostly paid their soldiers in coin from their own treasury and seldom kept standing credit with a foreign bank for this, so it starts out unlikely."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The money-changer's register on the soldiers' pay also hints that a war was going on, which is a different claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "After Ilario Venn's death, his widow kept living in the house where he had last lived.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. A craftsman's widow in a town like Morra almost always stayed on in the home she had shared with her husband, which puts this at very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.984 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "A craftsman's widow in a town like Morra almost always stayed on in the home she had shared with her husband, which puts this at very likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The parish roll placing the widow in her brother's home reads somewhat stronger against her staying than the model allows."
+     },
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The 'false' half treats the commission as left unfinished, even though in that case the foreman finished it, so the claimed debt pressure on the widow is shaky."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links from n1 assume Venn was alive but paid through an agent, while another link explains the same outcome by Venn being dead, leaving the judge unsure which situation applies."
+     },
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n4 -> n9 needs a fact neither claim states: The Via Nuova house was the house where Venn last lived, and the lease was still running at his death."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Ducal commissaries in a duchy like Morra routinely took oxen and heavy carts from local workshops for the duke's own hauling, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8801 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Ducal commissaries in a duchy like Morra routinely took oxen and heavy carts from local workshops for the duke's own hauling, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The account of why a dead master's estate would stop ducal officers from taking his oxen is thin for the strength it is given."
+     },
+     {
+      "id": "I18",
+      "kind": "restatement",
+      "status": "disputed",
+      "summary": "Who carved the statue does nothing to make the Duke's officials seize the workshop's draught animals and cart. At most, the seizure is a clue one might reason from, not an effect."
+     },
+     {
+      "id": "I19",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n0 -> n10 needs a fact neither claim states: The workshop's oxen and stone-cart, or the commissaries' attention to them, depended on Venn himself carving the Hound (e.g. kept or known only because of his own work under the Duke's commission)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Ilario Venn sent the Duke's treasurer a silver cup as a token of thanks.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Master craftsmen working for a duke commonly sent his treasurer a small gift to stay in favour, and silver plate was a usual choice, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7147 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Master craftsmen working for a duke commonly sent his treasurer a small gift to stay in favour, and silver plate was a usual choice, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Sanlo cathedral chapter cleared a side chapel of its old altar to make room for the Bishop of Sanlo's marble tomb.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Side chapels in cathedrals of this region were seldom empty, and chapters commonly removed an old altar to make space for a bishop's tomb, so the claim starts as likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6258 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Side chapels in cathedrals of this region were seldom empty, and chapters commonly removed an old altar to make space for a bishop's tomb, so the claim starts as likely."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. A senior foreman in the marble trade very often bought ground of his own to open a yard, so this is very likely from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9269 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "A senior foreman in the marble trade very often bought ground of his own to open a yard, so this is very likely from the start."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Sesti cannot have bought a granary lot the commune never sold, so the link from n5 to n13 is close to a matter of definition, yet it carries only a modest number."
+     },
+     {
+      "id": "I5",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The reason given for n13's high starting chance covers foremen buying land in general, not this particular lot."
+     },
+     {
+      "id": "I6",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting texts for Sesti's purchase and Venn's lease explain a general habit, not why this particular street or lot is very likely."
+     },
+     {
+      "id": "I8",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text does not make clear why a foreman would be more likely to buy his own yard while his master is still alive, so a reader may push the link the wrong way."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n13 needs a fact neither claim states: Venn carving the Hound himself left Sesti without the commission work or the workshop, so he went off on his own (or the commission's pay reached Sesti)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This starts as likely: cathedral works commonly inspected workshops in several towns before choosing, and often gave a large portal job to a master from another city.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7458 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This starts as likely: cathedral works commonly inspected workshops in several towns before choosing, and often gave a large portal job to a master from another city."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n14 needs a fact neither claim states: The Genoese deputies judged the Morra workshops (e.g. Venn's foreman) partly by who had carved the Sleeping Hound."
+     },
+     {
+      "id": "I15",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The idea that Venn carving the hound himself made Genoa much likelier to hire Ruspi is too far-fetched to carry the 'substantial' strength the model gives it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Marble sculptors in this trade moved their workshop to a new city about as often as they stayed home and shipped work, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4899 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Marble sculptors in this trade moved their workshop to a new city about as often as they stayed home and shipped work, so this is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Landlords in a trading city like Pisa rarely left good workshop space empty and readily let it to other craftsmen, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6409 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Landlords in a trading city like Pisa rarely left good workshop space empty and readily let it to other craftsmen, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Church property offices in cities like Pisa were divided on this: some let an absent tenant keep a workshop for a small fee, others ended the lease, leaving an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5564 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Church property offices in cities like Pisa were divided on this: some let an absent tenant keep a workshop for a small fee, others ended the lease, leaving an even chance."
+    }
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The painter Gualdo, prior of Morra's confraternity of St Luke, died of a fever while holding that office.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Painters' confraternities passed the priorship around among members, so few priors died in office, and fewer still of fever. That makes this very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1451 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Painters' confraternities passed the priorship around among members, so few priors died in office, and fewer still of fever. That makes this very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Confraternities of St Luke in towns like Morra commonly raised a master who held ducal commissions to prior at some point in his career, which makes this very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9802 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Confraternities of St Luke in towns like Morra commonly raised a master who held ducal commissions to prior at some point in his career, which makes this very likely."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n19 needs a fact neither claim states: The Sleeping Hound was finished and known as Venn's work among the brothers of St Luke before the election."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n20",
+   "name": "Morra's confraternity of St Luke moved its meeting room to the church of San Marco in the carvers' quarter.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This begins at an even chance: St Luke confraternities in towns like Morra moved their meeting room to another church about as often as they kept their old one.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5729 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This begins at an even chance: St Luke confraternities in towns like Morra moved their meeting room to another church about as often as they kept their old one."
+    }
+   }
+  },
+  {
+   "id": "n21",
+   "name": "The statutes of Morra's confraternity of St Luke rotated the priorship among painters, carvers and goldsmiths, with a carvers' turn falling while Ilario Venn was a brother.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This starts at an even chance. Brotherhoods that joined painters, carvers and goldsmiths set out a turn-by-trade rotation for their head office about as often as they left it to open vote.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5002 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This starts at an even chance. Brotherhoods that joined painters, carvers and goldsmiths set out a turn-by-trade rotation for their head office about as often as they left it to open vote."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Duke of Morra's auditors' yearly account roll lists the last instalment of the Sleeping Hound's fee as paid out, with Ilario Venn written as payee and no agent named.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The steward's guest book at the Bishop of Sanlo's palace enters Ilario Venn of Morra, sculptor, as lodged at the palace and seated at the Bishop's own table.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The cloth hall porter's rent roll lists a table let to the ducal treasurer by name, noting that craftsmen waiting for their fees stand in line beside it.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The rent book of the hospital of Santa Chiara, which owns houses along the Via Nuova in Morra, enters rent received from Ilario Venn, sculptor, for one of them.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The commune chamberlain's receipt book enters lump sums paid by named townsmen for the old granary lots on the Via Nuova, each headed as purchase price.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The master mason's contract for the cloth hall of Morra, copied by the wool guild notary, specifies one open hall on timber posts over a beaten-earth floor, with no walled or vaulted chamber.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The chancery register of the Republic of Lucca copies a truce sealed by envoys of Morra and Lucca that halts hostilities at the Varra pass and sets new boundary stones along its crest.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "A Morra money-changer's exchange register enters many of the Duke of Morra's soldiers changing bills drawn on the Corsi banking house into local silver coin, one bill per man.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The communion roll kept by the parish priest of Santo Stefano lists the widow of Ilario Venn, sculptor, as a member of her brother's household in the parish.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Porta Bassa livery stable's hire book enters repeated day hires of a yoke of oxen and a heavy cart, charged to Ilario Venn's workshop.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The household steward's inventory of the Duke's treasurer's plate lists each silver cup with the name of its giver, and no piece is entered as from Ilario Venn.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Sanlo mason Tomaso Gherardi's day-book enters a fee for measuring the floor and walls of a side chapel in Sanlo cathedral, with no purpose written beside it.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The marble carters' delivery ledger lists rough blocks unloaded at Bruno Sesti's own yard on the Via Nuova, each load billed to Sesti alone and not to any master.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Carrara quarry-master's order book enters marble blocks cut to the measure of the Genoese cathedral's west portal, ordered and paid for by Carlo Ruspi of Pisa.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Genoese stonecarvers' guild matriculation roll enrols Carlo Ruspi, sculptor lately of Pisa, as a master keeping an open shop with apprentices inside Genoa's walls.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Pisan commune's hearth-tax assessors' roll enters the cooper Neri Bandini as the householder answering for the shop known in the street as Carlo Ruspi's.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "A Pisan notary's book of model deeds copies the standard lease that the Pisan cathedral's building and property office used for workshops it let to sculptors, and that lease contains a clause letting a tenant working away from Pisa keep the premises for a small retaining fee.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Morra health office's roll of fever deaths, which lists each person dead of fever in the town by name and trade, contains no painter named Gualdo.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "Notary Jacopo Fei's register of deeds for Morra's confraternity of St Luke lists Ilario Venn, sculptor, as an ordinary brother witnessing each sealing, with the prior's seat always filled by someone else.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n20-ve",
+   "name": "The sacristan of San Marco's account book enters rent received from Morra's confraternity of St Luke for the chapter room off the cloister, with its key held by the confraternity.",
+   "observed": true,
+   "evidence_for": "n20",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n21-ve",
+   "name": "The Morra goldsmiths' guild statute book forbids its sworn masters to enrol in, or hold office in, any confraternity kept by another craft, under pain of a fine.",
+   "observed": true,
+   "evidence_for": "n21",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n0",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a hound finished by Venn himself reaches the Duke while its maker still lives to collect, a strong push toward the last fee reaching him in person. Should it not, a hound finished by the foreman after Venn died falls due only when its master is gone, which strongly tips the last payment toward someone else.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would rise, multiplied by 6.3909; should it turn out false, they would fall, multiplied by 0.1565.",
+     "template": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a hound finished by Venn himself reaches the Duke while its maker still lives to collect, a strong push toward the last fee reaching him in person. Should it not, a hound finished by the foreman after Venn died falls due only when its master is gone, which strongly tips the last payment toward someone else."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If Venn died before the hound was finished, he could hardly have taken its final payment in person, so a merely 'powerful' drop understates a link that is close to logically certain."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a treasurer counting out fees across a hall table puts coin straight into the craftsman's palm, a moderate pull toward Venn taking the instalment himself. Should it not, fees sent through clerks or bankers' notes pass through other hands first, which moderately lessens the chance the money met Venn directly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would rise, multiplied by 2.8421; should it turn out false, they would fall, multiplied by 0.3518.",
+     "template": "Taking “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a treasurer counting out fees across a hall table puts coin straight into the craftsman's palm, a moderate pull toward Venn taking the instalment himself. Should it not, fees sent through clerks or bankers' notes pass through other hands first, which moderately lessens the chance the money met Venn directly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a border war draws ducal coin to troops and supplies, putting off craftsmen's instalments, so a waiting carver moderately tends to sign his claim over to a lender. Should it not, with no campaign draining the treasury, ducal fees can be settled when the work is handed over, a moderate lift to Venn being paid himself.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would fall, multiplied by 0.2931; should it turn out false, they would rise, multiplied by 3.4112.",
+     "template": "Taking “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass”: should it turn out true, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a border war draws ducal coin to troops and supplies, putting off craftsmen's instalments, so a waiting carver moderately tends to sign his claim over to a lender. Should it not, with no campaign draining the treasury, ducal fees can be settled when the work is handed over, a moderate lift to Venn being paid himself."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n7 -> n1 needs a fact neither claim states: The war with Lucca took place while the final instalment of the Sleeping Hound's fee was due."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n1",
+   "kind": "causal",
+   "description": "While “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” holds, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” are unchanged whether or not “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” holds. While “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” holds, should “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” hold, the troops' pay is drawn on the Corsi credit rather than the ducal treasury, so the war puts off no craftsman's fee and the odds of Venn receiving his final instalment stay where they are. Should it not, peace frees no extra treasury coin, since soldiers' pay ran through the Corsi credit either way, so the odds of the treasurer paying Venn himself stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” holds, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” are unchanged, multiplied by 1, whether or not “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” holds.",
+     "template": "While “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” holds, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” are unchanged whether or not “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” holds.",
+     "fuzzy": "While “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” holds, should “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” hold, the troops' pay is drawn on the Corsi credit rather than the ducal treasury, so the war puts off no craftsman's fee and the odds of Venn receiving his final instalment stay where they are. Should it not, peace frees no extra treasury coin, since soldiers' pay ran through the Corsi credit either way, so the odds of the treasurer paying Venn himself stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a sculptor who finished a ducal hound with his own chisel has his bench clear for new work, a moderate push toward taking on a bishop's tomb. Should it not, a master whose hound was left for his foreman to finish has his working days running out, which moderately cuts his chances of taking a new tomb.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” would rise, multiplied by 2.7385; should it turn out false, they would fall, multiplied by 0.3652.",
+     "template": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a sculptor who finished a ducal hound with his own chisel has his bench clear for new work, a moderate push toward taking on a bishop's tomb. Should it not, a master whose hound was left for his foreman to finish has his working days running out, which moderately cuts his chances of taking a new tomb."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a final fee paid into the carver's own hands gives him ready coin for quarrying a tomb block, moderately easing his acceptance of a bishop's commission. Should it not, a last ducal payment routed through an agent reaches Venn later or reduced, leaving less money for marble before the Bishop's tomb pays, moderately holding back his acceptance.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” would rise, multiplied by 2.7097; should it turn out false, they would fall, multiplied by 0.369.",
+     "template": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a final fee paid into the carver's own hands gives him ready coin for quarrying a tomb block, moderately easing his acceptance of a bishop's commission. Should it not, a last ducal payment routed through an agent reaches Venn later or reduced, leaving less money for marble before the Bishop's tomb pays, moderately holding back his acceptance."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links from n1 assume Venn was alive but paid through an agent, while another link explains the same outcome by Venn being dead, leaving the judge unsure which situation applies."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The cloth hall of Morra was built with a strongroom for holding the wool tax”: should it turn out true, the odds of “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a locked strongroom already holding coin lets a treasurer keep payout money safe on the spot, a moderate pull toward paying craftsmen across a table there. Should it not, a cloth hall with no strongroom offers no safe place to hold coin, which moderately pushes a treasurer to pay fees some other way.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The cloth hall of Morra was built with a strongroom for holding the wool tax”: should it turn out true, the odds of “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall” would rise, multiplied by 2.8046; should it turn out false, they would fall, multiplied by 0.3566.",
+     "template": "Taking “The cloth hall of Morra was built with a strongroom for holding the wool tax”: should it turn out true, the odds of “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a locked strongroom already holding coin lets a treasurer keep payout money safe on the spot, a moderate pull toward paying craftsmen across a table there. Should it not, a cloth hall with no strongroom offers no safe place to hold coin, which moderately pushes a treasurer to pay fees some other way."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a final ducal fee counted into the carver's own palm gives him ready coin for a landlord's advance rent, a considerable spur to leasing a house on the Via Nuova. Should it not, a last instalment paid through an agent reaches the carver later or reduced, leaving less coin for a lease's advance, considerably holding back his lease of a Via Nuova house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” would rise, multiplied by 3.5247; should it turn out false, they would fall, multiplied by 0.2837.",
+     "template": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a final ducal fee counted into the carver's own palm gives him ready coin for a landlord's advance rent, a considerable spur to leasing a house on the Via Nuova. Should it not, a last instalment paid through an agent reaches the carver later or reduced, leaving less coin for a lease's advance, considerably holding back his lease of a Via Nuova house."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links from n1 assume Venn was alive but paid through an agent, while another link explains the same outcome by Venn being dead, leaving the judge unsure which situation applies."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The commune of Morra sold the old granary lots along the Via Nuova to private buyers”: should it turn out true, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, once the commune sells the granary lots, private buyers put up and let houses along the street, moderately widening the choice of leases there. Should it not, with the granary lots kept by the commune, no new houses go up on them and the street offers a narrower choice of leases, a moderate drag on such a lease.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The commune of Morra sold the old granary lots along the Via Nuova to private buyers”: should it turn out true, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” would rise, multiplied by 2.8618; should it turn out false, they would fall, multiplied by 0.3494.",
+     "template": "Taking “The commune of Morra sold the old granary lots along the Via Nuova to private buyers”: should it turn out true, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, once the commune sells the granary lots, private buyers put up and let houses along the street, moderately widening the choice of leases there. Should it not, with the granary lots kept by the commune, no new houses go up on them and the street offers a narrower choice of leases, a moderate drag on such a lease."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a hound finished by the master's own hand leaves his estate owing the Duke no work or advance, which considerably shields his widow from creditors pressing her out of her home. Should it not, a ducal commission left unfinished at the master's death leaves advances his estate may have to repay, a considerable pressure on a widow to give up her house.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise, multiplied by 4.3702; should it turn out false, they would fall, multiplied by 0.2288.",
+     "template": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a hound finished by the master's own hand leaves his estate owing the Duke no work or advance, which considerably shields his widow from creditors pressing her out of her home. Should it not, a ducal commission left unfinished at the master's death leaves advances his estate may have to repay, a considerable pressure on a widow to give up her house."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The 'false' half treats the commission as left unfinished, even though in that case the foreman finished it, so the claimed debt pressure on the widow is shaky."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the last ducal instalment counted into Venn's own palm became his personal money, passing straight to his widow and giving moderate support to keeping up her household in the house where he last lived. Should it not, a final fee handed to anyone but Venn himself stays in that person's or the workshop's keeping, beyond his widow's claim, which appreciably cuts her means to remain in the house where he last lived.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise, multiplied by 2.5764; should it turn out false, they would fall, multiplied by 0.3881.",
+     "template": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the last ducal instalment counted into Venn's own palm became his personal money, passing straight to his widow and giving moderate support to keeping up her household in the house where he last lived. Should it not, a final fee handed to anyone but Venn himself stays in that person's or the workshop's keeping, beyond his widow's claim, which appreciably cuts her means to remain in the house where he last lived."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links from n1 assume Venn was alive but paid through an agent, while another link explains the same outcome by Venn being dead, leaving the judge unsure which situation applies."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “Ilario Venn took a lease on a house along the Via Nuova in Morra”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a Via Nuova lease in Venn's name, likely his one home since masters seldom kept two, runs on past his death, letting his widow strongly expect to stay there. Should it not, without a Via Nuova lease in Venn's name, his widow lacks its security and rests on some other, usually looser arrangement, which steeply loosens her hold on his last home.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Ilario Venn took a lease on a house along the Via Nuova in Morra”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise, multiplied by 5.5531; should it turn out false, they would fall, multiplied by 0.1801.",
+     "template": "Taking “Ilario Venn took a lease on a house along the Via Nuova in Morra”: should it turn out true, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a Via Nuova lease in Venn's name, likely his one home since masters seldom kept two, runs on past his death, letting his widow strongly expect to stay there. Should it not, without a Via Nuova lease in Venn's name, his widow lacks its security and rests on some other, usually looser arrangement, which steeply loosens her hold on his last home."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n4 -> n9 needs a fact neither claim states: The Via Nuova house was the house where Venn last lived, and the lease was still running at his death."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a hound finished by Venn's own chisel leaves the oxen and stone-cart as a living master's ordinary yard property, which commissaries considerably tend to take without hindrance. Should it not, a hound finished by the foreman after Venn's death leaves the workshop's beasts tied up in the estate, where heirs' and creditors' claims considerably hinder commissaries from seizing them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” would rise, multiplied by 4.1219; should it turn out false, they would fall, multiplied by 0.2426.",
+     "template": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a hound finished by Venn's own chisel leaves the oxen and stone-cart as a living master's ordinary yard property, which commissaries considerably tend to take without hindrance. Should it not, a hound finished by the foreman after Venn's death leaves the workshop's beasts tied up in the estate, where heirs' and creditors' claims considerably hinder commissaries from seizing them."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The account of why a dead master's estate would stop ducal officers from taking his oxen is thin for the strength it is given."
+     },
+     {
+      "id": "I18",
+      "kind": "restatement",
+      "status": "disputed",
+      "summary": "Who carved the statue does nothing to make the Duke's officials seize the workshop's draught animals and cart. At most, the seizure is a clue one might reason from, not an effect."
+     },
+     {
+      "id": "I19",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n0 -> n10 needs a fact neither claim states: The workshop's oxen and stone-cart, or the commissaries' attention to them, depended on Venn himself carving the Hound (e.g. kept or known only because of his own work under the Duke's commission)."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass”: should it turn out true, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a campaign against Lucca over the Varra pass calls for draught teams to carry supplies, a moderate push for commissaries to take a workshop's oxen and stone-cart. Should it not, without a border war to supply, the Duke's commissaries have far less hauling to arrange, which moderately lessens their call on a sculptor's oxen and stone-cart.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass”: should it turn out true, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” would rise, multiplied by 2.2859; should it turn out false, they would fall, multiplied by 0.4375.",
+     "template": "Taking “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass”: should it turn out true, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a campaign against Lucca over the Varra pass calls for draught teams to carry supplies, a moderate push for commissaries to take a workshop's oxen and stone-cart. Should it not, without a border war to supply, the Duke's commissaries have far less hauling to arrange, which moderately lessens their call on a sculptor's oxen and stone-cart."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn sent the Duke's treasurer a silver cup as a token of thanks” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a craftsman handed his last fee in person meets the paying officer face to face and owes him the courtesy, a considerable spur to sending a thank-you gift. Should it not, a carver whose final payment never passed through his own hands has no personal dealing with the treasurer to repay, which considerably weakens any reason for a gift.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn sent the Duke's treasurer a silver cup as a token of thanks” would rise, multiplied by 4.6138; should it turn out false, they would fall, multiplied by 0.2167.",
+     "template": "Taking “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands”: should it turn out true, the odds of “Ilario Venn sent the Duke's treasurer a silver cup as a token of thanks” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a craftsman handed his last fee in person meets the paying officer face to face and owes him the courtesy, a considerable spur to sending a thank-you gift. Should it not, a carver whose final payment never passed through his own hands has no personal dealing with the treasurer to repay, which considerably weakens any reason for a gift."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb”: should it turn out true, the odds of “The Sanlo cathedral chapter cleared a side chapel of its old altar to make room for the Bishop of Sanlo's marble tomb” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a tomb contract taken up by a known carver gives the chapter a work actually on its way, a considerable spur to clearing a chapel to set it in. Should it not, with Venn declining the tomb, the Bishop is left seeking another carver and the work's coming is less sure, considerably holding the chapter back from clearing a side chapel's altar.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb”: should it turn out true, the odds of “The Sanlo cathedral chapter cleared a side chapel of its old altar to make room for the Bishop of Sanlo's marble tomb” would rise, multiplied by 3.7637; should it turn out false, they would fall, multiplied by 0.2657.",
+     "template": "Taking “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb”: should it turn out true, the odds of “The Sanlo cathedral chapter cleared a side chapel of its old altar to make room for the Bishop of Sanlo's marble tomb” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a tomb contract taken up by a known carver gives the chapter a work actually on its way, a considerable spur to clearing a chapel to set it in. Should it not, with Venn declining the tomb, the Bishop is left seeking another carver and the work's coming is less sure, considerably holding the chapter back from clearing a side chapel's altar."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a hound carved by Venn's own hand keeps Sesti under a living master, so any stoneyard of his own means buying ground, a moderate push toward a granary lot. Should it not, a foreman finishing the hound after Venn died carries on in the dead master's workshop, which moderately lessens his need to buy a Via Nuova granary lot for a stoneyard.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” would rise, multiplied by 2.4746; should it turn out false, they would fall, multiplied by 0.4041.",
+     "template": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a hound carved by Venn's own hand keeps Sesti under a living master, so any stoneyard of his own means buying ground, a moderate push toward a granary lot. Should it not, a foreman finishing the hound after Venn died carries on in the dead master's workshop, which moderately lessens his need to buy a Via Nuova granary lot for a stoneyard."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The text does not make clear why a foreman would be more likely to buy his own yard while his master is still alive, so a reader may push the link the wrong way."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n13 needs a fact neither claim states: Venn carving the Hound himself left Sesti without the commission work or the workshop, so he went off on his own (or the commission's pay reached Sesti)."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The commune of Morra sold the old granary lots along the Via Nuova to private buyers”: should it turn out true, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a commune sale puts the old granary lots within a private buyer's reach, giving Sesti a large opening to buy one for a stoneyard. Should it not, with the granary lots kept in commune hands, a foreman has little route to owning ground on the Via Nuova, which steeply cuts the odds of such a purchase.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The commune of Morra sold the old granary lots along the Via Nuova to private buyers”: should it turn out true, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” would rise, multiplied by 5.6265; should it turn out false, they would fall, multiplied by 0.1777.",
+     "template": "Taking “The commune of Morra sold the old granary lots along the Via Nuova to private buyers”: should it turn out true, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a commune sale puts the old granary lots within a private buyer's reach, giving Sesti a large opening to buy one for a stoneyard. Should it not, with the granary lots kept in commune hands, a foreman has little route to owning ground on the Via Nuova, which steeply cuts the odds of such a purchase."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Sesti cannot have bought a granary lot the commune never sold, so the link from n5 to n13 is close to a matter of definition, yet it carries only a modest number."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a hound carved by Venn's own hand shows touring Genoese deputies skill resting on one master's chisel, not a workshop fit for a portal, considerably favouring Ruspi. Should it not, a foreman completing a ducal marble without his master shows the touring deputies a Morra workshop able to deliver major work alone, a considerable rival to Ruspi for the portal.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa” would rise, multiplied by 4.9305; should it turn out false, they would fall, multiplied by 0.2028.",
+     "template": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a hound carved by Venn's own hand shows touring Genoese deputies skill resting on one master's chisel, not a workshop fit for a portal, considerably favouring Ruspi. Should it not, a foreman completing a ducal marble without his master shows the touring deputies a Morra workshop able to deliver major work alone, a considerable rival to Ruspi for the portal."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n14 needs a fact neither claim states: The Genoese deputies judged the Morra workshops (e.g. Venn's foreman) partly by who had carved the Sleeping Hound."
+     },
+     {
+      "id": "I15",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The idea that Venn carving the hound himself made Genoa much likelier to hire Ruspi is too far-fetched to carry the 'substantial' strength the model gives it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa”: should it turn out true, the odds of “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the Genoese works handing Ruspi its west portal after touring Morra's workshops, the job sits beside their cathedral, moderately drawing him to carry his workshop there. Should it not, without the Genoese portal coming to him after that tour of Morra's workshops, Ruspi has less work pulling him toward Genoa, and his shop moderately tends to stay in Pisa.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa”: should it turn out true, the odds of “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” would rise, multiplied by 2.9618; should it turn out false, they would fall, multiplied by 0.3376.",
+     "template": "Taking “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa”: should it turn out true, the odds of “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the Genoese works handing Ruspi its west portal after touring Morra's workshops, the job sits beside their cathedral, moderately drawing him to carry his workshop there. Should it not, without the Genoese portal coming to him after that tour of Morra's workshops, Ruspi has less work pulling him toward Genoa, and his shop moderately tends to stay in Pisa."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa”: should it turn out true, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a sculptor who carries his benches and tools off to Genoa leaves his Pisan rooms standing empty, a considerable push for the owner to find someone new to rent them. Should it not, a carver still working out of his Pisan shop keeps the rooms filled with his own stone and men, which considerably holds off any letting to someone else.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa”: should it turn out true, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” would rise, multiplied by 4.0892; should it turn out false, they would fall, multiplied by 0.2445.",
+     "template": "Taking “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa”: should it turn out true, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a sculptor who carries his benches and tools off to Genoa leaves his Pisan rooms standing empty, a considerable push for the owner to find someone new to rent them. Should it not, a carver still working out of his Pisan shop keeps the rooms filled with his own stone and men, which considerably holds off any letting to someone else."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "While “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” holds, the link is weakened. Taking “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa”: should it turn out true, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” holds, should “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” hold, the move raises the odds of a new letting just slightly, since Ruspi could keep the empty Pisan rooms from the cathedral's property office for a small retaining fee. Should it not, his staying in Pisa lowers the odds of a new letting just slightly, since under those terms an absent tenant holds his rooms much as a present one does.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” holds, the link is weakened. Taking “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa”: should it turn out true, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” would rise, multiplied by 1.2938; should it turn out false, they would fall, multiplied by 0.7729.",
+     "template": "While “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” holds, the link is weakened. Taking “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa”: should it turn out true, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” holds, should “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” hold, the move raises the odds of a new letting just slightly, since Ruspi could keep the empty Pisan rooms from the cathedral's property office for a small retaining fee. Should it not, his staying in Pisa lowers the odds of a new letting just slightly, since under those terms an absent tenant holds his rooms much as a present one does."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a carver who brought a ducal hound to its end with his own chisel stood before the brethren alive, working and at the height of his name, a considerable pull toward his election. Should it not, a master whose hound stood unfinished in his yard and passed to his foreman gains no credit for it among the brethren, which considerably weakens his standing for their votes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise, multiplied by 4.8059; should it turn out false, they would fall, multiplied by 0.2081.",
+     "template": "Taking “The sculptor Ilario Venn carved the marble Sleeping Hound himself”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a carver who brought a ducal hound to its end with his own chisel stood before the brethren alive, working and at the height of his name, a considerable pull toward his election. Should it not, a master whose hound stood unfinished in his yard and passed to his foreman gains no credit for it among the brethren, which considerably weakens his standing for their votes."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n19 needs a fact neither claim states: The Sleeping Hound was finished and known as Venn's work among the brothers of St Luke before the election."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The painter Gualdo, prior of Morra's confraternity of St Luke, died of a fever while holding that office”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a prior dying in office opens the priorship at once and forces the brethren to a fresh vote, a considerable opening for Venn to be chosen. Should it not, with Gualdo living out his term, the priorship stays filled and no early vote is called, which considerably narrows Venn's opening to take it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The painter Gualdo, prior of Morra's confraternity of St Luke, died of a fever while holding that office”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise, multiplied by 3.9206; should it turn out false, they would fall, multiplied by 0.2551.",
+     "template": "Taking “The painter Gualdo, prior of Morra's confraternity of St Luke, died of a fever while holding that office”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a prior dying in office opens the priorship at once and forces the brethren to a fresh vote, a considerable opening for Venn to be chosen. Should it not, with Gualdo living out his term, the priorship stays filled and no early vote is called, which considerably narrows Venn's opening to take it."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The statutes of Morra's confraternity of St Luke rotated the priorship among painters, carvers and goldsmiths, with a carvers' turn falling while Ilario Venn was a brother”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a rotation handing the priorship to the carvers for a turn falling while Venn was a brother confines the choice to sculptors, considerably lifting the chances of a leading carver like Venn. Should it not, without a carvers' turn falling while Venn was a brother, painters and goldsmiths compete freely for the office, which considerably weakens a sculptor's claim to it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The statutes of Morra's confraternity of St Luke rotated the priorship among painters, carvers and goldsmiths, with a carvers' turn falling while Ilario Venn was a brother”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise, multiplied by 3.6458; should it turn out false, they would fall, multiplied by 0.2743.",
+     "template": "Taking “The statutes of Morra's confraternity of St Luke rotated the priorship among painters, carvers and goldsmiths, with a carvers' turn falling while Ilario Venn was a brother”: should it turn out true, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a rotation handing the priorship to the carvers for a turn falling while Venn was a brother confines the choice to sculptors, considerably lifting the chances of a leading carver like Venn. Should it not, without a carvers' turn falling while Venn was a brother, painters and goldsmiths compete freely for the office, which considerably weakens a sculptor's claim to it."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n20",
+   "kind": "causal",
+   "description": "Taking “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior”: should it turn out true, the odds of “Morra's confraternity of St Luke moved its meeting room to the church of San Marco in the carvers' quarter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a sculptor sitting as prior tends to bring the brethren's gatherings among the carvers, his own craft's members, a moderate pull toward a carvers'-quarter room. Should it not, with Venn not elected prior, the brotherhood lacks a sculptor's push to bring its gatherings among the carvers, his own craft's members, which moderately holds off a move.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior”: should it turn out true, the odds of “Morra's confraternity of St Luke moved its meeting room to the church of San Marco in the carvers' quarter” would rise, multiplied by 3.277; should it turn out false, they would fall, multiplied by 0.3052.",
+     "template": "Taking “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior”: should it turn out true, the odds of “Morra's confraternity of St Luke moved its meeting room to the church of San Marco in the carvers' quarter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a sculptor sitting as prior tends to bring the brethren's gatherings among the carvers, his own craft's members, a moderate pull toward a carvers'-quarter room. Should it not, with Venn not elected prior, the brotherhood lacks a sculptor's push to bring its gatherings among the carvers, his own craft's members, which moderately holds off a move."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” rise by a moderate factor. Given this, a payee line naming Venn with no agent fits money handed to him directly, but clerks often wrote the master's name when a deputy collected, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” rise, multiplied by 3.3973.",
+     "template": "Given the report on file, the odds of “The Duke's treasurer paid the final instalment of the Sleeping Hound's fee into Ilario Venn's own hands” rise by a moderate factor.",
+     "fuzzy": "Given this, a payee line naming Venn with no agent fits money handed to him directly, but clerks often wrote the master's name when a deputy collected, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” rise by a weak factor. Given this, a sculptor hosted by the Bishop fits talks over a commission, but he may have come on other business or turned the work down, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” rise, multiplied by 1.3724.",
+     "template": "Given the report on file, the odds of “Ilario Venn accepted the Bishop of Sanlo's commission for a marble tomb” rise by a weak factor.",
+     "fuzzy": "Given this, a sculptor hosted by the Bishop fits talks over a commission, but he may have come on other business or turned the work down, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall” rise by a powerful factor. Given this, a table rented in the treasurer's own name, with craftsmen lining up for fees beside it, powerfully raises the claim's odds, though a clerk might sometimes have sat in his place.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall” rise, multiplied by 5.7879.",
+     "template": "Given the report on file, the odds of “The ducal treasurer paid craftsmen's fees in person at a table in the Morra cloth hall” rise by a powerful factor.",
+     "fuzzy": "Given this, a table rented in the treasurer's own name, with craftsmen lining up for fees beside it, powerfully raises the claim's odds, though a clerk might sometimes have sat in his place."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” rise by a substantial factor. Given this, a landlord's own rent entries naming Venn as payer for a house there raise the claim's odds substantially, though he might have paid on behalf of another occupant.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” rise, multiplied by 3.5947.",
+     "template": "Given the report on file, the odds of “Ilario Venn took a lease on a house along the Via Nuova in Morra” rise by a substantial factor.",
+     "fuzzy": "Given this, a landlord's own rent entries naming Venn as payer for a house there raise the claim's odds substantially, though he might have paid on behalf of another occupant."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The commune of Morra sold the old granary lots along the Via Nuova to private buyers” rise by a powerful factor. Given this, the chamberlain's book is the commune's own careful money record, though a long lease paid in advance might be headed loosely, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The commune of Morra sold the old granary lots along the Via Nuova to private buyers” rise, multiplied by 7.8306.",
+     "template": "Given the report on file, the odds of “The commune of Morra sold the old granary lots along the Via Nuova to private buyers” rise by a powerful factor.",
+     "fuzzy": "Given this, the chamberlain's book is the commune's own careful money record, though a long lease paid in advance might be headed loosely, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The cloth hall of Morra was built with a strongroom for holding the wool tax” fall by a overwhelming factor. Given this, a witnessed building contract fixes every wall the mason is paid to raise, and an open hall on posts over bare earth has no room for a locked chamber, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The cloth hall of Morra was built with a strongroom for holding the wool tax” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The cloth hall of Morra was built with a strongroom for holding the wool tax” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a witnessed building contract fixes every wall the mason is paid to raise, and an open hall on posts over bare earth has no room for a locked chamber, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” rise by a dramatic factor. Given this, a sealed truce kept in Lucca's own official register is hard to account for without open fighting over the pass, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” rise, multiplied by 10.502.",
+     "template": "Given the report on file, the odds of “The Duchy of Morra went to war with Lucca in a border dispute over the Varra pass” rise by a dramatic factor.",
+     "fuzzy": "Given this, a sealed truce kept in Lucca's own official register is hard to account for without open fighting over the pass, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The money-changer's register on the soldiers' pay also hints that a war was going on, which is a different claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” rise by a substantial factor. Given this, many soldiers each bringing a Corsi bill fits wages paid through that house far better than private remittances do, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” rise, multiplied by 4.4701.",
+     "template": "Given the report on file, the odds of “The Duke of Morra's soldiers were paid through a standing letter of credit with the Florentine banking house of Corsi” rise by a substantial factor.",
+     "fuzzy": "Given this, many soldiers each bringing a Corsi bill fits wages paid through that house far better than private remittances do, so the claim's odds rise substantially."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The money-changer's register on the soldiers' pay also hints that a war was going on, which is a different claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” fall, multiplied by 0.3482.",
+     "template": "Given the report on file, the odds of “After Ilario Venn's death, his widow kept living in the house where he had last lived” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The parish roll placing the widow in her brother's home reads somewhat stronger against her staying than the model allows."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” rise by a weak factor. Given this, a workshop hiring draught beasts and a cart by the day suggests its own were gone, though extra hauling work could explain the hires, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” rise, multiplied by 1.4641.",
+     "template": "Given the report on file, the odds of “After the Sleeping Hound left Ilario Venn's workshop, the Duke's commissaries requisitioned the workshop's oxen and stone-cart” rise by a weak factor.",
+     "fuzzy": "Given this, a workshop hiring draught beasts and a cart by the day suggests its own were gone, though extra hauling work could explain the hires, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ilario Venn sent the Duke's treasurer a silver cup as a token of thanks” fall by a moderate factor. Given this, a gift cup would usually be entered by giver, so the claim's odds fall moderately, though a cup sold, melted or left out by the steward would also be missing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ilario Venn sent the Duke's treasurer a silver cup as a token of thanks” fall, multiplied by 0.3339.",
+     "template": "Given the report on file, the odds of “Ilario Venn sent the Duke's treasurer a silver cup as a token of thanks” fall by a moderate factor.",
+     "fuzzy": "Given this, a gift cup would usually be entered by giver, so the claim's odds fall moderately, though a cup sold, melted or left out by the steward would also be missing."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Sanlo cathedral chapter cleared a side chapel of its old altar to make room for the Bishop of Sanlo's marble tomb” rise by a faint factor. Given this, measuring a side chapel fits getting it ready for a new tomb, but repairs or new paving would call for the same work, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Sanlo cathedral chapter cleared a side chapel of its old altar to make room for the Bishop of Sanlo's marble tomb” rise, multiplied by 1.3527.",
+     "template": "Given the report on file, the odds of “The Sanlo cathedral chapter cleared a side chapel of its old altar to make room for the Bishop of Sanlo's marble tomb” rise by a faint factor.",
+     "fuzzy": "Given this, measuring a side chapel fits getting it ready for a new tomb, but repairs or new paving would call for the same work, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” rise by a substantial factor. Given this, the carters bill by the address and payer they deal with, so the claim's odds rise substantially, though Sesti could have rented the yard rather than bought it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” rise, multiplied by 4.521.",
+     "template": "Given the report on file, the odds of “Venn's foreman Bruno Sesti bought a granary lot on the Via Nuova for a stoneyard of his own” rise by a substantial factor.",
+     "fuzzy": "Given this, the carters bill by the address and payer they deal with, so the claim's odds rise substantially, though Sesti could have rented the yard rather than bought it."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa” rise by a moderate factor. Given this, a sculptor ordering stone for that portal in his own name fits him holding the commission, though he might be supplying another master, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa” rise, multiplied by 2.9492.",
+     "template": "Given the report on file, the odds of “After its deputies toured the sculptors' workshops of Morra, the Genoese cathedral works awarded its west portal commission to Carlo Ruspi of Pisa” rise by a moderate factor.",
+     "fuzzy": "Given this, a sculptor ordering stone for that portal in his own name fits him holding the commission, though he might be supplying another master, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” rise by a substantial factor. Given this, the guild enrolled masters only for shops they actually ran in the city, so the claim's odds rise substantially, though a master might keep a second shop without leaving Pisa.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” rise, multiplied by 3.6138.",
+     "template": "Given the report on file, the odds of “The Pisan sculptor Carlo Ruspi moved his workshop from Pisa to Genoa” rise by a substantial factor.",
+     "fuzzy": "Given this, the guild enrolled masters only for shops they actually ran in the city, so the claim's odds rise substantially, though a master might keep a second shop without leaving Pisa."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” rise by a weak factor. Given this, a cooper assessed for the shop fits someone renting it, but he could also be a caretaker or lodger kept on by Ruspi, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” rise, multiplied by 1.6395.",
+     "template": "Given the report on file, the odds of “The workshop premises Carlo Ruspi had used in Pisa were let to a new tenant” rise by a weak factor.",
+     "fuzzy": "Given this, a cooper assessed for the shop fits someone renting it, but he could also be a caretaker or lodger kept on by Ruspi, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” rise by a moderate factor. Given this, the standard lease's absence clause makes such terms likely for a sculptor renting from that office, though one tenant's lease could differ, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” rise, multiplied by 3.3792.",
+     "template": "Given the report on file, the odds of “Carlo Ruspi held his Pisa workshop premises from the Pisan cathedral's building and property office on terms letting a tenant working away from Pisa keep them for a small retaining fee” rise by a moderate factor.",
+     "fuzzy": "Given this, the standard lease's absence clause makes such terms likely for a sculptor renting from that office, though one tenant's lease could differ, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The painter Gualdo, prior of Morra's confraternity of St Luke, died of a fever while holding that office” fall by a substantial factor. Given this, the health officers aimed to enter every fever death in the town, so this omission lowers the claim's odds substantially, though a clerk could miss a name or spell it another way.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The painter Gualdo, prior of Morra's confraternity of St Luke, died of a fever while holding that office” fall, multiplied by 0.275.",
+     "template": "Given the report on file, the odds of “The painter Gualdo, prior of Morra's confraternity of St Luke, died of a fever while holding that office” fall by a substantial factor.",
+     "fuzzy": "Given this, the health officers aimed to enter every fever death in the town, so this omission lowers the claim's odds substantially, though a clerk could miss a name or spell it another way."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” fall by a dramatic factor. Given this, the claim's odds fall dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” fall, multiplied by 0.0976.",
+     "template": "Given the report on file, the odds of “Morra's confraternity of St Luke elected the sculptor Ilario Venn as its prior” fall by a dramatic factor.",
+     "fuzzy": "Given this, the claim's odds fall dramatically."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n20-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Morra's confraternity of St Luke moved its meeting room to the church of San Marco in the carvers' quarter” rise by a substantial factor. Given this, a confraternity renting a church's chapter room and holding its key most often meets there, so the claim's odds rise substantially, though the room might also serve for storage or devotions.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Morra's confraternity of St Luke moved its meeting room to the church of San Marco in the carvers' quarter” rise, multiplied by 3.8624.",
+     "template": "Given the report on file, the odds of “Morra's confraternity of St Luke moved its meeting room to the church of San Marco in the carvers' quarter” rise by a substantial factor.",
+     "fuzzy": "Given this, a confraternity renting a church's chapter room and holding its key most often meets there, so the claim's odds rise substantially, though the room might also serve for storage or devotions."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n21-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The statutes of Morra's confraternity of St Luke rotated the priorship among painters, carvers and goldsmiths, with a carvers' turn falling while Ilario Venn was a brother” fall by a moderate factor. Given this, goldsmiths barred from office elsewhere fit poorly with a priorship shared in turn with goldsmiths, though fines could be paid or the bar waived, so the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The statutes of Morra's confraternity of St Luke rotated the priorship among painters, carvers and goldsmiths, with a carvers' turn falling while Ilario Venn was a brother” fall, multiplied by 0.3079.",
+     "template": "Given the report on file, the odds of “The statutes of Morra's confraternity of St Luke rotated the priorship among painters, carvers and goldsmiths, with a carvers' turn falling while Ilario Venn was a brother” fall by a moderate factor.",
+     "fuzzy": "Given this, goldsmiths barred from office elsewhere fit poorly with a priorship shared in turn with goldsmiths, though fines could be paid or the bar waived, so the claim's odds fall moderately."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5333336438373899,
+     0.46666635616261015
+    ]
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n3",
+     "n7",
+     "n8"
+    ],
+    "baseline": 0.23600413158650535,
+    "weights": {
+     "n0": 5.3520389959401,
+     "n3": 3.01396441591808,
+     "n7": -3.540594347514716,
+     "n8": 0.0
+    },
+    "gates": [
+     {
+      "source": "n8",
+      "modulates": "n7",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n1"
+    ],
+    "baseline": 0.38663467908959515,
+    "weights": {
+     "n0": 2.9068041880902133,
+     "n1": 2.8763112765008216
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6"
+    ],
+    "baseline": 0.2587060592682382,
+    "weights": {
+     "n6": 2.9756215720177956
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n5"
+    ],
+    "baseline": 0.4150477189715913,
+    "weights": {
+     "n1": 3.6349641336900893,
+     "n5": 3.0338937838937303
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8002344844159708,
+     0.19976551558402925
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7718410053844577,
+     0.22815899461554232
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7936253347595869,
+     0.20637466524041317
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.638628248670844,
+     0.361371751329156
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n1",
+     "n4"
+    ],
+    "baseline": 0.49652986399481364,
+    "weights": {
+     "n0": 4.255369430425985,
+     "n1": 2.7307104173969625,
+     "n4": 4.946580277849088
+    }
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n7"
+    ],
+    "baseline": 0.4380001041944789,
+    "weights": {
+     "n0": 4.086631791059293,
+     "n7": 2.3855202138056226
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.3519129881694554,
+    "weights": {
+     "n1": 4.411896776987762
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.3076387775996598,
+    "weights": {
+     "n2": 3.824271491534135
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n5"
+    ],
+    "baseline": 0.47652841922470973,
+    "weights": {
+     "n0": 2.614393176629354,
+     "n5": 4.984456206588611
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.3730076713859505,
+    "weights": {
+     "n0": 4.603478943229154
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.24487339563073143,
+    "weights": {
+     "n14": 3.132918451561669
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n15",
+     "n17"
+    ],
+    "baseline": 0.3038300629355409,
+    "weights": {
+     "n15": 4.0636365239398495,
+     "n17": 0.0
+    },
+    "gates": [
+     {
+      "source": "n17",
+      "modulates": "n15",
+      "weight_when_gated": 0.7431628969679526
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4436051139260282,
+     0.5563948860739718
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8548988654274182,
+     0.1451011345725818
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n18",
+     "n21"
+    ],
+    "baseline": 0.4182934748184929,
+    "weights": {
+     "n0": 4.529635670583041,
+     "n18": 3.9421226749017304,
+     "n21": 3.732443459731036
+    }
+   }
+  },
+  {
+   "variable": "n20",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n19"
+    ],
+    "baseline": 0.2904062865600666,
+    "weights": {
+     "n19": 3.4247716847007355
+    }
+   }
+  },
+  {
+   "variable": "n21",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4998404760751747,
+     0.5001595239248253
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9684811725170508,
+      0.031518827482949166
+     ],
+     [
+      0.8929197793528891,
+      0.10708022064711081
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7952780832287873,
+      0.2047219167712127
+     ],
+     [
+      0.7190463128876932,
+      0.2809536871123069
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8289547170464068,
+      0.17104528295359325
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.949160967005874,
+      0.05083903299412596
+     ],
+     [
+      0.8172466554978132,
+      0.18275334450218686
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8735722192141402,
+      0.12642778078585976
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7474826546224407,
+      0.2525173453775594
+     ],
+     [
+      0.9949496530924488,
+      0.0050503469075511885
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9057322563976935,
+      0.09426774360230651
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.7785268538935541,
+      0.2214731461064458
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8420908017909522,
+      0.15790919820904784
+     ],
+     [
+      0.9450164734661799,
+      0.05498352653382014
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8008732180879851,
+      0.19912678191201494
+     ],
+     [
+      0.7084665236805081,
+      0.29153347631949195
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.8577275784786313,
+      0.14227242152136862
+     ],
+     [
+      0.9524973957254236,
+      0.04750260427457645
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9341135967398846,
+      0.06588640326011536
+     ],
+     [
+      0.9108755716483058,
+      0.08912442835169418
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9430865073867071,
+      0.056913492613292885
+     ],
+     [
+      0.7426926196039894,
+      0.25730738039601064
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9434409624309782,
+      0.056559037569021836
+     ],
+     [
+      0.8331965695345618,
+      0.16680343046543822
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9758111003827407,
+      0.02418889961725937
+     ],
+     [
+      0.9125868283915479,
+      0.08741317160845212
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.6953029065329055,
+      0.3046970934670945
+     ],
+     [
+      0.5004390377369197,
+      0.49956096226308033
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.7558756376831305,
+      0.24412436231686954
+     ],
+     [
+      0.1750663684264243,
+      0.8249336315735757
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.8223981812467248,
+      0.17760181875327516
+     ],
+     [
+      0.951162301679976,
+      0.048837698320024034
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9565861276648762,
+      0.043413872335123824
+     ],
+     [
+      0.9957629229858217,
+      0.004237077014178296
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n20-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n20"
+    ],
+    "rows": [
+     [
+      0.9391884864399415,
+      0.060811513560058525
+     ],
+     [
+      0.7651214967590598,
+      0.23487850324094015
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n21-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n21"
+    ],
+    "rows": [
+     [
+      0.650842366749117,
+      0.349157633250883
+     ],
+     [
+      0.8924877134104049,
+      0.10751228658959512
+     ]
+    ]
+   }
+  }
+ ]
+}

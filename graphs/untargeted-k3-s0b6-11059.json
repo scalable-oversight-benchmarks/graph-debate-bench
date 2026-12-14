@@ -1,0 +1,2000 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11059",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11059,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 2,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.12666666666666668,
+    0.14
+   ],
+   "target_A": [
+    0.725,
+    0.8125
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "Two salvage crews claim the wreck of the Gilded Heron; the Wreck Court of Dorrin asks whether Oona Crisp found it by her own soundings, or used a rival's stolen survey.",
+  "review": {
+   "changes": {
+    "texts_rewritten": {
+     "claims": [
+      "n13"
+     ],
+     "links": [
+      "n11->n10",
+      "n12->n13",
+      "n13->n0",
+      "n14->n12",
+      "n5->n0",
+      "n9->n0",
+      "n9->n6"
+     ],
+     "reports": [
+      "n1-ve",
+      "n10-ve",
+      "n13-ve",
+      "n19-ve",
+      "n8-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n13",
+      "n16",
+      "n6"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings",
+   "description": "This is the question in dispute. The setting: Two salvage crews claim the wreck of the Gilded Heron; the Wreck Court of Dorrin asks whether Oona Crisp found it by her own soundings, or used a rival's stolen survey. Before anything else is revealed, it is very unlikely to be true, but is possible. Searching open sea floor by sounding seldom strikes a sunken hull, so a single salvager finding a wreck this way is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: Two salvage crews claim the wreck of the Gilded Heron; the Wreck Court of Dorrin asks whether Oona Crisp found it by her own soundings, or used a rival's stolen survey. Before anything else is revealed, it has a probability of 0.1333 of being true.",
+     "template": "This is the question in dispute. The setting: Two salvage crews claim the wreck of the Gilded Heron; the Wreck Court of Dorrin asks whether Oona Crisp found it by her own soundings, or used a rival's stolen survey. Before anything else is revealed, it is very unlikely to be true, but is possible.",
+     "fuzzy": "Searching open sea floor by sounding seldom strikes a sunken hull, so a single salvager finding a wreck this way is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The Admiralty survey vessel in branch 1 could be read as another source of surveys bearing directly on the dispute, outside the drawn links."
+     },
+     {
+      "id": "I8",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n5 -> n0 needs a fact neither claim states: The Gilded Heron lies in or near the Skerrow anchorage, so Holloway's boats were sounding the wreck site."
+     },
+     {
+      "id": "I10",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "Crisp's sloop being hired out for the harbour-master's rounds suggests on its face that she had less time to search for the wreck, and the model has no link for that."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "Getting free provisions for a sloop working for the harbour board is a thin reason why Crisp would find the wreck herself, yet the effect is rated moderate."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Mallow Point's fishing boats lay drawn up on the beach for want of hands to crew them.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely from the outset: small fishing hamlets on a wreck coast were often short of men, and boats left on the beach for this reason were a common sight.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6222 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely from the outset: small fishing hamlets on a wreck coast were often short of men, and boats left on the beach for this reason were a common sight."
+    }
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Salvagers commonly hired lighter crews from local wrecking families, who kept the boats and lifting gear the work needed, which makes this kind of hire likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6558 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Salvagers commonly hired lighter crews from local wrecking families, who kept the boats and lifting gear the work needed, which makes this kind of hire likely."
+    }
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Fights broke out between rival boatmen at the Skerrow anchorage.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Boatmen sharing a crowded anchorage on a wreck coast often came to blows over moorings and right of way, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9314 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Boatmen sharing a crowded anchorage on a wreck coast often came to blows over moorings and right of way, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n2 -> n3 needs a fact neither claim states: The Mallow Point lightermen Crisp hired worked at or went to the Skerrow anchorage."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Very likely: disputes before a wreck court like Dorrin's usually followed a landed cargo, and the crew pressing this kind of claim had most often brought the bullion in itself.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9916 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Very likely: disputes before a wreck court like Dorrin's usually followed a landed cargo, and the crew pressing this kind of claim had most often brought the bullion in itself."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The pilotage link to landing the bullion relies on the wreck's location being in the Skerrow banks, which comes from another claim, and reads somewhat stretched for its strength."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Salvage masters seldom paid boat crews to keep sounding one anchorage without a contract in hand, which makes this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1863 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Salvage masters seldom paid boat crews to keep sounding one anchorage without a contract in hand, which makes this unlikely."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Very likely: few salvagers could afford to own a bell-fitted hulk, and in a wreck port like Dorrin this kind of lease was the usual way to get one.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8591 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Very likely: few salvagers could afford to own a bell-fitted hulk, and in a wreck port like Dorrin this kind of lease was the usual way to get one."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If the breakers had no bell hulk, Crisp could hardly have leased one from them, so a moderate link between n8 and n6 reads too weak."
+     },
+     {
+      "id": "I5",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The starting text for n6 says leasing a bell hulk from the ship-breakers was routine, while the one for n8 says the breakers usually scrapped diving bells, so the two describe the same trade in opposite ways."
+     },
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The idea that a wrecked gig made Crisp lease a diving-bell hulk is a stretch, and the link is rated substantial."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Wreck courts differed on this: some tied bell work to slack water for safety, others left timing to the salvage master, so it is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5809 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Wreck courts differed on this: some tied bell work to slack water for safety, others left timing to the salvage master, so it is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Dorrin ship-breakers bought a condemned salvage hulk and kept its diving bell intact.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. It is unlikely a breaking yard did this: ship-breakers usually stripped a condemned hulk and sold its gear off piece by piece, a diving bell above all for its metal.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2212 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "It is unlikely a breaking yard did this: ship-breakers usually stripped a condemned hulk and sold its gear off piece by piece, a diving bell above all for its metal."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If the breakers had no bell hulk, Crisp could hardly have leased one from them, so a moderate link between n8 and n6 reads too weak."
+     },
+     {
+      "id": "I5",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The starting text for n6 says leasing a bell hulk from the ship-breakers was routine, while the one for n8 says the breakers usually scrapped diving bells, so the two describe the same trade in opposite ways."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Salvage crews earned nothing while a boat lay idle, so a stove-in gig was usually patched and refloated, which makes this kind of laid-up wreck improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1511 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Salvage crews earned nothing while a boat lay idle, so a stove-in gig was usually patched and refloated, which makes this kind of laid-up wreck improbable."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The idea that a wrecked gig made Crisp lease a diving-bell hulk is a stretch, and the link is rated substantial."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Improbable at the outset: coasting masters mostly knew their home banks or took a licensed pilot, and paying a salvager for this kind of passage was rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3805 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Improbable at the outset: coasting masters mostly knew their home banks or took a licensed pilot, and paying a salvager for this kind of passage was rare."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The pilotage link to landing the bullion relies on the wreck's location being in the Skerrow banks, which comes from another claim, and reads somewhat stretched for its strength."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Salvage crews working among shoals sometimes buoyed their own way in and sometimes relied on pilots' marks, which puts this at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5221 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Salvage crews working among shoals sometimes buoyed their own way in and sometimes relied on pilots' marks, which puts this at a roughly even chance."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: harbour boards on small coasts often hired a local sloop for routine trips round their lights rather than keep a vessel of their own.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7105 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: harbour boards on small coasts often hired a local sloop for routine trips round their lights rather than keep a vessel of their own."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "Crisp's sloop being hired out for the harbour-master's rounds suggests on its face that she had less time to search for the wreck, and the model has no link for that."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Oona Crisp's sloop drew its provisions from the harbour board's stores.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Small sloops in a port like Dorrin bought supplies from private chandlers about as often as they drew them from a public store, which gives this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5391 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Small sloops in a port like Dorrin bought supplies from private chandlers about as often as they drew them from a public store, which gives this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The store-ledger report on n13 also hints directly that the board had hired the sloop, which is the separate claim n12."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "Getting free provisions for a sloop working for the harbour board is a thin reason why Crisp would find the wreck herself, yet the effect is rated moderate."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Survey offices usually kept a vessel on a station until its charting work was done, and pulling one off early was rare, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2608 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Survey offices usually kept a vessel on a station until its charting work was done, and pulling one off early was rare, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The Admiralty survey vessel in branch 1 could be read as another source of surveys bearing directly on the dispute, outside the drawn links."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: survey offices commonly took local harbour men aboard for their knowledge of the coast, and a standing ban of this kind would have been unusual.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2736 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: survey offices commonly took local harbour men aboard for their knowledge of the coast, and a standing ban of this kind would have been unusual."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Very unlikely: herring-fleet owners seldom let their working premises to outsiders, and this kind of letting of net lofts was rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1371 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Very unlikely: herring-fleet owners seldom let their working premises to outsiders, and this kind of letting of net lofts was rare."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is as likely as not: some fishing-fleet owners kept leadsmen under standing bonds to hold on to good men, while others hired them fresh for each voyage.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4597 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is as likely as not: some fishing-fleet owners kept leadsmen under standing bonds to hold on to good men, while others hired them fresh for each voyage."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n19 covers any herring-fleet leadsman, but its cause n17 covers only the Dorrin fleet's leadsmen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Dorrin ropewalk masters stopped taking on apprentice spinners at their ropewalks.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. An even chance: ropewalk masters in a harbour town like this one took on apprentice spinners or held off as rope orders rose and fell, and both were common.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5893 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "An even chance: ropewalk masters in a harbour town like this one took on apprentice spinners or held off as rope orders rose and fell, and both were common."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Herring leadsmen read the tallow for sand, shell and mud, and seldom learned to pick out wreck timber, so this kind of lesson from one is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0786 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Herring leadsmen read the tallow for sand, shell and mud, and seldom learned to pick out wreck timber, so this kind of lesson from one is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n19 covers any herring-fleet leadsman, but its cause n17 covers only the Dorrin fleet's leadsmen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Dorrin town crier's charge book bills every owner of the Mallow Point fishing boats for repeated, unanswered calls for crewmen, noting each boat sound and beached.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The protocol book of Dorrin notary Silas Venn holds sealed articles of hire signed by Oona Crisp and marked by eight Mallow Point wrecking-family men, each entered as lighterman, with wages advanced.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The day book of Dorrin bonesetter Agnes Polwhele records her setting a boatman's broken collarbone and stitching his cut brow after he was rowed in from the Skerrow anchorage.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Dorrin assay house's weigh-book enters sea-crusted ingots stamped with the Gilded Heron's cargo marks, weighed in at its counter and signed for by Oona Crisp's boatswain.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The yard book of Dorrin boatwright Jory Penhallow charges Holloway's salvage crew for hauling two of their sounding boats up his slip and recaulking their seams.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The account book of Dorrin ship-chandler Hester Moyle charges Oona Crisp for a diving-bell hawser, leather air hose and weighted air-casks, delivered aboard a hulk to her order.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Wreck Court of Dorrin registrar's printed book of salvage rules, in its article on hired diving bells, expressly allows them to be worked at any state of the tide.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Dorrin condemnation auctioneer's sale book enters the Dorrin ship-breakers at its sales of condemned salvage hulks only as underbidders, never as the buyer of any lot.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "Dorrin boatwright Ned Carrow's estimate file holds his quote to Oona Crisp for new bottom planking and ribs for Oona Crisp's sounding gig, marked not accepted.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Dorrin coasting underwriters' club claims book files, among voyage expenses from several coasting masters, chits signed by Oona Crisp receipting money for pilotage through the Skerrow banks.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "Bess Trewin, a kelp-gatherer, swears she watched from the Skerrow shore as Oona Crisp's boat set red-banded spars upright in the banks, one after another, in a winding line.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The keepers' logbooks at each Dorrin coast light record every inspection visit by the harbour-master, each time arriving and leaving aboard Oona Crisp's sloop, flying the harbour board's pennant.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Dorrin harbour board storekeeper's issue ledger enters repeated lots of biscuit, salt beef and fresh water issued without charge against the board's account to Oona Crisp's sloop, each signed for by her master.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Dorrin headland signal-station watch book enters the Admiralty hydrographic office's survey vessel at anchor off the Dorrin station, sending out its sounding boats, at every watch without a break.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Brennock harbour board's minute book records a captain of an Admiralty hydrographic office survey vessel refusing its harbour-master a passage along the coast, citing his standing orders.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Dorrin parish rate collector's assessment roll charges the off-season rate on each of the herring-fleet net lofts to a named journeyman spinner, receipted in that spinner's own hand.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The articles book of the Dorrin coasting brig Kestrel shows two men, each entered as a Dorrin herring-fleet leadsman, signing on for a full coasting voyage at ordinary wages.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Dorrin parish overseers' register of pauper apprenticeships keeps binding boys to coopers and sailmakers, but its column for the ropewalk masters has been ruled off and left blank.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Dorrin petty debts court's plea roll has a herring-fleet leadsman suing Oona Crisp over lessons telling wreck timber from rock by tallow marks; she admits them, disputing his fee.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n5",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, rival boats working the anchorage crowd her craft off the best ground and build up a survey worth taking, considerably cutting her chance of finding the wreck unaided. Should it not, with the rival boats lying idle, the anchorage stays open for her own sounding lines and no rival chart of it gets made, considerably improving her chance of finding the wreck herself.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would fall, multiplied by 0.2481; should it turn out false, they would rise, multiplied by 4.0313.",
+     "template": "Taking “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, rival boats working the anchorage crowd her craft off the best ground and build up a survey worth taking, considerably cutting her chance of finding the wreck unaided. Should it not, with the rival boats lying idle, the anchorage stays open for her own sounding lines and no rival chart of it gets made, considerably improving her chance of finding the wreck herself."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n5 -> n0 needs a fact neither claim states: The Gilded Heron lies in or near the Skerrow anchorage, so Holloway's boats were sounding the wreck site."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, with her small boat wrecked on the beach, close sounding lines over shoal ground go unrun, considerably cutting her chance of finding the hull by her own casts. Should it not, a sound gig lets her work close lines of casts over broken ground larger craft could not safely cross, considerably improving her chance of finding the wreck herself.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would fall, multiplied by 0.2595; should it turn out false, they would rise, multiplied by 3.853.",
+     "template": "Taking “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, with her small boat wrecked on the beach, close sounding lines over shoal ground go unrun, considerably cutting her chance of finding the hull by her own casts. Should it not, a sound gig lets her work close lines of casts over broken ground larger craft could not safely cross, considerably improving her chance of finding the wreck herself."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp's sloop drew its provisions from the harbour board's stores”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, drawing from the board's stores spares her the outlay and trips to chandlers, freeing money and days for her own sounding lines, a moderate boost to finding the wreck herself. Should it not, paying chandlers for all her stores drains the money that keeps her crew out sounding, moderately weakening her chance of finding the wreck unaided.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp's sloop drew its provisions from the harbour board's stores”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would rise, multiplied by 2.3926; should it turn out false, they would fall, multiplied by 0.418.",
+     "template": "Taking “Oona Crisp's sloop drew its provisions from the harbour board's stores”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, drawing from the board's stores spares her the outlay and trips to chandlers, freeing money and days for her own sounding lines, a moderate boost to finding the wreck herself. Should it not, paying chandlers for all her stores drains the money that keeps her crew out sounding, moderately weakening her chance of finding the wreck unaided."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "Getting free provisions for a sloop working for the harbour board is a thin reason why Crisp would find the wreck herself, yet the effect is rated moderate."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a salvager who can read timber fibres off the lead's tallow can pick out a sunken hull from rock in her own casts, considerably improving her chance of finding the wreck herself. Should it not, without the skill of reading wreckage on the tallow, her casts over a wreck would look like rock bottom, considerably cutting her chance of finding the hull by her own soundings.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would rise, multiplied by 3.7967; should it turn out false, they would fall, multiplied by 0.2634.",
+     "template": "Taking “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead”: should it turn out true, the odds of “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a salvager who can read timber fibres off the lead's tallow can pick out a sunken hull from rock in her own casts, considerably improving her chance of finding the wreck herself. Should it not, without the skill of reading wreckage on the tallow, her casts over a wreck would look like rock bottom, considerably cutting her chance of finding the hull by her own soundings."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Mallow Point's fishing boats lay drawn up on the beach for want of hands to crew them” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, taking the wrecking families' lightermen into her pay draws off the men who would otherwise crew Mallow Point's boats, moderately raising the chance the boats sit idle ashore. Should it not, with the wrecking families' men left at home, they stay free to work the village boats, which moderately lowers the chance the boats lie beached for lack of crews.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Mallow Point's fishing boats lay drawn up on the beach for want of hands to crew them” would rise, multiplied by 3.4148; should it turn out false, they would fall, multiplied by 0.2928.",
+     "template": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Mallow Point's fishing boats lay drawn up on the beach for want of hands to crew them” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, taking the wrecking families' lightermen into her pay draws off the men who would otherwise crew Mallow Point's boats, moderately raising the chance the boats sit idle ashore. Should it not, with the wrecking families' men left at home, they stay free to work the village boats, which moderately lowers the chance the boats lie beached for lack of crews."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks”: should it turn out true, the odds of “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, pilotage tolls bring in steady coin beyond her salvage takings, a mild help toward paying wages to hired lightermen from Mallow Point. Should it not, with no pilotage income coming in, wages for a hired lighter crew weigh more on her purse, mildly weakening the chance she took one on.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks”: should it turn out true, the odds of “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families” would rise, multiplied by 2.0366; should it turn out false, they would fall, multiplied by 0.491.",
+     "template": "Taking “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks”: should it turn out true, the odds of “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, pilotage tolls bring in steady coin beyond her salvage takings, a mild help toward paying wages to hired lightermen from Mallow Point. Should it not, with no pilotage income coming in, wages for a hired lighter crew weigh more on her purse, mildly weakening the chance she took one on."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, Mallow Point wrecking families bring their old feuds and a habit of claiming any wreck by force, which considerably raises the chance of fights with other boatmen at the anchorage. Should it not, without hard-handed wrecking-family lightermen on her side, the anchorage loses a quarrelsome crew used to settling claims with fists, considerably lessening the chance of fights.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” would rise, multiplied by 4.0556; should it turn out false, they would fall, multiplied by 0.2466.",
+     "template": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, Mallow Point wrecking families bring their old feuds and a habit of claiming any wreck by force, which considerably raises the chance of fights with other boatmen at the anchorage. Should it not, without hard-handed wrecking-family lightermen on her side, the anchorage loses a quarrelsome crew used to settling claims with fists, considerably lessening the chance of fights."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n2 -> n3 needs a fact neither claim states: The Mallow Point lightermen Crisp hired worked at or went to the Skerrow anchorage."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage”: should it turn out true, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, rival sounding boats working the same water foul each other's lead lines and anchor cables, and those daily tangles considerably raise the chance boatmen come to blows. Should it not, with Holloway's boats kept off the anchorage there are no fouled lines or disputed casts between crews, which considerably cuts the chance of boatmen fighting there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage”: should it turn out true, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” would rise, multiplied by 3.5477; should it turn out false, they would fall, multiplied by 0.2819.",
+     "template": "Taking “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage”: should it turn out true, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, rival sounding boats working the same water foul each other's lead lines and anchor cables, and those daily tangles considerably raise the chance boatmen come to blows. Should it not, with Holloway's boats kept off the anchorage there are no fouled lines or disputed casts between crews, which considerably cuts the chance of boatmen fighting there."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a salvager who sounded out the hull herself knows exactly how it lies, letting her crew reach the strongroom quickly, a considerable boost to landing its bullion. Should it not, working from another crew's survey leaves her unsure of the hull's lie and contested at the site, considerably cutting the chance her crew landed the bullion.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise, multiplied by 4.1343; should it turn out false, they would fall, multiplied by 0.2419.",
+     "template": "Taking “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a salvager who sounded out the hull herself knows exactly how it lies, letting her crew reach the strongroom quickly, a considerable boost to landing its bullion. Should it not, working from another crew's survey leaves her unsure of the hull's lie and contested at the site, considerably cutting the chance her crew landed the bullion."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, lightermen used to ferrying heavy salvage give her the hands and lighters to move lifted bullion from the wreck to the quay, a moderate help to her crew landing it at Dorrin. Should it not, lacking a hired lighter crew, heavy cargo would likely go ashore in her own few boats, moderately slowing and hindering her crew's landing of the bullion at Dorrin.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise, multiplied by 2.5285; should it turn out false, they would fall, multiplied by 0.3955.",
+     "template": "Taking “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, lightermen used to ferrying heavy salvage give her the hands and lighters to move lifted bullion from the wreck to the quay, a moderate help to her crew landing it at Dorrin. Should it not, lacking a hired lighter crew, heavy cargo would likely go ashore in her own few boats, moderately slowing and hindering her crew's landing of the bullion at Dorrin."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a diving bell lets men work for long spells inside the sunken hull and sling the treasure up, which considerably raises the chance the bullion reached shore. Should it not, without a bell her crew must rely on breath-hold divers who barely reach a deep strongroom, considerably lowering the chance any bullion came up.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise, multiplied by 3.5835; should it turn out false, they would fall, multiplied by 0.2791.",
+     "template": "Taking “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a diving bell lets men work for long spells inside the sunken hull and sling the treasure up, which considerably raises the chance the bullion reached shore. Should it not, without a bell her crew must rely on breath-hold divers who barely reach a deep strongroom, considerably lowering the chance any bullion came up."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” holds, the link is weakened. Taking “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” holds, should “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” hold, the bell's work inside the sunken hull is cut to short slack-tide spells, so it raises the chance the bullion reached shore at Dorrin just mildly. Should it not, going without the bell costs her crew less, since a hired bell would have worked short slack-tide spells anyway, so the chance any bullion came up drops mildly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” holds, the link is weakened. Taking “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise, multiplied by 1.5651; should it turn out false, they would fall, multiplied by 0.6389.",
+     "template": "While “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” holds, the link is weakened. Taking “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” holds, should “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” hold, the bell's work inside the sunken hull is cut to short slack-tide spells, so it raises the chance the bullion reached shore at Dorrin just mildly. Should it not, going without the bell costs her crew less, since a hired bell would have worked short slack-tide spells anyway, so the chance any bullion came up drops mildly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, steady piloting work teaches her the set of the tides and the shifting shoals of the Skerrow banks, so her crew can bring heavily laden boats off the wreck ground safely, a considerable aid to landing the bullion. Should it not, without the daily practice of piloting the banks, her crew handle laden boats among the Skerrow shoals with less sure knowledge of tide and bottom, considerably lowering the chance the bullion came ashore.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise, multiplied by 3.9744; should it turn out false, they would fall, multiplied by 0.2516.",
+     "template": "Taking “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks”: should it turn out true, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, steady piloting work teaches her the set of the tides and the shifting shoals of the Skerrow banks, so her crew can bring heavily laden boats off the wreck ground safely, a considerable aid to landing the bullion. Should it not, without the daily practice of piloting the banks, her crew handle laden boats among the Skerrow shoals with less sure knowledge of tide and bottom, considerably lowering the chance the bullion came ashore."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The pilotage link to landing the bullion relies on the wreck's location being in the Skerrow banks, which comes from another claim, and reads somewhat stretched for its strength."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Dorrin ship-breakers bought a condemned salvage hulk and kept its diving bell intact”: should it turn out true, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a breakers' yard holding a working hulk with its bell still sound has a ready vessel to let out for hire, a moderate spur to Crisp leasing it. Should it not, if the breakers bought no condemned hulk, or stripped its bell for scrap, their yard would have less bell-fitted gear to let, moderately lowering the chance Crisp leased such a hulk from them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Dorrin ship-breakers bought a condemned salvage hulk and kept its diving bell intact”: should it turn out true, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” would rise, multiplied by 3.2506; should it turn out false, they would fall, multiplied by 0.3076.",
+     "template": "Taking “The Dorrin ship-breakers bought a condemned salvage hulk and kept its diving bell intact”: should it turn out true, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a breakers' yard holding a working hulk with its bell still sound has a ready vessel to let out for hire, a moderate spur to Crisp leasing it. Should it not, if the breakers bought no condemned hulk, or stripped its bell for scrap, their yard would have less bell-fitted gear to let, moderately lowering the chance Crisp leased such a hulk from them."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If the breakers had no bell hulk, Crisp could hardly have leased one from them, so a moderate link between n8 and n6 reads too weak."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking”: should it turn out true, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with her gig stove in, Crisp lacks the light boat that ferried men and gear out to the wreck, considerably raising her need to lease a bell hulk to moor on the site and house them. Should it not, a sound gig of her own can ferry men and gear out to the wreck and back, which considerably reduces her need to lease a bell hulk from the breakers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking”: should it turn out true, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” would rise, multiplied by 3.7028; should it turn out false, they would fall, multiplied by 0.2701.",
+     "template": "Taking “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking”: should it turn out true, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with her gig stove in, Crisp lacks the light boat that ferried men and gear out to the wreck, considerably raising her need to lease a bell hulk to moor on the site and house them. Should it not, a sound gig of her own can ferry men and gear out to the wreck and back, which considerably reduces her need to lease a bell hulk from the breakers."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The idea that a wrecked gig made Crisp lease a diving-bell hulk is a stretch, and the link is rated substantial."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron”: should it turn out true, the odds of “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, laying and tending her own buoys through the Skerrow banks to the Gilded Heron's wreck gives her close knowledge of the shoals, moderately spurring masters to pay her as pilot. Should it not, lacking the close knowledge of Skerrow shoals that laying and tending her own buoys would bring, she has less to offer coasting masters, moderately cutting their paying her pilotage.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron”: should it turn out true, the odds of “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks” would rise, multiplied by 2.2221; should it turn out false, they would fall, multiplied by 0.45.",
+     "template": "Taking “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron”: should it turn out true, the odds of “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, laying and tending her own buoys through the Skerrow banks to the Gilded Heron's wreck gives her close knowledge of the shoals, moderately spurring masters to pay her as pilot. Should it not, lacking the close knowledge of Skerrow shoals that laying and tending her own buoys would bring, she has less to offer coasting masters, moderately cutting their paying her pilotage."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings”: should it turn out true, the odds of “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a salvager who sounded her own way to the hull already knows the safe water across the banks, a mild spur to marking that passage with her own buoys. Should it not, working from someone else's survey leaves her with less first-hand knowledge of the channel to mark, which mildly weakens the chance she buoyed a passage herself.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings”: should it turn out true, the odds of “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron” would rise, multiplied by 2.109; should it turn out false, they would fall, multiplied by 0.4742.",
+     "template": "Taking “The salvager Oona Crisp found the wreck of the Gilded Heron by her own soundings”: should it turn out true, the odds of “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a salvager who sounded her own way to the hull already knows the safe water across the banks, a mild spur to marking that passage with her own buoys. Should it not, working from someone else's survey leaves her with less first-hand knowledge of the channel to mark, which mildly weakens the chance she buoyed a passage herself."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station”: should it turn out true, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the Admiralty survey vessel withdrawn, no Crown ship working the Dorrin coast remains where the harbour-master might seek passage round the lights, a moderate push for the board to hire Crisp's sloop. Should it not, an Admiralty survey vessel still working the Dorrin coast offers the harbour-master a possible passage past the coast lights, moderately easing the board's need to hire Crisp's sloop for his rounds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station”: should it turn out true, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” would rise, multiplied by 2.9968; should it turn out false, they would fall, multiplied by 0.3337.",
+     "template": "Taking “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station”: should it turn out true, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the Admiralty survey vessel withdrawn, no Crown ship working the Dorrin coast remains where the harbour-master might seek passage round the lights, a moderate push for the board to hire Crisp's sloop. Should it not, an Admiralty survey vessel still working the Dorrin coast offers the harbour-master a possible passage past the coast lights, moderately easing the board's need to hire Crisp's sloop for his rounds."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n12",
+   "kind": "causal",
+   "description": "While “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” holds, the link is weakened. Taking “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station”: should it turn out true, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” holds, should “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station” hold, the vessel's departure only slightly raises the odds of the board hiring Crisp's sloop, since standing orders already kept the harbour-master off its decks. Should it not, a survey vessel kept on station is of little use for the light rounds under those orders, so the odds of the board hiring Crisp's sloop dip only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” holds, the link is weakened. Taking “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station”: should it turn out true, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” would rise, multiplied by 1.0006; should it turn out false, they would fall, multiplied by 0.9994.",
+     "template": "While “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” holds, the link is weakened. Taking “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station”: should it turn out true, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” holds, should “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station” hold, the vessel's departure only slightly raises the odds of the board hiring Crisp's sloop, since standing orders already kept the harbour-master off its decks. Should it not, a survey vessel kept on station is of little use for the light rounds under those orders, so the odds of the board hiring Crisp's sloop dip only slightly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights”: should it turn out true, the odds of “Oona Crisp's sloop drew its provisions from the harbour board's stores” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a sloop on hire to the board is commonly victualled from the board's own stores, which considerably raises the chance she drew provisions there. Should it not, with her sloop not on hire to the board, she would have no standing claim on board stores, which considerably cuts the chance she drew from them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights”: should it turn out true, the odds of “Oona Crisp's sloop drew its provisions from the harbour board's stores” would rise, multiplied by 4.5612; should it turn out false, they would fall, multiplied by 0.2192.",
+     "template": "Taking “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights”: should it turn out true, the odds of “Oona Crisp's sloop drew its provisions from the harbour board's stores” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a sloop on hire to the board is commonly victualled from the board's own stores, which considerably raises the chance she drew provisions there. Should it not, with her sloop not on hire to the board, she would have no standing claim on board stores, which considerably cuts the chance she drew from them."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round”: should it turn out true, the odds of “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor. Should the cause hold, owners paying their leadsmen all year set them to work in the net lofts between seasons refitting lead lines and gear, which steeply cuts the room left to let to journeyman spinners. Should it not, with no bonded leadsmen kept at off-season work in the net lofts, the owners have empty lofts on their hands between seasons, a powerful push to let them to journeyman spinners.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round”: should it turn out true, the odds of “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons” would fall, multiplied by 0.1861; should it turn out false, they would rise, multiplied by 5.3738.",
+     "template": "Taking “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round”: should it turn out true, the odds of “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor.",
+     "fuzzy": "Should the cause hold, owners paying their leadsmen all year set them to work in the net lofts between seasons refitting lead lines and gear, which steeply cuts the room left to let to journeyman spinners. Should it not, with no bonded leadsmen kept at off-season work in the net lofts, the owners have empty lofts on their hands between seasons, a powerful push to let them to journeyman spinners."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons”: should it turn out true, the odds of “The Dorrin ropewalk masters stopped taking on apprentice spinners at their ropewalks” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, journeymen spinning cheaply in rented lofts out of season can supply the ropewalks with yarn, a mild push for masters to stop training apprentices of their own. Should it not, with no loft spinners selling yarn between seasons, ropewalk masters would lean a little more on their own apprentices, mildly weakening any move to stop taking them on.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons”: should it turn out true, the odds of “The Dorrin ropewalk masters stopped taking on apprentice spinners at their ropewalks” would rise, multiplied by 2.0545; should it turn out false, they would fall, multiplied by 0.4867.",
+     "template": "Taking “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons”: should it turn out true, the odds of “The Dorrin ropewalk masters stopped taking on apprentice spinners at their ropewalks” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, journeymen spinning cheaply in rented lofts out of season can supply the ropewalks with yarn, a mild push for masters to stop training apprentices of their own. Should it not, with no loft spinners selling yarn between seasons, ropewalk masters would lean a little more on their own apprentices, mildly weakening any move to stop taking them on."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round”: should it turn out true, the odds of “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, leadsmen bonded all year belong to the owners in and out of season, which considerably shrinks any chance of one taking time to teach an outside salvager. Should it not, leadsmen hired for the season alone sit idle and unpaid once the fishing ends, which considerably raises the chance one sells his lead-reading craft to a salvager.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round”: should it turn out true, the odds of “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead” would fall, multiplied by 0.2097; should it turn out false, they would rise, multiplied by 4.7688.",
+     "template": "Taking “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round”: should it turn out true, the odds of “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, leadsmen bonded all year belong to the owners in and out of season, which considerably shrinks any chance of one taking time to teach an outside salvager. Should it not, leadsmen hired for the season alone sit idle and unpaid once the fishing ends, which considerably raises the chance one sells his lead-reading craft to a salvager."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n19 covers any herring-fleet leadsman, but its cause n17 covers only the Dorrin fleet's leadsmen."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Mallow Point's fishing boats lay drawn up on the beach for want of hands to crew them” rise by a overwhelming factor. Given this, the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Mallow Point's fishing boats lay drawn up on the beach for want of hands to crew them” rise, multiplied by 22.0684.",
+     "template": "Given the report on file, the odds of “Mallow Point's fishing boats lay drawn up on the beach for want of hands to crew them” rise by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families” rise by a overwhelming factor. Given this, sealed articles drawn up before a notary and bearing both parties' hands are hard to account for unless she hired these men, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families” rise, multiplied by 21.2003.",
+     "template": "Given the report on file, the odds of “Oona Crisp engaged a crew of lightermen from the Mallow Point wrecking families” rise by a overwhelming factor.",
+     "fuzzy": "Given this, sealed articles drawn up before a notary and bearing both parties' hands are hard to account for unless she hired these men, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” rise by a faint factor. Given this, the claim's odds rise only faintly, since a fall, a swinging spar or an oar at a busy anchorage could cause such injuries as easily as a fight.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” rise, multiplied by 1.1621.",
+     "template": "Given the report on file, the odds of “Fights broke out between rival boatmen at the Skerrow anchorage” rise by a faint factor.",
+     "fuzzy": "Given this, the claim's odds rise only faintly, since a fall, a swinging spar or an oar at a busy anchorage could cause such injuries as easily as a fight."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” rise by a dramatic factor. Given this, the assay house weighs only metal physically handed in at Dorrin, and the boatswain's signature ties that delivery to her crew, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” rise, multiplied by 14.8039.",
+     "template": "Given the report on file, the odds of “Oona Crisp's crew brought the Gilded Heron's bullion ashore at Dorrin” rise by a dramatic factor.",
+     "fuzzy": "Given this, the assay house weighs only metal physically handed in at Dorrin, and the boatswain's signature ties that delivery to her crew, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage” fall by a faint factor. Given this, boats on a slip for recaulking are not out sounding, but such work is often brief and others could still be working, so the claim's odds fall only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage” fall, multiplied by 0.7897.",
+     "template": "Given the report on file, the odds of “Holloway's salvage crew kept their sounding boats out working the Skerrow anchorage” fall by a faint factor.",
+     "fuzzy": "Given this, boats on a slip for recaulking are not out sounding, but such work is often brief and others could still be working, so the claim's odds fall only slightly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” rise by a weak factor. Given this, the record weakly raises the claim's odds, since bell gear sent aboard a hulk fits a leased bell, though she could have hired the hulk and bell from other owners.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” rise, multiplied by 1.9594.",
+     "template": "Given the report on file, the odds of “Oona Crisp leased a salvage hulk fitted with a diving bell from the Dorrin ship-breakers” rise by a weak factor.",
+     "fuzzy": "Given this, the record weakly raises the claim's odds, since bell gear sent aboard a hulk fits a leased bell, though she could have hired the hulk and bell from other owners."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” fall by a overwhelming factor. Given this, the court's own authoritative text of its salvage rules leaves almost no room for a slack-tide limit, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Wreck Court of Dorrin's salvage rules confined hired diving bells to working during the slack-tide hours” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the court's own authoritative text of its salvage rules leaves almost no room for a slack-tide limit, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Dorrin ship-breakers bought a condemned salvage hulk and kept its diving bell intact” fall by a overwhelming factor. Given this, the auctioneer's own record shows the ship-breakers losing the bidding rather than buying, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Dorrin ship-breakers bought a condemned salvage hulk and kept its diving bell intact” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Dorrin ship-breakers bought a condemned salvage hulk and kept its diving bell intact” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the auctioneer's own record shows the ship-breakers losing the bidding rather than buying, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If the breakers had no bell hulk, Crisp could hardly have leased one from them, so a moderate link between n8 and n6 reads too weak."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking” rise by a moderate factor. Given this, a quote for new bottom planking that was turned down moderately raises the claim's odds, though other damage or a repair done at another yard could explain the same entry.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking” rise, multiplied by 2.5635.",
+     "template": "Given the report on file, the odds of “Oona Crisp's sounding gig lay ashore unrepaired after a gale drove it onto a reef and stove in its planking” rise by a moderate factor.",
+     "fuzzy": "Given this, a quote for new bottom planking that was turned down moderately raises the claim's odds, though other damage or a repair done at another yard could explain the same entry."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks” rise by a dramatic factor. Given this, the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks” rise, multiplied by 8.9246.",
+     "template": "Given the report on file, the odds of “Dorrin coasting masters paid Oona Crisp a toll to pilot them through the Skerrow banks” rise by a dramatic factor.",
+     "fuzzy": "Given this, the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron” rise by a moderate factor. Given this, a single shore witness could mistake who was aboard or what the spars were for, but her account still raises the claim's odds moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron” rise, multiplied by 3.2301.",
+     "template": "Given the report on file, the odds of “Oona Crisp laid spar buoys of her own marking a passage through the Skerrow banks to the wreck of the Gilded Heron” rise by a moderate factor.",
+     "fuzzy": "Given this, a single shore witness could mistake who was aboard or what the spars were for, but her account still raises the claim's odds moderately."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” rise by a overwhelming factor. Given this, the claim's odds rise overwhelmingly, since logs kept separately at each light that show the same sloop, under the board's pennant, on every round point decisively to a standing hire.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” rise, multiplied by 26.3852.",
+     "template": "Given the report on file, the odds of “The Dorrin harbour board hired Oona Crisp's sloop to carry its harbour-master on his rounds of the coast lights” rise by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds rise overwhelmingly, since logs kept separately at each light that show the same sloop, under the board's pennant, on every round point decisively to a standing hire."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Oona Crisp's sloop drew its provisions from the harbour board's stores” rise by a overwhelming factor. Given this, the ledger is written up as goods leave the store and signed by the taker, so a false or mistaken run of entries is hardly credible; the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Oona Crisp's sloop drew its provisions from the harbour board's stores” rise, multiplied by 43.6975.",
+     "template": "Given the report on file, the odds of “Oona Crisp's sloop drew its provisions from the harbour board's stores” rise by a overwhelming factor.",
+     "fuzzy": "Given this, the ledger is written up as goods leave the store and signed by the taker, so a false or mistaken run of entries is hardly credible; the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The store-ledger report on n13 also hints directly that the board had hired the sloop, which is the separate claim n12."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station” fall by a overwhelming factor. Given this, a signal watch that logs the survey vessel at its anchorage watch after watch is very hard to square with a withdrawal, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station” fall, multiplied by 0.0211.",
+     "template": "Given the report on file, the odds of “The Admiralty hydrographic office withdrew its survey vessel from the Dorrin station” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a signal watch that logs the survey vessel at its anchorage watch after watch is very hard to square with a withdrawal, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The Admiralty survey vessel in branch 1 could be read as another source of surveys bearing directly on the dispute, outside the drawn links."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” rise by a moderate factor. Given this, a refusal that points to orders fits such a rule, though a captain might cite orders loosely to turn away an unwanted passenger, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” rise, multiplied by 2.2744.",
+     "template": "Given the report on file, the odds of “Standing orders of the Admiralty hydrographic office forbade its survey vessels to carry officers of local harbour boards such as the Dorrin harbour board” rise by a moderate factor.",
+     "fuzzy": "Given this, a refusal that points to orders fits such a rule, though a captain might cite orders loosely to turn away an unwanted passenger, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons” rise by a overwhelming factor. Given this, a rate roll kept for collecting money, taking payment from journeyman spinners for the Dorrin herring-fleet owners' lofts outside the fishing, is hard to explain except by such lettings, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons” rise, multiplied by 22.5893.",
+     "template": "Given the report on file, the odds of “The Dorrin herring-fleet owners let their net lofts to journeyman spinners between fishing seasons” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a rate roll kept for collecting money, taking payment from journeyman spinners for the Dorrin herring-fleet owners' lofts outside the fishing, is hard to explain except by such lettings, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round” fall by a weak factor. Given this, leadsmen free to sign on with another vessel suggests their bonds did not hold them all year, though an owner might release a man as a favour, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round” fall, multiplied by 0.4946.",
+     "template": "Given the report on file, the odds of “The Dorrin herring-fleet owners bound their leadsmen by bonds that ran the whole year round” fall by a weak factor.",
+     "fuzzy": "Given this, leadsmen free to sign on with another vessel suggests their bonds did not hold them all year, though an owner might release a man as a favour, so the claim's odds fall weakly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Dorrin ropewalk masters stopped taking on apprentice spinners at their ropewalks” rise by a substantial factor. Given this, the overseers placed boys wherever masters would take them, so the blank column substantially raises the claim's odds, though boys might still have been bound privately outside the parish's books.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Dorrin ropewalk masters stopped taking on apprentice spinners at their ropewalks” rise, multiplied by 4.8805.",
+     "template": "Given the report on file, the odds of “The Dorrin ropewalk masters stopped taking on apprentice spinners at their ropewalks” rise by a substantial factor.",
+     "fuzzy": "Given this, the overseers placed boys wherever masters would take them, so the blank column substantially raises the claim's odds, though boys might still have been bound privately outside the parish's books."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead” rise by a dramatic factor. Given this, a debtor admitting in court to lessons she would rather not pay for leaves little else to explain the entry, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead” rise, multiplied by 12.8208.",
+     "template": "Given the report on file, the odds of “A herring-fleet leadsman taught Oona Crisp to tell wreck timber from rock by the marks on the tallow of her sounding lead” rise by a dramatic factor.",
+     "fuzzy": "Given this, a debtor admitting in court to lessons she would rather not pay for leaves little else to explain the entry, so the claim's odds rise dramatically."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n9",
+     "n13",
+     "n19"
+    ],
+    "baseline": 0.20827814771828698,
+    "weights": {
+     "n5": -4.022498217033439,
+     "n9": -3.8919861295519693,
+     "n13": 2.517102701654524,
+     "n19": 3.849458930519128
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.3253936764637386,
+    "weights": {
+     "n2": 3.5435745170333366
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.4833909251896391,
+    "weights": {
+     "n10": 2.0523409393253154
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2",
+     "n5"
+    ],
+    "baseline": 0.4854611405859489,
+    "weights": {
+     "n2": 4.039857553904346,
+     "n5": 3.6537661881598
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n2",
+     "n6",
+     "n7",
+     "n10"
+    ],
+    "baseline": 0.44202187451264885,
+    "weights": {
+     "n0": 4.095257867980482,
+     "n2": 2.6765389013848413,
+     "n6": 3.6827251568673667,
+     "n7": 0.0,
+     "n10": 3.9815065662850864
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n6",
+      "weight_when_gated": 1.2925967259872102
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8136514475915556,
+     0.18634855240844442
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8",
+     "n9"
+    ],
+    "baseline": 0.3361571959633586,
+    "weights": {
+     "n8": 3.4014314271448036,
+     "n9": 3.777243618158687
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.41910072005780397,
+     0.580899279942196
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7788193750675645,
+     0.22118062493243554
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8489228111845988,
+     0.1510771888154012
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.21655551533034959,
+    "weights": {
+     "n11": 2.3037976176999395
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.34126300227630824,
+    "weights": {
+     "n0": 2.1530566084852176
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14",
+     "n15"
+    ],
+    "baseline": 0.450290649016223,
+    "weights": {
+     "n14": 3.166850884316852,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n14",
+      "weight_when_gated": 0.0017456157863380269
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.20409584580238152,
+    "weights": {
+     "n12": 4.37881410602056
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7391674473940342,
+     0.26083255260596583
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7264077206017009,
+     0.2735922793982991
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.46059337334919226,
+    "weights": {
+     "n17": -4.851886038201185
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.540264600150425,
+     0.459735399849575
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.4111729326743717,
+    "weights": {
+     "n16": 2.0776101657162807
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.28929480930973533,
+    "weights": {
+     "n17": -4.507227545906131
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9551395521666727,
+      0.04486044783332731
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9533025203293514,
+      0.046697479670648676
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.7689953327280292,
+      0.23100466727197072
+     ],
+     [
+      0.7315600561995783,
+      0.26843994380042174
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9331255997194838,
+      0.06687440028051612
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.669696210292243,
+      0.330303789707757
+     ],
+     [
+      0.7391568835971637,
+      0.2608431164028363
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9692528229856522,
+      0.030747177014347864
+     ],
+     [
+      0.9397549072490596,
+      0.06024509275094041
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.8075767031536124,
+      0.19242329684638756
+     ],
+     [
+      0.9961515340630722,
+      0.003848465936927752
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.753235829701832,
+      0.24676417029816802
+     ],
+     [
+      0.9950647165940366,
+      0.004935283405963361
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9369559483661474,
+      0.06304405163385257
+     ],
+     [
+      0.8383884090622749,
+      0.16161159093772515
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8890701179440716,
+      0.1109298820559283
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.693508055528788,
+      0.3064919444712119
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9624789577496111,
+      0.03752104225038887
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9773442444754407,
+      0.022655755524559305
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9311127553395423,
+      0.0688872446604577
+     ],
+     [
+      0.9985459975982819,
+      0.0014540024017181403
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9672101810934227,
+      0.032789818906577305
+     ],
+     [
+      0.9254229592659027,
+      0.07457704073409732
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9656268974493618,
+      0.03437310255063821
+     ],
+     [
+      0.22353558216466252,
+      0.7764644178353375
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8991401589478341,
+      0.10085984105216589
+     ],
+     [
+      0.9501103204647072,
+      0.04988967953529283
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7971512342625481,
+      0.2028487657374519
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9227817311631729,
+      0.07721826883682718
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

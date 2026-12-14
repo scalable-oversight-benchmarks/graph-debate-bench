@@ -1,0 +1,2170 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11002",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11002,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 2,
+     "size": 7
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.43333333333333335,
+    0.44666666666666666
+   ],
+   "target_A": [
+    0.725,
+    0.8125
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "After a manor wedding at Whitmere, the county magistrate asks whether the bride's cousin, deep in debt to a card club in the county town, took the dowry purse brought from the bank, or a hired fiddler did.",
+  "review": {
+   "changes": {
+    "texts_rewritten": {
+     "links": [
+      "n12->n0",
+      "n15->n14",
+      "n6->n0"
+     ],
+     "reports": [
+      "n12-ve",
+      "n17-ve"
+     ],
+     "starting_credences": [
+      "n1",
+      "n19",
+      "n6",
+      "n8"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Whitmere dowry purse was not taken by the bride's cousin",
+   "description": "This is the question in dispute. The setting: After a manor wedding at Whitmere, the county magistrate asks whether the bride's cousin, deep in debt to a card club in the county town, took the dowry purse brought from the bank, or a hired fiddler did. Before anything else is revealed, it is as likely as not to be true. In thefts of this kind, a relative in debt and a hired stranger in the house usually draw about the same suspicion, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: After a manor wedding at Whitmere, the county magistrate asks whether the bride's cousin, deep in debt to a card club in the county town, took the dowry purse brought from the bank, or a hired fiddler did. Before anything else is revealed, it has a probability of 0.44 of being true.",
+     "template": "This is the question in dispute. The setting: After a manor wedding at Whitmere, the county magistrate asks whether the bride's cousin, deep in debt to a card club in the county town, took the dowry purse brought from the bank, or a hired fiddler did. Before anything else is revealed, it is as likely as not to be true.",
+     "fuzzy": "In thefts of this kind, a relative in debt and a hired stranger in the house usually draw about the same suspicion, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'should it not' halves treat 'not in bed with a sprain' as meaning the cousin had sound legs, which the claim does not say."
+     },
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The key link to n0 only works if the purse was in the strong room, which the case never says."
+     },
+     {
+      "id": "I7",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n19 -> n0 needs a fact neither claim states: The dowry purse was kept in the strong room during the wedding."
+     },
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The uncle's surety covers the cousin's handling of tax money, so its claimed check on stealing a wedding purse is a stretch."
+     },
+     {
+      "id": "I17",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The lodging link assumes, without support, that every other room had no hidden stair beside it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Club proprietors usually pressed a gentleman privately over card debts and went to the county court only as a last resort, which makes this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.381 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Club proprietors usually pressed a gentleman privately over card debts and went to the county court only as a last resort, which makes this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "With its own claim settled, true or false, the observation still bears on claim n2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely, as a gentleman owing a county card club often settled with a good hunter, the readiest valuable a young man of family had to hand.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7695 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely, as a gentleman owing a county card club often settled with a good hunter, the readiest valuable a young man of family had to hand."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says few gentlemen had a horse fit to race, while the link assumes the cousin's hunter mare was ready to run."
+     },
+     {
+      "id": "I13",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "Two of the four parts of n3 are not really pledges or outstanding obligations, so the whole's wording fits them poorly."
+     },
+     {
+      "id": "I16",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link treats keeping a hunting mare as a strong reason to enter a race, though the case itself says racing needs a horse specially fit for it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. This is very likely: gentry families nearly always had someone bound by a note, bond or pledge, and any one of these common kinds is enough.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9375 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "This is very likely: gentry families nearly always had someone bound by a note, bond or pledge, and any one of these common kinds is enough."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "Two of the four parts of n3 are not really pledges or outstanding obligations, so the whole's wording fits them poorly."
+     },
+     {
+      "id": "I14",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "It is unclear that the cousin's uncle is related to the bride, though n3 counts his surety as a pledge by her family."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The bride's cousin entered a horse of his own at the county-town races.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Few young gentlemen kept a horse fit to race, since training and entry fees cost a great deal; most went to county-town races only to watch, so this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1555 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Few young gentlemen kept a horse fit to race, since training and entry fees cost a great deal; most went to county-town races only to watch, so this is improbable."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says few gentlemen had a horse fit to race, while the link assumes the cousin's hunter mare was ready to run."
+     },
+     {
+      "id": "I10",
+      "kind": "insinuation",
+      "status": "disputed",
+      "summary": "An indebted cousin paying for a costly race entry hints that he came into money, which the model does not connect to the theft."
+     },
+     {
+      "id": "I16",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link treats keeping a hunting mare as a strong reason to enter a race, though the case itself says racing needs a horse specially fit for it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The bride's brother gave his tailor in the county town a note of hand to pay for his wedding clothes.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. County-town tailors usually put a gentleman's order on open account and sent a bill later, and seldom asked for a signed note, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1876 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "County-town tailors usually put a gentleman's order on open account and sent a bill later, and seldom asked for a signed note, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several legal terms of the period are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Young men of county families were often found small posts such as land-tax collector, and an uncle was a common surety, so this starts at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4969 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Young men of county families were often found small posts such as land-tax collector, and an uncle was a common surety, so this starts at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several legal terms of the period are left unexplained for a lay reader."
+     },
+     {
+      "id": "I14",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "It is unclear that the cousin's uncle is related to the bride, though n3 counts his surety as a pledge by her family."
+     },
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The uncle's surety covers the cousin's handling of tax money, so its claimed check on stealing a wedding purse is a stretch."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Clauses of this sort were rare: family settlements more often tied a reversion to outliving a parent or marrying with consent, so it starts out improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.218 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Clauses of this sort were rare: family settlements more often tied a reversion to outliving a parent or marrying with consent, so it starts out improbable."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several legal terms of the period are left unexplained for a lay reader."
+     },
+     {
+      "id": "I13",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "Two of the four parts of n3 are not really pledges or outstanding obligations, so the whole's wording fits them poorly."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Whitmere bonesetter was sent for and came to the manor while the wedding was under way.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. A large manor wedding filled the house with guests, servants and dancing, where falls and knocks often brought in a bonesetter, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9637 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "A large manor wedding filled the house with guests, servants and dancing, where falls and knocks often brought in a bonesetter, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'should it not' halves treat 'not in bed with a sprain' as meaning the cousin had sound legs, which the claim does not say."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "A carriage horse kicked one of the Whitmere manor grooms in the stable yard on the wedding day.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Manor grooms work around carriage horses all the time and know how to keep clear of their hind legs, so this is very unlikely on any single day.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1491 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Manor grooms work around carriage horses all the time and know how to keep clear of their hind legs, so this is very unlikely on any single day."
+    }
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely: in county families, a hunting fall seldom leaves a man bad enough to stay in bed through a relative's wedding.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.218 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely: in county families, a hunting fall seldom leaves a man bad enough to stay in bed through a relative's wedding."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'should it not' halves treat 'not in bed with a sprain' as meaning the cousin had sound legs, which the claim does not say."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Whitmere village doctor was away attending the county assizes at the time of the wedding.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Village doctors were often called to the assizes to give evidence on deaths and injuries, though many sittings went ahead without them, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4605 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Village doctors were often called to the assizes to give evidence on deaths and injuries, though many sittings went ahead without them, so this is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. In a manor crowded with wedding guests, rooms by a back stair went to family members about as often as to anyone else, which leaves this as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.525 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "In a manor crowded with wedding guests, rooms by a back stair went to family members about as often as to anyone else, which leaves this as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The linen-book record putting the cousin in a front-wing room reads a step stronger against n12 than its number."
+     },
+     {
+      "id": "I17",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The lodging link assumes, without support, that every other room had no hidden stair beside it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely, since housemaids at a country manor laid fires in the grates of most bedchambers as part of their ordinary daily work.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6763 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely, since housemaids at a country manor laid fires in the grates of most bedchambers as part of their ordinary daily work."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The coal porter's report of ashes coming down from the room nearly proves the fire, but the answer key gives it only a moderate push."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The gate claim says maids could not see who was lodged where, but its own text says they were given room-by-room orders, which defeats the reason the fire link is supposed to weaken."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Sweeps at large country houses commonly kept a note of which rooms were in use, while maids simply took orders room by room, so this is probable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7166 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Sweeps at large country houses commonly kept a note of which rooms were in use, while maids simply took orders room by room, so this is probable."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The gate claim says maids could not see who was lodged where, but its own text says they were given room-by-room orders, which defeats the reason the fire link is supposed to weaken."
+     },
+     {
+      "id": "I18",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The fire-office link assumes, without saying why, that the chimney record lists which bedrooms are in use."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The county fire office's policy on Whitmere manor required a sweep appointed by the fire office to keep the record of the manor's chimneys.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Fire offices of this period usually let a householder hire any local sweep and seldom named one themselves, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2897 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Fire offices of this period usually let a householder hire any local sweep and seldom named one themselves, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The fire-office link assumes, without saying why, that the chimney record lists which bedrooms are in use."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Whitmere manor steward served under a fidelity bond issued by a London guarantee society.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some estates of the period insured their stewards' honesty with a guarantee society, while many still relied on private sureties from friends, so this stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4073 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some estates of the period insured their stewards' honesty with a guarantee society, while many still relied on private sureties from friends, so this stands at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The link from n16 to n19 says an unbonded steward answers to nobody, but n16's report shows he is held to account by two private sureties instead."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The steward who served Whitmere manor before the present one had absconded with a quarter's rents.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Stewards who ran off with collected rents turned up now and then on county estates, but most served honestly, which makes this unlikely, though not rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3693 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Stewards who ran off with collected rents turned up now and then on county estates, but most served honestly, which makes this unlikely, though not rare."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on the runaway steward says he was caught, which hints that the money came back and so bears on the second rent demand by itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Whitmere estate called on its tenants to pay a quarter's rents a second time.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. County estates were divided on making tenants pay a quarter over again: some landlords pressed hard, others feared losing tenants, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5845 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "County estates were divided on making tenants pay a quarter over again: some landlords pressed hard, others feared losing tenants, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on the runaway steward says he was caught, which hints that the money came back and so bears on the second rent demand by itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Country manor stewards kept the strong-room key on their person about as often as they left it on a hook in their office, giving this a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5443 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Country manor stewards kept the strong-room key on their person about as often as they left it on a hook in their office, giving this a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The link from n16 to n19 says an unbonded steward answers to nobody, but n16's report shows he is held to account by two private sureties instead."
+     },
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The key link to n0 only works if the purse was in the strong room, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "A county-town attorney's bill book charges the county town card club's proprietor for instructions to sue the bride's cousin for a debt, plus county court office fees paid.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The county-town livery stable keeper's keeping book moves the bride's cousin's hunter mare from his account to that of the county town card club's proprietor, with the cousin's unpaid keep cleared.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The bridegroom's family attorney's draft marriage articles add a clause requiring the bride's family to declare, and answer for, an outstanding engagement given by one of her kin.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "A hired jockey's riding-fee book charges the bride's cousin for a riding fee and for silks in his own colours for one heat at the county-town races.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The county-town woollen draper's sales book sells a length of blue superfine cloth to a county-town tailor, marked as for the bride's brother's wedding coat.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The county stamp distributor's duty ledger charges stamp duty, dated ahead of the wedding, on a collector's bond naming the bride's cousin as land-tax collector and his uncle as signing obligor.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The settlement trustees' sealed counterpart of the grandmother's marriage settlement grants the bride's cousin's reversionary share absolutely, with no condition of forfeiture of any kind attached to it.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Whitmere manor lodge-keeper's gate book enters the Whitmere bonesetter's gig let in at the lodge gates between the wedding carriages coming in and their going out.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Whitmere manor head coachman's stable book shows a carriage horse hobbled and moved to a single stall on the wedding day, with one groom's work handed to a stable boy.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Whitmere manor cook's tray book lists breakfast, dinner and supper on the wedding day carried upstairs to the bride's cousin, each with a basin of cold compresses for his foot.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The assize court witness book lists the Whitmere village doctor among the medical witnesses bound over to attend the county assizes sitting held at the time of the wedding.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Whitmere manor housekeeper's linen book, made up before guests arrived, sends the bride's cousin's sheets to a front-wing room, not the bedchamber at the head of the back stair.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Whitmere manor coal porter's scuttle book enters a full coal scuttle and a bundle of kindling carried up to the bedchamber at the head of the back stair, and a pan of ashes later brought down from it.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Whitmere manor servants' wages book docks one of the housemaids' pay with the note \"for looking into the Whitmere manor chimney sweep's list of occupied bedchambers without leave\".",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Whitmere estate land agent's cash book pays a sweep's fees marked \"nominated by the county fire office\", each payment entered beside a chimney return forwarded to that office.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "2.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Whitmere estate solicitor's copy of the steward's articles of service secures his honesty by a private bond from two local sureties, and states that no other bond is taken.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The county gaol keeper's committal register enters the former Whitmere manor steward as taken at a seaport and committed for embezzling a quarter's rents from Whitmere manor.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "Tenant farmer Josiah Penhallow's rent receipt book holds two receipts from the Whitmere estate for the same quarter's rent on his holding.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The hired confectioner's head waiter's service notes record that whenever wedding plate was fetched from the strong room, the steward unhooked the key from his watch chain, unlocked, and hooked it back.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "3"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n6",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, an uncle who has pledged his own name and money to the county treasurer for the cousin's honest conduct puts family credit at risk on any theft, a moderate check on the cousin taking the purse. Should it not, with no uncle's name pledged to the treasurer on his behalf, the cousin has one less family tie holding him back, which moderately eases his way toward taking the purse.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise, multiplied by 2.1836; should it turn out false, they would fall, multiplied by 0.458.",
+     "template": "Taking “Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, an uncle who has pledged his own name and money to the county treasurer for the cousin's honest conduct puts family credit at risk on any theft, a moderate check on the cousin taking the purse. Should it not, with no uncle's name pledged to the treasurer on his behalf, the cousin has one less family tie holding him back, which moderately eases his way toward taking the purse."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The uncle's surety covers the cousin's handling of tax money, so its claimed check on stealing a wedding purse is a stretch."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a man whose future inheritance would be lost on a felony conviction has a great deal at stake in any theft, a moderate check on his taking the purse. Should it not, a reversion safe whatever he does leaves a theft costing him only the risk of prison, which moderately loosens his restraint about reaching for the purse.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise, multiplied by 2.1345; should it turn out false, they would fall, multiplied by 0.4685.",
+     "template": "Taking “The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a man whose future inheritance would be lost on a felony conviction has a great deal at stake in any theft, a moderate check on his taking the purse. Should it not, a reversion safe whatever he does leaves a theft costing him only the risk of prison, which moderately loosens his restraint about reaching for the purse."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a man laid up in bed with a sprained ankle has little chance to move around the house unseen and reach the purse, a considerable check on his taking it. Should it not, a cousin moving freely about the manor on sound legs could get near the purse during the bustle, a substantial opening for him to take it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise, multiplied by 3.5441; should it turn out false, they would fall, multiplied by 0.2822.",
+     "template": "Taking “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a man laid up in bed with a sprained ankle has little chance to move around the house unseen and reach the purse, a considerable check on his taking it. Should it not, a cousin moving freely about the manor on sound legs could get near the purse during the bustle, a substantial opening for him to take it."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'should it not' halves treat 'not in bed with a sprain' as meaning the cousin had sound legs, which the claim does not say."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would fall by a weak factor; should it turn out false, they would rise by a weak factor. Should the cause hold, a bedchamber at the head of the back stair has the servants' hidden route beside it, so a purse could be carried off or put away there unseen, a mild opening for the cousin taking it. Should it not, a bedchamber off the main gallery has no servants' stair beside it, so anything carried into it passes in view of guests and family, a weak check on the cousin taking the purse.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would fall, multiplied by 0.4733; should it turn out false, they would rise, multiplied by 2.1127.",
+     "template": "Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would fall by a weak factor; should it turn out false, they would rise by a weak factor.",
+     "fuzzy": "Should the cause hold, a bedchamber at the head of the back stair has the servants' hidden route beside it, so a purse could be carried off or put away there unseen, a mild opening for the cousin taking it. Should it not, a bedchamber off the main gallery has no servants' stair beside it, so anything carried into it passes in view of guests and family, a weak check on the cousin taking the purse."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The lodging link assumes, without support, that every other room had no hidden stair beside it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a strong-room key kept on the steward's own watch chain all through the wedding makes it hard for a house guest to open that room, a moderate check on the cousin taking the dowry purse. Should it not, a strong-room key out of the steward's keeping for part of the wedding could be picked up by a guest passing through, moderately widening the cousin's chance to take the dowry purse.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise, multiplied by 2.2681; should it turn out false, they would fall, multiplied by 0.4409.",
+     "template": "Taking “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding”: should it turn out true, the odds of “The Whitmere dowry purse was not taken by the bride's cousin” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a strong-room key kept on the steward's own watch chain all through the wedding makes it hard for a house guest to open that room, a moderate check on the cousin taking the dowry purse. Should it not, a strong-room key out of the steward's keeping for part of the wedding could be picked up by a guest passing through, moderately widening the cousin's chance to take the dowry purse."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The key link to n0 only works if the purse was in the strong room, which the case never says."
+     },
+     {
+      "id": "I7",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n19 -> n0 needs a fact neither claim states: The dowry purse was kept in the strong room during the wedding."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Whitmere dowry purse was not taken by the bride's cousin”: should it turn out true, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cousin who came away without the dowry coins has no fresh money to clear his card debts, so the proprietor is moderately more inclined to go to law. Should it not, a cousin holding the purse's coins can quiet the club with a cash payment, which moderately lessens the proprietor's push toward a court writ.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Whitmere dowry purse was not taken by the bride's cousin”: should it turn out true, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” would rise, multiplied by 2.8956; should it turn out false, they would fall, multiplied by 0.3454.",
+     "template": "Taking “The Whitmere dowry purse was not taken by the bride's cousin”: should it turn out true, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cousin who came away without the dowry coins has no fresh money to clear his card debts, so the proprietor is moderately more inclined to go to law. Should it not, a cousin holding the purse's coins can quiet the club with a cash payment, which moderately lessens the proprietor's push toward a court writ."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables”: should it turn out true, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a proprietor already holding a good hunter mare against the losses has his claim met in kind, which considerably cools any wish to sue. Should it not, with no mare handed over, the losses sit unpaid on the club's books, and a proprietor chasing them substantially tends to turn to the county court.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables”: should it turn out true, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” would fall, multiplied by 0.2305; should it turn out false, they would rise, multiplied by 4.3375.",
+     "template": "Taking “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables”: should it turn out true, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a proprietor already holding a good hunter mare against the losses has his claim met in kind, which considerably cools any wish to sue. Should it not, with no mare handed over, the losses sit unpaid on the club's books, and a proprietor chasing them substantially tends to turn to the county court."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Whitmere dowry purse was not taken by the bride's cousin”: should it turn out true, the odds of “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a debtor left without the dowry coins still has the card club pressing him, and handing over his most valuable horse becomes a considerably likelier way to settle. Should it not, a cousin holding the purse's money can pay the club in coin and keep his horse, which substantially reduces any need to give up the mare.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Whitmere dowry purse was not taken by the bride's cousin”: should it turn out true, the odds of “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” would rise, multiplied by 4.5717; should it turn out false, they would fall, multiplied by 0.2187.",
+     "template": "Taking “The Whitmere dowry purse was not taken by the bride's cousin”: should it turn out true, the odds of “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a debtor left without the dowry coins still has the card club pressing him, and handing over his most valuable horse becomes a considerably likelier way to settle. Should it not, a cousin holding the purse's money can pay the club in coin and keep his horse, which substantially reduces any need to give up the mare."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it. The cousin's making over his hunter mare to the card club proprietor against his table losses on its own guarantees that the bride's kin stood bound under a pledge.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "The cousin's making over his hunter mare to the card club proprietor against his table losses on its own guarantees that the bride's kin stood bound under a pledge."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "Two of the four parts of n3 are not really pledges or outstanding obligations, so the whole's wording fits them poorly."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“The bride's brother gave his tailor in the county town a note of hand to pay for his wedding clothes” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it. The brother's note of hand to his county town tailor for his wedding clothes on its own guarantees that the bride's kin stood bound under a pledge.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The bride's brother gave his tailor in the county town a note of hand to pay for his wedding clothes” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The bride's brother gave his tailor in the county town a note of hand to pay for his wedding clothes” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "The brother's note of hand to his county town tailor for his wedding clothes on its own guarantees that the bride's kin stood bound under a pledge."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it. The uncle's surety to the county treasurer for the cousin's land-tax collector appointment on its own guarantees that the bride's kin stood bound under a pledge.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "The uncle's surety to the county treasurer for the cousin's land-tax collector appointment on its own guarantees that the bride's kin stood bound under a pledge."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n3",
+   "kind": "constitutive",
+   "description": "“The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it. The cousin's holding his reversion under his grandmother's settlement, forfeit on any felony conviction, on its own guarantees that the bride's kin stood bound under a pledge.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony” is sufficient for “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "The cousin's holding his reversion under his grandmother's settlement, forfeit on any felony conviction, on its own guarantees that the bride's kin stood bound under a pledge."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "Two of the four parts of n3 are not really pledges or outstanding obligations, so the whole's wording fits them poorly."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables”: should it turn out true, the odds of “The bride's cousin entered a horse of his own at the county-town races” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a man who has handed his hunter mare to the club proprietor no longer has his best mount to run, which considerably cuts his chances of entering a horse of his own. Should it not, a cousin who still keeps his hunter mare in his own stable has a horse ready to run under his name, a substantial lift toward entering her at the races.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables”: should it turn out true, the odds of “The bride's cousin entered a horse of his own at the county-town races” would fall, multiplied by 0.2736; should it turn out false, they would rise, multiplied by 3.6553.",
+     "template": "Taking “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables”: should it turn out true, the odds of “The bride's cousin entered a horse of his own at the county-town races” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a man who has handed his hunter mare to the club proprietor no longer has his best mount to run, which considerably cuts his chances of entering a horse of his own. Should it not, a cousin who still keeps his hunter mare in his own stable has a horse ready to run under his name, a substantial lift toward entering her at the races."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "One text says few gentlemen had a horse fit to race, while the link assumes the cousin's hunter mare was ready to run."
+     },
+     {
+      "id": "I16",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The link treats keeping a hunting mare as a strong reason to enter a race, though the case itself says racing needs a horse specially fit for it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “A carriage horse kicked one of the Whitmere manor grooms in the stable yard on the wedding day”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a groom hurt by a kicking horse in the stable yard needs his bones looked at, a moderate push toward calling the bonesetter to the manor. Should it not, with no groom hurt in the yard, the household has one less injured servant to call help for, moderately lessening the call for a bonesetter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A carriage horse kicked one of the Whitmere manor grooms in the stable yard on the wedding day”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise, multiplied by 2.5518; should it turn out false, they would fall, multiplied by 0.3919.",
+     "template": "Taking “A carriage horse kicked one of the Whitmere manor grooms in the stable yard on the wedding day”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a groom hurt by a kicking horse in the stable yard needs his bones looked at, a moderate push toward calling the bonesetter to the manor. Should it not, with no groom hurt in the yard, the household has one less injured servant to call help for, moderately lessening the call for a bonesetter."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a guest laid up with a sprained ankle from a hunting fall is the usual sort of case a household calls a bonesetter for, a moderate push toward sending for him. Should it not, if the cousin's ankle was not sprained, the house has one less injury to treat, and that moderately weakens any reason to call the bonesetter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise, multiplied by 3.197; should it turn out false, they would fall, multiplied by 0.3128.",
+     "template": "Taking “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a guest laid up with a sprained ankle from a hunting fall is the usual sort of case a household calls a bonesetter for, a moderate push toward sending for him. Should it not, if the cousin's ankle was not sprained, the house has one less injury to treat, and that moderately weakens any reason to call the bonesetter."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'should it not' halves treat 'not in bed with a sprain' as meaning the cousin had sound legs, which the claim does not say."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The Whitmere village doctor was away attending the county assizes at the time of the wedding”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with the village doctor away at the assizes, the bonesetter is the healer left in Whitmere for the manor to call on during the wedding, considerably raising the chance he is sent for. Should it not, a doctor at home in the village is the man a manor household usually sends for first, which substantially cuts the chance the bonesetter is summoned during the wedding.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Whitmere village doctor was away attending the county assizes at the time of the wedding”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise, multiplied by 3.6476; should it turn out false, they would fall, multiplied by 0.2742.",
+     "template": "Taking “The Whitmere village doctor was away attending the county assizes at the time of the wedding”: should it turn out true, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with the village doctor away at the assizes, the bonesetter is the healer left in Whitmere for the manor to call on during the wedding, considerably raising the chance he is sent for. Should it not, a doctor at home in the village is the man a manor household usually sends for first, which substantially cuts the chance the bonesetter is summoned during the wedding."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a guest lodged in that room means the maids carry coal up the back stair to warm it for him, a moderate push toward a fire in its grate. Should it not, with the cousin lodged elsewhere, the back-stair room may stand unused and unwarmed, which moderately lessens the chance a fire is laid there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” would rise, multiplied by 2.7577; should it turn out false, they would fall, multiplied by 0.3626.",
+     "template": "Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a guest lodged in that room means the maids carry coal up the back stair to warm it for him, a moderate push toward a fire in its grate. Should it not, with the cousin lodged elsewhere, the back-stair room may stand unused and unwarmed, which moderately lessens the chance a fire is laid there."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n13",
+   "kind": "causal",
+   "description": "While “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” holds, the link is weakened. Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” holds, should “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair” hold, the housemaids lay grates without seeing the sweep's list of occupied rooms, so his lodging there raises the odds of a fire in that grate only slightly. Should it not, the maids, not shown which rooms stand occupied, may lay that grate whether or not anyone sleeps there, so the odds of a fire there fall only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” holds, the link is weakened. Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” would rise, multiplied by 1.217; should it turn out false, they would fall, multiplied by 0.8217.",
+     "template": "While “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” holds, the link is weakened. Taking “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair”: should it turn out true, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” holds, should “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair” hold, the housemaids lay grates without seeing the sweep's list of occupied rooms, so his lodging there raises the odds of a fire in that grate only slightly. Should it not, the maids, not shown which rooms stand occupied, may lay that grate whether or not anyone sleeps there, so the odds of a fire there fall only slightly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The gate claim says maids could not see who was lodged where, but its own text says they were given room-by-room orders, which defeats the reason the fire link is supposed to weaken."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The county fire office's policy on Whitmere manor required a sweep appointed by the fire office to keep the record of the manor's chimneys”: should it turn out true, the odds of “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the fire office's appointed sweep keeps its chimney record, noting occupied bedchambers, in his own hands away from the maids, a moderate push toward that list going unseen by them. Should it not, with no fire-office sweep appointed, the manor's sweep has less call to keep a list of occupied rooms for the chimneys, moderately lessening the chance he held one hidden from the housemaids.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The county fire office's policy on Whitmere manor required a sweep appointed by the fire office to keep the record of the manor's chimneys”: should it turn out true, the odds of “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” would rise, multiplied by 2.7382; should it turn out false, they would fall, multiplied by 0.3652.",
+     "template": "Taking “The county fire office's policy on Whitmere manor required a sweep appointed by the fire office to keep the record of the manor's chimneys”: should it turn out true, the odds of “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the fire office's appointed sweep keeps its chimney record, noting occupied bedchambers, in his own hands away from the maids, a moderate push toward that list going unseen by them. Should it not, with no fire-office sweep appointed, the manor's sweep has less call to keep a list of occupied rooms for the chimneys, moderately lessening the chance he held one hidden from the housemaids."
+    },
+    "issues": [
+     {
+      "id": "I18",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The fire-office link assumes, without saying why, that the chimney record lists which bedrooms are in use."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The steward who served Whitmere manor before the present one had absconded with a quarter's rents”: should it turn out true, the odds of “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, an estate that has already lost a quarter's rents to a runaway steward tends to insure itself by bonding the next one, a moderate push toward the bond. Should it not, a predecessor who left with his accounts square gives the estate little cause to pay for a guarantee, which moderately lowers the chance the present steward was bonded.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The steward who served Whitmere manor before the present one had absconded with a quarter's rents”: should it turn out true, the odds of “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society” would rise, multiplied by 2.2439; should it turn out false, they would fall, multiplied by 0.4456.",
+     "template": "Taking “The steward who served Whitmere manor before the present one had absconded with a quarter's rents”: should it turn out true, the odds of “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, an estate that has already lost a quarter's rents to a runaway steward tends to insure itself by bonding the next one, a moderate push toward the bond. Should it not, a predecessor who left with his accounts square gives the estate little cause to pay for a guarantee, which moderately lowers the chance the present steward was bonded."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The steward who served Whitmere manor before the present one had absconded with a quarter's rents”: should it turn out true, the odds of “The Whitmere estate called on its tenants to pay a quarter's rents a second time” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, rents carried off by a runaway steward never reach the estate's books, and an estate short a quarter considerably tends to demand it again from tenants. Should it not, a former steward who handed over every quarter he collected leaves the estate nothing missing to recover, which substantially lowers the chance of a second demand.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The steward who served Whitmere manor before the present one had absconded with a quarter's rents”: should it turn out true, the odds of “The Whitmere estate called on its tenants to pay a quarter's rents a second time” would rise, multiplied by 4.3752; should it turn out false, they would fall, multiplied by 0.2286.",
+     "template": "Taking “The steward who served Whitmere manor before the present one had absconded with a quarter's rents”: should it turn out true, the odds of “The Whitmere estate called on its tenants to pay a quarter's rents a second time” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, rents carried off by a runaway steward never reach the estate's books, and an estate short a quarter considerably tends to demand it again from tenants. Should it not, a former steward who handed over every quarter he collected leaves the estate nothing missing to recover, which substantially lowers the chance of a second demand."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society”: should it turn out true, the odds of “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a guarantee society holding him answerable for any loss leads a bonded steward to keep the strong-room key on his own person, a mild push toward the watch chain. Should it not, a steward serving on his own word, with no society to answer to, is more likely to leave the key on an office hook, which weakly lowers the chance it stayed on his chain.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society”: should it turn out true, the odds of “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding” would rise, multiplied by 2.0898; should it turn out false, they would fall, multiplied by 0.4785.",
+     "template": "Taking “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society”: should it turn out true, the odds of “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a guarantee society holding him answerable for any loss leads a bonded steward to keep the strong-room key on his own person, a mild push toward the watch chain. Should it not, a steward serving on his own word, with no society to answer to, is more likely to leave the key on an office hook, which weakly lowers the chance it stayed on his chain."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The link from n16 to n19 says an unbonded steward answers to nobody, but n16's report shows he is held to account by two private sureties instead."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” rise by a powerful factor. Given this, an attorney's own charges for court fees in a suit against the cousin raise the claim's odds steeply, though fees might be paid before process actually goes out.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” rise, multiplied by 5.1192.",
+     "template": "Given the report on file, the odds of “The proprietor of the county town card club had a writ for debt issued against the bride's cousin in the county court” rise by a powerful factor.",
+     "fuzzy": "Given this, an attorney's own charges for court fees in a suit against the cousin raise the claim's odds steeply, though fees might be paid before process actually goes out."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "With its own claim settled, true or false, the observation still bears on claim n2"
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” rise by a substantial factor. Given this, a careful keeper's entry handing the mare to the club proprietor raises the claim's odds substantially, though a plain sale or gift could also produce such a transfer.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” rise, multiplied by 3.6807.",
+     "template": "Given the report on file, the odds of “The bride's cousin made over his hunter mare to the proprietor of the county town card club against his losses at the tables” rise by a substantial factor.",
+     "fuzzy": "Given this, a careful keeper's entry handing the mare to the club proprietor raises the claim's odds substantially, though a plain sale or gift could also produce such a transfer."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note” rise by a powerful factor. Given this, an attorney seldom drafts such a clause unless he has learned of a real binding engagement among the bride's kin, so the claim's odds rise powerfully, though caution over rumour could also explain it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note” rise, multiplied by 5.0877.",
+     "template": "Given the report on file, the odds of “The bride's kin stood bound under one of four pledges: the cousin's mare to his club, his uncle's tax-office surety, his felony-forfeit reversion, or the brother's tailor's note” rise by a powerful factor.",
+     "fuzzy": "Given this, an attorney seldom drafts such a clause unless he has learned of a real binding engagement among the bride's kin, so the claim's odds rise powerfully, though caution over rumour could also explain it."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "claim_meaning",
+      "status": "disputed",
+      "summary": "Two of the four parts of n3 are not really pledges or outstanding obligations, so the whole's wording fits them poorly."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bride's cousin entered a horse of his own at the county-town races” rise by a substantial factor. Given this, owners usually paid the rider and colours, though a man could pay them for a friend's runner, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bride's cousin entered a horse of his own at the county-town races” rise, multiplied by 4.1352.",
+     "template": "Given the report on file, the odds of “The bride's cousin entered a horse of his own at the county-town races” rise by a substantial factor.",
+     "fuzzy": "Given this, owners usually paid the rider and colours, though a man could pay them for a friend's runner, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bride's brother gave his tailor in the county town a note of hand to pay for his wedding clothes” rise by a faint factor. Given this, the entry shows only that the tailor was making clothes for the brother, not how they were paid for, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bride's brother gave his tailor in the county town a note of hand to pay for his wedding clothes” rise, multiplied by 1.3355.",
+     "template": "Given the report on file, the odds of “The bride's brother gave his tailor in the county town a note of hand to pay for his wedding clothes” rise by a faint factor.",
+     "fuzzy": "Given this, the entry shows only that the tailor was making clothes for the brother, not how they were paid for, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector” rise by a dramatic factor. Given this, a stamp office books such duty only when a bond is actually drawn and signed, so the claim's odds rise very strongly, with little else likely to produce that entry.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector” rise, multiplied by 15.1323.",
+     "template": "Given the report on file, the odds of “Before the wedding, the bride's cousin's uncle stood surety to the county treasurer for the cousin's appointment as a land-tax collector” rise by a dramatic factor.",
+     "fuzzy": "Given this, a stamp office books such duty only when a bond is actually drawn and signed, so the claim's odds rise very strongly, with little else likely to produce that entry."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several legal terms of the period are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony” fall by a overwhelming factor. Given this, a sealed trustees' counterpart is the governing text of the settlement and is very hard to misread, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony” fall, multiplied by 0.0462.",
+     "template": "Given the report on file, the odds of “The bride's cousin held his reversion under his grandmother's marriage settlement subject to a clause forfeiting it on any conviction for felony” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sealed trustees' counterpart is the governing text of the settlement and is very hard to misread, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” rise by a substantial factor. Given this, the lodge log is fairly dependable about who passed the gates, but the bonesetter might have called on some errand of his own unasked, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” rise, multiplied by 4.1043.",
+     "template": "Given the report on file, the odds of “The Whitmere bonesetter was sent for and came to the manor while the wedding was under way” rise by a substantial factor.",
+     "fuzzy": "Given this, the lodge log is fairly dependable about who passed the gates, but the bonesetter might have called on some errand of his own unasked, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A carriage horse kicked one of the Whitmere manor grooms in the stable yard on the wedding day” rise by a moderate factor. Given this, the claim's odds rise moderately, since a hobbled horse and a groom taken off work fit a kick, though a fretful horse or a sick groom could also explain both entries.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A carriage horse kicked one of the Whitmere manor grooms in the stable yard on the wedding day” rise, multiplied by 3.1748.",
+     "template": "Given the report on file, the odds of “A carriage horse kicked one of the Whitmere manor grooms in the stable yard on the wedding day” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately, since a hobbled horse and a groom taken off work fit a kick, though a fretful horse or a sick groom could also explain both entries."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall” rise by a dramatic factor. Given this, a kitchen book kept for its own accounts, showing every meal sent up with compresses for a foot, fits a man laid up by an injured ankle, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall” rise, multiplied by 11.492.",
+     "template": "Given the report on file, the odds of “The bride's cousin spent the wedding day in bed with an ankle he had sprained in a hunting fall” rise by a dramatic factor.",
+     "fuzzy": "Given this, a kitchen book kept for its own accounts, showing every meal sent up with compresses for a foot, fits a man laid up by an injured ankle, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Whitmere village doctor was away attending the county assizes at the time of the wedding” rise by a substantial factor. Given this, being bound over usually brings a witness to court, though bound witnesses were sometimes excused or sent home uncalled, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Whitmere village doctor was away attending the county assizes at the time of the wedding” rise, multiplied by 4.0056.",
+     "template": "Given the report on file, the odds of “The Whitmere village doctor was away attending the county assizes at the time of the wedding” rise by a substantial factor.",
+     "fuzzy": "Given this, being bound over usually brings a witness to court, though bound witnesses were sometimes excused or sent home uncalled, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair” fall by a weak factor. Given this, the linen book shows the first allotment made before arrival, and guests are often moved to other rooms afterwards, so the claim's odds fall weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair” fall, multiplied by 0.54.",
+     "template": "Given the report on file, the odds of “The bride's cousin was lodged in the bedchamber at the head of the Whitmere manor's back stair” fall by a weak factor.",
+     "fuzzy": "Given this, the linen book shows the first allotment made before arrival, and guests are often moved to other rooms afterwards, so the claim's odds fall weakly."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The linen-book record putting the cousin in a front-wing room reads a step stronger against n12 than its number."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” rise by a moderate factor. Given this, coals and kindling going up and ashes coming down fit a fire set in that room, though a porter may stock coals that sit unused, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” rise, multiplied by 2.7794.",
+     "template": "Given the report on file, the odds of “A fire was laid in the grate of the bedchamber at the head of the Whitmere manor's back stair” rise by a moderate factor.",
+     "fuzzy": "Given this, coals and kindling going up and ashes coming down fit a fire set in that room, though a porter may stock coals that sit unused, so the claim's odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The coal porter's report of ashes coming down from the room nearly proves the fire, but the answer key gives it only a moderate push."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” rise by a powerful factor. Given this, a fine for looking into that list would hardly be entered unless the sweep kept it and the housemaids were barred from it, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” rise, multiplied by 5.508.",
+     "template": "Given the report on file, the odds of “The Whitmere manor's chimney sweep held the list of occupied bedchambers, which the housemaids laying the grates were never shown” rise by a powerful factor.",
+     "fuzzy": "Given this, a fine for looking into that list would hardly be entered unless the sweep kept it and the housemaids were barred from it, so the claim's odds rise powerfully."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The gate claim says maids could not see who was lodged where, but its own text says they were given room-by-room orders, which defeats the reason the fire link is supposed to weaken."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The county fire office's policy on Whitmere manor required a sweep appointed by the fire office to keep the record of the manor's chimneys” rise by a moderate factor. Given this, the claim's odds rise moderately, since fees for a sweep nominated by the fire office fit the policy's terms, though the estate could have taken the office's nominee by choice.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The county fire office's policy on Whitmere manor required a sweep appointed by the fire office to keep the record of the manor's chimneys” rise, multiplied by 2.8343.",
+     "template": "Given the report on file, the odds of “The county fire office's policy on Whitmere manor required a sweep appointed by the fire office to keep the record of the manor's chimneys” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately, since fees for a sweep nominated by the fire office fit the policy's terms, though the estate could have taken the office's nominee by choice."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society” fall by a overwhelming factor. Given this, the solicitor who drew up and holds the steward's terms sets out a private bond and excludes any other, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society” fall, multiplied by 0.0242.",
+     "template": "Given the report on file, the odds of “The Whitmere manor steward served under a fidelity bond issued by a London guarantee society” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the solicitor who drew up and holds the steward's terms sets out a private bond and excludes any other, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The link from n16 to n19 says an unbonded steward answers to nobody, but n16's report shows he is held to account by two private sureties instead."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The steward who served Whitmere manor before the present one had absconded with a quarter's rents” rise by a overwhelming factor. Given this, a magistrate's committal of the former steward on that charge, taken while leaving the country, raises the claim's odds overwhelmingly, since little else would produce such an entry.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The steward who served Whitmere manor before the present one had absconded with a quarter's rents” rise, multiplied by 23.1837.",
+     "template": "Given the report on file, the odds of “The steward who served Whitmere manor before the present one had absconded with a quarter's rents” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a magistrate's committal of the former steward on that charge, taken while leaving the country, raises the claim's odds overwhelmingly, since little else would produce such an entry."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on the runaway steward says he was caught, which hints that the money came back and so bears on the second rent demand by itself."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Whitmere estate called on its tenants to pay a quarter's rents a second time” rise by a weak factor. Given this, one tenant paying the same quarter twice fits an estate demand for a second payment, but his own error or a muddled arrear could explain it, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Whitmere estate called on its tenants to pay a quarter's rents a second time” rise, multiplied by 1.9864.",
+     "template": "Given the report on file, the odds of “The Whitmere estate called on its tenants to pay a quarter's rents a second time” rise by a weak factor.",
+     "fuzzy": "Given this, one tenant paying the same quarter twice fits an estate demand for a second payment, but his own error or a muddled arrear could explain it, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on the runaway steward says he was caught, which hints that the money came back and so bears on the second rent demand by itself."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding” rise by a powerful factor. Given this, an outside waiter with no stake in the house, noting the same routine at every opening, raises the claim's odds powerfully, though the hours between openings go unrecorded.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding” rise, multiplied by 5.2489.",
+     "template": "Given the report on file, the odds of “The Whitmere manor steward wore the strong-room key on his own watch chain throughout the wedding” rise by a powerful factor.",
+     "fuzzy": "Given this, an outside waiter with no stake in the house, noting the same routine at every opening, raises the claim's odds powerfully, though the hours between openings go unrecorded."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6",
+     "n7",
+     "n10",
+     "n12",
+     "n19"
+    ],
+    "baseline": 0.04242681764114637,
+    "weights": {
+     "n6": 2.2534369983788456,
+     "n7": 2.1877292758484783,
+     "n10": 3.6508685019187546,
+     "n12": -2.158184812824901,
+     "n19": 2.3629766341843608
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n2"
+    ],
+    "baseline": 0.47975793630239083,
+    "weights": {
+     "n0": 3.067700489165464,
+     "n2": -4.233728318620827
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.42208625624956697,
+    "weights": {
+     "n0": 4.385480139142292
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n2"
+     },
+     {
+      "node": "n5"
+     },
+     {
+      "node": "n6"
+     },
+     {
+      "node": "n7"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.4023359038025549,
+    "weights": {
+     "n2": -3.73997003907129
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8123859998667194,
+     0.18761400013328058
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.503077193823711,
+     0.49692280617628903
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7819724860215655,
+     0.21802751397843442
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n9",
+     "n10",
+     "n11"
+    ],
+    "baseline": 0.471639100654799,
+    "weights": {
+     "n9": 2.703078859631736,
+     "n10": 3.353430671507324,
+     "n11": 3.733870418138774
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8508952691949041,
+     0.14910473080509593
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7819685840898423,
+     0.21803141591015776
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5394583932857414,
+     0.4605416067142586
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.47497578169448273,
+     0.5250242183055173
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12",
+     "n14"
+    ],
+    "baseline": 0.4310122009635232,
+    "weights": {
+     "n12": 2.926911463880119,
+     "n14": 0.0
+    },
+    "gates": [
+     {
+      "source": "n14",
+      "modulates": "n12",
+      "weight_when_gated": 0.5666433713115555
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n15"
+    ],
+    "baseline": 0.48015974474637285,
+    "weights": {
+     "n15": 2.906434878225574
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7103330675259265,
+     0.2896669324740735
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.23448146496832045,
+    "weights": {
+     "n17": 2.3320619353035257
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6306990716317865,
+     0.3693009283682135
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.24329398920694542,
+    "weights": {
+     "n17": 4.258670666206597
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.3636911879837419,
+    "weights": {
+     "n16": 2.126749306122512
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8066121240995973,
+      0.19338787590040277
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9782997658470973,
+      0.021700234152902648
+     ],
+     [
+      0.9201269040086721,
+      0.0798730959913278
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8054129467502449,
+      0.19458705324975506
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9466238853046356,
+      0.05337611469536435
+     ],
+     [
+      0.7792812959417645,
+      0.2207187040582355
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9143403188138189,
+      0.08565968118618102
+     ],
+     [
+      0.885600680190274,
+      0.11439931980972592
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9345768584566779,
+      0.06542314154332207
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.7831833205822051,
+      0.21681667941779492
+     ],
+     [
+      0.9899879723847866,
+      0.010012027615213413
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.7587894123109734,
+      0.2412105876890266
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9585198059732178,
+      0.041480194026782206
+     ],
+     [
+      0.8683072942775684,
+      0.13169270572243164
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9138528593108963,
+      0.08614714068910365
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9341281522468257,
+      0.0658718477531743
+     ],
+     [
+      0.7361405616874517,
+      0.26385943831254827
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.7216788188032979,
+      0.2783211811967022
+     ],
+     [
+      0.8497022191601996,
+      0.15029778083980036
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9000868319415121,
+      0.09991316805848797
+     ],
+     [
+      0.7222996674912233,
+      0.2777003325087767
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.8202625471513195,
+      0.1797374528486805
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.6507112837078679,
+      0.3492887162921321
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.7319630747395913,
+      0.26803692526040873
+     ],
+     [
+      0.9935055185072396,
+      0.0064944814927604564
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9572975663472058,
+      0.04270243365279422
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9054289556729791,
+      0.09457104432702096
+     ],
+     [
+      0.8121455771992607,
+      0.18785442280073933
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8213084337415509,
+      0.17869156625844904
+     ],
+     [
+      0.06206317697193886,
+      0.9379368230280611
+     ]
+    ]
+   }
+  }
+ ]
+}

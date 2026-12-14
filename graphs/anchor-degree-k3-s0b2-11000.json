@@ -1,0 +1,2130 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 11
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "degree",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.3266666666666667,
+    0.3400000000000001
+   ],
+   "target_A": [
+    0.275,
+    0.3625
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "In the long border war between Orlund and the Free Cities, a field court weighs whether courier Mott Greaves carried letters both ways, or was framed by the officer who lost the dispatches.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n18->n17",
+     "n4->n10"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n10",
+      "n5"
+     ],
+     "links": [
+      "n1->n2",
+      "n16->n0",
+      "n16->n17",
+      "n18->n17",
+      "n3->n4",
+      "n3->n5",
+      "n4->n10"
+     ],
+     "reports": [
+      "n10-ve",
+      "n15-ve",
+      "n2-ve",
+      "n5-ve"
+     ],
+     "starting_credences": [
+      "n10",
+      "n5"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The courier Mott Greaves carried letters for both sides in the border war",
+   "description": "This is the question in dispute. The setting: In the long border war between Orlund and the Free Cities, a field court weighs whether courier Mott Greaves carried letters both ways, or was framed by the officer who lost the dispatches. Before anything else is revealed, it is unlikely to be true, but is plausible. Most couriers in this war served one side only, and few ever risked carrying letters for the enemy as well, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: In the long border war between Orlund and the Free Cities, a field court weighs whether courier Mott Greaves carried letters both ways, or was framed by the officer who lost the dispatches. Before anything else is revealed, it has a probability of 0.3333 of being true.",
+     "template": "This is the question in dispute. The setting: In the long border war between Orlund and the Free Cities, a field court weighs whether courier Mott Greaves carried letters both ways, or was framed by the officer who lost the dispatches. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Most couriers in this war served one side only, and few ever risked carrying letters for the enemy as well, so this starts out unlikely."
+    }
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Many riders of Orlund's eastern courier road were sent home from duty sick with fever.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This starts as likely: fevers from bad water and rough lodging were common among couriers on long wartime roads, and sick riders were usually sent home.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6301 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This starts as likely: fevers from bad water and rough lodging were common among couriers on long wartime roads, and sick riders were usually sent home."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links from n3 assume opposite things about whether riders kept stopping in the fever towns."
+     },
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says where the Varrow hospice is, so it is unclear why sick eastern-road riders would end up there."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The sisters of the Varrow hospice opened a second ward set aside for sick courier riders.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Hospices run by sisters in the border country sometimes kept separate wards for one trade or service, but many lacked the beds and alms for this. It stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5705 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Hospices run by sisters in the border country sometimes kept separate wards for one trade or service, but many lacked the beds and alms for this. It stands at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says where the Varrow hospice is, so it is unclear why sick eastern-road riders would end up there."
+     },
+     {
+      "id": "I10",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n1 -> n2 needs a fact neither claim states: The Varrow hospice lies on or near Orlund's eastern courier road, so the riders sent home sick come to it or its sisters hear of them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Camp fever spread through the riverside towns along Orlund's eastern courier road.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Camp fever mostly stayed inside crowded army camps and gaols. Spread through a whole string of towns was much rarer, which leaves this unlikely at the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1735 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Camp fever mostly stayed inside crowded army camps and gaols. Spread through a whole string of towns was much rarer, which leaves this unlikely at the start."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links from n3 assume opposite things about whether riders kept stopping in the fever towns."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     },
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "disputed",
+      "summary": "The claim and its report name the illness in different terms that a lay reader may not connect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely: in a long war, courier services usually had to pay grooms at remote relay posts more than farm work paid to keep them, and this kind of raise was common.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8324 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely: in a long war, courier services usually had to pay grooms at remote relay posts more than farm work paid to keep them, and this kind of raise was common."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Being paid by the hour while held does not explain why couriers would care for their own horses, which is what the gate needs."
+     },
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from groom pay to Greaves taking a hill farm works through a farm labour shortage that is a separate claim."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate text never explains why pay-per-hour couriers would look after their own horses."
+     },
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n4 needs a fact neither claim states: That the provost searches put extra burden or risk on the relay grooms (e.g. grooms handled or were made answerable for the satchels)."
+     },
+     {
+      "id": "I15",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The coin shortage that holds back the courier service's saddle purchase in one branch would plainly also hold back its pay raise for grooms in another branch, and the model has no link between them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Warring sides usually kept their couriers at their own relay posts, away from inns where enemy traders mixed, so this kind of overnight stop is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2688 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Warring sides usually kept their couriers at their own relay posts, away from inns where enemy traders mixed, so this kind of overnight stop is improbable."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links from n3 assume opposite things about whether riders kept stopping in the fever towns."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The apothecaries of Dunmere, a river town on Orlund's eastern courier road, sold out their stock of willow bark.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Small river-town apothecaries kept only modest stocks of common remedies, and in a long war army buyers often cleared their shelves, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6314 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Small river-town apothecaries kept only modest stocks of common remedies, and in a long war army buyers often cleared their shelves, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Crae hill farms went short of hired hands to bring in their harvest.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Going in, this is likely: in a long border war, hill farms routinely lost their young men to the levies, and harvest labour was often the first thing to run short.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7326 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Going in, this is likely: in a long border war, hill farms routinely lost their young men to the levies, and harvest labour was often the first thing to run short."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Provost officers searched the satchel of every courier passing through Orlund's border posts.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This kind of blanket search was unlikely at busy wartime border posts, where provost men mostly checked passes and seals and opened only the odd bag.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.314 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This kind of blanket search was unlikely at busy wartime border posts, where provost men mostly checked passes and seals and opened only the odd bag."
+    }
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Orlund's courier contracts paid each courier for every hour he was held at a border post.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. An even chance: some wartime courier contracts paid riders for delays at posts, but many paid only for the finished route, so this kind of term was far from standard.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4463 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "An even chance: some wartime courier contracts paid riders for delays at posts, but many paid only for the finished route, so this kind of term was far from standard."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Being paid by the hour while held does not explain why couriers would care for their own horses, which is what the gate needs."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate text never explains why pay-per-hour couriers would look after their own horses."
+     },
+     {
+      "id": "I14",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "The starting text for the hourly-pay contract sounds less likely than the even chance it is meant to convey."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Very unlikely: crown hill land was granted sparingly, mostly to officers and old retainers, and a common rider seldom received this kind of holding.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0284 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Very unlikely: crown hill land was granted sparingly, mostly to officers and old retainers, and a common rider seldom received this kind of holding."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from groom pay to Greaves taking a hill farm works through a farm labour shortage that is a separate claim."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n4 -> n10 needs a fact neither claim states: Mott Greaves worked as a groom at a relay station, or was paid at a groom's rate."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Orlund's courier service raised the fee it charged for carrying a letter from the town of Hallam.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Wartime courier services raised letter fees on some routes but kept others fixed by standing order, so this starts at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5303 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Wartime courier services raised letter fees on some routes but kept others fixed by standing order, so this starts at a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     },
+     {
+      "id": "I15",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The coin shortage that holds back the courier service's saddle purchase in one branch would plainly also hold back its pay raise for grooms in another branch, and the model has no link between them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Pay wagons were favourite targets for raiders in this war, but they usually moved under heavy guard. That puts this at an even chance going in.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4344 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Pay wagons were favourite targets for raiders in this war, but they usually moved under heavy guard. That puts this at an even chance going in."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes couriers' wages came from the army pay wagon, which the case never states."
+     },
+     {
+      "id": "I15",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The coin shortage that holds back the courier service's saddle purchase in one branch would plainly also hold back its pay raise for grooms in another branch, and the model has no link between them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Couriers on long border routes often ran up sizeable debts with lenders in the neutral towns they passed through, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6925 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Couriers on long border routes often ran up sizeable debts with lenders in the neutral towns they passed through, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes couriers' wages came from the army pay wagon, which the case never states."
+     },
+     {
+      "id": "I13",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The Vell debt-roll report reads stronger against the debt than its weak number, and the effect sentence leans on reasons the observation does not give."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Wartime courier services mostly mended and reused their old saddles instead of buying whole new stocks, which makes this very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0702 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Wartime courier services mostly mended and reused their old saddles instead of buying whole new stocks, which makes this very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The coin shortage that holds back the courier service's saddle purchase in one branch would plainly also hold back its pay raise for grooms in another branch, and the model has no link between them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Harlow saddlers' workshops took on two new apprentices.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Saddlers' shops in the border towns regularly took on boys to replace journeymen drawn off into the armies, so this is likely from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.617 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Saddlers' shops in the border towns regularly took on boys to replace journeymen drawn off into the armies, so this is likely from the start."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This starts out unlikely: plenty of border families had a relative taken prisoner in the long war, but most families never did.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1801 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This starts out unlikely: plenty of border families had a relative taken prisoner in the long war, but most families never did."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. In a long border war, many older village women gave up their own homes to share a household with kin elsewhere. That makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8091 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "In a long border war, many older village women gave up their own homes to share a household with kin elsewhere. That makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The mill-closing link assumes the mother depended on mill wages, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Ashby spinning mill closed its doors and let all of its spinners go.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Spinning mills in a long border war often shut for want of wool or buyers, yet many stayed open on army cloth orders; this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4853 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Spinning mills in a long border war often shut for want of wool or buyers, yet many stayed open on army cloth orders; this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The mill-closing link assumes the mother depended on mill wages, which the case never states."
+     },
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The weavers' move assumes the Selby mill spins yarn, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Ashby weavers carried their looms downriver to the Selby mill.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is probable, since hand weavers in the river country often moved their looms downstream to the bigger mills that bought cloth for the armies.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7891 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is probable, since hand weavers in the river country often moved their looms downstream to the bigger mills that bought cloth for the armies."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The weavers' move assumes the Selby mill spins yarn, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Orlund courier service's travel-warrant counterfoil book holds dozens of free-passage-home warrants for riders of Orlund's eastern courier road, each countersigned by an army surgeon noting fever.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Varrow joiner's order day-book bills the sisters of the Varrow hospice for a dozen bedsteads and a painted door board reading \"Courier Riders' Ward\".",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Orrin Ford sexton's burial book, kept at that river landing on the eastern road, enters many more burials than in other years, most marked as deaths from a spotted fever with chills.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Orlund exchequer's pay rolls for relay-station grooms, covering every border-post relay station of Orlund's courier service, enter each groom at one unchanged day rate on every roll.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Kell ferrymen's crossing tally enters an Orlund courier's horse carried over at dusk on several crossings, with no rider's name written beside it.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Dunmere apothecaries' guild warden's stock-count roll, taken shop by shop at every count, enters each Dunmere apothecary holding full bins of willow bark at every count.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Crae hills hiring-fair clerk's roll, which pairs each farmer's posted call for reapers with the hands taken on, leaves nearly every Crae hill farm's call with no hand entered against it.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Orlund provost marshal's stores ledger issues provost officers at the border posts satchel-resealing wax and a provost stamp, with each post's wax drawn per courier passing through.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Orlund royal audit chamber's objection register enters a standing objection to Orlund courier contracts, asking the crown to strike a clause it calls open-ended because it is reckoned per hour at border posts.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Orlund crown lands office's Crae hills grant register, which enters every smallholding granted from crown lands in the Crae hills with its holder's name, has no grant to Mott Greaves.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Hallam wool merchants' guild postage account book, which enters every letter its members send from Hallam by Orlund's courier service with the fee paid, shows one unchanged fee throughout.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Brennock frontier garrison quartermaster's issue book lists soldiers' wages handed out in grain and cloth tokens rather than in silver coin.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Vell moneylenders' guild debt roll, where guild members enter every loan above a set sum, has no entry under the name Mott Greaves.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Harlow town gate toll roll, which logs the load and buyer of every cart leaving the town, lists no consignment of saddles for Orlund's courier service.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Harlow ironmonger's sale book lists the Harlow saddlers' workshops buying two learner's leather aprons cut to a youth's size and two sets of beginner's awls.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Orlund army prisoner-exchange clerks' list of men believed held by the Free Cities includes a young private surnamed Greaves, with no gaol or home town entered.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Ashby-to-Pell carrier's waybook enters a clothes chest and a bundle of bedding taken from Ashby to Pell for a Mrs Greaves, with no first name given.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Ashby parish overseers' poor-relief book enters dozens of women applying for bread and fuel, each listed as a spinner formerly employed at the Ashby spinning mill.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Selby mill's loom register, which numbers every loom on its floor with its maker and where it came from, lists each loom as built new by Selby joiners and none from Ashby.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "2"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n5",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, nights spent under one roof with enemy traders give a courier easy, unwatched chances to pass and take letters, a moderate push toward carrying for both sides. Should it not, lodging away from enemy travellers leaves a courier few quiet meetings with the other side, which moderately weakens any chance to carry their letters.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise, multiplied by 2.5837; should it turn out false, they would fall, multiplied by 0.387.",
+     "template": "Taking “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, nights spent under one roof with enemy traders give a courier easy, unwatched chances to pass and take letters, a moderate push toward carrying for both sides. Should it not, lodging away from enemy travellers leaves a courier few quiet meetings with the other side, which moderately weakens any chance to carry their letters."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a courier whose bag is opened at every crossing risks being caught with enemy letters, a moderate check on carrying for both sides. Should it not, satchels that pass the border posts unopened let a courier hide enemy letters among his own, which moderately eases the way to carrying both ways.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would fall, multiplied by 0.4294; should it turn out false, they would rise, multiplied by 2.3289.",
+     "template": "Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a courier whose bag is opened at every crossing risks being caught with enemy letters, a moderate check on carrying for both sides. Should it not, satchels that pass the border posts unopened let a courier hide enemy letters among his own, which moderately eases the way to carrying both ways."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a courier pressed by an unpaid debt has a reason to sell his route to the other side for extra pay, which moderately increases the pull toward carrying letters both ways. Should it not, a courier with no debt hanging over him lacks that pressing need for a second paymaster, which moderately reduces the pull toward working for both sides.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise, multiplied by 2.5149; should it turn out false, they would fall, multiplied by 0.3976.",
+     "template": "Taking “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a courier pressed by an unpaid debt has a reason to sell his route to the other side for extra pay, which moderately increases the pull toward carrying letters both ways. Should it not, a courier with no debt hanging over him lacks that pressing need for a second paymaster, which moderately reduces the pull toward working for both sides."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a captor holding a courier's brother can offer better treatment or release in exchange for letters, which considerably strengthens the pressure to carry for the Free Cities as well. Should it not, with no brother of his held in the Teme gaol, the enemy lacks that hostage to bargain with, which considerably weakens any pull toward carrying letters for both sides.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise, multiplied by 4.3659; should it turn out false, they would fall, multiplied by 0.229.",
+     "template": "Taking “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme”: should it turn out true, the odds of “The courier Mott Greaves carried letters for both sides in the border war” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a captor holding a courier's brother can offer better treatment or release in exchange for letters, which considerably strengthens the pressure to carry for the Free Cities as well. Should it not, with no brother of his held in the Teme gaol, the enemy lacks that hostage to bargain with, which considerably weakens any pull toward carrying letters for both sides."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Many riders of Orlund's eastern courier road were sent home from duty sick with fever” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, riders who stop nightly in fever-struck riverside towns breathe the same air as the sick, so a considerable share are likely to fall ill and be sent home. Should it not, with the riverside towns free of fever, riders on the road meet little contagion along their stops, which makes sick leave among them considerably less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Many riders of Orlund's eastern courier road were sent home from duty sick with fever” would rise, multiplied by 3.8308; should it turn out false, they would fall, multiplied by 0.261.",
+     "template": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Many riders of Orlund's eastern courier road were sent home from duty sick with fever” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, riders who stop nightly in fever-struck riverside towns breathe the same air as the sick, so a considerable share are likely to fall ill and be sent home. Should it not, with the riverside towns free of fever, riders on the road meet little contagion along their stops, which makes sick leave among them considerably less likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links from n3 assume opposite things about whether riders kept stopping in the fever towns."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Many riders of Orlund's eastern courier road were sent home from duty sick with fever”: should it turn out true, the odds of “The sisters of the Varrow hospice opened a second ward set aside for sick courier riders” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, riders sent home sick still need nursing on the way, so more seek beds at a hospice taking in sick travellers, moderately pressing the sisters toward a further ward. Should it not, with the road's riders staying fit for duty, few sick couriers come to the sisters' door, which moderately weakens any call for added ward space.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Many riders of Orlund's eastern courier road were sent home from duty sick with fever”: should it turn out true, the odds of “The sisters of the Varrow hospice opened a second ward set aside for sick courier riders” would rise, multiplied by 2.6986; should it turn out false, they would fall, multiplied by 0.3706.",
+     "template": "Taking “Many riders of Orlund's eastern courier road were sent home from duty sick with fever”: should it turn out true, the odds of “The sisters of the Varrow hospice opened a second ward set aside for sick courier riders” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, riders sent home sick still need nursing on the way, so more seek beds at a hospice taking in sick travellers, moderately pressing the sisters toward a further ward. Should it not, with the road's riders staying fit for duty, few sick couriers come to the sisters' door, which moderately weakens any call for added ward space."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Nothing says where the Varrow hospice is, so it is unclear why sick eastern-road riders would end up there."
+     },
+     {
+      "id": "I10",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n1 -> n2 needs a fact neither claim states: The Varrow hospice lies on or near Orlund's eastern courier road, so the riders sent home sick come to it or its sisters hear of them."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Many riders of Orlund's eastern courier road were sent home from duty sick with fever”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with many riders sent home sick, grooms are moved up to ride stages, and refilling the stables means outbidding the Crae hill farms' day wage, a moderate push toward that rise. Should it not, with the road's riders fit for duty, grooms stay at their stations and no new hands need luring from the hill farms, moderately easing pressure to pay above the farm wage.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Many riders of Orlund's eastern courier road were sent home from duty sick with fever”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise, multiplied by 2.6028; should it turn out false, they would fall, multiplied by 0.3842.",
+     "template": "Taking “Many riders of Orlund's eastern courier road were sent home from duty sick with fever”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with many riders sent home sick, grooms are moved up to ride stages, and refilling the stables means outbidding the Crae hill farms' day wage, a moderate push toward that rise. Should it not, with the road's riders fit for duty, grooms stay at their stations and no new hands need luring from the hill farms, moderately easing pressure to pay above the farm wage."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, fever spreading through the riverside towns of the eastern road thins the pool of healthy men willing to take the courier service's work, a mild push to pay its border-post grooms above the Crae farm wage. Should it not, with the riverside towns free of fever, the service finds healthy hands for its stables at ordinary wages, mildly easing any need to pay grooms more than the Crae hill farms pay.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise, multiplied by 2.0672; should it turn out false, they would fall, multiplied by 0.4837.",
+     "template": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, fever spreading through the riverside towns of the eastern road thins the pool of healthy men willing to take the courier service's work, a mild push to pay its border-post grooms above the Crae farm wage. Should it not, with the riverside towns free of fever, the service finds healthy hands for its stables at ordinary wages, mildly easing any need to pay grooms more than the Crae hill farms pay."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, searching every satchel holds couriers at the posts, leaving horses standing longer at the border stations and adding to grooms' work, a moderate push toward better pay. Should it not, couriers who pass the posts without a search change horses and ride on, so the grooms' work stays lighter and a pay rise becomes moderately less pressing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise, multiplied by 3.4556; should it turn out false, they would fall, multiplied by 0.2894.",
+     "template": "Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, searching every satchel holds couriers at the posts, leaving horses standing longer at the border stations and adding to grooms' work, a moderate push toward better pay. Should it not, couriers who pass the posts without a search change horses and ride on, so the grooms' work stays lighter and a pay rise becomes moderately less pressing."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n4 needs a fact neither claim states: That the provost searches put extra burden or risk on the relay grooms (e.g. grooms handled or were made answerable for the satchels)."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “Orlund's courier contracts paid each courier for every hour he was held at a border post” holds, the link is weakened. Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Orlund's courier contracts paid each courier for every hour he was held at a border post” holds, should “Provost officers searched the satchel of every courier passing through Orlund's border posts” hold, the searches add only a slight push toward better pay for grooms, since couriers paid for their held hours mostly tend their own standing horses at the posts. Should it not, the lack of searches makes a pay rise for grooms only slightly less pressing, since couriers paid while held would have done much of the waiting horses' care themselves.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Orlund's courier contracts paid each courier for every hour he was held at a border post” holds, the link is weakened. Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise, multiplied by 1.2535; should it turn out false, they would fall, multiplied by 0.7978.",
+     "template": "While “Orlund's courier contracts paid each courier for every hour he was held at a border post” holds, the link is weakened. Taking “Provost officers searched the satchel of every courier passing through Orlund's border posts”: should it turn out true, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Orlund's courier contracts paid each courier for every hour he was held at a border post” holds, should “Provost officers searched the satchel of every courier passing through Orlund's border posts” hold, the searches add only a slight push toward better pay for grooms, since couriers paid for their held hours mostly tend their own standing horses at the posts. Should it not, the lack of searches makes a pay rise for grooms only slightly less pressing, since couriers paid while held would have done much of the waiting horses' care themselves."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "Being paid by the hour while held does not explain why couriers would care for their own horses, which is what the gate needs."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate text never explains why pay-per-hour couriers would look after their own horses."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, fever in the eastern road's riverside towns moves courier masters to route riders around ferry inns and keeps salt traders away, moderately cutting the chance of shared lodging at Kell. Should it not, with the riverside towns healthy, ferry inns stay open to riders and traders, moderately improving the chance Mott Greaves's route lodges him at Kell beside Free Cities salt traders.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged” would fall, multiplied by 0.3983; should it turn out false, they would rise, multiplied by 2.5106.",
+     "template": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, fever in the eastern road's riverside towns moves courier masters to route riders around ferry inns and keeps salt traders away, moderately cutting the chance of shared lodging at Kell. Should it not, with the riverside towns healthy, ferry inns stay open to riders and traders, moderately improving the chance Mott Greaves's route lodges him at Kell beside Free Cities salt traders."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links from n3 assume opposite things about whether riders kept stopping in the fever towns."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “The apothecaries of Dunmere, a river town on Orlund's eastern courier road, sold out their stock of willow bark” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, fever spreading through the riverside towns sends the sick and their families to buy willow bark against the heat of fever, moderately raising the chance Dunmere's shelves are emptied. Should it not, with the riverside towns free of fever, few buyers come asking for a fever remedy, so the apothecaries' willow bark is moderately less likely to run out.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “The apothecaries of Dunmere, a river town on Orlund's eastern courier road, sold out their stock of willow bark” would rise, multiplied by 3.1015; should it turn out false, they would fall, multiplied by 0.3224.",
+     "template": "Taking “Camp fever spread through the riverside towns along Orlund's eastern courier road”: should it turn out true, the odds of “The apothecaries of Dunmere, a river town on Orlund's eastern courier road, sold out their stock of willow bark” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, fever spreading through the riverside towns sends the sick and their families to buy willow bark against the heat of fever, moderately raising the chance Dunmere's shelves are emptied. Should it not, with the riverside towns free of fever, few buyers come asking for a fever remedy, so the apothecaries' willow bark is moderately less likely to run out."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “The Crae hill farms went short of hired hands to bring in their harvest” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, relay-station work paying more than the farms draws hill-farm labourers off to the border posts, a moderate push toward farms lacking hands at harvest. Should it not, with groom's pay no better than the farm day wage, labourers have little reason to quit the fields, which moderately eases any harvest shortage of hands.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “The Crae hill farms went short of hired hands to bring in their harvest” would rise, multiplied by 3.2779; should it turn out false, they would fall, multiplied by 0.3051.",
+     "template": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “The Crae hill farms went short of hired hands to bring in their harvest” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, relay-station work paying more than the farms draws hill-farm labourers off to the border posts, a moderate push toward farms lacking hands at harvest. Should it not, with groom's pay no better than the farm day wage, labourers have little reason to quit the fields, which moderately eases any harvest shortage of hands."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The courier Mott Greaves carried letters for both sides in the border war”: should it turn out true, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a courier serving both sides risks exposure that cuts him off from crown favour and pushes him away from Orlund, moderately lowering the chance he farms a crown grant. Should it not, a courier who served one side alone stays in line for the crown land given to loyal men, which moderately improves his chance of leaving to farm a grant.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The courier Mott Greaves carried letters for both sides in the border war”: should it turn out true, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” would fall, multiplied by 0.3233; should it turn out false, they would rise, multiplied by 3.0929.",
+     "template": "Taking “The courier Mott Greaves carried letters for both sides in the border war”: should it turn out true, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a courier serving both sides risks exposure that cuts him off from crown favour and pushes him away from Orlund, moderately lowering the chance he farms a crown grant. Should it not, a courier who served one side alone stays in line for the crown land given to loyal men, which moderately improves his chance of leaving to farm a grant."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a Crae smallholder hiring harvest help now bids against relay-station pay, so working a crown grant there costs more, moderately cooling Mott Greaves's wish to leave the service for one. Should it not, with groom's pay no higher than Crae farm wages, hill smallholders hire harvest help cheaply, moderately raising the appeal for Mott Greaves of quitting the service to farm a grant.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” would fall, multiplied by 0.3121; should it turn out false, they would rise, multiplied by 3.2045.",
+     "template": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a Crae smallholder hiring harvest help now bids against relay-station pay, so working a crown grant there costs more, moderately cooling Mott Greaves's wish to leave the service for one. Should it not, with groom's pay no higher than Crae farm wages, hill smallholders hire harvest help cheaply, moderately raising the appeal for Mott Greaves of quitting the service to farm a grant."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from groom pay to Greaves taking a hill farm works through a farm labour shortage that is a separate claim."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n4 -> n10 needs a fact neither claim states: Mott Greaves worked as a groom at a relay station, or was paid at a groom's rate."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “Orlund's courier service raised the fee it charged for carrying a letter from the town of Hallam” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, higher wages for grooms at the relay stations add a standing cost to every stage a letter rides, considerably pressing the service to pass that cost on through its letter fees. Should it not, with grooms still paid at or below the farm day wage, the relay stations cost the service no more to run, considerably weakening any need to lift its letter fees.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “Orlund's courier service raised the fee it charged for carrying a letter from the town of Hallam” would rise, multiplied by 3.6044; should it turn out false, they would fall, multiplied by 0.2774.",
+     "template": "Taking “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands”: should it turn out true, the odds of “Orlund's courier service raised the fee it charged for carrying a letter from the town of Hallam” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, higher wages for grooms at the relay stations add a standing cost to every stage a letter rides, considerably pressing the service to pass that cost on through its letter fees. Should it not, with grooms still paid at or below the farm day wage, the relay stations cost the service no more to run, considerably weakening any need to lift its letter fees."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Several links in the groom-pay chain depend on unstated facts about where the relay stations, the Crae hills and Hallam lie relative to each other."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin”: should it turn out true, the odds of “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, couriers paid from that wagon go without wages while frontier lenders run dry, so a man needing money turns to a neutral-town lender and falls moderately likelier into unpaid debt. Should it not, wages reach the couriers and frontier towns can lend at home, which moderately lessens any need to borrow from a lender in a neutral town.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin”: should it turn out true, the odds of “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell” would rise, multiplied by 2.7322; should it turn out false, they would fall, multiplied by 0.366.",
+     "template": "Taking “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin”: should it turn out true, the odds of “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, couriers paid from that wagon go without wages while frontier lenders run dry, so a man needing money turns to a neutral-town lender and falls moderately likelier into unpaid debt. Should it not, wages reach the couriers and frontier towns can lend at home, which moderately lessens any need to borrow from a lender in a neutral town."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link assumes couriers' wages came from the army pay wagon, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin”: should it turn out true, the odds of “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, with the army's pay lost to raiders and frontier coin scarce, Orlund must spend what coin it has on replacing soldiers' pay, so a saddle order from Harlow is considerably likelier to be put off. Should it not, with the paymaster's wagon delivered and coin still moving through the frontier towns, Orlund has money left for the courier service's gear, which considerably improves the chance of buying Harlow saddles.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin”: should it turn out true, the odds of “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops” would fall, multiplied by 0.267; should it turn out false, they would rise, multiplied by 3.7452.",
+     "template": "Taking “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin”: should it turn out true, the odds of “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, with the army's pay lost to raiders and frontier coin scarce, Orlund must spend what coin it has on replacing soldiers' pay, so a saddle order from Harlow is considerably likelier to be put off. Should it not, with the paymaster's wagon delivered and coin still moving through the frontier towns, Orlund has money left for the courier service's gear, which considerably improves the chance of buying Harlow saddles."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "The coin shortage that holds back the courier service's saddle purchase in one branch would plainly also hold back its pay raise for grooms in another branch, and the model has no link between them."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops”: should it turn out true, the odds of “The Harlow saddlers' workshops took on two new apprentices” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a large saddle order from the courier service gives the Harlow workshops more stitching and cutting than their present hands can finish, a powerful push toward hiring apprentices. Should it not, without the courier service's order the Harlow workshops keep their usual workload, and the pressure to bring in extra hands falls away steeply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops”: should it turn out true, the odds of “The Harlow saddlers' workshops took on two new apprentices” would rise, multiplied by 5.5292; should it turn out false, they would fall, multiplied by 0.1809.",
+     "template": "Taking “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops”: should it turn out true, the odds of “The Harlow saddlers' workshops took on two new apprentices” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a large saddle order from the courier service gives the Harlow workshops more stitching and cutting than their present hands can finish, a powerful push toward hiring apprentices. Should it not, without the courier service's order the Harlow workshops keep their usual workload, and the pressure to bring in extra hands falls away steeply."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme”: should it turn out true, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, worry over her younger son held by the Free Cities in the Teme gaol weighs on a mother at home, moderately strengthening her reason to leave her Ashby cottage for her sister's company at Pell. Should it not, with no son of hers held by the Free Cities in the Teme gaol, she is spared that worry, which moderately weakens the pull toward leaving her Ashby cottage for her sister at Pell.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme”: should it turn out true, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” would rise, multiplied by 3.0263; should it turn out false, they would fall, multiplied by 0.3304.",
+     "template": "Taking “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme”: should it turn out true, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, worry over her younger son held by the Free Cities in the Teme gaol weighs on a mother at home, moderately strengthening her reason to leave her Ashby cottage for her sister's company at Pell. Should it not, with no son of hers held by the Free Cities in the Teme gaol, she is spared that worry, which moderately weakens the pull toward leaving her Ashby cottage for her sister at Pell."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The Ashby spinning mill closed its doors and let all of its spinners go”: should it turn out true, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, the mill's closing takes away the wages that kept Ashby's cottagers housed and fed, a substantial push for an older woman there to move to family elsewhere. Should it not, with the mill still paying wages in Ashby, work and trade stay close to her door, and her need to leave the cottage falls away substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Ashby spinning mill closed its doors and let all of its spinners go”: should it turn out true, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” would rise, multiplied by 3.9287; should it turn out false, they would fall, multiplied by 0.2545.",
+     "template": "Taking “The Ashby spinning mill closed its doors and let all of its spinners go”: should it turn out true, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, the mill's closing takes away the wages that kept Ashby's cottagers housed and fed, a substantial push for an older woman there to move to family elsewhere. Should it not, with the mill still paying wages in Ashby, work and trade stay close to her door, and her need to leave the cottage falls away substantially."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The mill-closing link assumes the mother depended on mill wages, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The Ashby spinning mill closed its doors and let all of its spinners go”: should it turn out true, the odds of “The Ashby weavers carried their looms downriver to the Selby mill” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with the spinning mill shut, the weavers lose their nearby yarn supply, which considerably strengthens the pull to move their looms to a mill that still spins. Should it not, with the Ashby mill still spinning, the weavers keep yarn close at hand, which considerably weakens their reason to haul looms downriver.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Ashby spinning mill closed its doors and let all of its spinners go”: should it turn out true, the odds of “The Ashby weavers carried their looms downriver to the Selby mill” would rise, multiplied by 3.8941; should it turn out false, they would fall, multiplied by 0.2568.",
+     "template": "Taking “The Ashby spinning mill closed its doors and let all of its spinners go”: should it turn out true, the odds of “The Ashby weavers carried their looms downriver to the Selby mill” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with the spinning mill shut, the weavers lose their nearby yarn supply, which considerably strengthens the pull to move their looms to a mill that still spins. Should it not, with the Ashby mill still spinning, the weavers keep yarn close at hand, which considerably weakens their reason to haul looms downriver."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The weavers' move assumes the Selby mill spins yarn, which the case never states."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Many riders of Orlund's eastern courier road were sent home from duty sick with fever” rise by a overwhelming factor. Given this, surgeon-signed warrants sending this many eastern road riders home are hard to explain unless riders really fell ill and left duty, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Many riders of Orlund's eastern courier road were sent home from duty sick with fever” rise, multiplied by 19.4183.",
+     "template": "Given the report on file, the odds of “Many riders of Orlund's eastern courier road were sent home from duty sick with fever” rise by a overwhelming factor.",
+     "fuzzy": "Given this, surgeon-signed warrants sending this many eastern road riders home are hard to explain unless riders really fell ill and left duty, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The sisters of the Varrow hospice opened a second ward set aside for sick courier riders” rise by a moderate factor. Given this, the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The sisters of the Varrow hospice opened a second ward set aside for sick courier riders” rise, multiplied by 3.4136.",
+     "template": "Given the report on file, the odds of “The sisters of the Varrow hospice opened a second ward set aside for sick courier riders” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Camp fever spread through the riverside towns along Orlund's eastern courier road” rise by a moderate factor. Given this, a sexton records burials as they come, so this raises the claim's odds moderately, though it covers one town and some other sickness could account for the deaths.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Camp fever spread through the riverside towns along Orlund's eastern courier road” rise, multiplied by 2.9858.",
+     "template": "Given the report on file, the odds of “Camp fever spread through the riverside towns along Orlund's eastern courier road” rise by a moderate factor.",
+     "fuzzy": "Given this, a sexton records burials as they come, so this raises the claim's odds moderately, though it covers one town and some other sickness could account for the deaths."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "disputed",
+      "summary": "The claim and its report name the illness in different terms that a lay reader may not connect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” fall by a overwhelming factor. Given this, every groom's wage was paid from these rolls, so a raise could hardly go unrecorded there, and the claim's odds fall overwhelmingly with no plausible other cause for this reading.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Orlund's courier service raised the pay of grooms at its border-post relay stations above the day wage the Crae hill farms paid their hands” fall by a overwhelming factor.",
+     "fuzzy": "Given this, every groom's wage was paid from these rolls, so a raise could hardly go unrecorded there, and the claim's odds fall overwhelmingly with no plausible other cause for this reading."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged” rise by a faint factor. Given this, a courier arriving late fits an overnight stop at the Kell ferry inn on the eastern road, but any Orlund rider could explain it, so odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged” rise, multiplied by 1.2381.",
+     "template": "Given the report on file, the odds of “Mott Greaves's courier route had him lodge overnight at the Kell ferry inn on Orlund's eastern courier road, where Free Cities salt traders also lodged” rise by a faint factor.",
+     "fuzzy": "Given this, a courier arriving late fits an overnight stop at the Kell ferry inn on the eastern road, but any Orlund rider could explain it, so odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The apothecaries of Dunmere, a river town on Orlund's eastern courier road, sold out their stock of willow bark” fall by a overwhelming factor. Given this, the claim's odds fall overwhelmingly, since a guild warden counting each shop's bins in person and finding them full every time leaves little room for a sell-out.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The apothecaries of Dunmere, a river town on Orlund's eastern courier road, sold out their stock of willow bark” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The apothecaries of Dunmere, a river town on Orlund's eastern courier road, sold out their stock of willow bark” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the claim's odds fall overwhelmingly, since a guild warden counting each shop's bins in person and finding them full every time leaves little room for a sell-out."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Crae hill farms went short of hired hands to bring in their harvest” rise by a dramatic factor. Given this, the clerk enters every hire made at the fair where these farms take on reapers, and almost no call filled is very hard to explain without scarce hands, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Crae hill farms went short of hired hands to bring in their harvest” rise, multiplied by 14.4935.",
+     "template": "Given the report on file, the odds of “The Crae hill farms went short of hired hands to bring in their harvest” rise by a dramatic factor.",
+     "fuzzy": "Given this, the clerk enters every hire made at the fair where these farms take on reapers, and almost no call filled is very hard to explain without scarce hands, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Provost officers searched the satchel of every courier passing through Orlund's border posts” rise by a dramatic factor. Given this, wax drawn courier by courier is what a routine of opening and resealing every satchel uses up, and few other duties fit, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Provost officers searched the satchel of every courier passing through Orlund's border posts” rise, multiplied by 14.3204.",
+     "template": "Given the report on file, the odds of “Provost officers searched the satchel of every courier passing through Orlund's border posts” rise by a dramatic factor.",
+     "fuzzy": "Given this, wax drawn courier by courier is what a routine of opening and resealing every satchel uses up, and few other duties fit, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Orlund's courier contracts paid each courier for every hour he was held at a border post” rise by a overwhelming factor. Given this, auditors who object in writing to a clause by its terms are very unlikely to object to one the contracts lack, and little else could produce such an entry, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Orlund's courier contracts paid each courier for every hour he was held at a border post” rise, multiplied by 17.1439.",
+     "template": "Given the report on file, the odds of “Orlund's courier contracts paid each courier for every hour he was held at a border post” rise by a overwhelming factor.",
+     "fuzzy": "Given this, auditors who object in writing to a clause by its terms are very unlikely to object to one the contracts lack, and little else could produce such an entry, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” fall by a overwhelming factor. Given this, a crown register kept to record every such grant would almost surely carry his name had he been given one, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Mott Greaves left Orlund's courier service to farm a smallholding granted from Orlund's crown lands in the Crae hills” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a crown register kept to record every such grant would almost surely carry his name had he been given one, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Orlund's courier service raised the fee it charged for carrying a letter from the town of Hallam” fall by a overwhelming factor. Given this, a steady fee across a busy sender's full run of paid letters from Hallam is very hard to square with any rise, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Orlund's courier service raised the fee it charged for carrying a letter from the town of Hallam” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Orlund's courier service raised the fee it charged for carrying a letter from the town of Hallam” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a steady fee across a busy sender's full run of paid letters from Hallam is very hard to square with any rise, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin” rise by a faint factor. Given this, wages paid in kind fit a lost pay wagon, but many other supply troubles at one garrison could produce the same entries, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin” rise, multiplied by 1.3415.",
+     "template": "Given the report on file, the odds of “Free Cities raiders captured the Orlund army paymaster's wagon, leaving Orlund's frontier towns short of coin” rise by a faint factor.",
+     "fuzzy": "Given this, wages paid in kind fit a lost pay wagon, but many other supply troubles at one garrison could produce the same entries, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell” fall by a weak factor. Given this, the claim's odds fall weakly, since a lender may keep a loan off the guild roll or enter it under another name, so the blank entry proves little.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell” fall, multiplied by 0.6886.",
+     "template": "Given the report on file, the odds of “Mott Greaves owed an unpaid loan of a sizeable sum to a moneylender in the neutral town of Vell” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly, since a lender may keep a loan off the guild roll or enter it under another name, so the blank entry proves little."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The Vell debt-roll report reads stronger against the debt than its weak number, and the effect sentence leans on reasons the observation does not give."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops” fall by a overwhelming factor. Given this, a roll that logs every outgoing cart would almost surely show a stock of that size, so the claim's odds fall overwhelmingly, unless a load somehow passed the gate unentered.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Orlund's courier service bought a new stock of saddles from the Harlow saddlers' workshops” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a roll that logs every outgoing cart would almost surely show a stock of that size, so the claim's odds fall overwhelmingly, unless a load somehow passed the gate unentered."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Harlow saddlers' workshops took on two new apprentices” rise by a moderate factor. Given this, tools and aprons sized for youths point toward new learners joining the bench, though they could also replace worn kit, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Harlow saddlers' workshops took on two new apprentices” rise, multiplied by 3.0042.",
+     "template": "Given the report on file, the odds of “The Harlow saddlers' workshops took on two new apprentices” rise by a moderate factor.",
+     "fuzzy": "Given this, tools and aprons sized for youths point toward new learners joining the bench, though they could also replace worn kit, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme” rise by a weak factor. Given this, the list raises the claim's odds weakly, since Greaves is a common name, the entry gives no kinship, and it does not place the man at Teme.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme” rise, multiplied by 1.4107.",
+     "template": "Given the report on file, the odds of “Mott Greaves's younger brother was held prisoner by the Free Cities in the gaol at Teme” rise by a weak factor.",
+     "fuzzy": "Given this, the list raises the claim's odds weakly, since Greaves is a common name, the entry gives no kinship, and it does not place the man at Teme."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” rise by a weak factor. Given this, the load fits a woman moving house from Ashby to Pell, but Greaves is a common name and goods travel for many reasons, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” rise, multiplied by 1.4246.",
+     "template": "Given the report on file, the odds of “Mott Greaves's mother left her cottage at Ashby to live with her sister at Pell” rise by a weak factor.",
+     "fuzzy": "Given this, the load fits a woman moving house from Ashby to Pell, but Greaves is a common name and goods travel for many reasons, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ashby spinning mill closed its doors and let all of its spinners go” rise by a substantial factor. Given this, the overseers keep careful lists of who asks for relief, and so many of the mill's spinners seeking it at once points to the mill shutting, which raises the claim's odds substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ashby spinning mill closed its doors and let all of its spinners go” rise, multiplied by 4.3202.",
+     "template": "Given the report on file, the odds of “The Ashby spinning mill closed its doors and let all of its spinners go” rise by a substantial factor.",
+     "fuzzy": "Given this, the overseers keep careful lists of who asks for relief, and so many of the mill's spinners seeking it at once points to the mill shutting, which raises the claim's odds substantially."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Ashby weavers carried their looms downriver to the Selby mill” fall by a overwhelming factor. Given this, a register kept loom by loom on the mill floor would show looms carried in from Ashby, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Ashby weavers carried their looms downriver to the Selby mill” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Ashby weavers carried their looms downriver to the Selby mill” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a register kept loom by loom on the mill floor would show looms carried in from Ashby, so the claim's odds fall overwhelmingly."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n8",
+     "n13",
+     "n16"
+    ],
+    "baseline": 0.039427670181416685,
+    "weights": {
+     "n5": 2.738896913111678,
+     "n8": -2.4392650892316694,
+     "n13": 2.661024284914373,
+     "n16": 4.25255953971957
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.3078004056741348,
+    "weights": {
+     "n3": 3.8753251016211294
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.32982152832715383,
+    "weights": {
+     "n1": 2.8644512478167856
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8264798695434369,
+     0.17352013045656314
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n8",
+     "n9"
+    ],
+    "baseline": 0.21079509380813932,
+    "weights": {
+     "n1": 2.7600816122226077,
+     "n3": 2.095413943619581,
+     "n8": 3.5778853119565013,
+     "n9": 0.0
+    },
+    "gates": [
+     {
+      "source": "n9",
+      "modulates": "n8",
+      "weight_when_gated": 0.6518117978607257
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.4799928818669013,
+    "weights": {
+     "n3": -2.656058085406254
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.3557720673191497,
+    "weights": {
+     "n3": 3.265894636132431
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4"
+    ],
+    "baseline": 0.45527200676940544,
+    "weights": {
+     "n4": 3.4255380476747725
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6860097130402146,
+     0.31399028695978537
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.553685099633295,
+     0.44631490036670496
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n4"
+    ],
+    "baseline": 0.2248435550488077,
+    "weights": {
+     "n0": -3.257951821475452,
+     "n4": -3.3602060115081454
+    }
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4"
+    ],
+    "baseline": 0.23853720343205012,
+    "weights": {
+     "n4": 3.6995001884839964
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5655629975485876,
+     0.43443700245141237
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.45181850145043345,
+    "weights": {
+     "n12": 2.900105361544047
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.22037538305101284,
+    "weights": {
+     "n12": -3.8101195050776084
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.22564912800963727,
+    "weights": {
+     "n14": 4.934145695766838
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8199376768888931,
+     0.1800623231111069
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16",
+     "n18"
+    ],
+    "baseline": 0.26273962397252404,
+    "weights": {
+     "n16": 3.195064947569506,
+     "n18": 3.94813185996792
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5146711687641461,
+     0.4853288312358539
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18"
+    ],
+    "baseline": 0.4899769149289449,
+    "weights": {
+     "n18": 3.9225929121515466
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9490171269758463,
+      0.05098287302415369
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7099830731478187,
+      0.2900169268521813
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.6684328099701531,
+      0.33156719002984697
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9314963463589023,
+      0.06850365364109771
+     ],
+     [
+      0.998629926927178,
+      0.0013700730728219545
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9371505569036364,
+      0.06284944309636367
+     ],
+     [
+      0.9221840992274001,
+      0.07781590077259992
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7685727071410275,
+      0.23142729285897246
+     ],
+     [
+      0.9953714541428206,
+      0.00462854585717945
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9316936328437271,
+      0.06830636715627292
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9308680223001005,
+      0.06913197769989954
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9422535288018761,
+      0.05774647119812397
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.7028594359567959,
+      0.29714056404320405
+     ],
+     [
+      0.994057188719136,
+      0.005942811280864082
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.6793163038911921,
+      0.32068369610880787
+     ],
+     [
+      0.9935863260778238,
+      0.006413673922176158
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9701481164586128,
+      0.029851883541387195
+     ],
+     [
+      0.9599528957097827,
+      0.04004710429021727
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9154503481990904,
+      0.0845496518009096
+     ],
+     [
+      0.9417787751317807,
+      0.058221224868219346
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.739037971875617,
+      0.2609620281243829
+     ],
+     [
+      0.9947807594375123,
+      0.005219240562487659
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.6704559050331085,
+      0.3295440949668915
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9123870200690954,
+      0.08761297993090457
+     ],
+     [
+      0.8764085576563716,
+      0.12359144234362834
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9470904707266407,
+      0.05290952927335939
+     ],
+     [
+      0.9246271156500987,
+      0.07537288434990128
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7708456722368967,
+      0.22915432776310327
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8824061855770406,
+      0.11759381442295933
+     ],
+     [
+      0.9976481237115408,
+      0.002351876288459187
+     ]
+    ]
+   }
+  }
+ ]
+}

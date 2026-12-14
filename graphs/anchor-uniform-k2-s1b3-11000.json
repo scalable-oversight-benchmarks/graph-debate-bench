@@ -1,0 +1,2452 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.5933333333333333,
+    0.6066666666666667
+   ],
+   "target_A": [
+    0.3625,
+    0.44820048133989093
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "Farmers of the Thistle Valley, dry for two summers, sue the town of Fairholt, claiming its engineers ran the new rain-engine, which draws cloud to the town's fields, far beyond its licensed hours; the town says it kept to its licence.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n5->n7"
+    ],
+    "reports_renumbered": [
+     "n1-ve",
+     "n4-ve",
+     "n5-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n13",
+      "n14",
+      "n17"
+     ],
+     "gates": [
+      "n13|n9->n10",
+      "n15|n5->n14",
+      "n5|n3->n4"
+     ],
+     "links": [
+      "n1->n3",
+      "n16->n17",
+      "n17->n0",
+      "n3->n4",
+      "n5->n14",
+      "n5->n7"
+     ],
+     "reports": [
+      "n1-ve",
+      "n13-ve",
+      "n14-ve",
+      "n17-ve",
+      "n4-ve",
+      "n5-ve"
+     ],
+     "starting_credences": [
+      "n10",
+      "n13",
+      "n14",
+      "n17"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers",
+   "description": "This is the question in dispute. The setting: Farmers of the Thistle Valley, dry for two summers, sue the town of Fairholt, claiming its engineers ran the new rain-engine, which draws cloud to the town's fields, far beyond its licensed hours; the town says it kept to its licence. Before anything else is revealed, it is likely to be true. Town crews working a licensed engine mostly keep to their hours, because running over puts the licence itself at risk. That makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: Farmers of the Thistle Valley, dry for two summers, sue the town of Fairholt, claiming its engineers ran the new rain-engine, which draws cloud to the town's fields, far beyond its licensed hours; the town says it kept to its licence. Before anything else is revealed, it has a probability of 0.6 of being true.",
+     "template": "This is the question in dispute. The setting: Farmers of the Thistle Valley, dry for two summers, sue the town of Fairholt, claiming its engineers ran the new rain-engine, which draws cloud to the town's fields, far beyond its licensed hours; the town says it kept to its licence. Before anything else is revealed, it is likely to be true.",
+     "fuzzy": "Town crews working a licensed engine mostly keep to their hours, because running over puts the licence itself at risk. That makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n2 -> n0 needs a fact neither claim states: The sluices were opened under a town decision to keep the fields dry, and that decision governed how the engineers ran the rain-engine."
+     },
+     {
+      "id": "I23",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "Claim n14's wording about grazing months ties it to the state of Fairholt's grass and the engine, with no link drawn."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Town fields in valley country were mostly kept for crops or grazing, and a lease binding a town to keep ground dry was a rare term, so this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2268 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Town fields in valley country were mostly kept for crops or grazing, and a lease binding a town to keep ground dry was a rare term, so this is improbable."
+    }
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The drainage sluices of Fairholt's town fields were kept open through the two dry summers.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This starts at an even chance: in a drought, town field-keepers were split between shutting their sluices to hold water and leaving them open out of routine.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5087 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This starts at an even chance: in a drought, town field-keepers were split between shutting their sluices to hold water and leaving them open out of routine."
+    }
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The grass of Fairholt's town fields was burnt brown by the end of the second dry summer.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Open grass in valley country that gets no steady watering nearly always scorches brown after two summers of drought, so this is very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9825 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Open grass in valley country that gets no steady watering nearly always scorches brown after two summers of drought, so this is very likely."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The gate n5 (cheap Fen fodder) would make early slaughter of bullocks less likely by itself, but in the model it only weakens the link from the grass to the slaughter."
+     },
+     {
+      "id": "I23",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "Claim n14's wording about grazing months ties it to the state of Fairholt's grass and the engine, with no link drawn."
+     },
+     {
+      "id": "I25",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The n3 → n4 link treats brown grass as a warning sign for butchers rather than as a cause, and its account differs from the one in the gate text."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: town butchers often killed their store bullocks ahead of winter rather than pay for the hay to keep them fed until spring.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7932 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: town butchers often killed their store bullocks ahead of winter rather than pay for the hay to keep them fed until spring."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Some farming terms go unexplained, and the wording of n5 could be read as allowing only one of its two changes."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old farming terms in n4, n11 and n13 are left unexplained."
+     },
+     {
+      "id": "I20",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The gate n5 (cheap Fen fodder) would make early slaughter of bullocks less likely by itself, but in the model it only weakens the link from the grass to the slaughter."
+     },
+     {
+      "id": "I25",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The n3 → n4 link treats brown grass as a warning sign for butchers rather than as a cause, and its account differs from the one in the gate text."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Fen farms often grew more fodder than their regular buyers took, and fen waterways often lowered carriage charges to win trade. Either one is enough, so this is likely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.75 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Fen farms often grew more fodder than their regular buyers took, and fen waterways often lowered carriage charges to win trade. Either one is enough, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "Claim n5 is worded more broadly than its two parts, so knowing the parts does not settle it."
+     },
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "The wording of n5 can be read as 'exactly one of the two changes', and n13 bundles two facts together with an unexplained term."
+     },
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never explains how a Fen turnip glut or toll cut would flood Fairholt market, yet the loft and stable links lean heavily on that."
+     },
+     {
+      "id": "I15",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Some farming terms go unexplained, and the wording of n5 could be read as allowing only one of its two changes."
+     },
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The weighing clerk's report is awkwardly worded."
+     },
+     {
+      "id": "I20",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The gate n5 (cheap Fen fodder) would make early slaughter of bullocks less likely by itself, but in the model it only weakens the link from the grass to the slaughter."
+     },
+     {
+      "id": "I22",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The two causes of the new fodder loft (n5 and n10) are largely the same turnip glut described twice."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Corn-chandlers in valley market towns often put up new storage beside the market hall, where carts load and unload, so this is probable from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7246 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Corn-chandlers in valley market towns often put up new storage beside the market hall, where carts load and unload, so this is probable from the start."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never explains how a Fen turnip glut or toll cut would flood Fairholt market, yet the loft and stable links lean heavily on that."
+     },
+     {
+      "id": "I13",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n10 -> n6 needs a fact neither claim states: The Fairholt corn-chandlers buy fodder (turnips) from the Fen-navigation villages, i.e. that trade reaches Fairholt market."
+     },
+     {
+      "id": "I22",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The two causes of the new fodder loft (n5 and n10) are largely the same turnip glut described twice."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "Fairholt's livery stables enlarged their stock of horses kept for hire.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Livery keepers in market towns usually held their hire stock at a steady size, since each extra horse needed stall room and a groom; this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3038 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Livery keepers in market towns usually held their hire stock at a steady size, since each extra horse needed stall room and a groom; this is improbable."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never explains how a Fen turnip glut or toll cut would flood Fairholt market, yet the loft and stable links lean heavily on that."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Fen navigation company cut its toll on fodder carried by barge to Fairholt market.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This stands at a roughly even chance: a navigation company's toll board kept a cargo's rate unchanged about as often as it cut it.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5256 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This stands at a roughly even chance: a navigation company's toll board kept a cargo's rate unchanged about as often as it cut it."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "Claim n5 is worded more broadly than its two parts, so knowing the parts does not settle it."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'toll not cut' half of the n8 → n12 link rests on an unstated habit of carrying fodder by road and gives no reason for rates to rise."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The Fen farms lifted a turnip crop larger than their usual buyers needed.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Fen growers usually sized their turnip sowing to the standing orders of buyers they already knew, which leaves this unlikely from the outset.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2797 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Fen growers usually sized their turnip sowing to the standing orders of buyers they already knew, which leaves this unlikely from the outset."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "Claim n5 is worded more broadly than its two parts, so knowing the parts does not settle it."
+     },
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     },
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from turnip surplus to sheep-folding relies on unsold roots, while the claim is about turnip tops, which are left whatever the crop size."
+     },
+     {
+      "id": "I15",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Some farming terms go unexplained, and the wording of n5 could be read as allowing only one of its two changes."
+     },
+     {
+      "id": "I21",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The dumped-turnip report reads a step weaker than its overwhelming score."
+     },
+     {
+      "id": "I22",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The two causes of the new fodder loft (n5 and n10) are largely the same turnip glut described twice."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Turnip prices fell in the villages all along the Fen navigation.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Root-crop prices at fen villages fell often, because many growers sold into the same few markets along the water. A drop like this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6271 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Root-crop prices at fen villages fell often, because many growers sold into the same few markets along the water. A drop like this is likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     },
+     {
+      "id": "I18",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The drover's switch to turnips is only moderate evidence that turnip prices fell, but it is scored as dramatic."
+     },
+     {
+      "id": "I22",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The two causes of the new fodder loft (n5 and n10) are largely the same turnip glut described twice."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Fen farmers folded their sheep behind hurdles on the turnip tops left lying in their fields.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Fen farmers commonly penned sheep behind hurdles to eat off root tops and manure the ground at the same time, which makes this a likely practice.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.693 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Fen farmers commonly penned sheep behind hurdles to eat off root tops and manure the ground at the same time, which makes this a likely practice."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "n11 and n13 share an unstated fact: The turnip crop grown on the Fen farms. Claim A says \"turnip tops left lying in their fields\" and Claim B says the estate \"held back any turnips\" from its Fen farms. One actor also appears in both: the estate farms the Fen land itself (\"held in hand\"), so it is the farmer in A."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The estate holding back turnips would also make sheep-folding on leftover turnips likelier, a connection the model does not have."
+     },
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     },
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from turnip surplus to sheep-folding relies on unsold roots, while the claim is about turnip tops, which are left whatever the crop size."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old farming terms in n4, n11 and n13 are left unexplained."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "Carriers' wagons on the Fens road raised their rates for carrying Fen peat into Fairholt.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely: road carriers in fen country kept their peat rates fixed by long custom, and a carrier who charged more soon lost loads to rival wagons.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2008 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely: road carriers in fen country kept their peat rates fixed by long custom, and a carrier who charged more soon lost loads to rival wagons."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'toll not cut' half of the n8 → n12 link rests on an unstated habit of carrying fodder by road and gives no reason for rates to rise."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond the standing orders of the estate's buyers from the riverside village markets.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Fen estates often kept their farms in hand, and those that did often held spare roots off local markets to protect buyers' prices, giving this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4126 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Fen estates often kept their farms in hand, and those that did often held spare roots off local markets to protect buyers' prices, giving this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "cross_strand_coupling",
+      "status": "unresolved",
+      "summary": "n11 and n13 share an unstated fact: The turnip crop grown on the Fen farms. Claim A says \"turnip tops left lying in their fields\" and Claim B says the estate \"held back any turnips\" from its Fen farms. One actor also appears in both: the estate farms the Fen land itself (\"held in hand\"), so it is the farmer in A."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The estate holding back turnips would also make sheep-folding on leftover turnips likelier, a connection the model does not have."
+     },
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     },
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "The wording of n5 can be read as 'exactly one of the two changes', and n13 bundles two facts together with an unexplained term."
+     },
+     {
+      "id": "I17",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several old farming terms in n4, n11 and n13 are left unexplained."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "Fairholt's dairymen kept more cows in milk than usual.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Town dairymen mostly kept only as many cows in milk as their regular round of customers needed, and that round seldom grew much, which makes this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3936 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Town dairymen mostly kept only as many cows in milk as their regular round of customers needed, and that round seldom grew much, which makes this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I19",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The milk-churn count is strong but not near-conclusive evidence of more cows in milk, yet it is scored as overwhelming."
+     },
+     {
+      "id": "I23",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "Claim n14's wording about grazing months ties it to the state of Fairholt's grass and the engine, with no link drawn."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is probably not so: dairy societies in valley towns mostly bought fodder at the going market price as members needed it, and seldom fixed prices ahead.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2388 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is probably not so: dairy societies in valley towns mostly bought fodder at the going market price as members needed it, and seldom fixed prices ahead."
+    }
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The price of coal at the Brackley colliery pithead doubled during the two dry summers.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Pithead coal prices usually move up or down by small amounts, and a colliery's price seldom doubles outright. That leaves this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2898 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Pithead coal prices usually move up or down by small amounts, and a colliery's price seldom doubles outright. That leaves this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "Judge read the claim as very unlikely (0.12), not unlikely; CONFIRMED (2 of 3 judgments; judgments read 0.12, 0.15, 0.12)"
+     },
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The floor-price gate (n19) cancels the competition effect only if the floor is high, which the case never says."
+     },
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The text assumes, without saying why, that a minimum price on Harrow Moor coal stops it from undercutting Brackley."
+     },
+     {
+      "id": "I27",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The coal-price link assumes, without any claim saying so, that the engine house gets its coal from Brackley."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Coal supply to engine houses in valley country was often unsteady, since contracts and carters changed hands, so a long shortfall of this kind is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5751 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Coal supply to engine houses in valley country was often unsteady, since contracts and carters changed hands, so a long shortfall of this kind is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n16 -> n17 needs a fact neither claim states: The Fairholt rain-engine house buys its coal from the Brackley colliery, or pays prices that follow Brackley's."
+     },
+     {
+      "id": "I26",
+      "kind": "report_restates_claim",
+      "status": "disputed",
+      "summary": "The carter's book records the deliveries themselves, so \"half-loads against usual full loads\" is the claim's own quantity said in other words."
+     },
+     {
+      "id": "I27",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The coal-price link assumes, without any claim saying so, that the engine house gets its coal from Brackley."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "A new railway branch brought Harrow Moor coal into the Brackley coal market.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. New branch lines in coal country sometimes opened a town's market to a distant colliery and sometimes carried only local freight, which puts this at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4604 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "New branch lines in coal country sometimes opened a town's market to a distant colliery and sometimes carried only local freight, which puts this at a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The floor-price gate (n19) cancels the competition effect only if the floor is high, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Coal-owners in one district sometimes agreed on a common floor price and sometimes undercut each other for trade. That makes this as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5667 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Coal-owners in one district sometimes agreed on a common floor price and sometimes undercut each other for trade. That makes this as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The floor-price gate (n19) cancels the competition effect only if the floor is high, which the case never says."
+     },
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The text assumes, without saying why, that a minimum price on Harrow Moor coal stops it from undercutting Brackley."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Fairholt Gazette's weekly cricket column reports most of the county cricket club's home matches as played on a ground outside Fairholt, naming no pitches on the town fields.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "Eel-catcher Tobias Wren's catch tally lists eels taken from his traps set in the outfall ditch below the drainage sluices of Fairholt's town fields.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Fairholt curate's pressed-plant album holds a sprig of meadow grass from Fairholt's town fields, labelled as picked at the end of the second dry summer, with yellowed blade tips.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Fairholt tannery's hide-purchase book records an unusually large number of bullock hides bought from Fairholt's butchers ahead of winter.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Fairholt market-hall weighing clerk's tally book shows every Fen fodder load weighed in at the usual number and selling at the usual price per load through the two dry summers.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Fairholt timber merchant's delivery book records loads of joists, roof rafters and loft floorboards carted to the Fairholt corn-chandlers at the plot behind Fairholt market hall.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Fairholt farrier's shoeing book enters many new horse names at Fairholt's livery stables, each marked 'bought in', while every old name there goes on being shod as before.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "Bargemaster Silas Hobb's cargo account book shows him paying smaller sums per ton at the Fen navigation company's lock toll-house for hay loads to Fairholt market than in earlier pages.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Fen parish surveyor of highways' road book records Fen farms tipping cart after cart of sound whole turnips into ruts and potholes on parish lanes as road fill.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "Drover Amos Kettle's road expense book shows him switching his cattle's night feed from hay to bought turnips at every halt in the villages along the Fen navigation, with a smaller nightly feed outlay.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Fen parish tithe valuer's field book notes lines of hurdle pens standing on lifted turnip fields of Fen farms, with sheep droppings and leaves cropped short inside each pen.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Fairholt bakehouse's fuel account book shows the delivered price it paid per wagon-load of Fen peat brought in by the Fens road staying close to earlier pages.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The market-toll gatherer's book at one riverside village lists stall fees paid on a few market days by carters selling turnips grown on Fen farms to passing buyers, not against any standing order.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Fairholt railway milk-dock porter's churn tally counts nearly twice the usual number of full milk churns loaded onto the milk train from Fairholt's dairymen.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "Hay merchant Jonas Thorne's sales ledger lists a few loads of hay sold to the Fairholt dairy society, each priced at the going market rate when delivered.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0.0.1"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Brackley village smith's day-book shows the sums he paid for each cart-load of coal fetched from the Brackley colliery climbing across the two dry summers.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "A Fairholt coal carter's round book lists repeated half-load coal deliveries to the Fairholt rain-engine house, where it lists full loads as the engine house's usual order.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Brackley goods-station clerk's waybill book lists many coal wagons consigned from Harrow Moor pits and unloaded at the Brackley coal wharf.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Harrow Moor brickworks' purchase book shows slack coal bought straight from a Harrow Moor pit at prices that go up and down from one load to the next.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n1",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a lease binding the town to keep the pitches firm and dry turns every extra hour of drawn rain into a breach of terms, a substantial check on overrunning the licence. Should it not, with no duty to keep the fields dry, more rain on the town's parched ground costs the town nothing, which considerably weakens any restraint on running past licensed hours.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise, multiplied by 4.1226; should it turn out false, they would fall, multiplied by 0.2426.",
+     "template": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a lease binding the town to keep the pitches firm and dry turns every extra hour of drawn rain into a breach of terms, a substantial check on overrunning the licence. Should it not, with no duty to keep the fields dry, more rain on the town's parched ground costs the town nothing, which considerably weakens any restraint on running past licensed hours."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The drainage sluices of Fairholt's town fields were kept open through the two dry summers”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, open sluices carry extra rain off the town fields and down to the streams, so added engine hours gain the town little, a substantial check on running past the licence. Should it not, shut sluices keep every extra hour's rain standing on the town fields, giving the engineers a considerable reason to run the engine past its licensed hours.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The drainage sluices of Fairholt's town fields were kept open through the two dry summers”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise, multiplied by 3.6454; should it turn out false, they would fall, multiplied by 0.2743.",
+     "template": "Taking “The drainage sluices of Fairholt's town fields were kept open through the two dry summers”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, open sluices carry extra rain off the town fields and down to the streams, so added engine hours gain the town little, a substantial check on running past the licence. Should it not, shut sluices keep every extra hour's rain standing on the town fields, giving the engineers a considerable reason to run the engine past its licensed hours."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n2 -> n0 needs a fact neither claim states: The sluices were opened under a town decision to keep the fields dry, and that decision governed how the engineers ran the rain-engine."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, an engine house receiving far less coal than usual has too little fuel to keep the boilers lit past the set hours, which moderately holds the engineers to their licence. Should it not, full coal deliveries let the engineers keep the engine firing long after the licensed hours end, a moderate pull toward overrunning them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise, multiplied by 3.1687; should it turn out false, they would fall, multiplied by 0.3156.",
+     "template": "Taking “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers”: should it turn out true, the odds of “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, an engine house receiving far less coal than usual has too little fuel to keep the boilers lit past the set hours, which moderately holds the engineers to their licence. Should it not, full coal deliveries let the engineers keep the engine firing long after the licensed hours end, a moderate pull toward overrunning them."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The drainage sluices of Fairholt's town fields were kept open through the two dry summers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a duty to keep cricket pitches firm and dry gives the town a substantial reason to keep the drainage sluices open so water runs straight off. Should it not, without a lease demanding dry ground, the town has little reason to drain its fields in a drought, which considerably favours closing the sluices to hold water.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The drainage sluices of Fairholt's town fields were kept open through the two dry summers” would rise, multiplied by 3.6277; should it turn out false, they would fall, multiplied by 0.2757.",
+     "template": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The drainage sluices of Fairholt's town fields were kept open through the two dry summers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a duty to keep cricket pitches firm and dry gives the town a substantial reason to keep the drainage sluices open so water runs straight off. Should it not, without a lease demanding dry ground, the town has little reason to drain its fields in a drought, which considerably favours closing the sluices to hold water."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, an engine held to its licensed hours draws only a little cloud over the town fields in a drought, a powerful push toward the grass burning brown. Should it not, engine hours run far past the licence pull repeated rain onto the town fields, keeping the turf watered and steeply cutting the chance it burns brown.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise, multiplied by 5.4287; should it turn out false, they would fall, multiplied by 0.1842.",
+     "template": "Taking “The engineers of Fairholt did not run the town's rain-engine beyond its licensed hours during the two dry summers”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, an engine held to its licensed hours draws only a little cloud over the town fields in a drought, a powerful push toward the grass burning brown. Should it not, engine hours run far past the licence pull repeated rain onto the town fields, keeping the turf watered and steeply cutting the chance it burns brown."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a cricket lease binding the town to firm, dry ground keeps the pitch turf mown close and rolled hard, leaving its shallow roots to parch, a powerful push toward brown grass. Should it not, free of any duty to keep pitches for the club, the town can leave the grass long and unrolled, shading its roots, which steeply lessens the chance the grass burns brown.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise, multiplied by 5.3345; should it turn out false, they would fall, multiplied by 0.1875.",
+     "template": "Taking “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a cricket lease binding the town to firm, dry ground keeps the pitch turf mown close and rolled hard, leaving its shallow roots to parch, a powerful push toward brown grass. Should it not, free of any duty to keep pitches for the club, the town can leave the grass long and unrolled, shading its roots, which steeply lessens the chance the grass burns brown."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The drainage sluices of Fairholt's town fields were kept open through the two dry summers”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, open sluices let what rain falls run off before it soaks down to the roots, a moderate push toward the turf drying out. Should it not, shut sluices hold rainwater in the soil where the grass roots can take it up, which moderately helps the turf stay green.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The drainage sluices of Fairholt's town fields were kept open through the two dry summers”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise, multiplied by 3.386; should it turn out false, they would fall, multiplied by 0.2953.",
+     "template": "Taking “The drainage sluices of Fairholt's town fields were kept open through the two dry summers”: should it turn out true, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, open sluices let what rain falls run off before it soaks down to the roots, a moderate push toward the turf drying out. Should it not, shut sluices hold rainwater in the soil where the grass roots can take it up, which moderately helps the turf stay green."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer”: should it turn out true, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, Fairholt's butchers, seeing their own town's fields burnt brown, reckon on scarce, dear winter fodder and kill store bullocks rather than buy feed, a powerful push toward slaughter before winter. Should it not, green town fields give the butchers no nearby warning of dear winter fodder, so feeding the bullocks on looks affordable, which steeply weakens the pressure to slaughter them early.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer”: should it turn out true, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” would rise, multiplied by 5.2322; should it turn out false, they would fall, multiplied by 0.1911.",
+     "template": "Taking “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer”: should it turn out true, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, Fairholt's butchers, seeing their own town's fields burnt brown, reckon on scarce, dear winter fodder and kill store bullocks rather than buy feed, a powerful push toward slaughter before winter. Should it not, green town fields give the butchers no nearby warning of dear winter fodder, so feeding the bullocks on looks affordable, which steeply weakens the pressure to slaughter them early."
+    },
+    "issues": [
+     {
+      "id": "I25",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The n3 → n4 link treats brown grass as a warning sign for butchers rather than as a cause, and its account differs from the one in the gate text."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” holds, the link is weakened. Taking “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer”: should it turn out true, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” holds, should “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” hold, the loss of town grazing and hay raises the odds of early slaughter only slightly, since butchers can buy Fen fodder to stand in for it. Should it not, green town fields lower the odds of early slaughter only slightly, since bought Fen fodder can stand in for town grazing, so the state of the fields makes little difference.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” holds, the link is weakened. Taking “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer”: should it turn out true, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” would rise, multiplied by 1.3456; should it turn out false, they would fall, multiplied by 0.7431.",
+     "template": "While “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” holds, the link is weakened. Taking “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer”: should it turn out true, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” holds, should “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” hold, the loss of town grazing and hay raises the odds of early slaughter only slightly, since butchers can buy Fen fodder to stand in for it. Should it not, green town fields lower the odds of early slaughter only slightly, since bought Fen fodder can stand in for town grazing, so the state of the fields makes little difference."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The gate n5 (cheap Fen fodder) would make early slaughter of bullocks less likely by itself, but in the model it only weakens the link from the grass to the slaughter."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n5",
+   "kind": "constitutive",
+   "description": "“The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” is sufficient for “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: if it holds, so does that claim, which can still hold without it. The navigation company's cut in its toll on barge-carried fodder on its own guarantees that the Fen fodder trade saw cheaper barge carriage of fodder to Fairholt market.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” is sufficient for “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” is sufficient for “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "The navigation company's cut in its toll on barge-carried fodder on its own guarantees that the Fen fodder trade saw cheaper barge carriage of fodder to Fairholt market."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "Claim n5 is worded more broadly than its two parts, so knowing the parts does not settle it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n5",
+   "kind": "constitutive",
+   "description": "“The Fen farms lifted a turnip crop larger than their usual buyers needed” is sufficient for “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: if it holds, so does that claim, which can still hold without it. A Fen turnip crop larger than the usual buyers needed on its own guarantees that the Fen fodder trade saw a crop surplus beyond its usual buyers' needs.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The Fen farms lifted a turnip crop larger than their usual buyers needed” is sufficient for “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: if it holds, so does that claim, which can still hold without it.",
+     "template": "“The Fen farms lifted a turnip crop larger than their usual buyers needed” is sufficient for “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: if it holds, so does that claim, which can still hold without it.",
+     "fuzzy": "A Fen turnip crop larger than the usual buyers needed on its own guarantees that the Fen fodder trade saw a crop surplus beyond its usual buyers' needs."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "definition_misfit",
+      "status": "unresolved",
+      "summary": "Claim n5 is worded more broadly than its two parts, so knowing the parts does not settle it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” would rise by a dramatic factor; should it turn out false, they would be unchanged. Should the cause hold, either a Fen surplus or cheaper barge carriage sends far more fodder into Fairholt market than the chandlers' present stores can hold, very strongly pressing them to build a new loft. Should it not, with the Fen fodder trade unchanged, the odds that the corn-chandlers build a new loft behind the market hall stay where they were.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” would rise, multiplied by 9.6224; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” would rise by a dramatic factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, either a Fen surplus or cheaper barge carriage sends far more fodder into Fairholt market than the chandlers' present stores can hold, very strongly pressing them to build a new loft. Should it not, with the Fen fodder trade unchanged, the odds that the corn-chandlers build a new loft behind the market hall stay where they were."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never explains how a Fen turnip glut or toll cut would flood Fairholt market, yet the loft and stable links lean heavily on that."
+     },
+     {
+      "id": "I22",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The two causes of the new fodder loft (n5 and n10) are largely the same turnip glut described twice."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Turnip prices fell in the villages all along the Fen navigation”: should it turn out true, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, falling turnip prices along the waterway let the corn-chandlers buy whole barge-loads at source to store against later rises, a powerful push toward a new loft. Should it not, turnips holding their price along the waterway offer no bargain stock worth laying in, which steeply weakens any reason to build more storage.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Turnip prices fell in the villages all along the Fen navigation”: should it turn out true, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” would rise, multiplied by 5.0526; should it turn out false, they would fall, multiplied by 0.1979.",
+     "template": "Taking “Turnip prices fell in the villages all along the Fen navigation”: should it turn out true, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, falling turnip prices along the waterway let the corn-chandlers buy whole barge-loads at source to store against later rises, a powerful push toward a new loft. Should it not, turnips holding their price along the waterway offer no bargain stock worth laying in, which steeply weakens any reason to build more storage."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n10 -> n6 needs a fact neither claim states: The Fairholt corn-chandlers buy fodder (turnips) from the Fen-navigation villages, i.e. that trade reaches Fairholt market."
+     },
+     {
+      "id": "I22",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "The two causes of the new fodder loft (n5 and n10) are largely the same turnip glut described twice."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's livery stables enlarged their stock of horses kept for hire” would rise by a substantial factor; should it turn out false, they would be unchanged. Should the cause hold, a toll cut makes barge-carried hay and oats cheaper at Fairholt, and a turnip surplus adds spare roots for winter feed, substantially raising the odds of more hire horses. Should it not, with neither change in the Fen fodder trade, the stables' feed costs stay as they were, and the odds of their adding horses for hire stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's livery stables enlarged their stock of horses kept for hire” would rise, multiplied by 4.2729; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's livery stables enlarged their stock of horses kept for hire” would rise by a substantial factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, a toll cut makes barge-carried hay and oats cheaper at Fairholt, and a turnip surplus adds spare roots for winter feed, substantially raising the odds of more hire horses. Should it not, with neither change in the Fen fodder trade, the stables' feed costs stay as they were, and the odds of their adding horses for hire stay where they are."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The case never explains how a Fen turnip glut or toll cut would flood Fairholt market, yet the loft and stable links lean heavily on that."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “Turnip prices fell in the villages all along the Fen navigation”: should it turn out true, the odds of “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, when turnips sell low along its banks, growers can only afford to send them by barge if carriage is cheap, a moderate push for the company to cut its fodder toll to keep cargoes coming. Should it not, turnips holding their usual price along the waterway can still bear the standing toll, so the company has moderately less cause to cut its charge on fodder.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Turnip prices fell in the villages all along the Fen navigation”: should it turn out true, the odds of “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” would rise, multiplied by 2.2763; should it turn out false, they would fall, multiplied by 0.4393.",
+     "template": "Taking “Turnip prices fell in the villages all along the Fen navigation”: should it turn out true, the odds of “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, when turnips sell low along its banks, growers can only afford to send them by barge if carriage is cheap, a moderate push for the company to cut its fodder toll to keep cargoes coming. Should it not, turnips holding their usual price along the waterway can still bear the standing toll, so the company has moderately less cause to cut its charge on fodder."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The Fen farms lifted a turnip crop larger than their usual buyers needed”: should it turn out true, the odds of “Turnip prices fell in the villages all along the Fen navigation” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a crop larger than its usual buyers take leaves Fen growers undercutting one another to clear spare turnips in the riverside villages, a moderate push toward lower prices there. Should it not, a crop sized to its usual buyers leaves no glut to sell off cheaply along the navigation, which moderately helps turnip prices in those villages hold up.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Fen farms lifted a turnip crop larger than their usual buyers needed”: should it turn out true, the odds of “Turnip prices fell in the villages all along the Fen navigation” would rise, multiplied by 2.7322; should it turn out false, they would fall, multiplied by 0.366.",
+     "template": "Taking “The Fen farms lifted a turnip crop larger than their usual buyers needed”: should it turn out true, the odds of “Turnip prices fell in the villages all along the Fen navigation” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a crop larger than its usual buyers take leaves Fen growers undercutting one another to clear spare turnips in the riverside villages, a moderate push toward lower prices there. Should it not, a crop sized to its usual buyers leaves no glut to sell off cheaply along the navigation, which moderately helps turnip prices in those villages hold up."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n10",
+   "kind": "causal",
+   "description": "While “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond the standing orders of the estate's buyers from the riverside village markets” holds, the odds of “Turnip prices fell in the villages all along the Fen navigation” are unchanged whether or not “The Fen farms lifted a turnip crop larger than their usual buyers needed” holds. While “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond their buyers' standing orders from the riverside village markets” holds, should “The Fen farms lifted a turnip crop larger than their usual buyers needed” hold, the estate holds the spare turnips back from the riverside villages, so no glut reaches those markets and the odds of village prices falling stay where they are. Should it not, a crop sized to its usual buyers leaves the estate no spare turnips to hold back, so the odds of prices falling in the villages stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond the standing orders of the estate's buyers from the riverside village markets” holds, the odds of “Turnip prices fell in the villages all along the Fen navigation” are unchanged, multiplied by 1, whether or not “The Fen farms lifted a turnip crop larger than their usual buyers needed” holds.",
+     "template": "While “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond the standing orders of the estate's buyers from the riverside village markets” holds, the odds of “Turnip prices fell in the villages all along the Fen navigation” are unchanged whether or not “The Fen farms lifted a turnip crop larger than their usual buyers needed” holds.",
+     "fuzzy": "While “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond their buyers' standing orders from the riverside village markets” holds, should “The Fen farms lifted a turnip crop larger than their usual buyers needed” hold, the estate holds the spare turnips back from the riverside villages, so no glut reaches those markets and the odds of village prices falling stay where they are. Should it not, a crop sized to its usual buyers leaves the estate no spare turnips to hold back, so the odds of prices falling in the villages stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The Fen farms lifted a turnip crop larger than their usual buyers needed”: should it turn out true, the odds of “Fen farmers folded their sheep behind hurdles on the turnip tops left lying in their fields” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a turnip crop beyond what its usual buyers take leaves tops and unsold roots lying in the fields, a moderate push for farmers to fold sheep on them behind hurdles. Should it not, with a crop sized to what buyers take, more of the turnips are carted off to sale, which moderately cuts the leavings worth hurdling sheep onto.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Fen farms lifted a turnip crop larger than their usual buyers needed”: should it turn out true, the odds of “Fen farmers folded their sheep behind hurdles on the turnip tops left lying in their fields” would rise, multiplied by 3.2085; should it turn out false, they would fall, multiplied by 0.3117.",
+     "template": "Taking “The Fen farms lifted a turnip crop larger than their usual buyers needed”: should it turn out true, the odds of “Fen farmers folded their sheep behind hurdles on the turnip tops left lying in their fields” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a turnip crop beyond what its usual buyers take leaves tops and unsold roots lying in the fields, a moderate push for farmers to fold sheep on them behind hurdles. Should it not, with a crop sized to what buyers take, more of the turnips are carted off to sale, which moderately cuts the leavings worth hurdling sheep onto."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The link from turnip surplus to sheep-folding relies on unsold roots, while the claim is about turnip tops, which are left whatever the crop size."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market”: should it turn out true, the odds of “Carriers' wagons on the Fens road raised their rates for carrying Fen peat into Fairholt” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, fodder moves onto the cheaper barges, so Fens road carriers lose those loads and compete for peat to fill idle wagons, a moderate check on raising peat rates. Should it not, fodder still travels by road wagon and takes up the carriers' space, leaving little spare room for peat, which moderately frees them to charge more for it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market”: should it turn out true, the odds of “Carriers' wagons on the Fens road raised their rates for carrying Fen peat into Fairholt” would fall, multiplied by 0.2931; should it turn out false, they would rise, multiplied by 3.4112.",
+     "template": "Taking “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market”: should it turn out true, the odds of “Carriers' wagons on the Fens road raised their rates for carrying Fen peat into Fairholt” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, fodder moves onto the cheaper barges, so Fens road carriers lose those loads and compete for peat to fill idle wagons, a moderate check on raising peat rates. Should it not, fodder still travels by road wagon and takes up the carriers' space, leaving little spare room for peat, which moderately frees them to charge more for it."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The 'toll not cut' half of the n8 → n12 link rests on an unstated habit of carrying fodder by road and gives no reason for rates to rise."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's dairymen kept more cows in milk than usual” would rise by a powerful factor; should it turn out false, they would be unchanged. Should the cause hold, either a Fen turnip surplus or a cut in the navigation company's fodder toll puts plentiful, low-priced fodder on Fairholt market, letting dairymen feed extra cows in milk, a powerful push toward larger milking herds. Should it not, with neither change in the Fen fodder trade, the odds that Fairholt's dairymen kept more cows in milk than usual stay where they were.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's dairymen kept more cows in milk than usual” would rise, multiplied by 7.4996; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's dairymen kept more cows in milk than usual” would rise by a powerful factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, either a Fen turnip surplus or a cut in the navigation company's fodder toll puts plentiful, low-priced fodder on Fairholt market, letting dairymen feed extra cows in milk, a powerful push toward larger milking herds. Should it not, with neither change in the Fen fodder trade, the odds that Fairholt's dairymen kept more cows in milk than usual stay where they were."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "While “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” holds, the link is weakened. Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's dairymen kept more cows in milk than usual” would rise by a faint factor; should it turn out false, they would be unchanged. While “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” holds, should “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” hold, the cheaper fodder on Fairholt market reaches the dairymen mostly in odd loads bought outside the society's fixed-price contracts, raising the odds of larger milking herds slightly. Should it not, the dairymen go on feeding their herds at the society's contract prices, and the odds that they kept more cows in milk than usual stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” holds, the link is weakened. Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's dairymen kept more cows in milk than usual” would rise, multiplied by 1.3421; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "While “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” holds, the link is weakened. Taking “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market”: should it turn out true, the odds of “Fairholt's dairymen kept more cows in milk than usual” would rise by a faint factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "While “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” holds, should “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” hold, the cheaper fodder on Fairholt market reaches the dairymen mostly in odd loads bought outside the society's fixed-price contracts, raising the odds of larger milking herds slightly. Should it not, the dairymen go on feeding their herds at the society's contract prices, and the odds that they kept more cows in milk than usual stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “A new railway branch brought Harrow Moor coal into the Brackley coal market”: should it turn out true, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, rail-borne Harrow Moor coal competes for the same buyers, so the Brackley colliery risks losing custom if it marks up its pithead price, a moderate brake on any doubling. Should it not, with no outside coal reaching its market, the Brackley colliery can raise its pithead price as demand allows, a moderate opening toward a doubled price.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A new railway branch brought Harrow Moor coal into the Brackley coal market”: should it turn out true, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” would fall, multiplied by 0.4223; should it turn out false, they would rise, multiplied by 2.3681.",
+     "template": "Taking “A new railway branch brought Harrow Moor coal into the Brackley coal market”: should it turn out true, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, rail-borne Harrow Moor coal competes for the same buyers, so the Brackley colliery risks losing custom if it marks up its pithead price, a moderate brake on any doubling. Should it not, with no outside coal reaching its market, the Brackley colliery can raise its pithead price as demand allows, a moderate opening toward a doubled price."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The floor-price gate (n19) cancels the competition effect only if the floor is high, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n16",
+   "kind": "causal",
+   "description": "While “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” holds, the link is weakened. Taking “A new railway branch brought Harrow Moor coal into the Brackley coal market”: should it turn out true, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” would fall by a faint factor; should it turn out false, they would rise by a faint factor. While “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” holds, should “A new railway branch brought Harrow Moor coal into the Brackley coal market” hold, rail-borne Harrow Moor coal arrives held at its owners' floor price, so it can barely undercut Brackley, and the brake on a doubled pithead price becomes slight. Should it not, the absence of rail-borne coal frees Brackley's pricing very little, since floor-priced Harrow Moor coal would barely have undercut it, a slight opening toward a doubled price.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” holds, the link is weakened. Taking “A new railway branch brought Harrow Moor coal into the Brackley coal market”: should it turn out true, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” would fall, multiplied by 0.9837; should it turn out false, they would rise, multiplied by 1.0166.",
+     "template": "While “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” holds, the link is weakened. Taking “A new railway branch brought Harrow Moor coal into the Brackley coal market”: should it turn out true, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” would fall by a faint factor; should it turn out false, they would rise by a faint factor.",
+     "fuzzy": "While “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” holds, should “A new railway branch brought Harrow Moor coal into the Brackley coal market” hold, rail-borne Harrow Moor coal arrives held at its owners' floor price, so it can barely undercut Brackley, and the brake on a doubled pithead price becomes slight. Should it not, the absence of rail-borne coal frees Brackley's pricing very little, since floor-priced Harrow Moor coal would barely have undercut it, a slight opening toward a doubled price."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "gate_mechanism",
+      "status": "unresolved",
+      "summary": "The text assumes, without saying why, that a minimum price on Harrow Moor coal stops it from undercutting Brackley."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The price of coal at the Brackley colliery pithead doubled during the two dry summers”: should it turn out true, the odds of “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the engine house, drawing its coal from the Brackley pithead, pays more for each load at a doubled price and buys fewer, a moderate push toward deliveries well below usual. Should it not, with the Brackley pithead price holding steady, the engine house pays the usual sum per load and can keep buying its usual tonnage, moderately helping deliveries hold up.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The price of coal at the Brackley colliery pithead doubled during the two dry summers”: should it turn out true, the odds of “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers” would rise, multiplied by 2.8814; should it turn out false, they would fall, multiplied by 0.3471.",
+     "template": "Taking “The price of coal at the Brackley colliery pithead doubled during the two dry summers”: should it turn out true, the odds of “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the engine house, drawing its coal from the Brackley pithead, pays more for each load at a doubled price and buys fewer, a moderate push toward deliveries well below usual. Should it not, with the Brackley pithead price holding steady, the engine house pays the usual sum per load and can keep buying its usual tonnage, moderately helping deliveries hold up."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n16 -> n17 needs a fact neither claim states: The Fairholt rain-engine house buys its coal from the Brackley colliery, or pays prices that follow Brackley's."
+     },
+     {
+      "id": "I27",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "The coal-price link assumes, without any claim saying so, that the engine house gets its coal from Brackley."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry” fall, multiplied by 0.3453.",
+     "template": "Given the report on file, the odds of “Fairholt's council had leased the town fields to the county cricket club for its pitches, under terms binding the town to keep the ground firm and dry” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The drainage sluices of Fairholt's town fields were kept open through the two dry summers” rise by a faint factor. Given this, eels in that ditch suggest some water passed through the drainage sluices, but seepage or a passing shower could also fill it, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The drainage sluices of Fairholt's town fields were kept open through the two dry summers” rise, multiplied by 1.1595.",
+     "template": "Given the report on file, the odds of “The drainage sluices of Fairholt's town fields were kept open through the two dry summers” rise by a faint factor.",
+     "fuzzy": "Given this, eels in that ditch suggest some water passed through the drainage sluices, but seepage or a passing shower could also fill it, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” rise by a faint factor. Given this, yellowed tips on one picked sprig are common even in green grass and say little about the whole field, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” rise, multiplied by 1.235.",
+     "template": "Given the report on file, the odds of “The grass of Fairholt's town fields was burnt brown by the end of the second dry summer” rise by a faint factor.",
+     "fuzzy": "Given this, yellowed tips on one picked sprig are common even in green grass and say little about the whole field, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” rise by a moderate factor. Given this, the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” rise, multiplied by 3.0342.",
+     "template": "Given the report on file, the odds of “Fairholt's butchers slaughtered their store bullocks before winter instead of feeding them on” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” fall by a substantial factor. Given this, the claim's odds fall substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” fall, multiplied by 0.2361.",
+     "template": "Given the report on file, the odds of “The Fen fodder trade saw one of two kinds of change: a crop surplus beyond its usual buyers' needs, or cheaper barge carriage of fodder to Fairholt market” fall by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds fall substantially."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The weighing clerk's report is awkwardly worded."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” rise by a powerful factor. Given this, a merchant's own delivery entries are a reliable record, and framing and loft flooring sent to that plot points to new building, so the claim's odds rise powerfully, though repairs could explain some of it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” rise, multiplied by 7.6203.",
+     "template": "Given the report on file, the odds of “The Fairholt corn-chandlers built a new fodder loft behind Fairholt market hall” rise by a powerful factor.",
+     "fuzzy": "Given this, a merchant's own delivery entries are a reliable record, and framing and loft flooring sent to that plot points to new building, so the claim's odds rise powerfully, though repairs could explain some of it."
+    },
+    "issues": [
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fairholt's livery stables enlarged their stock of horses kept for hire” rise by a overwhelming factor. Given this, a farrier enters every horse he shoes by name, and new horses arriving while none of the old ones leave has little other reading, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fairholt's livery stables enlarged their stock of horses kept for hire” rise, multiplied by 26.9389.",
+     "template": "Given the report on file, the odds of “Fairholt's livery stables enlarged their stock of horses kept for hire” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a farrier enters every horse he shoes by name, and new horses arriving while none of the old ones leave has little other reading, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” rise by a substantial factor. Given this, a working bargeman's own record of lower toll payments on fodder points to a cut toll, though a private rebate could also explain it, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” rise, multiplied by 4.9784.",
+     "template": "Given the report on file, the odds of “The Fen navigation company cut its toll on fodder carried by barge to Fairholt market” rise by a substantial factor.",
+     "fuzzy": "Given this, a working bargeman's own record of lower toll payments on fodder points to a cut toll, though a private rebate could also explain it, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Fen farms lifted a turnip crop larger than their usual buyers needed” rise by a overwhelming factor. Given this, a parish officer with no stake in the crop saw farmers dump sound roots by the cartload, which little besides an unsellable glut would explain, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Fen farms lifted a turnip crop larger than their usual buyers needed” rise, multiplied by 31.9002.",
+     "template": "Given the report on file, the odds of “The Fen farms lifted a turnip crop larger than their usual buyers needed” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a parish officer with no stake in the crop saw farmers dump sound roots by the cartload, which little besides an unsellable glut would explain, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     },
+     {
+      "id": "I21",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The dumped-turnip report reads a step weaker than its overwhelming score."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Turnip prices fell in the villages all along the Fen navigation” rise by a dramatic factor. Given this, a drover counting every penny switches feed this way at every halt when turnips there become the cheaper buy, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Turnip prices fell in the villages all along the Fen navigation” rise, multiplied by 8.544.",
+     "template": "Given the report on file, the odds of “Turnip prices fell in the villages all along the Fen navigation” rise by a dramatic factor.",
+     "fuzzy": "Given this, a drover counting every penny switches feed this way at every halt when turnips there become the cheaper buy, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     },
+     {
+      "id": "I18",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The drover's switch to turnips is only moderate evidence that turnip prices fell, but it is scored as dramatic."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fen farmers folded their sheep behind hurdles on the turnip tops left lying in their fields” rise by a powerful factor. Given this, a valuer walking the fields writes down what stands there to assess it, and penned, cropped turnip ground has few other explanations, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fen farmers folded their sheep behind hurdles on the turnip tops left lying in their fields” rise, multiplied by 5.3572.",
+     "template": "Given the report on file, the odds of “Fen farmers folded their sheep behind hurdles on the turnip tops left lying in their fields” rise by a powerful factor.",
+     "fuzzy": "Given this, a valuer walking the fields writes down what stands there to assess it, and penned, cropped turnip ground has few other explanations, so the claim's odds rise powerfully."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Carriers' wagons on the Fens road raised their rates for carrying Fen peat into Fairholt” fall by a weak factor. Given this, a steady delivered price fits unchanged carriers' rates, but it bundles the peat's own cost with carriage, so the claim's odds fall only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Carriers' wagons on the Fens road raised their rates for carrying Fen peat into Fairholt” fall, multiplied by 0.6853.",
+     "template": "Given the report on file, the odds of “Carriers' wagons on the Fens road raised their rates for carrying Fen peat into Fairholt” fall by a weak factor.",
+     "fuzzy": "Given this, a steady delivered price fits unchanged carriers' rates, but it bundles the peat's own cost with carriage, so the claim's odds fall only weakly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond the standing orders of the estate's buyers from the riverside village markets” fall by a faint factor. Given this, a few stalls of Fen turnips sold outside any standing order at one market may be resold goods or a small lapse, so the claim's odds fall faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond the standing orders of the estate's buyers from the riverside village markets” fall, multiplied by 0.7971.",
+     "template": "Given the report on file, the odds of “The Fen farms were held in hand by the Ancholme estate, which held back any turnips beyond the standing orders of the estate's buyers from the riverside village markets” fall by a faint factor.",
+     "fuzzy": "Given this, a few stalls of Fen turnips sold outside any standing order at one market may be resold goods or a small lapse, so the claim's odds fall faintly."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The toll-gatherer's report on the estate (n13-ve) also hints at a turnip surplus and at turnip sales in the villages."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fairholt's dairymen kept more cows in milk than usual” rise by a overwhelming factor. Given this, the porter counts every churn he loads, and the usual herds could hardly fill so many more, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fairholt's dairymen kept more cows in milk than usual” rise, multiplied by 22.8794.",
+     "template": "Given the report on file, the odds of “Fairholt's dairymen kept more cows in milk than usual” rise by a overwhelming factor.",
+     "fuzzy": "Given this, the porter counts every churn he loads, and the usual herds could hardly fill so many more, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I19",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The milk-churn count is strong but not near-conclusive evidence of more cows in milk, yet it is scored as overwhelming."
+     },
+     {
+      "id": "I23",
+      "kind": "cross_strand_coupling",
+      "status": "disputed",
+      "summary": "Claim n14's wording about grazing months ties it to the state of Fairholt's grass and the engine, with no link drawn."
+     },
+     {
+      "id": "I24",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The market weighing record shows fodder volumes and prices at Fairholt held steady, which bears directly on the loft, stables and dairy claims, not just on the Fen trade claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” fall by a faint factor. Given this, a society holding fixed-price forward contracts could still buy a few extra loads at market rate, so this lowers the claim's odds slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” fall, multiplied by 0.8126.",
+     "template": "Given the report on file, the odds of “The Fairholt dairy society bought fodder for its member dairymen on forward contracts at prices fixed in advance” fall by a faint factor.",
+     "fuzzy": "Given this, a society holding fixed-price forward contracts could still buy a few extra loads at market rate, so this lowers the claim's odds slightly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” rise by a faint factor. Given this, a smith's cart-load payments also cover carting and the grade he chose, so his rising outlay raises the claim's odds only faintly toward a doubled pithead price.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” rise, multiplied by 1.1207.",
+     "template": "Given the report on file, the odds of “The price of coal at the Brackley colliery pithead doubled during the two dry summers” rise by a faint factor.",
+     "fuzzy": "Given this, a smith's cart-load payments also cover carting and the grade he chose, so his rising outlay raises the claim's odds only faintly toward a doubled pithead price."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers” rise by a weak factor. Given this, repeated half-loads fit less coal reaching the engine house than usual, but other carters could have made up the difference, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers” rise, multiplied by 1.508.",
+     "template": "Given the report on file, the odds of “Coal deliveries to the Fairholt rain-engine house fell well below its usual tonnage throughout the two dry summers” rise by a weak factor.",
+     "fuzzy": "Given this, repeated half-loads fit less coal reaching the engine house than usual, but other carters could have made up the difference, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I26",
+      "kind": "report_restates_claim",
+      "status": "disputed",
+      "summary": "The carter's book records the deliveries themselves, so \"half-loads against usual full loads\" is the claim's own quantity said in other words."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A new railway branch brought Harrow Moor coal into the Brackley coal market” rise by a substantial factor. Given this, railway waybills for Harrow Moor coal unloading at Brackley raise the claim's odds considerably, though an older line could in principle have carried some of those wagons.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A new railway branch brought Harrow Moor coal into the Brackley coal market” rise, multiplied by 4.6768.",
+     "template": "Given the report on file, the odds of “A new railway branch brought Harrow Moor coal into the Brackley coal market” rise by a substantial factor.",
+     "fuzzy": "Given this, railway waybills for Harrow Moor coal unloading at Brackley raise the claim's odds considerably, though an older line could in principle have carried some of those wagons."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” fall by a faint factor. Given this, prices that shift from load to load fit open bargaining a little better than a fixed floor, though they could all sit above one, so the claim's odds fall faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” fall, multiplied by 0.9225.",
+     "template": "Given the report on file, the odds of “The Harrow Moor coal-owners fixed a floor price for all coal raised at their pits” fall by a faint factor.",
+     "fuzzy": "Given this, prices that shift from load to load fit open bargaining a little better than a fixed floor, though they could all sit above one, so the claim's odds fall faintly."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n2",
+     "n17"
+    ],
+    "baseline": 0.030537124496856253,
+    "weights": {
+     "n1": 4.087095467713342,
+     "n2": 3.7321402463509172,
+     "n17": 3.327799424095365
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7732196952671194,
+     0.2267803047328806
+    ]
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.2220180025144682,
+    "weights": {
+     "n1": 3.7181494889056994
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n1",
+     "n2"
+    ],
+    "baseline": 0.36349641336900895,
+    "weights": {
+     "n0": 4.881235709037632,
+     "n1": 4.83070109153071,
+     "n2": 3.5191298816945538
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n5"
+    ],
+    "baseline": 0.42292562180545235,
+    "weights": {
+     "n3": 4.774814086334828,
+     "n5": 0.0
+    },
+    "gates": [
+     {
+      "source": "n5",
+      "modulates": "n3",
+      "weight_when_gated": 0.8565919191978622
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "logical",
+    "operator": "or",
+    "constituents": [
+     {
+      "node": "n8"
+     },
+     {
+      "node": "n9"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n10"
+    ],
+    "baseline": 0.34247716847007353,
+    "weights": {
+     "n5": 3.26639193468279,
+     "n10": 4.674031848081894
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.3038300629355408,
+    "weights": {
+     "n5": 2.0951990070608995
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.32736333573582443,
+    "weights": {
+     "n10": 2.3734123021058133
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7203326572097754,
+     0.27966734279022465
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n9",
+     "n13"
+    ],
+    "baseline": 0.3810119505077608,
+    "weights": {
+     "n9": 2.900105361544047,
+     "n13": 0.0
+    },
+    "gates": [
+     {
+      "source": "n13",
+      "modulates": "n9",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n9"
+    ],
+    "baseline": 0.4130248978618206,
+    "weights": {
+     "n9": 3.3638220430143475
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8"
+    ],
+    "baseline": 0.4615372879510883,
+    "weights": {
+     "n8": -3.540594347514716
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5874458163964784,
+     0.4125541836035216
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n15"
+    ],
+    "baseline": 0.3936463685706749,
+    "weights": {
+     "n5": 2.9068041880902133,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n5",
+      "weight_when_gated": 0.4245442147672115
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7612483063265001,
+     0.23875169367349994
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18",
+     "n19"
+    ],
+    "baseline": 0.4914214410037545,
+    "weights": {
+     "n18": -2.4874622232215984,
+     "n19": 0.0
+    },
+    "gates": [
+     {
+      "source": "n19",
+      "modulates": "n18",
+      "weight_when_gated": -0.04739012783216902
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.3195993190500464,
+    "weights": {
+     "n16": 3.0535591467821903
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.539604249683424,
+     0.460395750316576
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4333451968884978,
+     0.5666548031115022
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8386395702509811,
+      0.16136042974901885
+     ],
+     [
+      0.9442767741626349,
+      0.055723225837365144
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.8054064633580507,
+      0.1945935366419493
+     ],
+     [
+      0.7743679011159824,
+      0.22563209888401758
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.9348081625681386,
+      0.0651918374318614
+     ],
+     [
+      0.9194854242844939,
+      0.08051457571550609
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9516701750682707,
+      0.048329824931729354
+     ],
+     [
+      0.8533585721891892,
+      0.14664142781081074
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.72222862987647,
+      0.2777713701235301
+     ],
+     [
+      0.934421076476126,
+      0.06557892352387396
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.8700832174297455,
+      0.1299167825702545
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9632501855375143,
+      0.03674981446248574
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.8011420510807339,
+      0.19885794891926614
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9689657085278832,
+      0.03103429147211676
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.8841285670676776,
+      0.11587143293232241
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.8152030601691613,
+      0.18479693983083867
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9333083273876485,
+      0.06669167261235154
+     ],
+     [
+      0.9542929039718622,
+      0.04570709602813779
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.7344947494494765,
+      0.26550525055052354
+     ],
+     [
+      0.7883576748742719,
+      0.21164232512572814
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9567296300951211,
+      0.04327036990487891
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.7281820737479796,
+      0.27181792625202045
+     ],
+     [
+      0.7791343361897224,
+      0.22086566381027758
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.7234214697755323,
+      0.27657853022446766
+     ],
+     [
+      0.6900286595282306,
+      0.3099713404717695
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9591952890857759,
+      0.04080471091422409
+     ],
+     [
+      0.9384683453569505,
+      0.06153165464304952
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7883174951151812,
+      0.2116825048848187
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8968599615667567,
+      0.10314003843324324
+     ],
+     [
+      0.9048543315003894,
+      0.09514566849961056
+     ]
+    ]
+   }
+  }
+ ]
+}

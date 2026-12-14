@@ -1,0 +1,2189 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.3533333333333334,
+    0.3666666666666667
+   ],
+   "target_A": [
+    0.5517995186601091,
+    0.6375
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "On the colony world Teshra, the agronomy board weighs whether the blight killing the native glassroot came in with the last supply ship's seed, or was always in the soil and woke in a wet year.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n11->n12"
+    ],
+    "reports_renumbered": [
+     "n15-ve"
+    ],
+    "links_added": [
+     "n7->n0"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n15"
+     ],
+     "gates": [
+      "n15|n14->n13"
+     ],
+     "links": [
+      "n0->n2",
+      "n10->n11",
+      "n11->n12",
+      "n3->n2",
+      "n5->n0",
+      "n5->n1",
+      "n6->n7",
+      "n7->n0"
+     ],
+     "reports": [
+      "n11-ve",
+      "n15-ve"
+     ],
+     "starting_credences": [
+      "n1",
+      "n15",
+      "n2"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The glassroot blight on Teshra came in with the supply ship's seed stock",
+   "description": "This is the question in dispute. The setting: On the colony world Teshra, the agronomy board weighs whether the blight killing the native glassroot came in with the last supply ship's seed, or was always in the soil and woke in a wet year. Before anything else is revealed, it is unlikely to be true, but is plausible. Seed shipped between colony worlds seldom carries a disease that can take hold in a native plant it was never grown beside, so this is unlikely at the outset.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: On the colony world Teshra, the agronomy board weighs whether the blight killing the native glassroot came in with the last supply ship's seed, or was always in the soil and woke in a wet year. Before anything else is revealed, it has a probability of 0.36 of being true.",
+     "template": "This is the question in dispute. The setting: On the colony world Teshra, the agronomy board weighs whether the blight killing the native glassroot came in with the last supply ship's seed, or was always in the soil and woke in a wet year. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Seed shipped between colony worlds seldom carries a disease that can take hold in a native plant it was never grown beside, so this is unlikely at the outset."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     },
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Seed passing through the granary would most obviously harm nearby stands by bringing the blight itself, an effect that depends on the hypothesis and is not modelled."
+     },
+     {
+      "id": "I8",
+      "kind": "other",
+      "status": "unresolved",
+      "summary": "The new n7→n0 text has copper washing the ship's seed handling, while n6→n7 says the stock is held for the soak, so both largely count one treatment on n0."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two links give different purposes for the quarantine station's copper fungicide."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Colony haulers usually carry seed straight from the landing field to the shed where it will be sown, stopping on the way only when they have to, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6699 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Colony haulers usually carry seed straight from the landing field to the shed where it will be sown, stopping on the way only when they have to, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     },
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Seed passing through the granary would most obviously harm nearby stands by bringing the blight itself, an effect that depends on the hypothesis and is not modelled."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n5 -> n1 needs a fact neither claim states: The quarantine soak is carried out at the Lower Benn granary, so soaked seed would normally pass through it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The glassroot stands growing around Teshra's Lower Benn granary died off.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Even while a blight is at work, native plant stands seldom die off wholesale at any one site, so this is very unlikely as a starting position.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1189 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Even while a blight is at work, native plant stands seldom die off wholesale at any one site, so this is very unlikely as a starting position."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Seed passing through the granary would most obviously harm nearby stands by bringing the blight itself, an effect that depends on the hypothesis and is not modelled."
+     },
+     {
+      "id": "I14",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "n0 (weak) read as moving n2 more than n3 (substantial): Whether the blight arrived with the seed decides the main way it could reach the stands, while the cleared gravel apron only slightly limits exposure right at the granary."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: colony builders usually put granaries on plain packed ground near the fields, and a fenced, cleared gravel apron like this takes more labour than most settlements spare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1801 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: colony builders usually put granaries on plain packed ground near the fields, and a fenced, cleared gravel apron like this takes more labour than most settlements spare."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links rely on unstated facts: that Ketter ridge supplied the granary's gravel, and that the station restocks from the colony store."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The colony's Ketter ridge quarry had its gravel beds dug out down to bare bedrock.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Ridge quarries on young colonies are often worked until the gravel runs out, but many are left half-dug once building slows, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4384 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Ridge quarries on young colonies are often worked until the gravel runs out, but many are left half-dug once building slows, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links rely on unstated facts: that Ketter ridge supplied the granary's gravel, and that the station restocks from the colony store."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A roughly even chance for this: colony agronomy boards short of seed are split between keeping quarantine steps and dropping them to get crops in faster.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4853 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A roughly even chance for this: colony agronomy boards short of seed are split between keeping quarantine steps and dropping them to get crops in faster."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Farm co-ops on colony worlds are often short of hands at sowing and skip the soak about as often as they do it, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5316 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Farm co-ops on colony worlds are often short of hands at sowing and skip the soak about as often as they do it, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two links give different purposes for the quarantine station's copper fungicide."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Quarantine stations on young colonies hold copper fungicide as a standing reserve and open it about as often as they leave it shut, which puts this at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5796 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Quarantine stations on young colonies hold copper fungicide as a standing reserve and open it about as often as they leave it shut, which puts this at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links rely on unstated facts: that Ketter ridge supplied the granary's gravel, and that the station restocks from the colony store."
+     },
+     {
+      "id": "I8",
+      "kind": "other",
+      "status": "unresolved",
+      "summary": "The new n7→n0 text has copper washing the ship's seed handling, while n6→n7 says the stock is held for the soak, so both largely count one treatment on n0."
+     },
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two links give different purposes for the quarantine station's copper fungicide."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The colony store sold the Arden vineyards a large lot of copper fungicide at a discount.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Colony stores often sell bulk farm chemicals to their biggest growers at a markdown to clear shelf space, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8153 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Colony stores often sell bulk farm chemicals to their biggest growers at a markdown to clear shelf space, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links rely on unstated facts: that Ketter ridge supplied the granary's gravel, and that the station restocks from the colony store."
+     },
+     {
+      "id": "I12",
+      "kind": "shared_invented_entity",
+      "status": "unresolved",
+      "summary": "UNLINKED propositions on independent branches share the invented entity 'arden' — each strand must stand on its own facts, or the claims are hiddenly dependent"
+     },
+     {
+      "id": "I17",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n7 -> n8 needs a fact neither claim states: The quarantine station's unused copper fungicide stock was handed over to, or sold through, the colony store."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Wild vine thickets beside colony vineyards seldom carry downy mildew themselves, which makes this an improbable route into the planted rows.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2268 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Wild vine thickets beside colony vineyards seldom carry downy mildew themselves, which makes this an improbable route into the planted rows."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "shared_invented_entity",
+      "status": "unresolved",
+      "summary": "UNLINKED propositions on independent branches share the invented entity 'arden' — each strand must stand on its own facts, or the claims are hiddenly dependent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Growers' codes on colony vineyards mostly give spraying and pruning as advice and seldom order growers to burn their own canes, which makes this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2797 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Growers' codes on colony vineyards mostly give spraying and pruning as advice and seldom order growers to burn their own canes, which makes this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "A rule about burning diseased canes is said to powerfully rule out composting ordinary prunings, a connection too thin to carry that strength."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Arden vineyards kept a compost yard for their pruned vine canes.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Unlikely for this kind of vineyard: most colony growers chop pruned canes and leave them in the rows as mulch, which saves the labour of a separate yard.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.381 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Unlikely for this kind of vineyard: most colony growers chop pruned canes and leave them in the rows as mulch, which saves the labour of a separate yard."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The cane-weighing report also hints at regular hauling and so at the mule team, beyond its own claim."
+     },
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "A rule about burning diseased canes is said to powerfully rule out composting ordinary prunings, a connection too thin to carry that strength."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Arden vineyards kept a mule team of their own stabled in the vineyard barns.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Colony vineyards can seldom hire draught animals at harvest, so most keep a team of their own and stable it on site, which makes this probable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7436 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Colony vineyards can seldom hire draught animals at harvest, so most keep a team of their own and stable it on site, which makes this probable."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The cane-weighing report also hints at regular hauling and so at the mule team, beyond its own claim."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Arden vineyards hired mules from the Tolly carting yard to haul their harvest.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This kind of hire is improbable, since carting yards on young colonies keep their mules on steady freight work and seldom rent them out to growers.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3708 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This kind of hire is improbable, since carting yards on young colonies keep their mules on steady freight work and seldom rent them out to growers."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The account's mechanism relies on what claim(s) n12 state"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. As likely as not for this kind of planting: new terrace vines on colony hillsides often add to a harvest, but thin soil and runoff hold back as many.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4126 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "As likely as not for this kind of planting: new terrace vines on colony hillsides often add to a harvest, but thin soil and runoff hold back as many."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The account's mechanism relies on what claim(s) n12 state"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Colony distilleries mostly take grapes delivered to their own gates and seldom send wagons out to growers' vines, so a contract like this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2388 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Colony distilleries mostly take grapes delivered to their own gates and seldom send wagons out to growers' vines, so a contract like this is improbable."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Gate claim n15 packs in an extra fact (the fixed tonnage) that does no work."
+     },
+     {
+      "id": "I12",
+      "kind": "shared_invented_entity",
+      "status": "unresolved",
+      "summary": "UNLINKED propositions on independent branches share the invented entity 'arden' — each strand must stand on its own facts, or the claims are hiddenly dependent"
+     },
+     {
+      "id": "I13",
+      "kind": "shared_invented_entity",
+      "status": "unresolved",
+      "summary": "UNLINKED propositions on independent branches share the invented entity 'arden' — each strand must stand on its own facts, or the claims are hiddenly dependent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Marro orbital seed depot sent its cold-vault attendants on unpaid leave.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Orbital depots hire cold-vault attendants on thin contracts and often stand them down without pay to trim costs, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7205 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Orbital depots hire cold-vault attendants on thin contracts and often stand them down without pay to trim costs, which makes this likely."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Orbital depots take their cold vaults offline for refit fairly often and rarely plan refits around ship traffic, so an overlap like this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4604 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Orbital depots take their cold vaults offline for refit fairly often and rarely plan refits around ship traffic, so an overlap like this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Marro's closure is said to push the packing strongly to Halden in particular, though nothing says Halden was the alternative."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: the large seed depots on the supply routes hold lots from many farm worlds, blighted ones included, and most supply ships load at one.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6297 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: the large seed depots on the supply routes hold lots from many farm worlds, blighted ones included, and most supply ships load at one."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "n18's starting text explains why a ship would load at some big depot, not why it would load at Halden."
+     },
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Claim n18 bundles two separate facts, and the n18→n19 text treats its falsity as if both parts were false."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Marro's closure is said to push the packing strongly to Halden in particular, though nothing says Halden was the alternative."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Halden depot sold a surplus lot of grain seed to the Ortis mining colony.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Mining colonies grow little of their own food, and depots seldom sell surplus seed lots to them, so this is unlikely from the start.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.283 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Mining colonies grow little of their own food, and depots seldom sell surplus seed lots to them, so this is unlikely from the start."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Claim n18 bundles two separate facts, and the n18→n19 text treats its falsity as if both parts were false."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Upland seed shed's intake tally records the supply ship's seed sacks arriving with the landing field's cargo seals still unbroken on every sack.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The colony herbarium's specimen book logs one wilted glassroot sample, handed in by a passing surveyor, labelled as taken from somewhere in the Lower Benn district.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The colony smithy's order book bills the colony builders for fence posts, wire mesh and a gate to enclose the Lower Benn granary's yard.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The colony survey office's borehole log for the Ketter ridge quarry records several metres of gravel under every bore sunk across the quarry floor, none striking bedrock.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The colony registrar's gazette lists an emergency sitting of Teshra's agronomy board called after the short harvest, with seed import rules for the supply ship's cargo on its agenda.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The co-op water warden's cistern draw book logs several of Teshra's farm co-ops drawing extra tank water at their seed sheds while the supply ship's seed was being sown.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The colony auditor's stock-take sheet counts the same number of copper fungicide drums in the quarantine station's storehouse on Teshra as its original delivery manifest lists.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The colony savings bank's account ledger shows a single large transfer from the Arden vineyards' account to the colony store, marked as payment for spray chemicals.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The colony pathology lab's leaf survey types the Arden vineyards' mildew as the same strain found on the border's wild vine thicket, with lesions thinning row by row away from it.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The colony library's bound copy of the Arden growers' code, an early printing, mentions border thickets only in a clause telling growers to keep the brush cleared.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The colony fuel depot's weighbridge book logs the Arden vineyards' pruned vine canes weighed in after each pruning, the depot taking in their whole cut in full.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The colony veterinary officer's inoculation roll lists six mules registered to the Arden vineyards under their brand, each one dosed at its stall in the vineyard barns.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The colony road warden's toll-gate tally on the Arden vineyard road lists no mule strings branded to the Tolly carting yard passing the gate while the Arden harvest was hauled.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The colony land office's plot survey, made by walking and mapping every planted row on each holding, marks the Arden hillside terraces as cut and walled but bare of any vines.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The colony wheelwright's repair book bills the colony distillery for mending the axles of its grape-bin wagons, one entry charging the repair to the distillery's contract with the Arden press house.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Marro station dock labour hall's day-work register shows several cold-vault attendants of the Marro orbital seed depot signing on for casual cargo-handling shifts.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Kessin coolant works' delivery book lists replacement compressor units and vault door seal kits shipped to the Marro orbital seed depot's cold vaults.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The colony trade office's order file lists the Halden depot among several depots that sent price quotes for filling the supply ship's seed order.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Ortis mining colony's customs house register, which logs every inbound cargo with its shipper, lists no consignment of any kind shipped from the Halden depot.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n5",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, waiving the soak after a short harvest lets the board release the ship's seed lots without checking their soak water for spores, moderately easing the glassroot blight's way in. Should it not, with the soak kept, the board withholds release of the ship's seed until the soak water has been checked and holds back any lots that foul it, a moderate drag on the blight arriving with that stock.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise, multiplied by 2.6028; should it turn out false, they would fall, multiplied by 0.3842.",
+     "template": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, waiving the soak after a short harvest lets the board release the ship's seed lots without checking their soak water for spores, moderately easing the glassroot blight's way in. Should it not, with the soak kept, the board withholds release of the ship's seed until the soak water has been checked and holds back any lots that foul it, a moderate drag on the blight arriving with that stock."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, unsoaked seed carries any spores on its coats straight into the fields, a mild opening for a blight to arrive with that stock. Should it not, a quarantine soak strips and kills much of what rides on seed coats before sowing, which weakly cuts the chance the blight came in with it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise, multiplied by 2.0672; should it turn out false, they would fall, multiplied by 0.4837.",
+     "template": "Taking “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, unsoaked seed carries any spores on its coats straight into the fields, a mild opening for a blight to arrive with that stock. Should it not, a quarantine soak strips and kills much of what rides on seed coats before sowing, which weakly cuts the chance the blight came in with it."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, with the station's copper left sealed, no copper wash goes onto the sacks, carts and bins the ship's seed passes through, a mild opening for spores to ride in on that stock. Should it not, copper taken out of the station's store gets washed over the sacks, carts and bins handling the ship's seed, killing some spores there and weakly cutting the chance the blight arrived with it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise, multiplied by 1.5005; should it turn out false, they would fall, multiplied by 0.6664.",
+     "template": "Taking “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, with the station's copper left sealed, no copper wash goes onto the sacks, carts and bins the ship's seed passes through, a mild opening for spores to ride in on that stock. Should it not, copper taken out of the station's store gets washed over the sacks, carts and bins handling the ship's seed, killing some spores there and weakly cutting the chance the blight arrived with it."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two links give different purposes for the quarantine station's copper fungicide."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, seed packed beside lots from blighted worlds can pick up spores through shared vault air, bins and handling, a moderate boost to the blight arriving in that stock. Should it not, seed packed away from blighted lots had fewer ways to pick up spores before loading, which moderately lowers the chance the blight came aboard with it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise, multiplied by 2.1268; should it turn out false, they would fall, multiplied by 0.4702.",
+     "template": "Taking “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults”: should it turn out true, the odds of “The glassroot blight on Teshra came in with the supply ship's seed stock” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, seed packed beside lots from blighted worlds can pick up spores through shared vault air, bins and handling, a moderate boost to the blight arriving in that stock. Should it not, seed packed away from blighted lots had fewer ways to pick up spores before loading, which moderately lowers the chance the blight came aboard with it."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, with the soak waived, the board releases the ship's seed on landing, so it is carted straight from the landing field to the Upland seed shed, a substantial pull past Lower Benn. Should it not, with the soak still required, the board keeps the cargo under seal in bulk storage until release, substantially raising the chance it stops at a granary like Lower Benn.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary” would rise, multiplied by 4.1847; should it turn out false, they would fall, multiplied by 0.239.",
+     "template": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, with the soak waived, the board releases the ship's seed on landing, so it is carted straight from the landing field to the Upland seed shed, a substantial pull past Lower Benn. Should it not, with the soak still required, the board keeps the cargo under seal in bulk storage until release, substantially raising the chance it stops at a granary like Lower Benn."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n5 -> n1 needs a fact neither claim states: The quarantine soak is carried out at the Lower Benn granary, so soaked seed would normally pass through it."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The glassroot blight on Teshra came in with the supply ship's seed stock”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a blight brought in on the ship's seed that takes hold in Teshra's glassroot spreads from stand to stand across the colony, a mild added threat to the stands around Lower Benn. Should it not, with no blight arriving on that seed, the stands around Lower Benn face no imported strain spreading between stands, just what was already in the soil, which weakly lowers the chance of a die-off.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The glassroot blight on Teshra came in with the supply ship's seed stock”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would rise, multiplied by 2.1085; should it turn out false, they would fall, multiplied by 0.4743.",
+     "template": "Taking “The glassroot blight on Teshra came in with the supply ship's seed stock”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a blight brought in on the ship's seed that takes hold in Teshra's glassroot spreads from stand to stand across the colony, a mild added threat to the stands around Lower Benn. Should it not, with no blight arriving on that seed, the stands around Lower Benn face no imported strain spreading between stands, just what was already in the soil, which weakly lowers the chance of a die-off."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Seed passing through the granary would most obviously harm nearby stands by bringing the blight itself, an effect that depends on the hypothesis and is not modelled."
+     },
+     {
+      "id": "I14",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "n0 (weak) read as moving n2 more than n3 (substantial): Whether the blight arrived with the seed decides the main way it could reach the stands, while the cleared gravel apron only slightly limits exposure right at the granary."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, with the ship's seed hauled past the granary, its stands are spared the cart traffic, trampling and spilled-grain pests a big unloading brings, a moderate drag on a die-off. Should it not, staging a shipload of seed at the granary brings heavy carts, trampled ground and spilled grain that draws root-gnawing pests, moderately raising the chance nearby glassroot stands die off.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would fall, multiplied by 0.3233; should it turn out false, they would rise, multiplied by 3.0929.",
+     "template": "Taking “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the ship's seed hauled past the granary, its stands are spared the cart traffic, trampling and spilled-grain pests a big unloading brings, a moderate drag on a die-off. Should it not, staging a shipload of seed at the granary brings heavy carts, trampled ground and spilled grain that draws root-gnawing pests, moderately raising the chance nearby glassroot stands die off."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Seed passing through the granary would most obviously harm nearby stands by bringing the blight itself, an effect that depends on the hypothesis and is not modelled."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a fenced and cleared gravel apron keeps glassroot well back from the loading doors, away from the granary's daily traffic, rodents and damp, a considerable barrier against a die-off. Should it not, without a cleared apron, glassroot grows right up to the walls amid the cart wear, rodents and damp of a grain store, substantially raising the chance those stands die off.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would fall, multiplied by 0.2261; should it turn out false, they would rise, multiplied by 4.4233.",
+     "template": "Taking “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation”: should it turn out true, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a fenced and cleared gravel apron keeps glassroot well back from the loading doors, away from the granary's daily traffic, rodents and damp, a considerable barrier against a die-off. Should it not, without a cleared apron, glassroot grows right up to the walls amid the cart wear, rodents and damp of a grain store, substantially raising the chance those stands die off."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "n0 (weak) read as moving n2 more than n3 (substantial): Whether the blight arrived with the seed decides the main way it could reach the stands, while the cleared gravel apron only slightly limits exposure right at the granary."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation”: should it turn out true, the odds of “The colony's Ketter ridge quarry had its gravel beds dug out down to bare bedrock” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, spreading a fenced apron of gravel around a granary takes many loads from the nearest pit, a moderate drain toward digging Ketter ridge's beds out to rock. Should it not, a granary built without a gravel apron takes no such loads from the ridge pit, which moderately lowers the chance its beds were dug down to rock.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation”: should it turn out true, the odds of “The colony's Ketter ridge quarry had its gravel beds dug out down to bare bedrock” would rise, multiplied by 2.1586; should it turn out false, they would fall, multiplied by 0.4633.",
+     "template": "Taking “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation”: should it turn out true, the odds of “The colony's Ketter ridge quarry had its gravel beds dug out down to bare bedrock” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, spreading a fenced apron of gravel around a granary takes many loads from the nearest pit, a moderate drain toward digging Ketter ridge's beds out to rock. Should it not, a granary built without a gravel apron takes no such loads from the ridge pit, which moderately lowers the chance its beds were dug down to rock."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links rely on unstated facts: that Ketter ridge supplied the granary's gravel, and that the station restocks from the colony store."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, once the board waives the soak, co-ops can sow the ship's seed straight from its sacks without waiting their turn at the tanks, a moderate push toward doing so. Should it not, with the board keeping the soak in place, most co-ops put the ship's seed through the tanks before sowing, a moderate drag on sowing it straight from the sacks.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak” would rise, multiplied by 2.7781; should it turn out false, they would fall, multiplied by 0.36.",
+     "template": "Taking “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed”: should it turn out true, the odds of “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, once the board waives the soak, co-ops can sow the ship's seed straight from its sacks without waiting their turn at the tanks, a moderate push toward doing so. Should it not, with the board keeping the soak in place, most co-ops put the ship's seed through the tanks before sowing, a moderate drag on sowing it straight from the sacks."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak”: should it turn out true, the odds of “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, seed sown straight from the sacks skips the soak tanks, so the station has little call to open its copper fungicide, a moderate push toward the stock staying sealed. Should it not, a quarantine soak of the ship's seed is the treatment the station's copper fungicide is held for, calling for that stock to be opened, which moderately lowers the chance it stayed unopened.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak”: should it turn out true, the odds of “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra” would rise, multiplied by 3.1364; should it turn out false, they would fall, multiplied by 0.3188.",
+     "template": "Taking “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak”: should it turn out true, the odds of “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, seed sown straight from the sacks skips the soak tanks, so the station has little call to open its copper fungicide, a moderate push toward the stock staying sealed. Should it not, a quarantine soak of the ship's seed is the treatment the station's copper fungicide is held for, calling for that stock to be opened, which moderately lowers the chance it stayed unopened."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Two links give different purposes for the quarantine station's copper fungicide."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra”: should it turn out true, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with its own copper fungicide sitting unopened, the station places no restocking orders at the colony store, leaving the store overstocked and moderately readier to move a bulk lot cheaply to the Arden vineyards. Should it not, a station that opens and draws down its copper turns to the colony store to restock, taking up copper the store might have discounted in bulk to Arden, a moderate drag on that sale.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra”: should it turn out true, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” would rise, multiplied by 2.1859; should it turn out false, they would fall, multiplied by 0.4575.",
+     "template": "Taking “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra”: should it turn out true, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with its own copper fungicide sitting unopened, the station places no restocking orders at the colony store, leaving the store overstocked and moderately readier to move a bulk lot cheaply to the Arden vineyards. Should it not, a station that opens and draws down its copper turns to the colony store to restock, taking up copper the store might have discounted in bulk to Arden, a moderate drag on that sale."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "Two links rely on unstated facts: that Ketter ridge supplied the granary's gravel, and that the station restocks from the colony store."
+     },
+     {
+      "id": "I17",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n7 -> n8 needs a fact neither claim states: The quarantine station's unused copper fungicide stock was handed over to, or sold through, the colony store."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border”: should it turn out true, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, mildew spreading in from the border thicket leaves the vineyards needing copper spray across their rows, and a bulk order earns a price cut, a moderate push toward the sale. Should it not, without mildew coming in along the border, the vineyards have less call for heavy spraying, which moderately lowers the chance they bought a bulk lot of copper fungicide at a discount.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border”: should it turn out true, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” would rise, multiplied by 2.5149; should it turn out false, they would fall, multiplied by 0.3976.",
+     "template": "Taking “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border”: should it turn out true, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, mildew spreading in from the border thicket leaves the vineyards needing copper spray across their rows, and a bulk order earns a price cut, a moderate push toward the sale. Should it not, without mildew coming in along the border, the vineyards have less call for heavy spraying, which moderately lowers the chance they bought a bulk lot of copper fungicide at a discount."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n8",
+   "kind": "causal",
+   "description": "While “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” holds, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” are unchanged whether or not “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” holds. While “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” holds, should “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” hold, the code has the infected vines cut back and their canes burned instead of sprayed, so the mildew adds no call for copper and the sale's odds stay where they are. Should it not, the missing border mildew changes nothing either, since the code handles such vines by cutting and burning, so the odds of the discounted copper sale stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” holds, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” are unchanged, multiplied by 1, whether or not “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” holds.",
+     "template": "While “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” holds, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” are unchanged whether or not “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” holds.",
+     "fuzzy": "While “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” holds, should “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” hold, the code has the infected vines cut back and their canes burned instead of sprayed, so the mildew adds no call for copper and the sale's odds stay where they are. Should it not, the missing border mildew changes nothing either, since the code handles such vines by cutting and burning, so the odds of the discounted copper sale stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned”: should it turn out true, the odds of “The Arden vineyards kept a compost yard for their pruned vine canes” would fall by a powerful factor; should it turn out false, they would be unchanged. Should the cause hold, a code sending mildewed vines' canes to the fire keeps a burning ground and cane-burning habit in place, powerfully undercutting any separate compost yard for pruned canes. Should it not, the odds the vineyards kept a compost yard for their pruned canes stay where they were, since the absence of that code changes nothing about how they handle cut wood.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned”: should it turn out true, the odds of “The Arden vineyards kept a compost yard for their pruned vine canes” would fall, multiplied by 0.1783; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned”: should it turn out true, the odds of “The Arden vineyards kept a compost yard for their pruned vine canes” would fall by a powerful factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, a code sending mildewed vines' canes to the fire keeps a burning ground and cane-burning habit in place, powerfully undercutting any separate compost yard for pruned canes. Should it not, the odds the vineyards kept a compost yard for their pruned canes stay where they were, since the absence of that code changes nothing about how they handle cut wood."
+    },
+    "issues": [
+     {
+      "id": "I15",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "A rule about burning diseased canes is said to powerfully rule out composting ordinary prunings, a connection too thin to carry that strength."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Arden vineyards kept a compost yard for their pruned vine canes”: should it turn out true, the odds of “The Arden vineyards kept a mule team of their own stabled in the vineyard barns” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a cane compost yard means steady carting of cut wood in and rotted compost back out to the rows, a moderate reason to stable a working team on site. Should it not, without a compost yard, cane and compost hauling is rare enough to hire carts when it comes up, a moderate drag on keeping mules in the barns.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Arden vineyards kept a compost yard for their pruned vine canes”: should it turn out true, the odds of “The Arden vineyards kept a mule team of their own stabled in the vineyard barns” would rise, multiplied by 3.2028; should it turn out false, they would fall, multiplied by 0.3122.",
+     "template": "Taking “The Arden vineyards kept a compost yard for their pruned vine canes”: should it turn out true, the odds of “The Arden vineyards kept a mule team of their own stabled in the vineyard barns” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a cane compost yard means steady carting of cut wood in and rotted compost back out to the rows, a moderate reason to stable a working team on site. Should it not, without a compost yard, cane and compost hauling is rare enough to hire carts when it comes up, a moderate drag on keeping mules in the barns."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The Arden vineyards kept a mule team of their own stabled in the vineyard barns”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a team already stabled in the vineyard barns can pull the harvest carts at no extra cost, a substantial drag on paying an outside yard for mules. Should it not, with no draught animals of their own, the growers have to find pulling power elsewhere at harvest, which substantially lifts the chance they hire from the Tolly yard.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Arden vineyards kept a mule team of their own stabled in the vineyard barns”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would fall, multiplied by 0.2088; should it turn out false, they would rise, multiplied by 4.7891.",
+     "template": "Taking “The Arden vineyards kept a mule team of their own stabled in the vineyard barns”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a team already stabled in the vineyard barns can pull the harvest carts at no extra cost, a substantial drag on paying an outside yard for mules. Should it not, with no draught animals of their own, the growers have to find pulling power elsewhere at harvest, which substantially lifts the chance they hire from the Tolly yard."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a crop swollen by new terraces means more loads in the same short picking window than the usual hauling can move, a considerable push toward hiring extra mules. Should it not, without the extra terrace crop, the harvest stays at a size the vineyards' usual hauling handles, which substantially cuts the need to bring in hired mules.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would rise, multiplied by 3.819; should it turn out false, they would fall, multiplied by 0.2619.",
+     "template": "Taking “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a crop swollen by new terraces means more loads in the same short picking window than the usual hauling can move, a considerable push toward hiring extra mules. Should it not, without the extra terrace crop, the harvest stays at a size the vineyards' usual hauling handles, which substantially cuts the need to bring in hired mules."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "link_strength",
+      "status": "disputed",
+      "summary": "The account's mechanism relies on what claim(s) n12 state"
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n13",
+   "kind": "causal",
+   "description": "While “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” holds, the link is weakened. Taking “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” holds, should “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing” hold, the larger terrace crop adds a mild push toward hiring Tolly mules, as the distillery's wagons fetch part of that crop straight from the vines, leaving less for Arden's hauling. Should it not, the harvest without the terrace crop only mildly lowers the odds of hiring Tolly mules, since part of that extra crop would have gone on the distillery's wagons anyway.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” holds, the link is weakened. Taking “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would rise, multiplied by 1.7684; should it turn out false, they would fall, multiplied by 0.5655.",
+     "template": "While “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” holds, the link is weakened. Taking “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing”: should it turn out true, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” holds, should “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing” hold, the larger terrace crop adds a mild push toward hiring Tolly mules, as the distillery's wagons fetch part of that crop straight from the vines, leaving less for Arden's hauling. Should it not, the harvest without the terrace crop only mildly lowers the odds of hiring Tolly mules, since part of that extra crop would have gone on the distillery's wagons anyway."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run”: should it turn out true, the odds of “The Marro orbital seed depot sent its cold-vault attendants on unpaid leave” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, with the cold vaults shut for refit, the depot has no vault work for its attendants and stops paying idle staff, a powerful push toward sending them on unpaid leave. Should it not, with Marro's cold vaults open and running, the depot needs its attendants at their posts tending the stores, a powerful drag on sending them home without pay.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run”: should it turn out true, the odds of “The Marro orbital seed depot sent its cold-vault attendants on unpaid leave” would rise, multiplied by 5.4911; should it turn out false, they would fall, multiplied by 0.1821.",
+     "template": "Taking “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run”: should it turn out true, the odds of “The Marro orbital seed depot sent its cold-vault attendants on unpaid leave” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, with the cold vaults shut for refit, the depot has no vault work for its attendants and stops paying idle staff, a powerful push toward sending them on unpaid leave. Should it not, with Marro's cold vaults open and running, the depot needs its attendants at their posts tending the stores, a powerful drag on sending them home without pay."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run”: should it turn out true, the odds of “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, with the usual orbital vaults shut, the ship's seed had to be drawn and packed at another depot, a powerful push toward packing at Halden. Should it not, with Marro's cold vaults open, the ship would normally have drawn its seed there, a powerful drag on the chance it was packed at Halden.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run”: should it turn out true, the odds of “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults” would rise, multiplied by 5.4637; should it turn out false, they would fall, multiplied by 0.183.",
+     "template": "Taking “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run”: should it turn out true, the odds of “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, with the usual orbital vaults shut, the ship's seed had to be drawn and packed at another depot, a powerful push toward packing at Halden. Should it not, with Marro's cold vaults open, the ship would normally have drawn its seed there, a powerful drag on the chance it was packed at Halden."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Marro's closure is said to push the packing strongly to Halden in particular, though nothing says Halden was the alternative."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults”: should it turn out true, the odds of “The Halden depot sold a surplus lot of grain seed to the Ortis mining colony” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, packing a whole supply ship's seed drew down Halden's stock, and vaults holding blighted-world lots make buyers wary, a moderate drag on any surplus sale to Ortis. Should it not, a depot spared that packing run and free of blighted-world lots kept more clean seed to offer, which moderately lifts the chance a surplus lot went to Ortis.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults”: should it turn out true, the odds of “The Halden depot sold a surplus lot of grain seed to the Ortis mining colony” would fall, multiplied by 0.4294; should it turn out false, they would rise, multiplied by 2.3289.",
+     "template": "Taking “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults”: should it turn out true, the odds of “The Halden depot sold a surplus lot of grain seed to the Ortis mining colony” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, packing a whole supply ship's seed drew down Halden's stock, and vaults holding blighted-world lots make buyers wary, a moderate drag on any surplus sale to Ortis. Should it not, a depot spared that packing run and free of blighted-world lots kept more clean seed to offer, which moderately lifts the chance a surplus lot went to Ortis."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Claim n18 bundles two separate facts, and the n18→n19 text treats its falsity as if both parts were false."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary” rise by a weak factor. Given this, the claim's odds rise weakly, because unbroken seals fit a direct haul, though sealed sacks could still have been held at the Lower Benn granary without being opened.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary” rise, multiplied by 1.6346.",
+     "template": "Given the report on file, the odds of “The supply ship's seed went from the landing field to the Upland seed shed without passing through the Lower Benn granary” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly, because unbroken seals fit a direct haul, though sealed sacks could still have been held at the Lower Benn granary without being opened."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” rise by a faint factor. Given this, one wilted sample from a wide district could come from any stand or from ordinary drought, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” rise, multiplied by 1.1125.",
+     "template": "Given the report on file, the odds of “The glassroot stands growing around Teshra's Lower Benn granary died off” rise by a faint factor.",
+     "fuzzy": "Given this, one wilted sample from a wide district could come from any stand or from ordinary drought, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation” rise by a moderate factor. Given this, an ordered fence fits the builders setting the granary on a fenced apron, but a fence could also surround planted ground, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation” rise, multiplied by 2.9858.",
+     "template": "Given the report on file, the odds of “The colony builders set the Lower Benn granary on a fenced gravel apron cleared of all vegetation” rise by a moderate factor.",
+     "fuzzy": "Given this, an ordered fence fits the builders setting the granary on a fenced apron, but a fence could also surround planted ground, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The colony's Ketter ridge quarry had its gravel beds dug out down to bare bedrock” fall by a overwhelming factor. Given this, measured bores that all stop in deep gravel are hard to misread or explain another way, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The colony's Ketter ridge quarry had its gravel beds dug out down to bare bedrock” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The colony's Ketter ridge quarry had its gravel beds dug out down to bare bedrock” fall by a overwhelming factor.",
+     "fuzzy": "Given this, measured bores that all stop in deep gravel are hard to misread or explain another way, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed” rise by a weak factor. Given this, a sitting held to revisit import rules after the short harvest fits a waiver, but such a sitting could also have kept or tightened the soak, so the odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed” rise, multiplied by 1.3871.",
+     "template": "Given the report on file, the odds of “Following a short harvest, Teshra's agronomy board waived the quarantine soak for the supply ship's seed” rise by a weak factor.",
+     "fuzzy": "Given this, a sitting held to revisit import rules after the short harvest fits a waiver, but such a sitting could also have kept or tightened the soak, so the odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak” fall by a faint factor. Given this, extra water at seed sheds fits seed being steeped before sowing, but co-ops draw water for many other jobs, so the claim's odds drop only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak” fall, multiplied by 0.7937.",
+     "template": "Given the report on file, the odds of “Teshra's farm co-ops sowed the supply ship's seed straight from its sacks without a quarantine soak” fall by a faint factor.",
+     "fuzzy": "Given this, extra water at seed sheds fits seed being steeped before sowing, but co-ops draw water for many other jobs, so the claim's odds drop only slightly."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The texts disagree on whether the board soaks the seed centrally before release or the co-ops soak it themselves, and n5's effect on the blight depends on the soak that n6 is about."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra” rise by a weak factor. Given this, the claim's odds rise weakly, because a drum count only shows that no drums were taken away, and drums can be opened and partly used while still being counted.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra” rise, multiplied by 1.6229.",
+     "template": "Given the report on file, the odds of “The quarantine station's stock of copper fungicide sat unopened in its storehouse on Teshra” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly, because a drum count only shows that no drums were taken away, and drums can be opened and partly used while still being counted."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "other",
+      "status": "unresolved",
+      "summary": "The new n7→n0 text has copper washing the ship's seed handling, while n6→n7 says the stock is held for the soak, so both largely count one treatment on n0."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” rise by a weak factor. Given this, the payment fits such a purchase, but the transfer gives no price and the vineyards buy many kinds of spray, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” rise, multiplied by 1.667.",
+     "template": "Given the report on file, the odds of “The colony store sold the Arden vineyards a large lot of copper fungicide at a discount” rise by a weak factor.",
+     "fuzzy": "Given this, the payment fits such a purchase, but the transfer gives no price and the vineyards buy many kinds of spray, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” rise by a overwhelming factor. Given this, a matching strain plus lesions fading steadily with distance from the thicket is very hard to produce by any other route, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” rise, multiplied by 17.1439.",
+     "template": "Given the report on file, the odds of “Downy mildew spread into the Arden vineyards from a wild vine thicket growing along their border” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a matching strain plus lesions fading steadily with distance from the thicket is very hard to produce by any other route, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” fall by a weak factor. Given this, the claim's odds fall weakly, since a duty to cut back and burn vines is missing, though a later printing or added rule could still contain one.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” fall, multiplied by 0.5698.",
+     "template": "Given the report on file, the odds of “The Arden growers' code required vines that caught mildew from a border thicket to be cut back and their canes burned” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly, since a duty to cut back and burn vines is missing, though a later printing or added rule could still contain one."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Arden vineyards kept a compost yard for their pruned vine canes” fall by a overwhelming factor. Given this, canes handed over in full after every pruning leave none to heap in a compost yard, and weighbridge entries are hard to pad, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Arden vineyards kept a compost yard for their pruned vine canes” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Arden vineyards kept a compost yard for their pruned vine canes” fall by a overwhelming factor.",
+     "fuzzy": "Given this, canes handed over in full after every pruning leave none to heap in a compost yard, and weighbridge entries are hard to pad, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The cane-weighing report also hints at regular hauling and so at the mule team, beyond its own claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Arden vineyards kept a mule team of their own stabled in the vineyard barns” rise by a overwhelming factor. Given this, a vet's roll made on the spot, naming the owner's brand and the stalls where each mule was dosed, raises the claim's odds overwhelmingly, since little else would produce such entries.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Arden vineyards kept a mule team of their own stabled in the vineyard barns” rise, multiplied by 33.1637.",
+     "template": "Given the report on file, the odds of “The Arden vineyards kept a mule team of their own stabled in the vineyard barns” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a vet's roll made on the spot, naming the owner's brand and the stalls where each mule was dosed, raises the claim's odds overwhelmingly, since little else would produce such entries."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The cane-weighing report also hints at regular hauling and so at the mule team, beyond its own claim."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” fall by a weak factor. Given this, the claim's odds fall weakly, since hired mules could have used other tracks or been missed at the gate, but some Tolly strings would likely have been logged.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” fall, multiplied by 0.5647.",
+     "template": "Given the report on file, the odds of “The Arden vineyards hired mules from the Tolly carting yard to haul their harvest” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly, since hired mules could have used other tracks or been missed at the gate, but some Tolly strings would likely have been logged."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing” fall by a overwhelming factor. Given this, surveyors who walk and map every row are very unlikely to miss whole terraces of vines, and terraces with no vines cannot add any grapes, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Arden vineyards' harvest grew larger once their newly planted hillside terraces came into bearing” fall by a overwhelming factor.",
+     "fuzzy": "Given this, surveyors who walk and map every row are very unlikely to miss whole terraces of vines, and terraces with no vines cannot add any grapes, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” rise by a weak factor. Given this, a wagon repair charged to the distillery's Arden press-house contract fits that contract existing, though the charge could be loose bookkeeping, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” rise, multiplied by 1.5165.",
+     "template": "Given the report on file, the odds of “The Arden press house took in a fixed tonnage of grapes each vintage, under a contract by which the colony distillery's own wagons would fetch part of any crop the Arden hillside terraces might yield straight from the vines” rise by a weak factor.",
+     "fuzzy": "Given this, a wagon repair charged to the distillery's Arden press-house contract fits that contract existing, though the charge could be loose bookkeeping, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Marro orbital seed depot sent its cold-vault attendants on unpaid leave” rise by a weak factor. Given this, the claim's odds rise weakly, since depot staff looking for casual dock pay fits a spell of unpaid leave, though attendants also take extra shifts for spare money.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Marro orbital seed depot sent its cold-vault attendants on unpaid leave” rise, multiplied by 1.6939.",
+     "template": "Given the report on file, the odds of “The Marro orbital seed depot sent its cold-vault attendants on unpaid leave” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly, since depot staff looking for casual dock pay fits a spell of unpaid leave, though attendants also take extra shifts for spare money."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run” rise by a weak factor. Given this, an order of refit parts raises the claim's odds weakly, since such parts could also be fitted at another time or as routine repairs without closing the cold vaults.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run” rise, multiplied by 1.7196.",
+     "template": "Given the report on file, the odds of “The Marro orbital seed depot closed its cold vaults for refit during the supply ship's loading run” rise by a weak factor.",
+     "fuzzy": "Given this, an order of refit parts raises the claim's odds weakly, since such parts could also be fitted at another time or as routine repairs without closing the cold vaults."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults” rise by a faint factor. Given this, the quote puts the Halden depot in the running to pack the supply ship's seed stock, but other depots quoted too, so the claim's odds rise only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults” rise, multiplied by 1.2155.",
+     "template": "Given the report on file, the odds of “The supply ship's seed stock was packed at the Halden depot, which stored seed lots from blight-stricken farm worlds in its vaults” rise by a faint factor.",
+     "fuzzy": "Given this, the quote puts the Halden depot in the running to pack the supply ship's seed stock, but other depots quoted too, so the claim's odds rise only faintly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Halden depot sold a surplus lot of grain seed to the Ortis mining colony” fall by a overwhelming factor. Given this, a complete customs log at Ortis showing no Halden cargo arriving leaves almost no room for such a seed sale, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Halden depot sold a surplus lot of grain seed to the Ortis mining colony” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Halden depot sold a surplus lot of grain seed to the Ortis mining colony” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a complete customs log at Ortis showing no Halden cargo arriving leaves almost no room for such a seed sale, so the claim's odds fall overwhelmingly."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n6",
+     "n7",
+     "n18"
+    ],
+    "baseline": 0.03171999990327223,
+    "weights": {
+     "n5": 2.7600816122226077,
+     "n6": 2.095413943619581,
+     "n7": 1.170890843828007,
+     "n18": 2.1773717651352245
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.32658946361324315,
+    "weights": {
+     "n5": 4.130248978618206
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n1",
+     "n3"
+    ],
+    "baseline": 0.4667539520790436,
+    "weights": {
+     "n0": 2.1523719953494522,
+     "n1": -3.257951821475452,
+     "n3": -4.2902564859312005
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8199376768888931,
+     0.1800623231111069
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.2656058085406254,
+    "weights": {
+     "n3": 2.220180025144682
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5146711687641461,
+     0.4853288312358539
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.29001053615440475,
+    "weights": {
+     "n5": 2.948162771579784
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6"
+    ],
+    "baseline": 0.30535591467821904,
+    "weights": {
+     "n6": 3.2982152832715386
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7",
+     "n9",
+     "n10"
+    ],
+    "baseline": 0.4453053089323412,
+    "weights": {
+     "n7": 2.2564912800963723,
+     "n9": 2.661024284914373,
+     "n10": 0.0
+    },
+    "gates": [
+     {
+      "source": "n10",
+      "modulates": "n9",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7732196952671194,
+     0.2267803047328806
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7203326572097754,
+     0.27966734279022465
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.3810119505077608,
+    "weights": {
+     "n10": -2.4874622232215984
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.47526253302021465,
+    "weights": {
+     "n11": 3.358628115779978
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12",
+     "n14",
+     "n15"
+    ],
+    "baseline": 0.425006599836407,
+    "weights": {
+     "n12": -4.519494784138829,
+     "n14": 3.866353107664047,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n14",
+      "weight_when_gated": 1.6449528611208806
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5874458163964784,
+     0.4125541836035216
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7612483063265001,
+     0.23875169367349994
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.3195064947569506,
+    "weights": {
+     "n17": 4.9142144100375456
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.539604249683424,
+     0.460395750316576
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.23734123021058137,
+    "weights": {
+     "n17": 4.899769149289449
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18"
+    ],
+    "baseline": 0.4790090757792977,
+    "weights": {
+     "n18": -2.4392650892316694
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9490171269758463,
+      0.05098287302415369
+     ],
+     [
+      0.9166638196644828,
+      0.08333618033551718
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7099830731478187,
+      0.2900169268521813
+     ],
+     [
+      0.6773496312367273,
+      0.3226503687632727
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.6684328099701531,
+      0.33156719002984697
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9314963463589023,
+      0.06850365364109771
+     ],
+     [
+      0.998629926927178,
+      0.0013700730728219545
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9371505569036364,
+      0.06284944309636367
+     ],
+     [
+      0.9128208856040663,
+      0.08717911439593375
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7685727071410275,
+      0.23142729285897246
+     ],
+     [
+      0.8163074759503847,
+      0.18369252404961536
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9316936328437271,
+      0.06830636715627292
+     ],
+     [
+      0.8891442041955131,
+      0.11085579580448691
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9308680223001005,
+      0.06913197769989954
+     ],
+     [
+      0.8847563585968986,
+      0.11524364140310135
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9422535288018761,
+      0.05774647119812397
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.7028594359567959,
+      0.29714056404320405
+     ],
+     [
+      0.8306920421615941,
+      0.16930795783840594
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.6793163038911921,
+      0.32068369610880787
+     ],
+     [
+      0.9935863260778238,
+      0.006413673922176158
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9701481164586128,
+      0.029851883541387195
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9154503481990904,
+      0.0845496518009096
+     ],
+     [
+      0.9522586264764422,
+      0.04774137352355781
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.739037971875617,
+      0.2609620281243829
+     ],
+     [
+      0.9947807594375123,
+      0.005219240562487659
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.6704559050331085,
+      0.3295440949668915
+     ],
+     [
+      0.5002489294261527,
+      0.4997510705738472
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9123870200690954,
+      0.08761297993090457
+     ],
+     [
+      0.8515886564710914,
+      0.14841134352890858
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9470904707266407,
+      0.05290952927335939
+     ],
+     [
+      0.9090169536452748,
+      0.09098304635472518
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7708456722368967,
+      0.22915432776310327
+     ],
+     [
+      0.7214654586198068,
+      0.27853454138019323
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8824061855770406,
+      0.11759381442295933
+     ],
+     [
+      0.9976481237115408,
+      0.002351876288459187
+     ]
+    ]
+   }
+  }
+ ]
+}

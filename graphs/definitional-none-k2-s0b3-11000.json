@@ -1,0 +1,2091 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 1,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "recent",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.0,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.22000000000000003,
+    0.23333333333333336
+   ],
+   "target_A": [
+    0.3625,
+    0.44820048133989093
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "In the walled city of Gaunt, the guild's tribunal asks whether the night porter carried the Midsummer coronet out of the strongroom, or thieves came over the roofs during the feast.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n0->n2",
+     "n17->n16",
+     "n18->n19"
+    ],
+    "reports_renumbered": [
+     "n10-ve",
+     "n13-ve",
+     "n2-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n12",
+      "n18",
+      "n19",
+      "n5"
+     ],
+     "gates": [
+      "n10|n9->n8",
+      "n15|n14->n13"
+     ],
+     "links": [
+      "n0->n2",
+      "n1->n2",
+      "n12->n13",
+      "n17->n16",
+      "n17->n18",
+      "n18->n19",
+      "n3->n2",
+      "n5->n6",
+      "n9->n8"
+     ],
+     "reports": [
+      "n10-ve",
+      "n11-ve",
+      "n13-ve",
+      "n18-ve",
+      "n2-ve"
+     ],
+     "starting_credences": [
+      "n12",
+      "n18",
+      "n19",
+      "n5",
+      "n6"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Midsummer coronet was stolen by the Gilders' Guild's own night porter",
+   "description": "This is the question in dispute. The setting: In the walled city of Gaunt, the guild's tribunal asks whether the night porter carried the Midsummer coronet out of the strongroom, or thieves came over the roofs during the feast. Before anything else is revealed, it is unlikely to be true, but is plausible. Guild porters in Gaunt were sworn men with their place and livelihood at stake, and few ever robbed their own house, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: In the walled city of Gaunt, the guild's tribunal asks whether the night porter carried the Midsummer coronet out of the strongroom, or thieves came over the roofs during the feast. Before anything else is revealed, it has a probability of 0.2267 of being true.",
+     "template": "This is the question in dispute. The setting: In the walled city of Gaunt, the guild's tribunal asks whether the night porter carried the Midsummer coronet out of the strongroom, or thieves came over the roofs during the feast. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Guild porters in Gaunt were sworn men with their place and livelihood at stake, and few ever robbed their own house, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If the coronet was stolen, as the setting says it was one way or the other, the procession almost certainly went without it, so a weak link and a very-unlikely start for n2 do not fit."
+     },
+     {
+      "id": "I13",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "A weaver dropping the porter as surety could just as well follow suspicion of the theft itself, a connection the model does not contain."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Gaunt guilds set great store by precedence, and wardens commonly fixed procession days to suit the master's place at the head, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6699 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Gaunt guilds set great store by precedence, and wardens commonly fixed procession days to suit the master's place at the head, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n0 state"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. A Gaunt guild's Midsummer procession was its chief public show, and its most prized treasure went out at the front nearly every time, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1189 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "A Gaunt guild's Midsummer procession was its chief public show, and its most prized treasure went out at the front nearly every time, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n0 state"
+     },
+     {
+      "id": "I7",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If the coronet was stolen, as the setting says it was one way or the other, the procession almost certainly went without it, so a weak link and a very-unlikely start for n2 do not fit."
+     },
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n3 -> n2 needs a fact neither claim states: Plague was in Gaunt's suburbs when the Midsummer procession went out."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. With plague near, city councils more often limited public gatherings than told guilds what to carry in them, so an order like this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1801 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "With plague near, city councils more often limited public gatherings than told guilds what to carry in them, so an order like this is unlikely."
+    }
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The Tanners' company had Gaunt's embroiderers stitch it a new processional banner to replace an old banner that had rotted in its hall loft.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. A worn-out Gaunt guild banner was patched and regilded about as often as it was replaced with new needlework, which leaves this at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4384 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "A worn-out Gaunt guild banner was patched and regilded about as often as it was replaced with new needlework, which leaves this at an even chance."
+    }
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Gilders' Guild master was away at the Bruges wool staple over Midsummer.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is as likely as not: many Gaunt masters had side dealings at the Bruges staple, but most stayed in the city for their guild's great feasts.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4853 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is as likely as not: many Gaunt masters had side dealings at the Bruges staple, but most stayed in the city for their guild's great feasts."
+    }
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is an even chance: Gaunt guild houses split about evenly between leaving a strongroom key in the porter's lodge overnight and keeping it with a guild officer.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5316 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is an even chance: Gaunt guild houses split about evenly between leaving a strongroom key in the porter's lodge overnight and keeping it with a guild officer."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "The order for a lockable key-cupboard in the porter's lodge can read as a reaction to the porter's theft, hinting at the verdict without any link to carry that."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some Gaunt wardens spent guild money on fixed joinery for their lodges, while others thought a movable chest good enough, so this is a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5796 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some Gaunt wardens spent guild money on fixed joinery for their lodges, while others thought a movable chest good enough, so this is a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "The order for a lockable key-cupboard in the porter's lodge can read as a reaction to the porter's theft, hinting at the verdict without any link to carry that."
+     },
+     {
+      "id": "I8",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A gate named after Ghent inside a city that is itself Ghent under another name is jarring."
+     },
+     {
+      "id": "I13",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "A weaver dropping the porter as surety could just as well follow suspicion of the theft itself, a connection the model does not contain."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Baltic oak was the usual timber for fine joinery in Gaunt, and carpenters commonly bought it ready-seasoned from the yards by the city gates, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8153 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Baltic oak was the usual timber for fine joinery in Gaunt, and carpenters commonly bought it ready-seasoned from the yards by the city gates, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A gate named after Ghent inside a city that is itself Ghent under another name is jarring."
+     },
+     {
+      "id": "I9",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A gate named after Ghent inside a city that is itself Ghent under another name is confusing."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Calling a city gate 'the Ghent Gate of Gaunt' is confusing, because Gaunt is simply another name for Ghent."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Gaunt carpenters usually stacked seasoned timber well away from hearths and chimneys, and sparks seldom reached such stores, so this is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2268 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Gaunt carpenters usually stacked seasoned timber well away from hearths and chimneys, and sparks seldom reached such stores, so this is improbable."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     },
+     {
+      "id": "I8",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A gate named after Ghent inside a city that is itself Ghent under another name is jarring."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Gaunt craft companies usually helped a burned-out master with money from the common box, not by holding shared timber in stock, so this arrangement was probably not kept.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2797 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Gaunt craft companies usually helped a burned-out master with money from the common box, not by holding shared timber in stock, so this arrangement was probably not kept."
+    }
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Foreign wine factors in Gaunt mostly rented cellars from vintners and burghers, and craft companies rarely let their hall space to outside traders, leaving this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.381 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Foreign wine factors in Gaunt mostly rented cellars from vintners and burghers, and craft companies rarely let their hall space to outside traders, leaving this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from n11 to n12 only works if the two wine factors are the same man, which the claims never say."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Foreign wine factors in Gaunt usually held quayside cellars on short leases and often gave them up as their trade shifted, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7436 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Foreign wine factors in Gaunt usually held quayside cellars on short leases and often gave them up as their trade shifted, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A single wine cellar falling empty is given a substantial effect on where every cloth merchant in the city stores wool, which a reader would see as only a weak influence."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from n11 to n12 only works if the two wine factors are the same man, which the claims never say."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n11 -> n12 needs a fact neither claim states: The factor who took the carpenters' undercroft is the same Gascon factor who held the Wine Quay cellar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Cathedral chapters filled their tithe barns with grain dues and seldom let them out to traders, which leaves this arrangement unlikely for Gaunt cloth merchants and their wool.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3708 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Cathedral chapters filled their tithe barns with grain dues and seldom let them out to traders, which leaves this arrangement unlikely for Gaunt cloth merchants and their wool."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A single wine cellar falling empty is given a substantial effect on where every cloth merchant in the city stores wool, which a reader would see as only a weak influence."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "Bales wrapped in tarred sailcloth would plausibly need the dry tithe barn less in any case, so the gate seems to act on the outcome on its own."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Wharves just above a weir in Flemish towns sat low and took backed-up water, but many were banked up against floods, putting this at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4126 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Wharves just above a weir in Flemish towns sat low and took backed-up water, but many were banked up against floods, putting this at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Merchants in Gaunt mostly packed wool in plain sacking and kept costly tarred sailcloth for ships' gear, which makes this an improbable way to ship bales.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2388 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Merchants in Gaunt mostly packed wool in plain sacking and kept costly tarred sailcloth for ships' gear, which makes this an improbable way to ship bales."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "Bales wrapped in tarred sailcloth would plausibly need the dry tithe barn less in any case, so the gate seems to act on the outcome on its own."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Count's bailiff had Gaunt's Cornmarket repaved with money drawn from the Count's licence revenues.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. A count's bailiff in a walled market town usually paid for paving and street repairs from fees on stalls, tolls and trade licences, making this a likely use of such money.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7205 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "A count's bailiff in a walled market town usually paid for paving and street repairs from fees on stalls, tolls and trade licences, making this a likely use of such money."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. In towns like Gaunt, some bailiffs leased out gaming rights for steady rent and others banned dice-houses outright, so this stands at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4604 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "In towns like Gaunt, some bailiffs leased out gaming rights for steady rent and others banned dice-houses outright, so this stands at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The text treats a dice-house licence somewhere in the Cornmarket as a powerful cause of one creditor calling in the porter's debt, but nothing links the porter to that dice-house, so a reader would give it far less weight."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: many Gaunt night porters were poorly paid men who played dice and borrowed against their cottages, and gaming lenders seldom waited to call such pledges in.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6297 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: many Gaunt night porters were poorly paid men who played dice and borrowed against their cottages, and gaming lenders seldom waited to call such pledges in."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The text treats a dice-house licence somewhere in the Cornmarket as a powerful cause of one creditor calling in the porter's debt, but nothing links the porter to that dice-house, so a reader would give it far less weight."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "A silk-weaver in Gaunt's Weavers' Lane struck the Gilders' night porter off as surety for the weaver's own daughter's apprenticeship.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: once a Gaunt family named a surety for a child's apprenticeship, it mostly kept the same man for the whole term, and this kind of change was rare.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.283 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: once a Gaunt family named a surety for a child's apprenticeship, it mostly kept the same man for the whole term, and this kind of change was rare."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     },
+     {
+      "id": "I13",
+      "kind": "claims_inform_each_other",
+      "status": "disputed",
+      "summary": "A weaver dropping the porter as surety could just as well follow suspicion of the theft itself, a connection the model does not contain."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The city waits' engagement book shows their booking to play for the Gilders' Guild's Midsummer procession crossed out and entered again further down, with no reason written beside it.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The St Bavo's sacristan's day book notes the Gilders' Guild's Midsummer procession passing the church porch, listing its banners, torches and relic chest but naming no coronet.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The town crier's fee roll charges Gaunt's city council for crying a proclamation on guild processions inside the walls at every guild hall door, marked 'by reason of the sickness without'.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The embroiderers' craft hall levy register, which every master embroiderer must sign for each commission on pain of losing his mastership, lists no banner or other work for the Tanners' company.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Swan hostelry's guest book in Bruges lists a lodger entered only as \"a gilder of Gaunt, on staple business\" over Midsummer, with no name given.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "Locksmith Joos Vranckx's work book charges the Gilders' Guild for a stout iron ring and neck chain, made to measure for carrying the Gilders' Guild strongroom key on the person.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "Stonemason Pieter Haeck's day book charges the Gilders' Guild for cutting a recess in the night porter's lodge wall, noted as 'to take a cupboard of joinery'.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The carters' guild hire book charges the Gilders' Guild carpenter for one cart and two men hauling a load of planks from the Ghent Gate quarter to his house.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The ward fire warden's call-out book records his bucket crew sent to a burning chimney at the Gilders' Guild carpenter's house, and notes charred oak planks raked out across his yard.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The almoner's book of Gaunt's carpenters' company records its relief to masters burned out by fire as sums of coin to buy timber, with no oak handed out.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The sworn wine-gaugers' cellar book, kept under oath for duty on every vault in Gaunt that holds wine, enters the carpenters' hall undercroft at each round as holding no cask of wine.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Wine Quay toll-master's quittance book holds a receipt sealed by the Gascon wine factor for his deposit on the cellar under Gaunt's Wine Quay, refunded against its returned keys.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The cathedral chapter barn-reeve's tally book lists the tithe barn's bays as stacked with tithe sheaves and straw, and enters no hire money from any cloth merchant.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The city weir-keeper's sluice book takes the Leie's height at the Wool Staithe's quay post at every reading, and every entry stands below the quay's coping stone.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The sailmakers' company sale book charges several of Gaunt's cloth merchants for bolts of heavy sailcloth, with barrels of pine tar entered on the same accounts.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0.0.0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The paviors' company wage book lists pay for a crew laying new stone setts across Gaunt's Cornmarket, each entry countersigned by the Count's bailiff as paymaster.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Cornmarket ward watch's patrol book notes a house in Gaunt's Cornmarket with a painted dice board over its door, open past curfew and never fined.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The house-deed register clerk's day list notes a man outside the porter's household asking to see the registered deed of the Gilders' Guild night porter's cottage.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The silk-weavers' craft hall indenture roll holds the Weavers' Lane silk-weaver's daughter's apprenticeship indenture, uncancelled, with the Gilders' night porter's seal as surety beside the weaver's own mark.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n5",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with the master gone from the city, nobody senior watched the guildhall at night, which gives the porter a moderate opening to take the coronet unseen. Should it not, a master at home in Gaunt could look in on the guildhall at any hour, and that moderately raises the porter's risk of being caught at the strongroom.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise, multiplied by 2.6028; should it turn out false, they would fall, multiplied by 0.3842.",
+     "template": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with the master gone from the city, nobody senior watched the guildhall at night, which gives the porter a moderate opening to take the coronet unseen. Should it not, a master at home in Gaunt could look in on the guildhall at any hour, and that moderately raises the porter's risk of being caught at the strongroom."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a key within the porter's reach lets him open the strongroom without forcing anything, a mild added opening for him to take the coronet. Should it not, with the key carried elsewhere, the porter would have to get hold of it or break the strongroom door, which mildly hampers any theft by him.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise, multiplied by 2.0672; should it turn out false, they would fall, multiplied by 0.4837.",
+     "template": "Taking “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a key within the porter's reach lets him open the strongroom without forcing anything, a mild added opening for him to take the coronet. Should it not, with the key carried elsewhere, the porter would have to get hold of it or break the strongroom door, which mildly hampers any theft by him."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a porter facing the loss of his home has a pressing need for money, and the guild's strongroom gives him a moderate push toward taking the coronet. Should it not, with no called debt hanging over his cottage, the porter lacks that pressing need for money, which moderately weakens any pull toward the strongroom.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise, multiplied by 2.1268; should it turn out false, they would fall, multiplied by 0.4702.",
+     "template": "Taking “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage”: should it turn out true, the odds of “The Midsummer coronet was stolen by the Gilders' Guild's own night porter” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a porter facing the loss of his home has a pressing need for money, and the guild's strongroom gives him a moderate push toward taking the coronet. Should it not, with no called debt hanging over his cottage, the porter lacks that pressing need for money, which moderately weakens any pull toward the strongroom."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a master away at the Bruges staple cannot lead a procession held on the usual day, which gives the wardens a considerable reason to move it later. Should it not, a master at home in Gaunt can head the procession on its usual day, so the wardens have considerably less reason to put it off.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head” would rise, multiplied by 4.1847; should it turn out false, they would fall, multiplied by 0.239.",
+     "template": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a master away at the Bruges staple cannot lead a procession held on the usual day, which gives the wardens a considerable reason to move it later. Should it not, a master at home in Gaunt can head the procession on its usual day, so the wardens have considerably less reason to put it off."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Midsummer coronet was stolen by the Gilders' Guild's own night porter”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a porter who took the coronet himself knows where the wardens would search and can hide it beyond their reach, considerably cutting its chance of reaching the procession. Should it not, thieves who came over the roofs would struggle to sell so well-known a piece inside the walls, leaving it considerably likelier to be recovered and carried in the procession.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Midsummer coronet was stolen by the Gilders' Guild's own night porter”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would rise, multiplied by 3.8255; should it turn out false, they would fall, multiplied by 0.2614.",
+     "template": "Taking “The Midsummer coronet was stolen by the Gilders' Guild's own night porter”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a porter who took the coronet himself knows where the wardens would search and can hide it beyond their reach, considerably cutting its chance of reaching the procession. Should it not, thieves who came over the roofs would struggle to sell so well-known a piece inside the walls, leaving it considerably likelier to be recovered and carried in the procession."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "If the coronet was stolen, as the setting says it was one way or the other, the procession almost certainly went without it, so a weak link and a very-unlikely start for n2 do not fit."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, moving the procession to a later day for the master gives the wardens extra days to trace and win back the coronet if it has left the strongroom, moderately cutting the chance the procession goes out through Gaunt without it. Should it not, a procession kept to its usual day, without waiting for the master, leaves the wardens fewer days to recover any coronet gone from the strongroom, moderately raising the chance it goes through the streets without it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would fall, multiplied by 0.3233; should it turn out false, they would rise, multiplied by 3.0929.",
+     "template": "Taking “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, moving the procession to a later day for the master gives the wardens extra days to trace and win back the coronet if it has left the strongroom, moderately cutting the chance the procession goes out through Gaunt without it. Should it not, a procession kept to its usual day, without waiting for the master, leaves the wardens fewer days to recover any coronet gone from the strongroom, moderately raising the chance it goes through the streets without it."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The account's mechanism relies on what claim(s) n0 state"
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a council order binding the guild to carry its regalia puts the guild under penalty if the coronet is missing, considerably pressing the wardens to search for and recover it before the procession. Should it not, without any council order, carrying regalia stays the guild's own choice, considerably easing the wardens' pressure to hunt down the missing coronet before the procession.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would fall, multiplied by 0.2261; should it turn out false, they would rise, multiplied by 4.4233.",
+     "template": "Taking “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs”: should it turn out true, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a council order binding the guild to carry its regalia puts the guild under penalty if the coronet is missing, considerably pressing the wardens to search for and recover it before the procession. Should it not, without any council order, carrying regalia stays the guild's own choice, considerably easing the wardens' pressure to hunt down the missing coronet before the procession."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n3 -> n2 needs a fact neither claim states: Plague was in Gaunt's suburbs when the Midsummer procession went out."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs”: should it turn out true, the odds of “The Tanners' company had Gaunt's embroiderers stitch it a new processional banner to replace an old banner that had rotted in its hall loft” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, an order binding every guild to carry its regalia when processing leaves a company with a rotted banner moderately pressed to have a new one made. Should it not, with no council order on regalia, the Tanners could process bare or skip the banner without penalty, a moderate drag on paying embroiderers for a new one.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs”: should it turn out true, the odds of “The Tanners' company had Gaunt's embroiderers stitch it a new processional banner to replace an old banner that had rotted in its hall loft” would rise, multiplied by 2.1586; should it turn out false, they would fall, multiplied by 0.4633.",
+     "template": "Taking “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs”: should it turn out true, the odds of “The Tanners' company had Gaunt's embroiderers stitch it a new processional banner to replace an old banner that had rotted in its hall loft” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, an order binding every guild to carry its regalia when processing leaves a company with a rotted banner moderately pressed to have a new one made. Should it not, with no council order on regalia, the Tanners could process bare or skip the banner without penalty, a moderate drag on paying embroiderers for a new one."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a master away at Bruges has to leave the guild's keys in someone's charge, moderately favouring a hook in the porter's lodge for the strongroom key through the feast night. Should it not, a master at home in Gaunt can keep the guild's keys in his own charge, moderately lessening the chance of the strongroom key hanging in the lodge that night.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night” would rise, multiplied by 2.7781; should it turn out false, they would fall, multiplied by 0.36.",
+     "template": "Taking “The Gilders' Guild master was away at the Bruges wool staple over Midsummer”: should it turn out true, the odds of “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a master away at Bruges has to leave the guild's keys in someone's charge, moderately favouring a hook in the porter's lodge for the strongroom key through the feast night. Should it not, a master at home in Gaunt can keep the guild's keys in his own charge, moderately lessening the chance of the strongroom key hanging in the lodge that night."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night”: should it turn out true, the odds of “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a strongroom key left on an open hook in the porter's lodge through the feast night is a loose arrangement, moderately pressing the wardens to have the carpenter build a lockable oak cupboard there. Should it not, with the strongroom key kept off any open hook in the lodge that night, the wardens feel less pressure to fit the lodge wall with a key-cupboard, a moderate drag on ordering one.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night”: should it turn out true, the odds of “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge” would rise, multiplied by 3.1364; should it turn out false, they would fall, multiplied by 0.3188.",
+     "template": "Taking “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night”: should it turn out true, the odds of “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a strongroom key left on an open hook in the porter's lodge through the feast night is a loose arrangement, moderately pressing the wardens to have the carpenter build a lockable oak cupboard there. Should it not, with the strongroom key kept off any open hook in the lodge that night, the wardens feel less pressure to fit the lodge wall with a key-cupboard, a moderate drag on ordering one."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "The order for a lockable key-cupboard in the porter's lodge can read as a reaction to the porter's theft, hinting at the verdict without any link to carry that."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge”: should it turn out true, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a wardens' order for an oak key-cupboard in the porter's lodge gives the carpenter a paid job needing seasoned boards, a moderate push toward buying from the Baltic timber yard by the Ghent Gate. Should it not, with no wardens' order for a key-cupboard in the lodge, the carpenter lacks that commission's demand for oak, which moderately weakens his reason to buy at the Ghent Gate yard.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge”: should it turn out true, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” would rise, multiplied by 2.1859; should it turn out false, they would fall, multiplied by 0.4575.",
+     "template": "Taking “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge”: should it turn out true, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a wardens' order for an oak key-cupboard in the porter's lodge gives the carpenter a paid job needing seasoned boards, a moderate push toward buying from the Baltic timber yard by the Ghent Gate. Should it not, with no wardens' order for a key-cupboard in the lodge, the carpenter lacks that commission's demand for oak, which moderately weakens his reason to buy at the Ghent Gate yard."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A gate named after Ghent inside a city that is itself Ghent under another name is jarring."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard”: should it turn out true, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a carpenter whose dried oak has burned has to restock with ready-seasoned oak, the kind sold at the Baltic yard by the Ghent Gate, moderately raising his chance of buying there. Should it not, a carpenter whose yard stock of seasoned oak stays whole can draw on his own boards, moderately easing any need to buy from the Baltic yard by the Ghent Gate.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard”: should it turn out true, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” would rise, multiplied by 2.5149; should it turn out false, they would fall, multiplied by 0.3976.",
+     "template": "Taking “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard”: should it turn out true, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a carpenter whose dried oak has burned has to restock with ready-seasoned oak, the kind sold at the Baltic yard by the Ghent Gate, moderately raising his chance of buying there. Should it not, a carpenter whose yard stock of seasoned oak stays whole can draw on his own boards, moderately easing any need to buy from the Baltic yard by the Ghent Gate."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A gate named after Ghent inside a city that is itself Ghent under another name is jarring."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n8",
+   "kind": "causal",
+   "description": "While “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” holds, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” are unchanged whether or not “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” holds. While “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” holds, should “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” hold, his burned oak is made good from the company's undercroft store instead of from a merchant, so the odds he buys at the timber yard stay where they are. Should it not, with his oak unburned he has nothing to restock, as the company store covers any fire loss, so the odds he buys at the timber yard stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” holds, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” are unchanged, multiplied by 1, whether or not “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” holds.",
+     "template": "While “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” holds, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” are unchanged whether or not “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” holds.",
+     "fuzzy": "While “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” holds, should “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” hold, his burned oak is made good from the company's undercroft store instead of from a merchant, so the odds he buys at the timber yard stay where they are. Should it not, with his oak unburned he has nothing to restock, as the company store covers any fire loss, so the odds he buys at the timber yard stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire”: should it turn out true, the odds of “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks” would fall by a powerful factor; should it turn out false, they would be unchanged. Should the cause hold, an undercroft already stacked with the company's common oak store has no room for a tenant's casks, which steeply cuts the chance of letting it to a wine factor. Should it not, with no common oak store kept below the hall, the odds of the undercroft going to a wine factor stay where they were.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire”: should it turn out true, the odds of “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks” would fall, multiplied by 0.1783; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire”: should it turn out true, the odds of “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks” would fall by a powerful factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, an undercroft already stacked with the company's common oak store has no room for a tenant's casks, which steeply cuts the chance of letting it to a wine factor. Should it not, with no common oak store kept below the hall, the odds of the undercroft going to a wine factor stay where they were."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks”: should it turn out true, the odds of “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a factor whose casks now sit in the carpenters' undercroft has no use for paying a second rent on a quay cellar, a powerful push to give up that lease. Should it not, without the carpenters' undercroft to move into, the factor still needs the quay cellar for his casks, and giving up its lease becomes steeply less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks”: should it turn out true, the odds of “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay” would rise, multiplied by 5.2068; should it turn out false, they would fall, multiplied by 0.1921.",
+     "template": "Taking “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks”: should it turn out true, the odds of “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a factor whose casks now sit in the carpenters' undercroft has no use for paying a second rent on a quay cellar, a powerful push to give up that lease. Should it not, without the carpenters' undercroft to move into, the factor still needs the quay cellar for his casks, and giving up its lease becomes steeply less likely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from n11 to n12 only works if the two wine factors are the same man, which the claims never say."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n11 -> n12 needs a fact neither claim states: The factor who took the carpenters' undercroft is the same Gascon factor who held the Wine Quay cellar."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a quay cellar left empty by the wine factor offers the merchants cheap, dry waterside room to hire for their bales, considerably reducing any call to cart them up to a church barn. Should it not, with the wine factor still holding the quay cellar, that cheap waterside room is not on offer, considerably raising the pull of the chapter's tithe barn for the bales.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would fall, multiplied by 0.2088; should it turn out false, they would rise, multiplied by 4.7891.",
+     "template": "Taking “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a quay cellar left empty by the wine factor offers the merchants cheap, dry waterside room to hire for their bales, considerably reducing any call to cart them up to a church barn. Should it not, with the wine factor still holding the quay cellar, that cheap waterside room is not on offer, considerably raising the pull of the chapter's tithe barn for the bales."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "A single wine cellar falling empty is given a substantial effect on where every cloth merchant in the city stores wool, which a reader would see as only a weak influence."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, floodwater over the Wool Staithe soaks the quayside warehouses where bales usually wait, a considerable push to move the wool to higher, drier ground in the tithe barn. Should it not, with the river kept within its banks at the staithe, the quayside warehouses stay dry and usable, and moving bales to the chapter's barn becomes considerably less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would rise, multiplied by 3.819; should it turn out false, they would fall, multiplied by 0.2619.",
+     "template": "Taking “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, floodwater over the Wool Staithe soaks the quayside warehouses where bales usually wait, a considerable push to move the wool to higher, drier ground in the tithe barn. Should it not, with the river kept within its banks at the staithe, the quayside warehouses stay dry and usable, and moving bales to the chapter's barn becomes considerably less likely."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n13",
+   "kind": "causal",
+   "description": "While “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” holds, the link is weakened. Taking “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” holds, should “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir” hold, floodwater in the quayside warehouses does less harm to bales already sealed in tarred sailcloth, so the push to move them into the tithe barn is only mild. Should it not, dry quayside warehouses matter less for bales sealed in sailcloth, which a flood would have harmed less, so the odds of storing them in the chapter's barn fall mildly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” holds, the link is weakened. Taking “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would rise, multiplied by 1.7684; should it turn out false, they would fall, multiplied by 0.5655.",
+     "template": "While “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” holds, the link is weakened. Taking “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir”: should it turn out true, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” holds, should “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir” hold, floodwater in the quayside warehouses does less harm to bales already sealed in tarred sailcloth, so the push to move them into the tithe barn is only mild. Should it not, dry quayside warehouses matter less for bales sealed in sailcloth, which a flood would have harmed less, so the odds of storing them in the chapter's barn fall mildly."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "Bales wrapped in tarred sailcloth would plausibly need the dry tithe barn less in any case, so the gate seems to act on the outcome on its own."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket”: should it turn out true, the odds of “The Count's bailiff had Gaunt's Cornmarket repaved with money drawn from the Count's licence revenues” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, farming out a dice-house licence brings a steady rent into the Count's licence revenues, a moderate source of money for the bailiff to spend repaving the square. Should it not, with no dice-house licence farmed out, the licence revenues lack that rent, and paying for new paving from them becomes appreciably less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket”: should it turn out true, the odds of “The Count's bailiff had Gaunt's Cornmarket repaved with money drawn from the Count's licence revenues” would rise, multiplied by 3.0483; should it turn out false, they would fall, multiplied by 0.3281.",
+     "template": "Taking “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket”: should it turn out true, the odds of “The Count's bailiff had Gaunt's Cornmarket repaved with money drawn from the Count's licence revenues” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, farming out a dice-house licence brings a steady rent into the Count's licence revenues, a moderate source of money for the bailiff to spend repaving the square. Should it not, with no dice-house licence farmed out, the licence revenues lack that rent, and paying for new paving from them becomes appreciably less likely."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket”: should it turn out true, the odds of “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a licensed dice-house gives Cornmarket gamblers a standing table where debts on pledged property pile up, a powerful spur to a creditor calling in the porter's cottage-backed gaming debt. Should it not, with no dice-house licensed in the Cornmarket, the tables where pledged gaming debts build up mostly vanish, and a creditor calling in the porter's cottage-backed debt becomes steeply less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket”: should it turn out true, the odds of “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage” would rise, multiplied by 5.4637; should it turn out false, they would fall, multiplied by 0.183.",
+     "template": "Taking “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket”: should it turn out true, the odds of “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a licensed dice-house gives Cornmarket gamblers a standing table where debts on pledged property pile up, a powerful spur to a creditor calling in the porter's cottage-backed gaming debt. Should it not, with no dice-house licensed in the Cornmarket, the tables where pledged gaming debts build up mostly vanish, and a creditor calling in the porter's cottage-backed debt becomes steeply less likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The text treats a dice-house licence somewhere in the Cornmarket as a powerful cause of one creditor calling in the porter's debt, but nothing links the porter to that dice-house, so a reader would give it far less weight."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage”: should it turn out true, the odds of “A silk-weaver in Gaunt's Weavers' Lane struck the Gilders' night porter off as surety for the weaver's own daughter's apprenticeship” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a called debt puts the porter's pledged cottage at risk of seizure, leaving him a poorer surety, which moderately raises the weaver's reason to strike him off. Should it not, an uncalled gaming pledge leaves the porter's cottage still standing behind his surety, which moderately eases a careful silk-weaver's reason to drop him as surety for the daughter's apprenticeship.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage”: should it turn out true, the odds of “A silk-weaver in Gaunt's Weavers' Lane struck the Gilders' night porter off as surety for the weaver's own daughter's apprenticeship” would rise, multiplied by 2.3289; should it turn out false, they would fall, multiplied by 0.4294.",
+     "template": "Taking “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage”: should it turn out true, the odds of “A silk-weaver in Gaunt's Weavers' Lane struck the Gilders' night porter off as surety for the weaver's own daughter's apprenticeship” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a called debt puts the porter's pledged cottage at risk of seizure, leaving him a poorer surety, which moderately raises the weaver's reason to strike him off. Should it not, an uncalled gaming pledge leaves the porter's cottage still standing behind his surety, which moderately eases a careful silk-weaver's reason to drop him as surety for the daughter's apprenticeship."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head” rise by a weak factor. Given this, a moved booking fits a procession put off, but the waits move bookings for many reasons and the entry gives no motive, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head” rise, multiplied by 1.3782.",
+     "template": "Given the report on file, the odds of “The Gilders' Guild wardens put off the Midsummer procession to a later day so that the master could walk at its head” rise by a weak factor.",
+     "fuzzy": "Given this, a moved booking fits a procession put off, but the waits move bookings for many reasons and the entry gives no motive, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” rise by a moderate factor. Given this, the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” rise, multiplied by 3.1765.",
+     "template": "Given the report on file, the odds of “The Gilders' Guild's Midsummer procession went out through the streets of Gaunt without the Midsummer coronet” rise by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs” rise by a moderate factor. Given this, a council proclamation on processions cried at every guild hall fits such an order, though it may have set some other rule, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs” rise, multiplied by 2.9858.",
+     "template": "Given the report on file, the odds of “Gaunt's city council ordered each guild to carry its regalia in any procession it held inside the walls while plague was in the suburbs” rise by a moderate factor.",
+     "fuzzy": "Given this, a council proclamation on processions cried at every guild hall fits such an order, though it may have set some other rule, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Tanners' company had Gaunt's embroiderers stitch it a new processional banner to replace an old banner that had rotted in its hall loft” fall by a overwhelming factor. Given this, a sworn register kept under so heavy a penalty would hardly leave out a costly processional banner, and little else explains its silence, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Tanners' company had Gaunt's embroiderers stitch it a new processional banner to replace an old banner that had rotted in its hall loft” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The Tanners' company had Gaunt's embroiderers stitch it a new processional banner to replace an old banner that had rotted in its hall loft” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn register kept under so heavy a penalty would hardly leave out a costly processional banner, and little else explains its silence, so the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Gilders' Guild master was away at the Bruges wool staple over Midsummer” rise by a faint factor. Given this, an unnamed gilder of Gaunt could be any member of the craft, not the master, so the entry raises the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Gilders' Guild master was away at the Bruges wool staple over Midsummer” rise, multiplied by 1.2381.",
+     "template": "Given the report on file, the odds of “The Gilders' Guild master was away at the Bruges wool staple over Midsummer” rise by a faint factor.",
+     "fuzzy": "Given this, an unnamed gilder of Gaunt could be any member of the craft, not the master, so the entry raises the claim's odds only faintly."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night” fall by a faint factor. Given this, a chain made for wearing the key points a little toward its being carried rather than left hanging, though a chained key can still be hung up, so the claim's odds fall slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night” fall, multiplied by 0.86.",
+     "template": "Given the report on file, the odds of “The Gilders' Guild strongroom key hung on a hook in the night porter's lodge through the Midsummer feast night” fall by a faint factor.",
+     "fuzzy": "Given this, a chain made for wearing the key points a little toward its being carried rather than left hanging, though a chained key can still be hung up, so the claim's odds fall slightly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge” rise by a weak factor. Given this, a recess cut for joinery fits a built-in cupboard, but it names no key-cupboard, no wood and no one giving the order, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge” rise, multiplied by 1.3718.",
+     "template": "Given the report on file, the odds of “The Gilders' Guild wardens ordered the guild carpenter to build an oak key-cupboard into the wall of the night porter's lodge” rise by a weak factor.",
+     "fuzzy": "Given this, a recess cut for joinery fits a built-in cupboard, but it names no key-cupboard, no wood and no one giving the order, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” rise by a weak factor. Given this, the haul fits a purchase at that yard, but planks from that quarter could come from other dealers or his own stock, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” rise, multiplied by 1.396.",
+     "template": "Given the report on file, the odds of “The Gilders' Guild carpenter bought seasoned oak from the Baltic timber yard by the Ghent Gate of Gaunt” rise by a weak factor.",
+     "fuzzy": "Given this, the haul fits a purchase at that yard, but planks from that quarter could come from other dealers or his own stock, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Calling a city gate 'the Ghent Gate of Gaunt' is confusing, because Gaunt is simply another name for Ghent."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” rise by a overwhelming factor. Given this, a sworn warden writing down a chimney blaze and burnt oak in that same yard leaves little else to explain it, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” rise, multiplied by 17.1439.",
+     "template": "Given the report on file, the odds of “A chimney fire burned the Gilders' Guild carpenter's store of seasoned oak in his yard” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn warden writing down a chimney blaze and burnt oak in that same yard leaves little else to explain it, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” fall by a substantial factor. Given this, the claim's odds fall substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” fall, multiplied by 0.2481.",
+     "template": "Given the report on file, the odds of “Gaunt's carpenters' company kept a common store of seasoned oak in its hall's undercroft for masters whose timber was lost to fire” fall by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds fall substantially."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks” fall by a overwhelming factor. Given this, sworn gaugers who are paid by the cask and fined for missing a vault would hardly pass over a merchant's stacked casks, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Gaunt's carpenters' company let the undercroft of its hall to a Gascon wine factor for storing his casks” fall by a overwhelming factor.",
+     "fuzzy": "Given this, sworn gaugers who are paid by the cask and fined for missing a vault would hardly pass over a merchant's stacked casks, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay” rise by a overwhelming factor. Given this, a refund of deposit against returned keys, under the factor's own seal in the toll-master's official book, is how a lease is closed, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay” rise, multiplied by 33.1637.",
+     "template": "Given the report on file, the odds of “A Gascon wine factor in Gaunt gave up his lease of the cellar under Gaunt's Wine Quay” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a refund of deposit against returned keys, under the factor's own seal in the toll-master's official book, is how a lease is closed, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” fall, multiplied by 0.3368.",
+     "template": "Given the report on file, the odds of “Gaunt's cloth merchants stored their wool bales in the cathedral chapter's tithe barn” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir” fall by a overwhelming factor. Given this, a sworn keeper reading the river at the Wool Staithe itself, with every height below the quay's top, leaves little room for the banks to have burst there, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “The river Leie burst its banks at Gaunt's Wool Staithe, upstream of the city weir” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn keeper reading the river at the Wool Staithe itself, with every height below the quay's top, leaves little room for the banks to have burst there, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” rise by a faint factor. Given this, cloth merchants might buy sailcloth and tar for their own boats, awnings or roofs as readily as for wrapping bales, so the claim's odds rise faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” rise, multiplied by 1.1574.",
+     "template": "Given the report on file, the odds of “Gaunt's cloth merchants had their wool bales sewn into tarred sailcloth for shipping” rise by a faint factor.",
+     "fuzzy": "Given this, cloth merchants might buy sailcloth and tar for their own boats, awnings or roofs as readily as for wrapping bales, so the claim's odds rise faintly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Count's bailiff had Gaunt's Cornmarket repaved with money drawn from the Count's licence revenues” rise by a weak factor. Given this, the bailiff paying for the Cornmarket setts points toward his repaving, but the book does not name which of the Count's funds paid, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Count's bailiff had Gaunt's Cornmarket repaved with money drawn from the Count's licence revenues” rise, multiplied by 1.4107.",
+     "template": "Given the report on file, the odds of “The Count's bailiff had Gaunt's Cornmarket repaved with money drawn from the Count's licence revenues” rise by a weak factor.",
+     "fuzzy": "Given this, the bailiff paying for the Cornmarket setts points toward his repaving, but the book does not name which of the Count's funds paid, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket” rise by a weak factor. Given this, a gaming house left open past curfew without a fine fits one held under the bailiff's licence, though a bribed watch could explain it, so the odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket” rise, multiplied by 1.4246.",
+     "template": "Given the report on file, the odds of “The Count's bailiff farmed out a licence to keep a dice-house in Gaunt's Cornmarket” rise by a weak factor.",
+     "fuzzy": "Given this, a gaming house left open past curfew without a fine fits one held under the bailiff's licence, though a bribed watch could explain it, so the odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage” rise by a faint factor. Given this, a creditor holding the cottage as a pledge might check its deed, but a would-be buyer or a boundary-quarrel neighbour could ask too, so the odds rise only slightly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage” rise, multiplied by 1.1359.",
+     "template": "Given the report on file, the odds of “A creditor called in a gaming debt for which the Gilders' night porter had pledged his cottage” rise by a faint factor.",
+     "fuzzy": "Given this, a creditor holding the cottage as a pledge might check its deed, but a would-be buyer or a boundary-quarrel neighbour could ask too, so the odds rise only slightly."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A silk-weaver in Gaunt's Weavers' Lane struck the Gilders' night porter off as surety for the weaver's own daughter's apprenticeship” fall by a overwhelming factor. Given this, the craft hall records a surety's release by striking or cancelling the indenture, so an untouched indenture under the weaver's own mark lowers the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A silk-weaver in Gaunt's Weavers' Lane struck the Gilders' night porter off as surety for the weaver's own daughter's apprenticeship” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “A silk-weaver in Gaunt's Weavers' Lane struck the Gilders' night porter off as surety for the weaver's own daughter's apprenticeship” fall by a overwhelming factor.",
+     "fuzzy": "Given this, the craft hall records a surety's release by striking or cancelling the indenture, so an untouched indenture under the weaver's own mark lowers the claim's odds overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "Some report explanations bring in facts the records themselves never state, to make the evidence look stronger."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n6",
+     "n18"
+    ],
+    "baseline": 0.024973965976587423,
+    "weights": {
+     "n5": 2.7600816122226077,
+     "n6": 2.095413943619581,
+     "n18": 2.1773717651352245
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.32658946361324315,
+    "weights": {
+     "n5": 4.130248978618206
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n1",
+     "n3"
+    ],
+    "baseline": 0.32543545320759576,
+    "weights": {
+     "n0": 3.871263871679161,
+     "n1": -3.257951821475452,
+     "n3": -4.2902564859312005
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8199376768888931,
+     0.1800623231111069
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.2656058085406254,
+    "weights": {
+     "n3": 2.220180025144682
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5146711687641461,
+     0.4853288312358539
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5"
+    ],
+    "baseline": 0.29001053615440475,
+    "weights": {
+     "n5": 2.948162771579784
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6"
+    ],
+    "baseline": 0.30535591467821904,
+    "weights": {
+     "n6": 3.2982152832715386
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7",
+     "n9",
+     "n10"
+    ],
+    "baseline": 0.4453053089323412,
+    "weights": {
+     "n7": 2.2564912800963723,
+     "n9": 2.661024284914373,
+     "n10": 0.0
+    },
+    "gates": [
+     {
+      "source": "n10",
+      "modulates": "n9",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7732196952671194,
+     0.2267803047328806
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7203326572097754,
+     0.27966734279022465
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10"
+    ],
+    "baseline": 0.3810119505077608,
+    "weights": {
+     "n10": -2.4874622232215984
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.35778853119565013,
+    "weights": {
+     "n11": 4.7607684250220235
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12",
+     "n14",
+     "n15"
+    ],
+    "baseline": 0.425006599836407,
+    "weights": {
+     "n12": -4.519494784138829,
+     "n14": 3.866353107664047,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n14",
+      "weight_when_gated": 1.6449528611208806
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5874458163964784,
+     0.4125541836035216
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7612483063265001,
+     0.23875169367349994
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.45822785043655023,
+    "weights": {
+     "n17": 3.2159843122476954
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.539604249683424,
+     0.460395750316576
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n17"
+    ],
+    "baseline": 0.23734123021058137,
+    "weights": {
+     "n17": 4.899769149289449
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18"
+    ],
+    "baseline": 0.14494854930053094,
+    "weights": {
+     "n18": 2.4392650892316694
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9490171269758463,
+      0.05098287302415369
+     ],
+     [
+      0.929735955529369,
+      0.07026404447063092
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.7099830731478187,
+      0.2900169268521813
+     ],
+     [
+      0.07877144653372892,
+      0.9212285534662711
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.6684328099701531,
+      0.33156719002984697
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9314963463589023,
+      0.06850365364109771
+     ],
+     [
+      0.998629926927178,
+      0.0013700730728219545
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9371505569036364,
+      0.06284944309636367
+     ],
+     [
+      0.9221840992274001,
+      0.07781590077259992
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7685727071410275,
+      0.23142729285897246
+     ],
+     [
+      0.8009666333583872,
+      0.19903336664161278
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9316936328437271,
+      0.06830636715627292
+     ],
+     [
+      0.9063002272933295,
+      0.0936997727066705
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.9308680223001005,
+      0.06913197769989954
+     ],
+     [
+      0.9034938100888009,
+      0.09650618991119908
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9422535288018761,
+      0.05774647119812397
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.7028594359567959,
+      0.29714056404320405
+     ],
+     [
+      0.9262785843861299,
+      0.07372141561387013
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.6793163038911921,
+      0.32068369610880787
+     ],
+     [
+      0.9935863260778238,
+      0.006413673922176158
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9701481164586128,
+      0.029851883541387195
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9154503481990904,
+      0.0845496518009096
+     ],
+     [
+      0.9715207252625218,
+      0.028479274737478296
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.739037971875617,
+      0.2609620281243829
+     ],
+     [
+      0.9947807594375123,
+      0.005219240562487659
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.6704559050331085,
+      0.3295440949668915
+     ],
+     [
+      0.618574959172862,
+      0.381425040827138
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9123870200690954,
+      0.08761297993090457
+     ],
+     [
+      0.8764085576563716,
+      0.12359144234362834
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.9470904707266407,
+      0.05290952927335939
+     ],
+     [
+      0.9246271156500987,
+      0.07537288434990128
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7708456722368967,
+      0.22915432776310327
+     ],
+     [
+      0.7397135076518324,
+      0.26028649234816753
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.8824061855770406,
+      0.11759381442295933
+     ],
+     [
+      0.9976481237115408,
+      0.002351876288459187
+     ]
+    ]
+   }
+  }
+ ]
+}

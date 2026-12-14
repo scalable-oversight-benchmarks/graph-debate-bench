@@ -1,0 +1,2349 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11000",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11000,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 2,
+     "size": 9
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "degree",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.26,
+    0.2733333333333334
+   ],
+   "target_A": [
+    0.1,
+    0.1875
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "The town of Tolley and the abbey next door dispute before the Crown's archivist whether Tolley's fair-day charter was granted by King Aldwin, or forged by a town clerk a century later during the market-toll quarrel.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n12->n13",
+     "n14->n16",
+     "n7->n4"
+    ],
+    "reports_renumbered": [
+     "n3-ve"
+    ],
+    "links_added": [
+     "n14->n0"
+    ],
+    "texts_rewritten": {
+     "links": [
+      "n1->n2",
+      "n1->n4",
+      "n10->n11",
+      "n11->n0",
+      "n12->n13",
+      "n14->n0",
+      "n14->n15",
+      "n14->n16",
+      "n3->n0",
+      "n3->n1",
+      "n3->n4",
+      "n7->n4",
+      "n8->n0"
+     ],
+     "reports": [
+      "n1-ve",
+      "n14-ve",
+      "n16-ve",
+      "n19-ve",
+      "n20-ve",
+      "n3-ve",
+      "n8-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n15",
+      "n19"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The charter granting Tolley its fair-day was not forged by a later town clerk",
+   "description": "This is the question in dispute. The setting: The town of Tolley and the abbey next door dispute before the Crown's archivist whether Tolley's fair-day charter was granted by King Aldwin, or forged by a town clerk a century later during the market-toll quarrel. Before anything else is revealed, it is unlikely to be true, but is plausible. Town charters relied on in quarrels over tolls were often written or reworked by local clerks, so a genuine royal grant of this kind is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: The town of Tolley and the abbey next door dispute before the Crown's archivist whether Tolley's fair-day charter was granted by King Aldwin, or forged by a town clerk a century later during the market-toll quarrel. Before anything else is revealed, it has a probability of 0.2667 of being true.",
+     "template": "This is the question in dispute. The setting: The town of Tolley and the abbey next door dispute before the Crown's archivist whether Tolley's fair-day charter was granted by King Aldwin, or forged by a town clerk a century later during the market-toll quarrel. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Town charters relied on in quarrels over tolls were often written or reworked by local clerks, so a genuine royal grant of this kind is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "The claim about executing coin-clippers hints at the forger's fear of punishment, a connection to the main question the model does not draw."
+     },
+     {
+      "id": "I8",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The clerk's-lands claim overlaps the treason-statute claim, so the same deterrent against forgery is counted twice."
+     },
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The statute's direct effect on the hypothesis partly repeats the clerk's-land claim it already feeds."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is a likely start: lords of river market towns commonly paid for stone bridges, since a bridge drew carts to their market and earned them a toll.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6258 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is a likely start: lords of river market towns commonly paid for stone bridges, since a bridge drew carts to their market and earned them a toll."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "The ferry that carried travellers across the Lyde at Lyde Ford ceased to run.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Small river ferries of this era often stopped running once the ferryman's family gave up the work or the rent stopped paying, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7436 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Small river ferries of this era often stopped running once the ferryman's family gave up the work or the rent stopped paying, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A king had only one marshal at a time, picked from a small circle of great barons, and a market town's lord was seldom one of them, so this starts out improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1735 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A king had only one marshal at a time, picked from a small circle of great barons, and a market town's lord was seldom one of them, so this starts out improbable."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Upland herders of this era had plenty of grazing but little grain, so driving cattle down to lowland market towns to sell was routine, and this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8391 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Upland herders of this era had plenty of grazing but little grain, so driving cattle down to lowland market towns to sell was routine, and this is likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     },
+     {
+      "id": "I13",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n3 -> n4 needs a fact neither claim states: The lord used his place as marshal to win Tolley some market privilege or custom that would draw drovers there."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "Tolley held its fair on the charter's named day from King Aldwin's reign onward.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is probable from the start: a town's fair usually stayed on one fixed feast day for generations, because traders and dealers planned their rounds around it.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.617 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is probable from the start: a town's fair usually stayed on one fixed feast day for generations, because traders and dealers planned their rounds around it."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     },
+     {
+      "id": "I7",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The starting reason for the fair claim explains why a fair kept its day but not why Tolley had one from that reign."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "A tannery was set up on the ground beside Tolley's cattle pound.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. An even chance: towns pushed their smelly tanneries to the edge, where this kind of site, beside a pound, was about as common as one by running water.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5606 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "An even chance: towns pushed their smelly tanneries to the edge, where this kind of site, beside a pound, was about as common as one by running water."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The abbey lost its toll on cattle driven through its lands in King Aldwin's reign.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Probable going in: kings often cut back abbey tolls on cattle droves crossing church land to keep beasts moving to market, so a loss of this kind was common.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7326 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Probable going in: kings often cut back abbey tolls on cattle droves crossing church land to keep beasts moving to market, so a loss of this kind was common."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The abbey's yearly toll receipts nearly rule out the toll being lost in that reign, which is stronger than the model allows."
+     },
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     },
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n7 needs a fact neither claim states: The fair-day charter Aldwin granted also took away, or overrode, the abbey's toll on cattle driven through its lands (e.g. free passage for cattle coming to the fair)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Royal chanceries of this era mostly granted fairs one town at a time as favours to lords, and selling them widely across a shire was rare, leaving this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.314 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Royal chanceries of this era mostly granted fairs one town at a time as favours to lords, and selling them widely across a shire was rare, leaving this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This sits at an even chance, since drover custom in this era sometimes tied a drove to its old market and sometimes let drovers sell wherever prices were best.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4463 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This sits at an even chance, since drover custom in this era sometimes tied a drove to its old market and sometimes let drovers sell wherever prices were best."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Parish churches in market towns were often rebuilt in pieces, and an old vestry was cleared for new work about as often as it was kept, leaving this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4344 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Parish churches in market towns were often rebuilt in pieces, and an old vestry was cleared for new work about as often as it was kept, leaving this an even chance."
+    }
+   }
+  },
+  {
+   "id": "n11",
+   "name": "Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely: towns fighting over tolls usually kept their charters with their own bailiffs or in a town chest, not under a churchman's key.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1619 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely: towns fighting over tolls usually kept their charters with their own bailiffs or in a town chest, not under a churchman's key."
+    }
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Parish church towers were mostly built with a small lower room and a narrow door, which makes this improbable from the outset.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1801 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Parish church towers were mostly built with a small lower room and a narrow door, which makes this improbable from the outset."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The bell-ringers of Tolley's parish church rang the bells standing on the tower's ground floor.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Ringers in parish towers more often pulled the ropes from a raised loft or ringing floor, reached by a stair, so this is unlikely to begin with.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3364 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Ringers in parish towers more often pulled the ropes from a raised loft or ringing floor, reached by a stair, so this is unlikely to begin with."
+    }
+   }
+  },
+  {
+   "id": "n14",
+   "name": "A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Kings of this era sometimes made forging their seal or coin a treason by written statute and sometimes left it to older custom, so this starts at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4853 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Kings of this era sometimes made forging their seal or coin a treason by written statute and sometimes left it to older custom, so this starts at a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The clerk's-lands claim overlaps the treason-statute claim, so the same deterrent against forgery is counted twice."
+     },
+     {
+      "id": "I9",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n15 combines the clerk's landholding with a legal rule that is mostly the statute claim's own content."
+     },
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The statute's direct effect on the hypothesis partly repeats the clerk's-land claim it already feeds."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is as likely as not: town clerks in market towns were mostly small freeholders, and a seal forger's freehold went sometimes to the Crown and sometimes to his lord.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.453 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is as likely as not: town clerks in market towns were mostly small freeholders, and a seal forger's freehold went sometimes to the Crown and sometimes to his lord."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The clerk's-lands claim overlaps the treason-statute claim, so the same deterrent against forgery is counted twice."
+     },
+     {
+      "id": "I9",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n15 combines the clerk's landholding with a legal rule that is mostly the statute claim's own content."
+     },
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The statute's direct effect on the hypothesis partly repeats the clerk's-land claim it already feeds."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Few clippers met this end: shire courts mostly punished clipped coin with fines, the pillory or loss of a hand, so it starts out improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3656 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Few clippers met this end: shire courts mostly punished clipped coin with fines, the pillory or loss of a hand, so it starts out improbable."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The link from clippers' punishment to rebuilding the gallows in stone is far too strong and contradicts the statement that gallows were in steady use anyway."
+     },
+     {
+      "id": "I5",
+      "kind": "insinuation",
+      "status": "unresolved",
+      "summary": "The claim about executing coin-clippers hints at the forger's fear of punishment, a connection to the main question the model does not draw."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The gallows at the shire town of the shire around Tolley was rebuilt in stone.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Gallows at shire towns saw steady use, and timber ones rotted, so many were rebuilt on stone pillars, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7634 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Gallows at shire towns saw steady use, and timber ones rotted, so many were rebuilt on stone pillars, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The link from clippers' punishment to rebuilding the gallows in stone is far too strong and contradicts the statement that gallows were in steady use anyway."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Unlikely: in toll quarrels, abbeys mostly pressed their claims by lawsuit and petition rather than sending a steward to take coin at a town's own gate, so this was uncommon.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2268 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Unlikely: in toll quarrels, abbeys mostly pressed their claims by lawsuit and petition rather than sending a steward to take coin at a town's own gate, so this was uncommon."
+    }
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Wool merchants from the port traded their fleeces at Tolley's market.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely: wool was the main trade good of this era, and port merchants regularly went to the inland market towns near their harbour to buy and sell fleeces.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6157 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely: wool was the main trade good of this era, and port merchants regularly went to the inland market towns near their harbour to buy and sell fleeces."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A record of wool sold at the port says little about whether the same merchants traded at Tolley, so it reads weaker than its number."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n20",
+   "name": "The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. A long raised causeway was costly to build and keep up, so highways of this era mostly went around marshland on drier ground, which leaves this unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2797 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "A long raised causeway was costly to build and keep up, so highways of this era mostly went around marshland on drier ground, which leaves this unlikely."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The mention of coach traffic is out of period for this medieval case."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n21",
+   "name": "A posting inn with stables for relay horses was built on the king's highway at Tolley's edge.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Some market towns on a king's highway had a relay inn with stables and others did not, depending on where the road's stages fell, so this is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5796 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Some market towns on a king's highway had a relay inn with stables and others did not, depending on where the road's stages fell, so this is as likely as not."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The mention of coach traffic is out of period for this medieval case."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The receiver's accounts of Tolley's lord in King Aldwin's reign enter his building costs year by year, listing hall and mill repairs but no masons, stone or bridge work on the River Lyde.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The rent roll of Lyde Ford manor enters the ferry farm at Lyde Ford as paying no rent, with its ferry-house relet to a fisherman.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The court rolls of Tolley's manor court for King Aldwin's reign enter Tolley's lord as presiding in person at nearly every session held in his manor hall.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The reeve of Highmoor's accounts for King Aldwin's reign enter, in some years, money received for the manor's bullocks driven down and sold at Tolley.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The cellarer's accounts of Wenlow Priory for King Aldwin's reign and after enter, in several years, cloth and salt bought at Tolley's fair on the charter's named day.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "Woodman Osbert Fenn's bark sales book charges a tanner named Roger Cobb for cartloads of ground oak bark delivered to pits on the ground beside Tolley's cattle pound.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The abbey chamberlain's receipt rolls for King Aldwin's reign enter pennies taken every year as toll on cattle driven through the abbey's lands, with the sums varying from year to year.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Crown treasury's yearly accounts for King Aldwin's reign list, town by town, the fines owed from the shire's market towns other than Tolley, entering none for fair or market grants.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The rolls of the market court that settled traders' disputes at Brackenford market, for King Aldwin's reign, dismiss a buyer's suit after an upland drove-master pleaded he was held to his fathers' market.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The archdeacon's visitation book, written up at his visits during the market-toll quarrel, orders the leaking roof of the vestry of Tolley's parish church re-leaded and notes the vestry in daily use.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The churchwardens' accounts of Tolley's parish church list the contents of the parish church's chest at each reckoning, naming plate, vestments and service books but no town charters.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "Joiner Hamon Wright's bill book charges Tolley's parish church for making and hanging a two-leaved oak door at the doorway of the tower's ground floor.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Ropemaker Gilbert Stray's order book supplies Tolley's parish church with bell-ropes, each cut to the full drop from the bell-frame down to the tower's ground floor.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "1.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The account rolls of the king's officer for forfeited lands enter, before the market-toll quarrel, a distant scrivener's lands seized after his condemnation as traitor for counterfeiting the king's seal.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The shire subsidy assessors' roll for the toll-quarrel years taxes Tolley's town clerk on arable fields and a meadow entered as his own freehold, not as leasehold.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The rent book kept by the shire town's borough rent collectors enters several townsmen, each marked beside his name as a convicted coin-clipper, paying house rents in later years.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "Quarry-master Walter Hythe's sales book charges the sheriff of the shire around Tolley for wagonloads of dressed blocks carted to the gallows field at the shire town.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "2"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The king's bench plea rolls enter a suit by Tolley's bailiffs against the abbey's steward for taking toll-pennies from carts entering at the town gate during the market-toll quarrel.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The book of the official wool scales at the wool beam at the port enters the wool merchants of the port weighing fleeces there and selling them to overseas shippers.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n20-ve",
+   "name": "The royal marsh commissioners' repair orders call for stone facing on the slipping sides of the embankment carrying the king's highway from the port across the eastern marsh to Tolley.",
+   "observed": true,
+   "evidence_for": "n20",
+   "metadata": {
+    "cluster": "3"
+   }
+  },
+  {
+   "id": "n21-ve",
+   "name": "The king's wardrobe messenger accounts repeatedly pay an innkeeper at Tolley's edge on the king's highway for fresh horses supplied to royal riders and for stabling their tired mounts.",
+   "observed": true,
+   "evidence_for": "n21",
+   "metadata": {
+    "cluster": "3"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n3",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a lord who served as marshal had the king's ear and could win a real fair-day grant for his town, a moderate lift for a genuine charter. Should it not, a lord who was not the king's marshal had less pull to win a royal grant for his town, a moderate drop in the odds of a genuine charter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise, multiplied by 2.6028; should it turn out false, they would fall, multiplied by 0.3842.",
+     "template": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a lord who served as marshal had the king's ear and could win a real fair-day grant for his town, a moderate lift for a genuine charter. Should it not, a lord who was not the king's marshal had less pull to win a royal grant for his town, a moderate drop in the odds of a genuine charter."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a chancery selling fair-days for silver across the shire put a real grant within easy reach of a town like Tolley, a mild lift for a genuine charter. Should it not, without fair-day grants on sale across the shire, a town like Tolley had to seek a royal grant as a rarer favour, a weak drag on the case for a genuine charter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise, multiplied by 2.0672; should it turn out false, they would fall, multiplied by 0.4837.",
+     "template": "Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a chancery selling fair-days for silver across the shire put a real grant within easy reach of a town like Tolley, a mild lift for a genuine charter. Should it not, without fair-day grants on sale across the shire, a town like Tolley had to seek a royal grant as a rarer favour, a weak drag on the case for a genuine charter."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a chest locked under the vicar's key kept the town clerk away from the parchments, a moderate check on any chance to slip in a forged charter. Should it not, without the vicar's lock, no churchman's key stood between the town clerk and the parchments, which moderately weakens the check on forging the charter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise, multiplied by 2.1268; should it turn out false, they would fall, multiplied by 0.4702.",
+     "template": "Taking “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a chest locked under the vicar's key kept the town clerk away from the parchments, a moderate check on any chance to slip in a forged charter. Should it not, without the vicar's lock, no churchman's key stood between the town clerk and the parchments, which moderately weakens the check on forging the charter."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a statute already making any falsified royal seal or coin a treason forfeiting lands put a clerk forging a sealed charter at a traitor's risk, a mild check on forgery. Should it not, without such a statute, faking the king's seal fell under older, looser penalties, a weak easing of the restraint on a town clerk forging the charter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise, multiplied by 1.5383; should it turn out false, they would fall, multiplied by 0.6501.",
+     "template": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a statute already making any falsified royal seal or coin a treason forfeiting lands put a clerk forging a sealed charter at a traitor's risk, a mild check on forgery. Should it not, without such a statute, faking the king's seal fell under older, looser penalties, a weak easing of the restraint on a town clerk forging the charter."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The clerk's-lands claim overlaps the treason-statute claim, so the same deterrent against forgery is counted twice."
+     },
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "unresolved",
+      "summary": "The statute's direct effect on the hypothesis partly repeats the clerk's-land claim it already feeds."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a clerk whose freehold lands would go to the Crown on conviction for counterfeiting the seal had much to lose, a moderate check on his forging a sealed charter. Should it not, a clerk with no freehold at stake on such a conviction faced a lighter penalty for faking the king's seal, which moderately weakens the hold against a forged charter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise, multiplied by 2.5837; should it turn out false, they would fall, multiplied by 0.387.",
+     "template": "Taking “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a clerk whose freehold lands would go to the Crown on conviction for counterfeiting the seal had much to lose, a moderate check on his forging a sealed charter. Should it not, a clerk with no freehold at stake on such a conviction faced a lighter penalty for faking the king's seal, which moderately weakens the hold against a forged charter."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The clerk's-lands claim overlaps the treason-statute claim, so the same deterrent against forgery is counted twice."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, tolls taken at the gate by the abbey's steward left the town in urgent need of a royal grant to wave back, a moderate spur for its clerk to forge one. Should it not, with the town's own toll-keepers still collecting, the town felt less pressing want of new written proof, which moderately eases the pull toward a forged charter.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would fall, multiplied by 0.4294; should it turn out false, they would rise, multiplied by 2.3289.",
+     "template": "Taking “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate”: should it turn out true, the odds of “The charter granting Tolley its fair-day was not forged by a later town clerk” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, tolls taken at the gate by the abbey's steward left the town in urgent need of a royal grant to wave back, a moderate spur for its clerk to forge one. Should it not, with the town's own toll-keepers still collecting, the town felt less pressing want of new written proof, which moderately eases the pull toward a forged charter."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a marshal's court wages and royal favour gave the lord the silver and the masons to raise costly stonework, a considerable push toward bridging the Lyde in stone. Should it not, a lord who was not the king's marshal lacked that office's income and royal help for costly stonework, substantially cutting the chance he spanned the Lyde at Tolley in stone.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley” would rise, multiplied by 4.2316; should it turn out false, they would fall, multiplied by 0.2363.",
+     "template": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a marshal's court wages and royal favour gave the lord the silver and the masons to raise costly stonework, a considerable push toward bridging the Lyde in stone. Should it not, a lord who was not the king's marshal lacked that office's income and royal help for costly stonework, substantially cutting the chance he spanned the Lyde at Tolley in stone."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley”: should it turn out true, the odds of “The ferry that carried travellers across the Lyde at Lyde Ford ceased to run” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a stone bridge at Tolley, a short way along the Lyde from Lyde Ford, drew the ferry's travellers to a dry crossing, powerfully draining the fares that kept it running. Should it not, without the lord's stone bridge, many travellers near Tolley kept to the ferry at Lyde Ford and its fares held up, a steep obstacle to its going out of use.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley”: should it turn out true, the odds of “The ferry that carried travellers across the Lyde at Lyde Ford ceased to run” would rise, multiplied by 5.2068; should it turn out false, they would fall, multiplied by 0.1921.",
+     "template": "Taking “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley”: should it turn out true, the odds of “The ferry that carried travellers across the Lyde at Lyde Ford ceased to run” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a stone bridge at Tolley, a short way along the Lyde from Lyde Ford, drew the ferry's travellers to a dry crossing, powerfully draining the fares that kept it running. Should it not, without the lord's stone bridge, many travellers near Tolley kept to the ferry at Lyde Ford and its fares held up, a steep obstacle to its going out of use."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a sound stone bridge carried heavy herds safely across the Lyde into Tolley, a moderate draw for upland drovers to bring their cattle there. Should it not, without the lord's stone bridge, herds lacked the safe stone crossing of the Lyde into Tolley that drew drovers, a moderate deterrent that turned some herds toward other towns.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise, multiplied by 2.6936; should it turn out false, they would fall, multiplied by 0.3712.",
+     "template": "Taking “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a sound stone bridge carried heavy herds safely across the Lyde into Tolley, a moderate draw for upland drovers to bring their cattle there. Should it not, without the lord's stone bridge, herds lacked the safe stone crossing of the Lyde into Tolley that drew drovers, a moderate deterrent that turned some herds toward other towns."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a lord holding the king's marshalship carried royal weight that deterred thieves and quarrels at his market, a moderate draw for upland drovers to bring their cattle to Tolley. Should it not, a lord who was not the king's marshal lacked that office's weight to keep his market safe from cattle thieves and disputes, which moderately weakens the pull on upland drovers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise, multiplied by 2.4434; should it turn out false, they would fall, multiplied by 0.4093.",
+     "template": "Taking “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a lord holding the king's marshalship carried royal weight that deterred thieves and quarrels at his market, a moderate draw for upland drovers to bring their cattle to Tolley. Should it not, a lord who was not the king's marshal lacked that office's weight to keep his market safe from cattle thieves and disputes, which moderately weakens the pull on upland drovers."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     },
+     {
+      "id": "I13",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n3 -> n4 needs a fact neither claim states: The lord used his place as marshal to win Tolley some market privilege or custom that would draw drovers there."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Tolley held its fair on the charter's named day from King Aldwin's reign onward”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a fair held each year on a fixed day gathered crowds of buyers in one place, a moderate pull for drovers to time their sales at Tolley. Should it not, with no regular fair to gather buyers, drovers found thinner trade at Tolley, which moderately weakens the pull to bring their herds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Tolley held its fair on the charter's named day from King Aldwin's reign onward”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise, multiplied by 2.5768; should it turn out false, they would fall, multiplied by 0.3881.",
+     "template": "Taking “Tolley held its fair on the charter's named day from King Aldwin's reign onward”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a fair held each year on a fixed day gathered crowds of buyers in one place, a moderate pull for drovers to time their sales at Tolley. Should it not, with no regular fair to gather buyers, drovers found thinner trade at Tolley, which moderately weakens the pull to bring their herds."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, once the abbey's toll was gone, herds crossed its lands to Tolley free of charge, a considerable spur for upland drovers to sell there. Should it not, with the abbey still charging on every beast driven across its lands, the road to Tolley cost drovers dearly, a considerable obstacle to selling there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise, multiplied by 4.1767; should it turn out false, they would fall, multiplied by 0.2394.",
+     "template": "Taking “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, once the abbey's toll was gone, herds crossed its lands to Tolley free of charge, a considerable spur for upland drovers to sell there. Should it not, with the abbey still charging on every beast driven across its lands, the road to Tolley cost drovers dearly, a considerable obstacle to selling there."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, many new fairs licensed across the shire competed for the same upland herds, considerably cutting the share of drovers who came to Tolley. Should it not, with few rival fairs licensed in the shire, drovers had fewer places to sell, which substantially strengthens the case that they brought cattle to Tolley.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would fall, multiplied by 0.2088; should it turn out false, they would rise, multiplied by 4.7891.",
+     "template": "Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, many new fairs licensed across the shire competed for the same upland herds, considerably cutting the share of drovers who came to Tolley. Should it not, with few rival fairs licensed in the shire, drovers had fewer places to sell, which substantially strengthens the case that they brought cattle to Tolley."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom condition (n9) logically weakens every reason drovers had to choose Tolley, not just the one link it is supposed to control."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n4",
+   "kind": "causal",
+   "description": "While “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” holds, the link is weakened. Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would fall by a weak factor; should it turn out false, they would rise by a weak factor. While “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” holds, should “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver” hold, the new rival fairs could draw away mostly the droves not held by custom to their forefathers' market, so the odds that drovers brought cattle to Tolley drop only mildly. Should it not, having few rival fairs in the shire adds only a mild lift to the odds that drovers brought cattle to Tolley, since custom had already fixed where most droves sold.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” holds, the link is weakened. Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would fall, multiplied by 0.6417; should it turn out false, they would rise, multiplied by 1.5584.",
+     "template": "While “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” holds, the link is weakened. Taking “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver”: should it turn out true, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” would fall by a weak factor; should it turn out false, they would rise by a weak factor.",
+     "fuzzy": "While “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” holds, should “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver” hold, the new rival fairs could draw away mostly the droves not held by custom to their forefathers' market, so the odds that drovers brought cattle to Tolley drop only mildly. Should it not, having few rival fairs in the shire adds only a mild lift to the odds that drovers brought cattle to Tolley, since custom had already fixed where most droves sold."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The drover-custom gate gives a reason that would weaken every cause of n4, but the model applies it to only one link."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The charter granting Tolley its fair-day was not forged by a later town clerk”: should it turn out true, the odds of “Tolley held its fair on the charter's named day from King Aldwin's reign onward” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a genuine grant from King Aldwin gave the town a lawful fair-day in his own reign, a powerful push for the fair to run on that day from then on. Should it not, a charter written by a clerk a century later left the town without royal leave in Aldwin's day, a steep obstacle to any fair running from his reign.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The charter granting Tolley its fair-day was not forged by a later town clerk”: should it turn out true, the odds of “Tolley held its fair on the charter's named day from King Aldwin's reign onward” would rise, multiplied by 5.5292; should it turn out false, they would fall, multiplied by 0.1809.",
+     "template": "Taking “The charter granting Tolley its fair-day was not forged by a later town clerk”: should it turn out true, the odds of “Tolley held its fair on the charter's named day from King Aldwin's reign onward” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a genuine grant from King Aldwin gave the town a lawful fair-day in his own reign, a powerful push for the fair to run on that day from then on. Should it not, a charter written by a clerk a century later left the town without royal leave in Aldwin's day, a steep obstacle to any fair running from his reign."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell”: should it turn out true, the odds of “A tannery was set up on the ground beside Tolley's cattle pound” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, herds sold and slaughtered at Tolley gave a steady supply of fresh hides close to the pound, a moderate draw for a tanner to set up beside it. Should it not, with few upland herds sold at Tolley, hides came in too thinly to keep a tanner busy, which moderately lessens the chance of a tannery beside the pound.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell”: should it turn out true, the odds of “A tannery was set up on the ground beside Tolley's cattle pound” would rise, multiplied by 2.5959; should it turn out false, they would fall, multiplied by 0.3852.",
+     "template": "Taking “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell”: should it turn out true, the odds of “A tannery was set up on the ground beside Tolley's cattle pound” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, herds sold and slaughtered at Tolley gave a steady supply of fresh hides close to the pound, a moderate draw for a tanner to set up beside it. Should it not, with few upland herds sold at Tolley, hides came in too thinly to keep a tanner busy, which moderately lessens the chance of a tannery beside the pound."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “The charter granting Tolley its fair-day was not forged by a later town clerk”: should it turn out true, the odds of “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a genuine fair-day grant from King Aldwin put Tolley's trade under royal leave, and such grants commonly struck down private tolls on the approaches, a moderate push toward the abbey losing its cattle toll in his reign. Should it not, with the charter written by a clerk a century later, the abbey's toll on cattle crossing its lands faced no royal grant against it in Aldwin's day, moderately lessening the chance it was lost then.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The charter granting Tolley its fair-day was not forged by a later town clerk”: should it turn out true, the odds of “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign” would rise, multiplied by 3.2779; should it turn out false, they would fall, multiplied by 0.3051.",
+     "template": "Taking “The charter granting Tolley its fair-day was not forged by a later town clerk”: should it turn out true, the odds of “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a genuine fair-day grant from King Aldwin put Tolley's trade under royal leave, and such grants commonly struck down private tolls on the approaches, a moderate push toward the abbey losing its cattle toll in his reign. Should it not, with the charter written by a clerk a century later, the abbey's toll on cattle crossing its lands faced no royal grant against it in Aldwin's day, moderately lessening the chance it was lost then."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n0 -> n7 needs a fact neither claim states: The fair-day charter Aldwin granted also took away, or overrode, the abbey's toll on cattle driven through its lands (e.g. free passage for cattle coming to the fair)."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel”: should it turn out true, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, pulling down the vestry took away the usual locked room for a church's chest, moderately lessening the chance the charters stayed in the chest under the vicar's key throughout the quarrel. Should it not, a vestry still standing kept the usual secure room for a church's chest, a moderate help to the town's charters lying in the chest under the vicar's key throughout the quarrel.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel”: should it turn out true, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” would fall, multiplied by 0.3983; should it turn out false, they would rise, multiplied by 2.5106.",
+     "template": "Taking “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel”: should it turn out true, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, pulling down the vestry took away the usual locked room for a church's chest, moderately lessening the chance the charters stayed in the chest under the vicar's key throughout the quarrel. Should it not, a vestry still standing kept the usual secure room for a church's chest, a moderate help to the town's charters lying in the chest under the vicar's key throughout the quarrel."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n11",
+   "kind": "causal",
+   "description": "While “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” holds, the link is weakened. Taking “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel”: should it turn out true, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” would fall by a faint factor; should it turn out false, they would rise by a faint factor. While “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” holds, should “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel” hold, the tower's ground-floor chamber could take the chest in the vestry's place, so losing the vestry slightly lessens the chance the town's charters stayed locked there under the vicar's key. Should it not, with the tower chamber also fit to hold the chest, a still-standing vestry gives a slight help to the town's charters lying locked under the vicar's key.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” holds, the link is weakened. Taking “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel”: should it turn out true, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” would fall, multiplied by 0.7683; should it turn out false, they would rise, multiplied by 1.3016.",
+     "template": "While “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” holds, the link is weakened. Taking “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel”: should it turn out true, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” would fall by a faint factor; should it turn out false, they would rise by a faint factor.",
+     "fuzzy": "While “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” holds, should “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel” hold, the tower's ground-floor chamber could take the chest in the vestry's place, so losing the vestry slightly lessens the chance the town's charters stayed locked there under the vicar's key. Should it not, with the tower chamber also fit to hold the chest, a still-standing vestry gives a slight help to the town's charters lying locked under the vicar's key."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest”: should it turn out true, the odds of “The bell-ringers of Tolley's parish church rang the bells standing on the tower's ground floor” would rise by a powerful factor; should it turn out false, they would be unchanged. Should the cause hold, a broad chamber at the tower's foot gave ringers ample floor to stand and pull, powerfully favouring ropes hung to the ground floor over a raised loft. Should it not, the odds that the ringers worked from the tower's ground floor stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest”: should it turn out true, the odds of “The bell-ringers of Tolley's parish church rang the bells standing on the tower's ground floor” would rise, multiplied by 6.7789; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest”: should it turn out true, the odds of “The bell-ringers of Tolley's parish church rang the bells standing on the tower's ground floor” would rise by a powerful factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, a broad chamber at the tower's foot gave ringers ample floor to stand and pull, powerfully favouring ropes hung to the ground floor over a raised loft. Should it not, the odds that the ringers worked from the tower's ground floor stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a written treason statute made forfeiture of a seal-forger's freehold sure and plain, a moderate push toward the clerk's lands standing forfeit to the Crown on any such conviction. Should it not, without the statute, forfeiture for counterfeiting the seal rested on older custom that judges applied unevenly, moderately lessening the chance the clerk's freehold lands stood forfeit on conviction.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal” would rise, multiplied by 2.1463; should it turn out false, they would fall, multiplied by 0.4659.",
+     "template": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a written treason statute made forfeiture of a seal-forger's freehold sure and plain, a moderate push toward the clerk's lands standing forfeit to the Crown on any such conviction. Should it not, without the statute, forfeiture for counterfeiting the seal rested on older custom that judges applied unevenly, moderately lessening the chance the clerk's freehold lands stood forfeit on conviction."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "n15 combines the clerk's landholding with a legal rule that is mostly the statute claim's own content."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, the statute gave judges in the shire around Tolley a written law treating clipped coin as treason, a moderate push toward drawing and quartering convicted clippers instead of fining them. Should it not, without such a statute, judges in the shire around Tolley had weaker legal footing to sentence clippers as traitors, so fines stayed a moderately likelier punishment for those convicted.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined” would rise, multiplied by 3.0789; should it turn out false, they would fall, multiplied by 0.3248.",
+     "template": "Taking “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands”: should it turn out true, the odds of “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, the statute gave judges in the shire around Tolley a written law treating clipped coin as treason, a moderate push toward drawing and quartering convicted clippers instead of fining them. Should it not, without such a statute, judges in the shire around Tolley had weaker legal footing to sentence clippers as traitors, so fines stayed a moderately likelier punishment for those convicted."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined”: should it turn out true, the odds of “The gallows at the shire town of the shire around Tolley was rebuilt in stone” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, drawing and quartering clippers kept the shire's gallows in heavy, repeated use, a considerable push for the shire to replace worn timber with lasting stone. Should it not, clippers who were only fined left the gallows little used, so an old timber frame served well enough, which substantially weakens any reason to build in stone.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined”: should it turn out true, the odds of “The gallows at the shire town of the shire around Tolley was rebuilt in stone” would rise, multiplied by 4.3659; should it turn out false, they would fall, multiplied by 0.229.",
+     "template": "Taking “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined”: should it turn out true, the odds of “The gallows at the shire town of the shire around Tolley was rebuilt in stone” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, drawing and quartering clippers kept the shire's gallows in heavy, repeated use, a considerable push for the shire to replace worn timber with lasting stone. Should it not, clippers who were only fined left the gallows little used, so an old timber frame served well enough, which substantially weakens any reason to build in stone."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The link from clippers' punishment to rebuilding the gallows in stone is far too strong and contradicts the statement that gallows were in steady use anyway."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate”: should it turn out true, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, tolls taken at the gate by the abbey's steward added a second, contested charge on every pack, which moderately puts off port merchants from bringing wool to Tolley. Should it not, with the gate free of the abbey's steward, merchants paid one settled toll at Tolley, a moderate draw for port wool dealers to sell there.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate”: should it turn out true, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” would fall, multiplied by 0.3216; should it turn out false, they would rise, multiplied by 3.1098.",
+     "template": "Taking “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate”: should it turn out true, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, tolls taken at the gate by the abbey's steward added a second, contested charge on every pack, which moderately puts off port merchants from bringing wool to Tolley. Should it not, with the gate free of the abbey's steward, merchants paid one settled toll at Tolley, a moderate draw for port wool dealers to sell there."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n19",
+   "kind": "causal",
+   "description": "Taking “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh”: should it turn out true, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a raised causeway let laden wool carts cross the eastern marsh dry and quickly, a powerful pull bringing port merchants straight to Tolley's market. Should it not, without a causeway, carts from the port bogged in the eastern marsh, a steep obstacle that sent wool merchants to markets easier to reach.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh”: should it turn out true, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” would rise, multiplied by 5.4637; should it turn out false, they would fall, multiplied by 0.183.",
+     "template": "Taking “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh”: should it turn out true, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a raised causeway let laden wool carts cross the eastern marsh dry and quickly, a powerful pull bringing port merchants straight to Tolley's market. Should it not, without a causeway, carts from the port bogged in the eastern marsh, a steep obstacle that sent wool merchants to markets easier to reach."
+    }
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n21",
+   "kind": "causal",
+   "description": "Taking “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh”: should it turn out true, the odds of “A posting inn with stables for relay horses was built on the king's highway at Tolley's edge” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a dry causeway carried steady coach and rider traffic from the port to Tolley, giving a builder moderate cause to put up a posting inn where that traffic arrived. Should it not, without a causeway, travellers from the port rarely came through the marsh to Tolley, so a posting inn at the town's edge had moderately less trade to stand on.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh”: should it turn out true, the odds of “A posting inn with stables for relay horses was built on the king's highway at Tolley's edge” would rise, multiplied by 3.1364; should it turn out false, they would fall, multiplied by 0.3188.",
+     "template": "Taking “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh”: should it turn out true, the odds of “A posting inn with stables for relay horses was built on the king's highway at Tolley's edge” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a dry causeway carried steady coach and rider traffic from the port to Tolley, giving a builder moderate cause to put up a posting inn where that traffic arrived. Should it not, without a causeway, travellers from the port rarely came through the marsh to Tolley, so a posting inn at the town's edge had moderately less trade to stand on."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "The mention of coach traffic is out of period for this medieval case."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley” fall by a powerful factor. Given this, a stone bridge would be a heavy outlay that a yearly account of the lord's building costs would be expected to enter, so its absence lowers the claim's odds steeply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley” fall, multiplied by 0.1912.",
+     "template": "Given the report on file, the odds of “Tolley's lord in King Aldwin's reign built a stone bridge over the Lyde at Tolley” fall by a powerful factor.",
+     "fuzzy": "Given this, a stone bridge would be a heavy outlay that a yearly account of the lord's building costs would be expected to enter, so its absence lowers the claim's odds steeply."
+    }
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The ferry that carried travellers across the Lyde at Lyde Ford ceased to run” rise by a moderate factor. Given this, a ferry farm paying nothing and its house relet for fishing fits a ferry that stopped, though a lapsed lease could explain it, so the odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The ferry that carried travellers across the Lyde at Lyde Ford ceased to run” rise, multiplied by 2.4711.",
+     "template": "Given the report on file, the odds of “The ferry that carried travellers across the Lyde at Lyde Ford ceased to run” rise by a moderate factor.",
+     "fuzzy": "Given this, a ferry farm paying nothing and its house relet for fishing fits a ferry that stopped, though a lapsed lease could explain it, so the odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court” fall by a moderate factor. Given this, the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court” fall, multiplied by 0.3219.",
+     "template": "Given the report on file, the odds of “Tolley's lord in King Aldwin's reign served as the king's marshal at the royal court” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” rise by a substantial factor. Given this, a reeve's cash account is a careful record, but these sales could have gone through dealers or the manor's own men, so the claim's odds rise substantially, not further.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” rise, multiplied by 3.8143.",
+     "template": "Given the report on file, the odds of “In King Aldwin's reign, upland drovers brought their cattle to Tolley to sell” rise by a substantial factor.",
+     "fuzzy": "Given this, a reeve's cash account is a careful record, but these sales could have gone through dealers or the manor's own men, so the claim's odds rise substantially, not further."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tolley held its fair on the charter's named day from King Aldwin's reign onward” rise by a substantial factor. Given this, a priory's household accounts are a fairly sound record, though a clerk may date purchases loosely by the nearest feast, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tolley held its fair on the charter's named day from King Aldwin's reign onward” rise, multiplied by 4.1076.",
+     "template": "Given the report on file, the odds of “Tolley held its fair on the charter's named day from King Aldwin's reign onward” rise by a substantial factor.",
+     "fuzzy": "Given this, a priory's household accounts are a fairly sound record, though a clerk may date purchases loosely by the nearest feast, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A tannery was set up on the ground beside Tolley's cattle pound” rise by a moderate factor. Given this, oak bark sent to a named tanner's pits beside the pound fits a tannery there, though the woodman may have described the delivery place loosely, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A tannery was set up on the ground beside Tolley's cattle pound” rise, multiplied by 3.3534.",
+     "template": "Given the report on file, the odds of “A tannery was set up on the ground beside Tolley's cattle pound” rise by a moderate factor.",
+     "fuzzy": "Given this, oak bark sent to a named tanner's pits beside the pound fits a tannery there, though the woodman may have described the delivery place loosely, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign” fall by a substantial factor. Given this, the claim's odds fall substantially, since sums that change each year look like real takings, though a clerk could still copy old entries from an earlier rental.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign” fall, multiplied by 0.2112.",
+     "template": "Given the report on file, the odds of “The abbey lost its toll on cattle driven through its lands in King Aldwin's reign” fall by a substantial factor.",
+     "fuzzy": "Given this, the claim's odds fall substantially, since sums that change each year look like real takings, though a clerk could still copy old entries from an earlier rental."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "The abbey's yearly toll receipts nearly rule out the toll being lost in that reign, which is stronger than the model allows."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver” fall by a powerful factor. Given this, these accounts were where every fine owed to the king was answered for, so finding no such grant fines powerfully lowers the claim's odds, though fines paid directly to chancery clerks might be missing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver” fall, multiplied by 0.1675.",
+     "template": "Given the report on file, the odds of “King Aldwin's chancery sold fair-day grants to many towns of the shire for fines of silver” fall by a powerful factor.",
+     "fuzzy": "Given this, these accounts were where every fine owed to the king was answered for, so finding no such grant fines powerfully lowers the claim's odds, though fines paid directly to chancery clerks might be missing."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” rise by a substantial factor. Given this, a court accepting that plea as a defence shows the drovers' usage treated as binding, which raises the claim's odds substantially, though one court may have favoured its own trade.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” rise, multiplied by 3.4707.",
+     "template": "Given the report on file, the odds of “In King Aldwin's reign, the upland drovers' custom bound each drove to sell at the market town its forefathers had used” rise by a substantial factor.",
+     "fuzzy": "Given this, a court accepting that plea as a defence shows the drovers' usage treated as binding, which raises the claim's odds substantially, though one court may have favoured its own trade."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel” fall by a overwhelming factor. Given this, an archdeacon who inspects in person is unlikely to order repairs to a vestry already pulled down, so the claim's odds fall overwhelmingly, unless the clerk badly miscopied his notes.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel” fall, multiplied by 0.042.",
+     "template": "Given the report on file, the odds of “Before the market-toll quarrel began, the vestry of Tolley's parish church was pulled down to make way for a new chancel” fall by a overwhelming factor.",
+     "fuzzy": "Given this, an archdeacon who inspects in person is unlikely to order repairs to a vestry already pulled down, so the claim's odds fall overwhelmingly, unless the clerk badly miscopied his notes."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” fall by a substantial factor. Given this, an inventory kept for the chest itself would usually name charters stored inside, so their absence lowers the claim's odds substantially, though wardens might leave out town property.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” fall, multiplied by 0.2862.",
+     "template": "Given the report on file, the odds of “Throughout the market-toll quarrel, Tolley's town charters lay in the parish church's chest, locked under the vicar's key” fall by a substantial factor.",
+     "fuzzy": "Given this, an inventory kept for the chest itself would usually name charters stored inside, so their absence lowers the claim's odds substantially, though wardens might leave out town property."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” rise by a weak factor. Given this, a door made in two leaves is usually built for a wide opening, so the claim's odds rise weakly, though some builders hung such doors on narrow doorways for show.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” rise, multiplied by 1.8575.",
+     "template": "Given the report on file, the odds of “The tower of Tolley's parish church had a broad ground-floor chamber, its doorway wide enough to take the parish church's chest” rise by a weak factor.",
+     "fuzzy": "Given this, a door made in two leaves is usually built for a wide opening, so the claim's odds rise weakly, though some builders hung such doors on narrow doorways for show."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bell-ringers of Tolley's parish church rang the bells standing on the tower's ground floor” rise by a substantial factor. Given this, a ropemaker cuts bell-ropes to reach where the ringers stand, so the claim's odds rise considerably, though overlong ropes are sometimes tied up to a higher floor.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bell-ringers of Tolley's parish church rang the bells standing on the tower's ground floor” rise, multiplied by 4.2938.",
+     "template": "Given the report on file, the odds of “The bell-ringers of Tolley's parish church rang the bells standing on the tower's ground floor” rise by a substantial factor.",
+     "fuzzy": "Given this, a ropemaker cuts bell-ropes to reach where the ringers stand, so the claim's odds rise considerably, though overlong ropes are sometimes tied up to a higher floor."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands” rise by a substantial factor. Given this, these are careful Crown accounts, and a seal-forger's lands seized as a traitor's fits such a statute, though older custom could explain one case, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands” rise, multiplied by 4.476.",
+     "template": "Given the report on file, the odds of “A treason statute passed before the market-toll quarrel made any falsifying of the king's seal or coin a treason forfeiting the offender's lands” rise by a substantial factor.",
+     "fuzzy": "Given this, these are careful Crown accounts, and a seal-forger's lands seized as a traitor's fits such a statute, though older custom could explain one case, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal” rise by a weak factor. Given this, assessors sometimes entered tenure loosely, and the roll says nothing on what a conviction would cost him, so the claim's odds rise only weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal” rise, multiplied by 1.7152.",
+     "template": "Given the report on file, the odds of “Tolley's town clerk in the toll-quarrel years held freehold lands that would be forfeit to the Crown on any conviction for counterfeiting the king's seal” rise by a weak factor.",
+     "fuzzy": "Given this, assessors sometimes entered tenure loosely, and the roll says nothing on what a conviction would cost him, so the claim's odds rise only weakly."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined” fall by a powerful factor. Given this, convicted clippers still alive and paying rent fit poorly with traitors' deaths, so the claim's odds fall steeply, though a few such men might have been pardoned.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined” fall, multiplied by 0.1754.",
+     "template": "Given the report on file, the odds of “Coin-clippers convicted in the shire around Tolley were drawn and quartered as traitors rather than fined” fall by a powerful factor.",
+     "fuzzy": "Given this, convicted clippers still alive and paying rent fit poorly with traitors' deaths, so the claim's odds fall steeply, though a few such men might have been pardoned."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The gallows at the shire town of the shire around Tolley was rebuilt in stone” rise by a weak factor. Given this, the claim's odds rise weakly, since dressed blocks sent to that field suit a stone gallows but could also have gone into a wall, a pen or a footing nearby.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The gallows at the shire town of the shire around Tolley was rebuilt in stone” rise, multiplied by 1.7034.",
+     "template": "Given the report on file, the odds of “The gallows at the shire town of the shire around Tolley was rebuilt in stone” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly, since dressed blocks sent to that field suit a stone gallows but could also have gone into a wall, a pen or a footing nearby."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate” rise by a substantial factor. Given this, a formal suit naming the steward, the gate and the tolls raises the claim's odds substantially, though a hostile town could have overstated what he did.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate” rise, multiplied by 4.291.",
+     "template": "Given the report on file, the odds of “During the market-toll quarrel, the abbey's steward seized Tolley's market tolls at the town gate” rise by a substantial factor.",
+     "fuzzy": "Given this, a formal suit naming the steward, the gate and the tolls raises the claim's odds substantially, though a hostile town could have overstated what he did."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” fall by a moderate factor. Given this, merchants who could sell their fleeces at their own port's beam had less reason to carry them to Tolley's market, though the book misses sales made away from the beam, so the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” fall, multiplied by 0.2927.",
+     "template": "Given the report on file, the odds of “Wool merchants from the port traded their fleeces at Tolley's market” fall by a moderate factor.",
+     "fuzzy": "Given this, merchants who could sell their fleeces at their own port's beam had less reason to carry them to Tolley's market, though the book misses sales made away from the beam, so the claim's odds fall moderately."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "report_strength",
+      "status": "unresolved",
+      "summary": "A record of wool sold at the port says little about whether the same merchants traded at Tolley, so it reads weaker than its number."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n20",
+   "target": "n20-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh” rise by a overwhelming factor. Given this, these commissioners inspected the marsh banks in person, and their order to repair a highway embankment running over the marsh to Tolley raises the claim's odds overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh” rise, multiplied by 18.0911.",
+     "template": "Given the report on file, the odds of “The king's highway from the port ran up to Tolley on a raised causeway built across the eastern marsh” rise by a overwhelming factor.",
+     "fuzzy": "Given this, these commissioners inspected the marsh banks in person, and their order to repair a highway embankment running over the marsh to Tolley raises the claim's odds overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n21",
+   "target": "n21-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A posting inn with stables for relay horses was built on the king's highway at Tolley's edge” rise by a moderate factor. Given this, regular payments for changing riders' horses there fit a posting inn with relay stables, though an ordinary inn hiring out a few horses could leave similar entries, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A posting inn with stables for relay horses was built on the king's highway at Tolley's edge” rise, multiplied by 3.0699.",
+     "template": "Given the report on file, the odds of “A posting inn with stables for relay horses was built on the king's highway at Tolley's edge” rise by a moderate factor.",
+     "fuzzy": "Given this, regular payments for changing riders' horses there fit a posting inn with relay stables, though an ordinary inn hiring out a few horses could leave similar entries, so the claim's odds rise moderately."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n8",
+     "n11",
+     "n14",
+     "n15",
+     "n18"
+    ],
+    "baseline": 0.018279982213136876,
+    "weights": {
+     "n3": 2.7600816122226077,
+     "n8": 2.095413943619581,
+     "n11": 2.1773717651352245,
+     "n14": 1.2425873676137442,
+     "n15": 2.738896913111678,
+     "n18": -2.4392650892316694
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.2832510162041,
+    "weights": {
+     "n3": 4.162374501899456
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.35778853119565013,
+    "weights": {
+     "n1": 4.7607684250220235
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8264798695434369,
+     0.17352013045656314
+    ]
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n5",
+     "n7",
+     "n8",
+     "n9"
+    ],
+    "baseline": 0.26063354859996546,
+    "weights": {
+     "n1": 2.8591057920391103,
+     "n3": 2.577820060959563,
+     "n5": 2.731170565459041,
+     "n7": 4.124758046155704,
+     "n8": -4.519494784138829,
+     "n9": 0.0
+    },
+    "gates": [
+     {
+      "source": "n9",
+      "modulates": "n8",
+      "weight_when_gated": -1.28014703958273
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.22564912800963727,
+    "weights": {
+     "n0": 4.934145695766838
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4"
+    ],
+    "baseline": 0.32953289170218214,
+    "weights": {
+     "n4": 2.7524297836430787
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.45527200676940544,
+    "weights": {
+     "n0": 3.4255380476747725
+    }
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6860097130402146,
+     0.31399028695978537
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.553685099633295,
+     0.44631490036670496
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5655629975485876,
+     0.43443700245141237
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10",
+     "n12"
+    ],
+    "baseline": 0.32658946361324315,
+    "weights": {
+     "n10": -2.656058085406254,
+     "n12": 0.0
+    },
+    "gates": [
+     {
+      "source": "n12",
+      "modulates": "n10",
+      "weight_when_gated": -0.7605841403241009
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8199376768888931,
+     0.1800623231111069
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n12"
+    ],
+    "baseline": 0.33638220430143473,
+    "weights": {
+     "n12": 2.7610447494121124
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5146711687641461,
+     0.4853288312358539
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.27840169081082744,
+    "weights": {
+     "n14": 2.203753830510128
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.15763928353723286,
+    "weights": {
+     "n14": 3.2448327094506113
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.4249192998538073,
+    "weights": {
+     "n16": 4.25255953971957
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7732196952671194,
+     0.2267803047328806
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18",
+     "n20"
+    ],
+    "baseline": 0.4769151875249555,
+    "weights": {
+     "n18": -3.2736333573582446,
+     "n20": 4.899769149289449
+    }
+   }
+  },
+  {
+   "variable": "n20",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7203326572097754,
+     0.27966734279022465
+    ]
+   }
+  },
+  {
+   "variable": "n21",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n20"
+    ],
+    "baseline": 0.30535591467821904,
+    "weights": {
+     "n20": 3.2982152832715386
+    }
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9314963463589023,
+      0.06850365364109771
+     ],
+     [
+      0.9869050489461403,
+      0.013094951053859749
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9371505569036364,
+      0.06284944309636367
+     ],
+     [
+      0.8446910067891822,
+      0.15530899321081787
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.7685727071410275,
+      0.23142729285897246
+     ],
+     [
+      0.9255000994648023,
+      0.07449990053519769
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9316936328437271,
+      0.06830636715627292
+     ],
+     [
+      0.7394619623461632,
+      0.26053803765383676
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.9308680223001005,
+      0.06913197769989954
+     ],
+     [
+      0.7160301375629856,
+      0.28396986243701433
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9422535288018761,
+      0.05774647119812397
+     ],
+     [
+      0.8063504505524282,
+      0.1936495494475719
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.7028594359567959,
+      0.29714056404320405
+     ],
+     [
+      0.9372538692562191,
+      0.06274613074378087
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.6793163038911921,
+      0.32068369610880787
+     ],
+     [
+      0.9462838547489747,
+      0.05371614525102525
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9701481164586128,
+      0.029851883541387195
+     ],
+     [
+      0.8963921545380976,
+      0.10360784546190238
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9154503481990904,
+      0.0845496518009096
+     ],
+     [
+      0.996453069349525,
+      0.0035469306504749836
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.739037971875617,
+      0.2609620281243829
+     ],
+     [
+      0.9253046335887231,
+      0.07469536641127694
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.6704559050331085,
+      0.3295440949668915
+     ],
+     [
+      0.38788029461342244,
+      0.6121197053865776
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9123870200690954,
+      0.08761297993090457
+     ],
+     [
+      0.6238111827834654,
+      0.3761888172165346
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9470904707266407,
+      0.05290952927335939
+     ],
+     [
+      0.7631795847729835,
+      0.23682041522701647
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.7708456722368967,
+      0.22915432776310327
+     ],
+     [
+      0.6069573834402087,
+      0.39304261655979134
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.8824061855770406,
+      0.11759381442295933
+     ],
+     [
+      0.9793730742513873,
+      0.02062692574861268
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.7556574084259786,
+      0.24434259157402133
+     ],
+     [
+      0.5837771269633243,
+      0.4162228730366757
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.7692857077410493,
+      0.2307142922589507
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.77701587887405,
+      0.22298412112595
+     ],
+     [
+      0.9347345252282314,
+      0.0652654747717686
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n20-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n20"
+    ],
+    "rows": [
+     [
+      0.945277017658653,
+      0.054722982341346996
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n21-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n21"
+    ],
+    "rows": [
+     [
+      0.6775146727014152,
+      0.32248532729858487
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  }
+ ]
+}

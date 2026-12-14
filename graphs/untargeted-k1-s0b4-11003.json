@@ -1,0 +1,2009 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11003",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11003,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 2,
+     "size": 19
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.19333333333333336,
+    0.2066666666666667
+   ],
+   "target_A": [
+    0.5517995186601091,
+    0.6375
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "On the twin-mooned world of Saresh, where the moonmoths failed to fly south this year, the Naturalists' Society asks whether the Beacon Wardens kept the violet towers lit through the flight weeks, or dimmed them as they had promised.",
+  "review": {
+   "changes": {
+    "texts_rewritten": {
+     "claims": [
+      "n14"
+     ],
+     "gates": [
+      "n6|n3->n5"
+     ],
+     "links": [
+      "n1->n15",
+      "n10->n9",
+      "n11->n14",
+      "n13->n6",
+      "n2->n4"
+     ],
+     "reports": [
+      "n11-ve",
+      "n14-ve"
+     ],
+     "starting_credences": [
+      "n14"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks",
+   "description": "This is the question in dispute. The setting: On the twin-mooned world of Saresh, where the moonmoths failed to fly south this year, the Naturalists' Society asks whether the Beacon Wardens kept the violet towers lit through the flight weeks, or dimmed them as they had promised. Before anything else is revealed, it is unlikely to be true, but is plausible. Keeping a tower lit is the standing routine of beacon crews on Saresh, and towers going fully dark goes against that routine, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: On the twin-mooned world of Saresh, where the moonmoths failed to fly south this year, the Naturalists' Society asks whether the Beacon Wardens kept the violet towers lit through the flight weeks, or dimmed them as they had promised. Before anything else is revealed, it has a probability of 0.2 of being true.",
+     "template": "This is the question in dispute. The setting: On the twin-mooned world of Saresh, where the moonmoths failed to fly south this year, the Naturalists' Society asks whether the Beacon Wardens kept the violet towers lit through the flight weeks, or dimmed them as they had promised. Before anything else is revealed, it is unlikely to be true, but is plausible.",
+     "fuzzy": "Keeping a tower lit is the standing routine of beacon crews on Saresh, and towers going fully dark goes against that routine, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "starting_credence",
+      "status": "unresolved",
+      "summary": "The hypothesis's starting reason speaks of towers going fully dark and ignores the setting's promise to dim them, so it argues against a narrower claim than the one in question."
+     },
+     {
+      "id": "I4",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n4's starting text says boats normally moor at the quay, but its link from the hypothesis treats the outer bay as the normal mooring."
+     },
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from the Ostrel pass and the Ostrel fever to the towers assume the towers and their crews sit near Ostrel, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Oil stocks at a beacon storehouse go up and down with deliveries and lamp use, so a large surplus of this kind is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4722 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Oil stocks at a beacon storehouse go up and down with deliveries and lamp use, so a large surplus of this kind is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_restates_claim",
+      "status": "disputed",
+      "summary": "The dip-rod figures are just the claim's own quantity (cistern level well above usual after the flight weeks) given as numbers."
+     },
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "It is unclear why oil already held in the cisterns would call for new casks."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is an even chance: beacon storehouses on Saresh lend lamp oil to harbour keepers about as often as they hold it back for their own towers.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.583 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is an even chance: beacon storehouses on Saresh lend lamp oil to harbour keepers about as often as they hold it back for their own towers."
+    }
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Oil-pressers on Saresh see standing lamp-oil orders called off quite often when a buyer's needs shift, so this kind of cancellation is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6904 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Oil-pressers on Saresh see standing lamp-oil orders called off quite often when a buyer's needs shift, so this kind of cancellation is likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate fact that the pressers did the carting would by itself make selling the Wardens' carting team likelier, but the model gives it no direct effect."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Night-fishing crews on Saresh usually tie up at a harbour quay rather than anchor out in open water, which makes this very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9263 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Night-fishing crews on Saresh usually tie up at a harbour quay rather than anchor out in open water, which makes this very likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n4's starting text says boats normally moor at the quay, but its link from the hypothesis treats the outer bay as the normal mooring."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Selling a wagon team is ordinary business at Saresh horse fairs, where beacon households regularly trade away draught animals, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7508 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Selling a wagon team is ordinary business at Saresh horse fairs, where beacon households regularly trade away draught animals, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate fact that the pressers did the carting would by itself make selling the Wardens' carting team likelier, but the model gives it no direct effect."
+     },
+     {
+      "id": "I10",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "The starting text for the wagon-team sale rests on an invented habit rather than general knowledge."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. As likely as not: oil contracts on Saresh leave the carting to the presser about as often as to the buyer, and this kind of delivery term is common.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5353 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "As likely as not: oil contracts on Saresh leave the carting to the presser about as often as to the buyer, and this kind of delivery term is common."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate fact that the pressers did the carting would by itself make selling the Wardens' carting team likelier, but the model gives it no direct effect."
+     },
+     {
+      "id": "I6",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n13 -> n6 needs a fact neither claim states: The Velm-to-Harl oil route uses the Dunmere road, and the pressers' own wagons are registered in the Dunmere toll district while other carriers' wagons are not."
+     },
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The toll link only works if the pressers' wagons, unlike the Wardens', are registered in Dunmere and the oil road runs through it, and nothing in the case says so."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Probable, going in: beacon crews on Saresh often run well below full strength because tower hands come and go with other work, and this kind of cut is common.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.66 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Probable, going in: beacon crews on Saresh often run well below full strength because tower hands come and go with other work, and this kind of cut is common."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from the Ostrel pass and the Ostrel fever to the towers assume the towers and their crews sit near Ostrel, which the case never says."
+     },
+     {
+      "id": "I7",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n7 needs a fact neither claim states: The Beacon Wardens' tower crews come from (or the towers stand in) the quarantined Ostrel villages, and the quarantine came before the flight weeks."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Marsh fever breaks out in Saresh's mountain districts from time to time, but only some outbreaks lead to a full quarantine, so this stands at a roughly even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5707 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Marsh fever breaks out in Saresh's mountain districts from time to time, but only some outbreaks lead to a full quarantine, so this stands at a roughly even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from the Ostrel pass and the Ostrel fever to the towers assume the towers and their crews sit near Ostrel, which the case never says."
+     },
+     {
+      "id": "I9",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The physician's clean record reads as stronger evidence against the quarantine than the model's number allows."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is probable: coast villages supply much of the hired labour on Saresh, and beacon crews take on hands from such villages more often than from inland towns.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6316 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is probable: coast villages supply much of the hired labour on Saresh, and beacon crews take on hands from such villages more often than from inland towns."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "Hiring from a quota roll posted to every district would by itself make coast-only hiring less likely, beyond merely weakening the effect of the hall's location."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Beacon Wardens' crew hall stood in the southern harbour town of Mereth.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This placing is very unlikely: beacon crews on Saresh nearly always keep their hall beside their own towers, and few crews are based in any one harbour town.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1248 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This placing is very unlikely: beacon crews on Saresh nearly always keep their hall beside their own towers, and few crews are based in any one harbour town."
+    }
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Crew halls on Saresh mostly take on tower hands who come and ask in person, and few work from posted quota rolls, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2521 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Crew halls on Saresh mostly take on tower hands who come and ask in person, and few work from posted quota rolls, so this starts out unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "Hiring from a quota roll posted to every district would by itself make coast-only hiring less likely, beyond merely weakening the effect of the hall's location."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The inns of the harbour town of Mereth were filled to capacity through most of the year.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Harbour towns on Saresh see a steady flow of sailors, traders and travellers, and their inns are often full, so this kind of crowding is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7906 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Harbour towns on Saresh see a steady flow of sailors, traders and travellers, and their inns are often full, so this kind of crowding is likely."
+    }
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Dunmere road toll-board charged heavy tolls on wagons not registered in the Dunmere toll district.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Whether this holds is an even chance: road toll-boards on Saresh charge wagons from outside their district more about as often as they charge all wagons alike.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4454 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Whether this holds is an even chance: road toll-boards on Saresh charge wagons from outside their district more about as often as they charge all wagons alike."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "n13's starting-credence sentence is ungrammatical."
+     },
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The toll link only works if the pressers' wagons, unlike the Wardens', are registered in Dunmere and the oil road runs through it, and nothing in the case says so."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Beacon Wardens held a standing fee contract with the Saresh post riders to carry sealed packets to the district reeves.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Beacon crews on Saresh mostly send their own runners to the district reeves, so a standing paid arrangement of this kind with post riders is probably not in place.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.1.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3722 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Beacon crews on Saresh mostly send their own runners to the district reeves, so a standing paid arrangement of this kind with post riders is probably not in place."
+    }
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The Beacon Wardens' cooper at Harl was put to making new oil casks beyond his usual run of repairs.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely, starting out: storehouse coopers on Saresh are regularly given new casks to build on top of their repair work, and this kind of extra order is common.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.686 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely, starting out: storehouse coopers on Saresh are regularly given new casks to build on top of their repair work, and this kind of extra order is common."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "It is unclear why oil already held in the cisterns would call for new casks."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Very likely: soap-boilers are among the steadiest buyers of pressed oil on Saresh, and pressers routinely sell them a whole pressing, so this kind of sale is everyday trade.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8504 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Very likely: soap-boilers are among the steadiest buyers of pressed oil on Saresh, and pressers routinely sell them a whole pressing, so this kind of sale is everyday trade."
+    }
+   }
+  },
+  {
+   "id": "n17",
+   "name": "The great salt-pan fair of the southern coast of Saresh was held each year in the harbour town of Mereth.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Large coast fairs on Saresh stay in one harbour town about as often as they move between several, so a fixed home of this kind is as likely as not.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5069 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Large coast fairs on Saresh stay in one harbour town about as often as they move between several, so a fixed home of this kind is as likely as not."
+    }
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Mountain caravans on Saresh seldom run night crossings, and carriers rarely get beacon keepers to accept their losses. Both together make this very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0669 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Mountain caravans on Saresh seldom run night crossings, and carriers rarely get beacon keepers to accept their losses. Both together make this very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from the Ostrel pass and the Ostrel fever to the towers assume the towers and their crews sit near Ostrel, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The Corran soap-boilers took a large order for soap from the army's barracks at Tess.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Barracks on Saresh usually draw soap from their own quartermasters or big city suppliers, and small district boilers seldom win large orders like this, so it is improbable.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2222 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Barracks on Saresh usually draw soap from their own quartermasters or big city suppliers, and small district boilers seldom win large orders like this, so it is improbable."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Harl excise gauger's dip-rod book enters wet marks of nineteen and twenty hands on the Harl storehouse cisterns after the flight weeks, where his ordinary-stock line reads eight.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The Harl harbour lamplighter's fill-tally lists the Harl harbour quay lamps topped up from casks bearing the Beacon Wardens' Harl storehouse brand, each delivery countersigned by a Warden storekeeper.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Velm guild-hall notary's register enters a release deed, sealed by a Beacon Wardens steward, refunding the Wardens' advance paid to the Velm oil-pressers against their coming pressing.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The Harl harbour master's mooring-dues roll charges quay berth fees against each of the Harl night-fishing boats for nearly every night of the moonmoths' flight weeks, and issues them no outer-bay anchorage tickets.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Harl horse fair brand inspector's tally lists several draught horses bearing the Beacon Wardens' brand, rebranded at the fair to a new owner's mark.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Velm wheelwright's account book bills the Velm oil-pressers for refitting axles on their own oil wagons, each job marked 'Harl storehouse run, Beacon Wardens' standing contract'.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Harl bakehouse's delivery ledger shows the standing bread order for the Beacon Wardens' tower crews roughly halved in its last entries before the flight weeks.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Saresh circuit physician's visiting book records ordinary calls across the villages of the Ostrel mountain district, with no sickness cases entered and no barred-road notices posted.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Saltreach coast moneychanger's payout ledger cashes nearly all the Beacon Wardens' tower-crew wage drafts to kin households in the lowland coast villages of Saresh, with almost none sent elsewhere.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Mereth town assessor's ground-rent roll charges the Beacon Wardens rent on a building plot by the Mereth harbour wall, entered under the heading 'Wardens' crew hall'.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "A travelling poor-relief clerk's casebook lists many men given relief after the Beacon Wardens' crew hall turned them away at its door, telling them to await the quota roll.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.1.0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Mereth night watch's lodging-complaint book logs travellers found sleeping in stables and doorways after being refused rooms at the inns of Mereth, in nearly every month it covers.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Kestry grain hauliers' route-expense book files stamped Dunmere road toll-board receipts for their outside wagons at many times the rate on a pinned toll-board notice for Dunmere-registered wagons.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Saresh post riders' own office copy book holds many fair copies of bills drawn up against the Beacon Wardens, each charging sealed packets to district reeves 'at the standing rate'.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0.1.0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Harl stave-and-hoop merchant's sales book bills the Beacon Wardens' cooper at Harl for many bundles of raw cask staves, heading boards and new iron hoops, several times his earlier patching orders.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Corran town weighbridge clerk's book logs many wagonloads of oil casks under the Velm oil-pressers' seal, weighed in and consigned to the Corran soap-boilers' yards.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Cobble Point salt merchant's consignment book sends his salt for every great salt-pan fair it lists to a booth on the Mereth fairground, with no other town named.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Ostrel pass summit waystation's stabling book logs the Ostrel pass caravans resting teams by daylight and leaving at dusk throughout the flight weeks, each entry marked 'on Warden surety'.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Tess barracks quartermaster's receiving book enters every soap delivery to the army's barracks at Tess under other makers' marks, with no lot from the Corran soap-boilers.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "0"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n7",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began”: should it turn out true, the odds of “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, half-sized crews leave towers without hands to trim and refill the lamps through each night, a moderate push toward some towers going dark. Should it not, full crews can keep a keeper at every lamp through the night, which moderately cuts the chance of towers going unlit.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began”: should it turn out true, the odds of “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks” would rise, multiplied by 3.1977; should it turn out false, they would fall, multiplied by 0.3127.",
+     "template": "Taking “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began”: should it turn out true, the odds of “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, half-sized crews leave towers without hands to trim and refill the lamps through each night, a moderate push toward some towers going dark. Should it not, full crews can keep a keeper at every lamp through the night, which moderately cuts the chance of towers going unlit."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks”: should it turn out true, the odds of “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, night caravans moving under a pact that bills the Wardens for every loss in the dark give them a standing reason to keep the towers burning, a moderate check on any dimming. Should it not, with the caravans crossing by daylight, no carrier's claim hangs over a dark tower, which moderately frees the Wardens to let the towers go dim.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks”: should it turn out true, the odds of “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks” would fall, multiplied by 0.2894; should it turn out false, they would rise, multiplied by 3.4554.",
+     "template": "Taking “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks”: should it turn out true, the odds of “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, night caravans moving under a pact that bills the Wardens for every loss in the dark give them a standing reason to keep the towers burning, a moderate check on any dimming. Should it not, with the caravans crossing by daylight, no carrier's claim hangs over a dark tower, which moderately frees the Wardens to let the towers go dim."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from the Ostrel pass and the Ostrel fever to the towers assume the towers and their crews sit near Ostrel, which the case never says."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks”: should it turn out true, the odds of “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, towers left dark or dimmed burn less lamp oil night after night, so the Harl cisterns are moderately more likely to finish the weeks with oil to spare. Should it not, towers kept burning through every flight night draw steadily on the Harl cisterns, which moderately lowers the chance of oil being left over.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks”: should it turn out true, the odds of “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level” would rise, multiplied by 3.1423; should it turn out false, they would fall, multiplied by 0.3182.",
+     "template": "Taking “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks”: should it turn out true, the odds of “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, towers left dark or dimmed burn less lamp oil night after night, so the Harl cisterns are moderately more likely to finish the weeks with oil to spare. Should it not, towers kept burning through every flight night draw steadily on the Harl cisterns, which moderately lowers the chance of oil being left over."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, oil standing in the Harl cisterns beyond what the towers need is stock the Wardens can spare, a moderate push toward releasing some for the quay lamps. Should it not, cisterns at or below their usual level hold oil the towers will need next, which moderately lowers the chance of the Wardens parting with any for the harbour.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps” would rise, multiplied by 2.1761; should it turn out false, they would fall, multiplied by 0.4595.",
+     "template": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, oil standing in the Harl cisterns beyond what the towers need is stock the Wardens can spare, a moderate push toward releasing some for the quay lamps. Should it not, cisterns at or below their usual level hold oil the towers will need next, which moderately lowers the chance of the Wardens parting with any for the harbour."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, cisterns left brimming with unburnt tower oil have little space for a new delivery, giving the Wardens considerable cause to call off the Velm autumn order. Should it not, cisterns drawn down to their usual level or below need topping up from the next pressing to keep the towers supplied, which substantially lowers the odds of the Wardens dropping the Velm order.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” would rise, multiplied by 3.8027; should it turn out false, they would fall, multiplied by 0.263.",
+     "template": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, cisterns left brimming with unburnt tower oil have little space for a new delivery, giving the Wardens considerable cause to call off the Velm autumn order. Should it not, cisterns drawn down to their usual level or below need topping up from the next pressing to keep the towers supplied, which substantially lowers the odds of the Wardens dropping the Velm order."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks”: should it turn out true, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, boats returning at night lose the violet tower lights that guide them to outer-bay moorings, a powerful push toward the sheltered quay instead. Should it not, towers burning through the night keep the outer-bay approach marked for returning boats, which steeply weakens their reason to give up those moorings.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks”: should it turn out true, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” would rise, multiplied by 5.6257; should it turn out false, they would fall, multiplied by 0.1778.",
+     "template": "Taking “The Beacon Wardens of Saresh did not keep the violet beacon towers lit through the moonmoths' flight weeks”: should it turn out true, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, boats returning at night lose the violet tower lights that guide them to outer-bay moorings, a powerful push toward the sheltered quay instead. Should it not, towers burning through the night keep the outer-bay approach marked for returning boats, which steeply weakens their reason to give up those moorings."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n4's starting text says boats normally moor at the quay, but its link from the hypothesis treats the outer bay as the normal mooring."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps”: should it turn out true, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, quay lamps kept burning on the Wardens' oil make the harbour quay easy to reach and tie up at after dark, a considerable draw for night boats. Should it not, without that oil the quay lamps rely on whatever the harbour finds for itself, less surely burning through the night, making the quay substantially less of a draw.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps”: should it turn out true, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” would rise, multiplied by 4.2772; should it turn out false, they would fall, multiplied by 0.2338.",
+     "template": "Taking “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps”: should it turn out true, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, quay lamps kept burning on the Wardens' oil make the harbour quay easy to reach and tie up at after dark, a considerable draw for night boats. Should it not, without that oil the quay lamps rely on whatever the harbour finds for itself, less surely burning through the night, making the quay substantially less of a draw."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, with no Velm oil delivery to haul to the cisterns, the carting team stands idle while still costing fodder, a moderate push toward selling it off. Should it not, a Velm order still due means oil to haul up from the pressers, which moderately strengthens the Wardens' reason to keep their wagon team.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise, multiplied by 2.6621; should it turn out false, they would fall, multiplied by 0.3756.",
+     "template": "Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, with no Velm oil delivery to haul to the cisterns, the carting team stands idle while still costing fodder, a moderate push toward selling it off. Should it not, a Velm order still due means oil to haul up from the pressers, which moderately strengthens the Wardens' reason to keep their wagon team."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate fact that the pressers did the carting would by itself make selling the Wardens' carting team likelier, but the model gives it no direct effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n5",
+   "kind": "causal",
+   "description": "While “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” holds, the link is weakened. Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” holds, should “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” hold, the Wardens' team loses just the short haul onward from the Harl storehouse to the towers, since the pressers' wagons would carry that order, a slight push toward selling it. Should it not, the order still due gives the team just the short haul onward from the storehouse to the towers, which adds slightly to the Wardens' reason to keep their wagons.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” holds, the link is weakened. Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise, multiplied by 1.0672; should it turn out false, they would fall, multiplied by 0.937.",
+     "template": "While “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” holds, the link is weakened. Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” holds, should “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” hold, the Wardens' team loses just the short haul onward from the Harl storehouse to the towers, since the pressers' wagons would carry that order, a slight push toward selling it. Should it not, the order still due gives the team just the short haul onward from the storehouse to the towers, which adds slightly to the Wardens' reason to keep their wagons."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "The gate fact that the pressers did the carting would by itself make selling the Wardens' carting team likelier, but the model gives it no direct effect."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, crews cut to half leave too few hands to drive, groom and stable a wagon team, a moderate push toward selling the horses. Should it not, crews at full strength have spare hands to drive and stable the team, which moderately eases any pressure to sell it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise, multiplied by 3.133; should it turn out false, they would fall, multiplied by 0.3192.",
+     "template": "Taking “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began”: should it turn out true, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, crews cut to half leave too few hands to drive, groom and stable a wagon team, a moderate push toward selling the horses. Should it not, crews at full strength have spare hands to drive and stable the team, which moderately eases any pressure to sell it."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Dunmere road toll-board charged heavy tolls on wagons not registered in the Dunmere toll district”: should it turn out true, the odds of “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, heavy Dunmere tolls on unregistered wagons along the Velm-to-Harl oil road fall on whoever owns them, giving the Wardens considerable cause to have the pressers haul in their own. Should it not, with no heavy Dunmere tolls on the Velm-to-Harl oil road, the Wardens' own wagons cart cheaply, which substantially weakens any reason to put the haul on the pressers' wagons.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Dunmere road toll-board charged heavy tolls on wagons not registered in the Dunmere toll district”: should it turn out true, the odds of “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” would rise, multiplied by 3.6893; should it turn out false, they would fall, multiplied by 0.2711.",
+     "template": "Taking “The Dunmere road toll-board charged heavy tolls on wagons not registered in the Dunmere toll district”: should it turn out true, the odds of “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, heavy Dunmere tolls on unregistered wagons along the Velm-to-Harl oil road fall on whoever owns them, giving the Wardens considerable cause to have the pressers haul in their own. Should it not, with no heavy Dunmere tolls on the Velm-to-Harl oil road, the Wardens' own wagons cart cheaply, which substantially weakens any reason to put the haul on the pressers' wagons."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n13 -> n6 needs a fact neither claim states: The Velm-to-Harl oil route uses the Dunmere road, and the pressers' own wagons are registered in the Dunmere toll district while other carriers' wagons are not."
+     },
+     {
+      "id": "I11",
+      "kind": "missing_mechanism",
+      "status": "disputed",
+      "summary": "The toll link only works if the pressers' wagons, unlike the Wardens', are registered in Dunmere and the oil road runs through it, and nothing in the case says so."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n7",
+   "kind": "causal",
+   "description": "Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a marsh fever bad enough to close off Ostrel's villages spreads sickness and fear of catching it through the country around, laying up or driving off tower hands, a moderate push toward half-strength crews. Should it not, with no fever outbreak or quarantine in Ostrel, tower hands are spared that sickness and the fear of it, which moderately lowers the chance of the crews falling to half their strength.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” would rise, multiplied by 3.1224; should it turn out false, they would fall, multiplied by 0.3203.",
+     "template": "Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a marsh fever bad enough to close off Ostrel's villages spreads sickness and fear of catching it through the country around, laying up or driving off tower hands, a moderate push toward half-strength crews. Should it not, with no fever outbreak or quarantine in Ostrel, tower hands are spared that sickness and the fear of it, which moderately lowers the chance of the crews falling to half their strength."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The links from the Ostrel pass and the Ostrel fever to the towers assume the towers and their crews sit near Ostrel, which the case never says."
+     },
+     {
+      "id": "I7",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n7 needs a fact neither claim states: The Beacon Wardens' tower crews come from (or the towers stand in) the quarantined Ostrel villages, and the quarantine came before the flight weeks."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n7",
+   "kind": "causal",
+   "description": "While “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” holds, the link is weakened. Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” would rise by a weak factor; should it turn out false, they would fall by a weak factor. While “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” holds, should “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine” hold, the quarantine holds back the few Ostrel hands among crews drawn mostly from the coast villages, a mild push toward crews being cut to half. Should it not, healthy and open Ostrel villages add little to crews filled mostly from the coast, so the chance of crews shrinking to half drops mildly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” holds, the link is weakened. Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” would rise, multiplied by 1.606; should it turn out false, they would fall, multiplied by 0.6227.",
+     "template": "While “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” holds, the link is weakened. Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "While “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” holds, should “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine” hold, the quarantine holds back the few Ostrel hands among crews drawn mostly from the coast villages, a mild push toward crews being cut to half. Should it not, healthy and open Ostrel villages add little to crews filled mostly from the coast, so the chance of crews shrinking to half drops mildly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n9",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a crew hall set among the coastal settlements draws its signing-on from the villages within a short walk, a moderate pull toward coast-born tower hands. Should it not, a crew hall standing outside Mereth loses that town's ready flow of coast-village callers and draws on whatever districts lie near, moderately weakening the pull toward coast hands.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” would rise, multiplied by 3.0156; should it turn out false, they would fall, multiplied by 0.3316.",
+     "template": "Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a crew hall set among the coastal settlements draws its signing-on from the villages within a short walk, a moderate pull toward coast-born tower hands. Should it not, a crew hall standing outside Mereth loses that town's ready flow of coast-village callers and draws on whatever districts lie near, moderately weakening the pull toward coast hands."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n9",
+   "kind": "causal",
+   "description": "While “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” holds, the link is weakened. Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” holds, should “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth” hold, a hall in Mereth adds only a slight lean toward coast-born hands, since places on the posted quota roll are filled by post rather than by men walking in from nearby villages. Should it not, a hall away from the coast takes only a slight amount off the pull toward coast villages, because the posted quota roll, not nearness to the door, decides who signs on.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” holds, the link is weakened. Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” would rise, multiplied by 1.1044; should it turn out false, they would fall, multiplied by 0.9055.",
+     "template": "While “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” holds, the link is weakened. Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” holds, should “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth” hold, a hall in Mereth adds only a slight lean toward coast-born hands, since places on the posted quota roll are filled by post rather than by men walking in from nearby villages. Should it not, a hall away from the coast takes only a slight amount off the pull toward coast villages, because the posted quota roll, not nearness to the door, decides who signs on."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "Hiring from a quota roll posted to every district would by itself make coast-only hiring less likely, beyond merely weakening the effect of the hall's location."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, tower hands coming in to sign on, collect pay and wait for postings need beds near the crew hall, a moderate steady draw on Mereth's inn rooms. Should it not, with the crew hall elsewhere, Mereth loses that flow of crewmen seeking lodging, which moderately thins the custom that keeps its inns full.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” would rise, multiplied by 2.3786; should it turn out false, they would fall, multiplied by 0.4204.",
+     "template": "Taking “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth”: should it turn out true, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, tower hands coming in to sign on, collect pay and wait for postings need beds near the crew hall, a moderate steady draw on Mereth's inn rooms. Should it not, with the crew hall elsewhere, Mereth loses that flow of crewmen seeking lodging, which moderately thins the custom that keeps its inns full."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The great salt-pan fair of the southern coast of Saresh was held each year in the harbour town of Mereth”: should it turn out true, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a yearly salt-pan fair makes Mereth the coast's standing salt market, so dealers and their agents come and go all year arranging fair contracts and settling accounts, a moderate draw on its inns. Should it not, with the salt-pan fair held in another town, the dealers who travel back and forth to arrange and settle its trade lodge there instead, moderately thinning the year-round custom of Mereth's inns.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The great salt-pan fair of the southern coast of Saresh was held each year in the harbour town of Mereth”: should it turn out true, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” would rise, multiplied by 3.1288; should it turn out false, they would fall, multiplied by 0.3196.",
+     "template": "Taking “The great salt-pan fair of the southern coast of Saresh was held each year in the harbour town of Mereth”: should it turn out true, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a yearly salt-pan fair makes Mereth the coast's standing salt market, so dealers and their agents come and go all year arranging fair contracts and settling accounts, a moderate draw on its inns. Should it not, with the salt-pan fair held in another town, the dealers who travel back and forth to arrange and settle its trade lodge there instead, moderately thinning the year-round custom of Mereth's inns."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door”: should it turn out true, the odds of “The Beacon Wardens held a standing fee contract with the Saresh post riders to carry sealed packets to the district reeves” would rise by a overwhelming factor; should it turn out false, they would be unchanged. Should the cause hold, enlisting from posted quota rolls has the crew hall sending sealed rolls to every district reeve, a decisive push toward a standing fee contract with the Saresh post riders. Should it not, the odds of the Wardens holding a standing fee contract with the Saresh post riders for sealed packets stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door”: should it turn out true, the odds of “The Beacon Wardens held a standing fee contract with the Saresh post riders to carry sealed packets to the district reeves” would rise, multiplied by 21.6808; should it turn out false, they would be unchanged, multiplied by 1.",
+     "template": "Taking “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door”: should it turn out true, the odds of “The Beacon Wardens held a standing fee contract with the Saresh post riders to carry sealed packets to the district reeves” would rise by a overwhelming factor; should it turn out false, they would be unchanged.",
+     "fuzzy": "Should the cause hold, enlisting from posted quota rolls has the crew hall sending sealed rolls to every district reeve, a decisive push toward a standing fee contract with the Saresh post riders. Should it not, the odds of the Wardens holding a standing fee contract with the Saresh post riders for sealed packets stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n15",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “The Beacon Wardens' cooper at Harl was put to making new oil casks beyond his usual run of repairs” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a surplus of tower oil well above the usual level is commonly set aside in casks as reserve stock or for carrying out to the towers, a considerable push toward setting the cooper to build new casks. Should it not, cisterns at or below their usual level hold all the oil in hand, which substantially lowers any call for the cooper to make new casks.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “The Beacon Wardens' cooper at Harl was put to making new oil casks beyond his usual run of repairs” would rise, multiplied by 4.8713; should it turn out false, they would fall, multiplied by 0.2053.",
+     "template": "Taking “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level”: should it turn out true, the odds of “The Beacon Wardens' cooper at Harl was put to making new oil casks beyond his usual run of repairs” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a surplus of tower oil well above the usual level is commonly set aside in casks as reserve stock or for carrying out to the towers, a considerable push toward setting the cooper to build new casks. Should it not, cisterns at or below their usual level hold all the oil in hand, which substantially lowers any call for the cooper to make new casks."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "It is unclear why oil already held in the cisterns would call for new casks."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a cancelled Warden order leaves the Velm pressers holding an unsold autumn pressing they must place elsewhere, a considerable push toward selling it to the soap-boilers. Should it not, with the Wardens still taking their usual share, the pressers have less oil left to offer, which substantially lowers the odds of the pressing going to Corran.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” would rise, multiplied by 4.276; should it turn out false, they would fall, multiplied by 0.2339.",
+     "template": "Taking “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers”: should it turn out true, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a cancelled Warden order leaves the Velm pressers holding an unsold autumn pressing they must place elsewhere, a considerable push toward selling it to the soap-boilers. Should it not, with the Wardens still taking their usual share, the pressers have less oil left to offer, which substantially lowers the odds of the pressing going to Corran."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Corran soap-boilers took a large order for soap from the army's barracks at Tess”: should it turn out true, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, filling the Tess barracks soap order sends the Corran boilers looking for extra oil to boil down, a moderate pull toward buying up the Velm pressing. Should it not, without the army's barracks order the soap-boilers work through their ordinary run on ordinary oil supplies, which moderately weakens their bid for the Velm autumn pressing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Corran soap-boilers took a large order for soap from the army's barracks at Tess”: should it turn out true, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” would rise, multiplied by 2.1494; should it turn out false, they would fall, multiplied by 0.4652.",
+     "template": "Taking “The Corran soap-boilers took a large order for soap from the army's barracks at Tess”: should it turn out true, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, filling the Tess barracks soap order sends the Corran boilers looking for extra oil to boil down, a moderate pull toward buying up the Velm pressing. Should it not, without the army's barracks order the soap-boilers work through their ordinary run on ordinary oil supplies, which moderately weakens their bid for the Velm autumn pressing."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, carriers will not timetable caravans through a quarantined district whose villages cannot shelter, feed or supply them, which substantially lowers the odds of night crossings being set. Should it not, an Ostrel open to travel lets carriers plan regular crossings and bargain over night passage, a considerable lift to such a timetable being drawn up.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks” would fall, multiplied by 0.2788; should it turn out false, they would rise, multiplied by 3.5865.",
+     "template": "Taking “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine”: should it turn out true, the odds of “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, carriers will not timetable caravans through a quarantined district whose villages cannot shelter, feed or supply them, which substantially lowers the odds of night crossings being set. Should it not, an Ostrel open to travel lets carriers plan regular crossings and bargain over night passage, a considerable lift to such a timetable being drawn up."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level” rise by a dramatic factor. Given this, an outside excise officer's rod readings standing far above his own ordinary line are hard to account for except by real stored oil, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level” rise, multiplied by 14.6291.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens' oil cisterns at the Harl storehouse ended the flight weeks holding a surplus of tower lamp oil well above their usual level” rise by a dramatic factor.",
+     "fuzzy": "Given this, an outside excise officer's rod readings standing far above his own ordinary line are hard to account for except by real stored oil, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "report_restates_claim",
+      "status": "disputed",
+      "summary": "The dip-rod figures are just the claim's own quantity (cistern level well above usual after the flight weeks) given as numbers."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps” rise by a dramatic factor. Given this, the lamplighter's own tally of branded casks, signed over by a Warden storekeeper, is hard to account for any other way, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps” rise, multiplied by 13.4068.",
+     "template": "Given the report on file, the odds of “Lamp oil from the Beacon Wardens' Harl storehouse cisterns was handed over to fuel the Harl harbour quay lamps” rise by a dramatic factor.",
+     "fuzzy": "Given this, the lamplighter's own tally of branded casks, signed over by a Warden storekeeper, is hard to account for any other way, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” rise by a powerful factor. Given this, a sealed deed refunding an advance is what a withdrawn purchase leaves behind, and a notary's register is rarely wrong, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” rise, multiplied by 6.4794.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens cancelled their autumn lamp-oil order from the Velm oil-pressers” rise by a powerful factor.",
+     "fuzzy": "Given this, a sealed deed refunding an advance is what a withdrawn purchase leaves behind, and a notary's register is rarely wrong, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” rise by a powerful factor. Given this, the harbour master charges dues by the berth each boat actually takes, so these nightly quay charges raise the claim's odds powerfully, though a few entries could reflect clerical habit.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” rise, multiplied by 5.3749.",
+     "template": "Given the report on file, the odds of “Through the moonmoths' flight weeks, the Harl night-fishing boats moored at the harbour quay instead of in the outer bay” rise by a powerful factor.",
+     "fuzzy": "Given this, the harbour master charges dues by the berth each boat actually takes, so these nightly quay charges raise the claim's odds powerfully, though a few entries could reflect clerical habit."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” rise by a substantial factor. Given this, the brand tally is a careful record of changed owners, so the claim's odds rise substantially, though the horses might be other Warden stock than the oil-carting wagon team.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” rise, multiplied by 4.3949.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens sold their oil-carting wagon team at the Harl horse fair” rise by a substantial factor.",
+     "fuzzy": "Given this, the brand tally is a careful record of changed owners, so the claim's odds rise substantially, though the horses might be other Warden stock than the oil-carting wagon team."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” rise by a dramatic factor. Given this, a wheelwright keeps such accounts for paying customers, and the pressers' own wagons tagged for the contract's Harl run raise the claim's odds very strongly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” rise, multiplied by 9.2153.",
+     "template": "Given the report on file, the odds of “Under the Beacon Wardens' standing contract, the Velm oil-pressers carted their lamp oil to the Harl storehouse in the pressers' own wagons” rise by a dramatic factor.",
+     "fuzzy": "Given this, a wheelwright keeps such accounts for paying customers, and the pressers' own wagons tagged for the contract's Harl run raise the claim's odds very strongly."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” rise by a weak factor. Given this, a smaller bread order fits fewer men on the tower crews, but the Wardens might have cut rations or bought bread elsewhere, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” rise, multiplied by 2.061.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens' tower crews were cut to half their usual strength before the moonmoths' flight weeks began” rise by a weak factor.",
+     "fuzzy": "Given this, a smaller bread order fits fewer men on the tower crews, but the Wardens might have cut rations or bought bread elsewhere, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine” fall by a substantial factor. Given this, a travelling physician would probably have entered sick cases and closed roads had they occurred, so the claim's odds fall considerably, though a skipped or hurried round could miss some.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine” fall, multiplied by 0.2133.",
+     "template": "Given the report on file, the odds of “An outbreak of marsh fever put the villages of the mountain district of Ostrel under quarantine” fall by a substantial factor.",
+     "fuzzy": "Given this, a travelling physician would probably have entered sick cases and closed roads had they occurred, so the claim's odds fall considerably, though a skipped or hurried round could miss some."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "The physician's clean record reads as stronger evidence against the quarantine than the model's number allows."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” rise by a dramatic factor. Given this, the claim's odds rise very strongly, since crew wages going almost wholly to coast-village families is what hiring from those villages produces, though a few hands may have settled there later.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” rise, multiplied by 15.6978.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens recruited the hands for their tower crews from the lowland coast villages of Saresh” rise by a dramatic factor.",
+     "fuzzy": "Given this, the claim's odds rise very strongly, since crew wages going almost wholly to coast-village families is what hiring from those villages produces, though a few hands may have settled there later."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth” rise by a dramatic factor. Given this, a town assessor bills only for plots inside his own town, and a misfiled entry is unlikely, so the claim's odds rise very strongly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth” rise, multiplied by 10.9039.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens' crew hall stood in the southern harbour town of Mereth” rise by a dramatic factor.",
+     "fuzzy": "Given this, a town assessor bills only for plots inside his own town, and a misfiled entry is unlikely, so the claim's odds rise very strongly."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” rise by a powerful factor. Given this, a hall that repeatedly sends callers away to wait on a written roll fits roll-based enlistment and sits badly with door hiring, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” rise, multiplied by 6.4864.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens' crew hall filled its tower-crew enlistment against a written quota roll sent out by post, not from callers at its door” rise by a powerful factor.",
+     "fuzzy": "Given this, a hall that repeatedly sends callers away to wait on a written roll fits roll-based enlistment and sits badly with door hiring, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” rise by a substantial factor. Given this, travellers turned away by the inns in nearly every month is what full inns would produce, though a strict watch could log some anyway, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” rise, multiplied by 4.2247.",
+     "template": "Given the report on file, the odds of “The inns of the harbour town of Mereth were filled to capacity through most of the year” rise by a substantial factor.",
+     "fuzzy": "Given this, travellers turned away by the inns in nearly every month is what full inns would produce, though a strict watch could log some anyway, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Dunmere road toll-board charged heavy tolls on wagons not registered in the Dunmere toll district” rise by a dramatic factor. Given this, stamped receipts kept as business costs are hard to explain except by tolls set against outside wagons, so the claim's odds rise very strongly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Dunmere road toll-board charged heavy tolls on wagons not registered in the Dunmere toll district” rise, multiplied by 8.7841.",
+     "template": "Given the report on file, the odds of “The Dunmere road toll-board charged heavy tolls on wagons not registered in the Dunmere toll district” rise by a dramatic factor.",
+     "fuzzy": "Given this, stamped receipts kept as business costs are hard to explain except by tolls set against outside wagons, so the claim's odds rise very strongly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens held a standing fee contract with the Saresh post riders to carry sealed packets to the district reeves” rise by a dramatic factor. Given this, repeated bills charged at a set rate on agreed terms are what a running fee arrangement produces, and one-off hire would rarely be billed that way, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens held a standing fee contract with the Saresh post riders to carry sealed packets to the district reeves” rise, multiplied by 10.5876.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens held a standing fee contract with the Saresh post riders to carry sealed packets to the district reeves” rise by a dramatic factor.",
+     "fuzzy": "Given this, repeated bills charged at a set rate on agreed terms are what a running fee arrangement produces, and one-off hire would rarely be billed that way, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Beacon Wardens' cooper at Harl was put to making new oil casks beyond his usual run of repairs” rise by a dramatic factor. Given this, raw staves, heads and hoops bought in such bulk go to building whole casks rather than patching old ones, so the record raises the claim's odds dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Beacon Wardens' cooper at Harl was put to making new oil casks beyond his usual run of repairs” rise, multiplied by 8.024.",
+     "template": "Given the report on file, the odds of “The Beacon Wardens' cooper at Harl was put to making new oil casks beyond his usual run of repairs” rise by a dramatic factor.",
+     "fuzzy": "Given this, raw staves, heads and hoops bought in such bulk go to building whole casks rather than patching old ones, so the record raises the claim's odds dramatically."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” rise by a powerful factor. Given this, the clerk weighs every load at the gate and has no stake in the trade, so the claim's odds rise steeply, though a smaller side sale could leave a similar entry.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” rise, multiplied by 7.1443.",
+     "template": "Given the report on file, the odds of “The Velm oil-pressers sold their autumn pressing to the Corran soap-boilers” rise by a powerful factor.",
+     "fuzzy": "Given this, the clerk weighs every load at the gate and has no stake in the trade, so the claim's odds rise steeply, though a smaller side sale could leave a similar entry."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The great salt-pan fair of the southern coast of Saresh was held each year in the harbour town of Mereth” rise by a powerful factor. Given this, a merchant's own shipping book naming Mereth fair after fair is hard to explain unless the fair was held there each year, so the claim's odds rise steeply.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The great salt-pan fair of the southern coast of Saresh was held each year in the harbour town of Mereth” rise, multiplied by 5.6972.",
+     "template": "Given the report on file, the odds of “The great salt-pan fair of the southern coast of Saresh was held each year in the harbour town of Mereth” rise by a powerful factor.",
+     "fuzzy": "Given this, a merchant's own shipping book naming Mereth fair after fair is hard to explain unless the fair was held there each year, so the claim's odds rise steeply."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks” rise by a dramatic factor. Given this, an independent stable-keeper's routine entries show dusk departures alongside Warden liability, which is very hard to explain otherwise, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks” rise, multiplied by 13.6727.",
+     "template": "Given the report on file, the odds of “Under a carriers' pact making the Beacon Wardens liable for losses on unlit stretches, the Ostrel pass caravans were timetabled to cross by night through the flight weeks” rise by a dramatic factor.",
+     "fuzzy": "Given this, an independent stable-keeper's routine entries show dusk departures alongside Warden liability, which is very hard to explain otherwise, so the claim's odds rise dramatically."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Corran soap-boilers took a large order for soap from the army's barracks at Tess” fall by a moderate factor. Given this, the claim's odds fall moderately, though an order might have been placed but not yet delivered, or been entered in a separate contract book.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Corran soap-boilers took a large order for soap from the army's barracks at Tess” fall, multiplied by 0.39.",
+     "template": "Given the report on file, the odds of “The Corran soap-boilers took a large order for soap from the army's barracks at Tess” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim's odds fall moderately, though an order might have been placed but not yet delivered, or been entered in a separate contract book."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7",
+     "n18"
+    ],
+    "baseline": 0.21269177253299218,
+    "weights": {
+     "n7": 3.3540673515237853,
+     "n18": -3.577736806817739
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0"
+    ],
+    "baseline": 0.22161635236879978,
+    "weights": {
+     "n0": 3.303603350126632
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.39119144519603943,
+    "weights": {
+     "n1": 2.2434761154609983
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.3696722434169336,
+    "weights": {
+     "n1": 3.8540375165071894
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n2"
+    ],
+    "baseline": 0.3431343198644293,
+    "weights": {
+     "n0": 4.984072137982965,
+     "n2": 4.193354403415566
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n6",
+     "n7"
+    ],
+    "baseline": 0.26541350575701605,
+    "weights": {
+     "n3": 2.82510149404371,
+     "n6": 0.0,
+     "n7": 3.2951134376039617
+    },
+    "gates": [
+     {
+      "source": "n6",
+      "modulates": "n3",
+      "weight_when_gated": 0.18779042857289846
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n13"
+    ],
+    "baseline": 0.237932906229112,
+    "weights": {
+     "n13": 3.766678769352603
+    }
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8",
+     "n9"
+    ],
+    "baseline": 0.3833321903815333,
+    "weights": {
+     "n8": 3.2853048407408934,
+     "n9": 0.0
+    },
+    "gates": [
+     {
+      "source": "n9",
+      "modulates": "n8",
+      "weight_when_gated": 1.366957841033545
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4292861744293156,
+     0.5707138255706844
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10",
+     "n11"
+    ],
+    "baseline": 0.3624770044345462,
+    "weights": {
+     "n10": 3.1848754268789383,
+     "n11": 0.0
+    },
+    "gates": [
+     {
+      "source": "n11",
+      "modulates": "n10",
+      "weight_when_gated": 0.28658425005382926
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8751820505100453,
+     0.12481794948995475
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7478679710786508,
+     0.2521320289213492
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n10",
+     "n17"
+    ],
+    "baseline": 0.3365505014924715,
+    "weights": {
+     "n10": 2.5001728402827887,
+     "n17": 3.2912596421222258
+    }
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.554621763851534,
+     0.44537823614846594
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n11"
+    ],
+    "baseline": 0.37218750994713323,
+    "weights": {
+     "n11": 4.438345184883392
+    }
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.30959943775785054,
+    "weights": {
+     "n1": 4.568611793823177
+    }
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n19"
+    ],
+    "baseline": 0.38212345299056294,
+    "weights": {
+     "n3": 4.1925408091237335,
+     "n19": 2.2078546881783208
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.49307691443733215,
+     0.5069230855626679
+    ]
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n8"
+    ],
+    "baseline": 0.2044190635583229,
+    "weights": {
+     "n8": -3.685190220179466
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7777638280220021,
+     0.22223617197799792
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.9659110529693005,
+      0.03408894703069957
+     ],
+     [
+      0.5013095491615844,
+      0.4986904508384156
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9409719290962164,
+      0.05902807090378355
+     ],
+     [
+      0.20862153225213798,
+      0.791378467747862
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8843114391497069,
+      0.11568856085029314
+     ],
+     [
+      0.25041002854332395,
+      0.749589971456676
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.8266134570376719,
+      0.1733865429623281
+     ],
+     [
+      0.06806286166630304,
+      0.931937138333697
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.829925018470072,
+      0.17007498152992798
+     ],
+     [
+      0.2525353752564826,
+      0.7474646247435174
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.9064417673797995,
+      0.09355823262020042
+     ],
+     [
+      0.1378287908526028,
+      0.8621712091473972
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.7340498697607999,
+      0.2659501302392001
+     ],
+     [
+      0.4518870606775658,
+      0.5481129393224342
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.8755604783977516,
+      0.12443952160224832
+     ],
+     [
+      0.973458124151545,
+      0.026541875848455035
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.9732973902056395,
+      0.026702609794360413
+     ],
+     [
+      0.5808289696867006,
+      0.41917103031329944
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.9680412569298824,
+      0.03195874307011755
+     ],
+     [
+      0.6515262617908865,
+      0.34847373820911354
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9364059800099842,
+      0.06359401999001577
+     ],
+     [
+      0.5875039402210085,
+      0.4124960597789915
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8046821210308867,
+      0.19531787896911335
+     ],
+     [
+      0.1748369150266066,
+      0.8251630849733934
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.9673047573270879,
+      0.03269524267291216
+     ],
+     [
+      0.712802106154469,
+      0.28719789384553096
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9557668073271791,
+      0.04423319267282087
+     ],
+     [
+      0.5316769112619805,
+      0.46832308873801953
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9735185514733556,
+      0.026481448526644396
+     ],
+     [
+      0.7875126586249448,
+      0.21248734137505523
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.968275001593384,
+      0.031724998406615974
+     ],
+     [
+      0.7733482469950814,
+      0.22665175300491852
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8653479037318947,
+      0.13465209626810526
+     ],
+     [
+      0.23285794720626085,
+      0.7671420527937391
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9354316118973305,
+      0.0645683881026695
+     ],
+     [
+      0.11717667548023836,
+      0.8828233245197616
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.6816799058173066,
+      0.31832009418269336
+     ],
+     [
+      0.8758464041033147,
+      0.12415359589668534
+     ]
+    ]
+   }
+  }
+ ]
+}

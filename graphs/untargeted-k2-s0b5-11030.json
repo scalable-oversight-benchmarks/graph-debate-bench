@@ -1,0 +1,2164 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11030",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11030,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 2,
+     "size": 15
+    },
+    {
+     "n": 1,
+     "m": 0,
+     "size": 4
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.14,
+    0.15333333333333335
+   ],
+   "target_A": [
+    0.6375,
+    0.725
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "After the airship Marigold sank onto the Brack moors mid-voyage, the Aeronautical Board asks whether quartermaster Ines Varr filled her cells from the new refinery's untested skygas, or from the old works' stock as her manifest says.",
+  "review": {
+   "changes": {
+    "links_renumbered": [
+     "n18->n16",
+     "n9->n3"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n11",
+      "n5"
+     ],
+     "gates": [
+      "n11|n4->n10",
+      "n13|n5->n12"
+     ],
+     "links": [
+      "n1->n5",
+      "n14->n4",
+      "n15->n3",
+      "n17->n0",
+      "n18->n16",
+      "n4->n8",
+      "n5->n12",
+      "n8->n1",
+      "n9->n0",
+      "n9->n3"
+     ],
+     "reports": [
+      "n11-ve",
+      "n15-ve",
+      "n17-ve",
+      "n2-ve",
+      "n5-ve"
+     ],
+     "starting_credences": [
+      "n11",
+      "n5"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas",
+   "description": "This is the question in dispute. The setting: After the airship Marigold sank onto the Brack moors mid-voyage, the Aeronautical Board asks whether quartermaster Ines Varr filled her cells from the new refinery's untested skygas, or from the old works' stock as her manifest says. Before anything else is revealed, it is very unlikely to be true, but is possible. Quartermasters on working airships nearly always fill cells from proven stock and enter the true source on the manifest, which makes this very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: After the airship Marigold sank onto the Brack moors mid-voyage, the Aeronautical Board asks whether quartermaster Ines Varr filled her cells from the new refinery's untested skygas, or from the old works' stock as her manifest says. Before anything else is revealed, it has a probability of 0.1467 of being true.",
+     "template": "This is the question in dispute. The setting: After the airship Marigold sank onto the Brack moors mid-voyage, the Aeronautical Board asks whether quartermaster Ines Varr filled her cells from the new refinery's untested skygas, or from the old works' stock as her manifest says. Before anything else is revealed, it is very unlikely to be true, but is possible.",
+     "fuzzy": "Quartermasters on working airships nearly always fill cells from proven stock and enter the true source on the manifest, which makes this very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n6's starting text says rigger sickness does not depend on which gas was loaded, but the n0→n6 link says the gas makes a powerful difference."
+     },
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The price claim n17 can be false in two directions (more than or less than double), but the link text treats false as meaning only 'less than double'."
+     },
+     {
+      "id": "I13",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "Getting gas at half the price is treated as a much weaker push toward using the refinery's gas than simply being moored next to its pipe, and a reader might not agree."
+     },
+     {
+      "id": "I16",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The stack draught described in n7 would plausibly also clear vapour from the ship's own cells, which touches a second link that the gate does not control."
+     },
+     {
+      "id": "I18",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n9 -> n0 needs a fact neither claim states: Ines Varr knew before filling the cells that a Board safety inspector had booked passage on the voyage."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "The Marigold's gas cells split along their seams over the Brack moors.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Seams were the weakest part of a gas cell in this trade, and most airships that lost lift mid-voyage lost it through split seams, which makes this very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9488 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Seams were the weakest part of a gas cell in this trade, and most airships that lost lift mid-voyage lost it through split seams, which makes this very likely."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gamekeeper's fabric strips are never shown to have come from the Marigold."
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n1 needs a fact neither claim states: The Marigold was in a berth while the ore dust was drifting over, and the dust settled on or got into her gas cells."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Porters loading mail onto passenger airships in this trade often stacked sacks in any free space, against cell netting too, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7748 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Porters loading mail onto passenger airships in this trade often stacked sacks in any free space, against cell netting too, so this is likely."
+    }
+   }
+  },
+  {
+   "id": "n3",
+   "name": "The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Fields in this trade put the passenger mast next to the station and its gas feed, and passenger ships almost always tied up there, so this starts out very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9229 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Fields in this trade put the passenger mast next to the station and its gas feed, and passenger ships almost always tied up there, so this starts out very likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The inspector link and the berth claim's starting text disagree about how often a ship like hers uses the passenger mast."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A spare gear in the foundry's stores also suggests the north mast was repaired quickly, which bears on berthing and ore dust, not just on the foundry's casting."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is not explained why one inspector booking a seat would change which mast a ship that already carries passengers ties up at."
+     },
+     {
+      "id": "I13",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "Getting gas at half the price is treated as a much weaker push toward using the refinery's gas than simply being moored next to its pipe, and a reader might not agree."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "The main gear of the north mast's mooring winch at the Marigold's departure field broke.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Mooring winches at busy airship fields took heavy strain from ships pulling at the mast in wind, and their main gears broke often enough to make this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6017 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Mooring winches at busy airship fields took heavy strain from ships pulling at the mast in wind, and their main gears broke often enough to make this likely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n15 informs n4: A broken main gear on the north mast's winch would push the harbourmaster to berth long ships at the south mast; berthing them there in turn hints that the north mast couldn't be used."
+     },
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A spare gear in the foundry's stores also suggests the north mast was repaired quickly, which bears on berthing and ore dust, not just on the foundry's casting."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Crews carrying bulky freight such as wool in this trade commonly cut it away first when a ship was coming down, which makes this a likely step.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8118 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Crews carrying bulky freight such as wool in this trade commonly cut it away first when a ship was coming down, which makes this a likely step."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Losing one airship's wool cargo is given a strong effect on whether the entire Kessock mills ran full shifts, yet nothing says the mills depended on that cargo."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Several trade words (hewers, tub, sheepwalk, retort coal) are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The Marigold's riggers fell sick with headaches and retching before she cast off.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Very likely: riggers who worked inside a ship's envelope while the cells were filled often came down with headaches and retching, whatever stock was being loaded, and this was common.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8552 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Very likely: riggers who worked inside a ship's envelope while the cells were filled often came down with headaches and retching, whatever stock was being loaded, and this was common."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n6's starting text says rigger sickness does not depend on which gas was loaded, but the n0→n6 link says the gas makes a powerful difference."
+     },
+     {
+      "id": "I16",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The stack draught described in n7 would plausibly also clear vapour from the ship's own cells, which touches a second link that the gate does not control."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Refinery stacks in this trade drew air mostly from close around their own base, so a steady pull reaching all the way to a mooring berth is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2426 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Refinery stacks in this trade drew air mostly from close around their own base, so a steady pull reaching all the way to a mooring berth is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The stack draught described in n7 would plausibly also clear vapour from the ship's own cells, which touches a second link that the gate does not control."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This is very unlikely, since ore freighters in this trade seldom unloaded at a passenger field's masts, and their dust rarely carried as far as the berths.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0599 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This is very unlikely, since ore freighters in this trade seldom unloaded at a passenger field's masts, and their dust rarely carried as far as the berths."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A spare gear in the foundry's stores also suggests the north mast was repaired quickly, which bears on berthing and ore dust, not just on the foundry's casting."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Board safety inspectors rode on a fair share of passenger voyages in this trade and skipped many others, so this starts at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4309 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Board safety inspectors rode on a fair share of passenger voyages in this trade and skipped many others, so this starts at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The inspector link and the berth claim's starting text disagree about how often a ship like hers uses the passenger mast."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is not explained why one inspector booking a seat would change which mast a ship that already carries passengers ties up at."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: foundries in this trade often pushed back slow standing orders, such as railway castings, to rush out an urgent part for an airship field.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6778 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: foundries in this trade often pushed back slow standing orders, such as railway castings, to rush out an urgent part for an airship field."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "The foundry claim's starting reason quietly assumes an urgent winch part was needed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Foundries in this trade held spares for some field machines and not for others, so a part kept in stock for one particular winch like this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4218 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Foundries in this trade held spares for some field machines and not for others, so a part kept in stock for one particular winch like this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A spare gear in the foundry's stores also suggests the north mast was repaired quickly, which bears on berthing and ore dust, not just on the foundry's casting."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Kessock wool mills kept their looms running on full shifts.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is improbable: wool mills in this trade usually put some looms on short shifts as orders rose and fell, and full shifts across a whole mill were uncommon.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.213 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is improbable: wool mills in this trade usually put some looms on short shifts as orders rose and fell, and full shifts across a whole mill were uncommon."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Losing one airship's wool cargo is given a strong effect on whether the entire Kessock mills ran full shifts, yet nothing says the mills depended on that cargo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Wool mills that hired airship owners in this trade almost always took a cash payment for lost bales, not replacement goods sent by rail, so this starts very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1167 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Wool mills that hired airship owners in this trade almost always took a cash payment for lost bales, not replacement goods sent by rail, so this starts very unlikely."
+    }
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The gear train of the north mast's mooring winch at the Marigold's departure field was cast in grey iron.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: makers of field winches in this trade mostly cast gear trains in steel or bronze, and kept grey iron for this machine's frames and housings.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1632 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: makers of field winches in this trade mostly cast gear trains in steel or bronze, and kept grey iron for this machine's frames and housings."
+    }
+   }
+  },
+  {
+   "id": "n15",
+   "name": "The harbourmaster at the Marigold's departure field berthed ships of the Marigold's length at the south mast.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Harbourmasters at airship fields in this trade mostly gave out masts by which one stood free, not by a ship's length, so a fixed rule like this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3691 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Harbourmasters at airship fields in this trade mostly gave out masts by which one stood free, not by a ship's length, so a fixed rule like this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "n15 informs n4: A broken main gear on the north mast's winch would push the harbourmaster to berth long ships at the south mast; berthing them there in turn hints that the north mast couldn't be used."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The old works paid above its usual price for the retort coal it bought from the Halden collieries.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Likely: retort-grade coal was wanted by every gas works in this trade, and a works buying it from a colliery often had to pay above its usual rate.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6716 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Likely: retort-grade coal was wanted by every gas works in this trade, and a works buying it from a colliery often had to pay above its usual rate."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Several trade words (hewers, tub, sheepwalk, retort coal) are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Old works often charge more than a new refinery trying to win buyers, but a gap as wide as double is less common, so this is an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5499 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Old works often charge more than a new refinery trying to win buyers, but a gap as wide as double is less common, so this is an even chance."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The price claim n17 can be false in two directions (more than or less than double), but the link text treats false as meaning only 'less than double'."
+     },
+     {
+      "id": "I13",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "Getting gas at half the price is treated as a much weaker push toward using the refinery's gas than simply being moored next to its pipe, and a reader might not agree."
+     },
+     {
+      "id": "I15",
+      "kind": "starting_credence",
+      "status": "disputed",
+      "summary": "The starting text calls a doubled price less common and then calls it an even chance."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "The Halden colliery company cut the piece rates it paid its coal miners.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. This is as likely as not: collieries in this coal trade cut piece rates fairly often, but just as often kept them steady to keep their miners.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.4718 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "This is as likely as not: collieries in this coal trade cut piece rates fairly often, but just as often kept them steady to keep their miners."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_restates_claim",
+      "status": "unresolved",
+      "summary": "A piece rate for hewers is the sum paid per tub, so a lower sum per tub is the claim's own quantity, not a separate trace of it."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Several trade words (hewers, tub, sheepwalk, retort coal) are left unexplained for a lay reader."
+     },
+     {
+      "id": "I17",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report's explanation adds a detail about the pay office that the record itself never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "The bank that lent to the Halden colliery company called in the company's outstanding loans.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Banks lending to collieries in this coal trade did sometimes call in their loans, but more often they renewed them, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.3507 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Banks lending to collieries in this coal trade did sometimes call in their loans, but more often they renewed them, so this is unlikely."
+    }
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Brack moors estate gamekeeper handed in long strips of gas-cell fabric he picked up on the moor, their edges lined with stitch holes and loose ends of seam thread.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "The field post office's dispatch book signs over the Marigold's heavy mail sacks to the Marigold's loading porters, with the clerk's note: main hold full, stow in forward cell bay.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The mast-dues collector's receipt book charges the Marigold's owners for her last stay at the south mast's berth rate, the field's higher rate for passenger-station berths.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "The north mast winchmen's haul tally book lists ships winched down to the north mast's moorings in an unbroken run of entries, with no stoppage or repair marked.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "A Brack moors tenant sheep farmer reported wool bales bearing the Marigold's cargo tags lying burst and scattered across his sheepwalk, well short of where she came down.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The field infirmary day book lists several of the Marigold's riggers given headache powders and stomach-settling draughts at its desk while she still lay moored.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The field fire brigade's trial book records smoke candles lit at the south mast's berth, their smoke running in a steady line to the new refinery's outlet stack in every trial, whatever the wind.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The field surveyor's return sheets for the settling trays set out at each of the field's berths list only soil and soot, with no ore grit.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Aeronautical Board's travel-allowance ledger enters a fare advance paid to one of its safety inspectors for travel to the Marigold's departure field.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Carrow railway's wagon-shop order book marks its wheel delivery from the Brannock foundry as put off, quoting the foundry's note: moulds taken for the airfield's winch work.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The fire insurer's stock schedule for the Brannock foundry's stores lists finished castings by kind with no main gear for a mooring winch named, though it groups many smaller pieces as sundry castings.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Kessock weavers' friendly society's dues book shows its loom-hand members at the Kessock wool mills paying the full-week contribution, a rate the society sets for hands on full shifts.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "The Kessock notary's register holds a sealed copy of the carriage contract between the Kessock wool mills and the Marigold's owners, which settles lost bales by cash at invoice price and contains no replacement clause.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.2"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The county assay office's test register enters filings sent from the north mast's mooring winch gear train as showing flake graphite under the glass and a dull grey cut face.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "The Wren's master's log, the Wren being of the Marigold's length, keeps every harbourmaster's berth slip issued her, each naming the south mast, and notes shorter ships sent to other masts.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "Coal broker Tamsin Orle's commission book shows her commission per ton rising on the old works' retort coal orders from the Halden collieries, at her unchanged commission rate.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "The Linnet's purser's account book enters an old works cell fill at the Marigold's departure field and marks its charge per cell 'over allowance', his allowance being set from the new refinery's posted tariff.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Halden miners' lodge secretary's file holds company pay notes from the hewers that print a lower sum per tub than the earlier notes for the same seams.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "1"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Halden county court's writ register enters an action by the Halden colliery company's lending bank to recover the full principal of its loans before the agreed repayment dates.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "1"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n3",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a berth right beside the refinery's feed line puts its gas a short hose run away, a considerable pull toward filling the cells from it. Should it not, at a berth away from the refinery's line, its gas would have to be hauled over, which considerably lowers the odds of the cells being filled from it.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would rise, multiplied by 4.0162; should it turn out false, they would fall, multiplied by 0.249.",
+     "template": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a berth right beside the refinery's feed line puts its gas a short hose run away, a considerable pull toward filling the cells from it. Should it not, at a berth away from the refinery's line, its gas would have to be hauled over, which considerably lowers the odds of the cells being filled from it."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "Getting gas at half the price is treated as a much weaker push toward using the refinery's gas than simply being moored next to its pipe, and a reader might not agree."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a Board inspector on the passenger list a quartermaster works from gives her strong reason to keep untested gas out of the cells, considerably cutting the odds of using it. Should it not, with no Board officer sailing to look over the fuelling, a quartermaster faces less scrutiny over unproven gas, and the odds of using it rise considerably.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would fall, multiplied by 0.2634; should it turn out false, they would rise, multiplied by 3.7964.",
+     "template": "Taking “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a Board inspector on the passenger list a quartermaster works from gives her strong reason to keep untested gas out of the cells, considerably cutting the odds of using it. Should it not, with no Board officer sailing to look over the fuelling, a quartermaster faces less scrutiny over unproven gas, and the odds of using it rise considerably."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "Getting gas at half the price is treated as a much weaker push toward using the refinery's gas than simply being moored next to its pipe, and a reader might not agree."
+     },
+     {
+      "id": "I18",
+      "kind": "unstated_premise",
+      "status": "disputed",
+      "summary": "n9 -> n0 needs a fact neither claim states: Ines Varr knew before filling the cells that a Board safety inspector had booked passage on the voyage."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, a quartermaster paying double per cell for the old stock has a mild pull toward the cheaper refinery gas. Should it not, with the old stock costing less than double per cell, the narrower price gap leaves less saving to tempt a switch to untested gas, a weak drag on the odds.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would rise, multiplied by 2.0885; should it turn out false, they would fall, multiplied by 0.4788.",
+     "template": "Taking “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell”: should it turn out true, the odds of “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, a quartermaster paying double per cell for the old stock has a mild pull toward the cheaper refinery gas. Should it not, with the old stock costing less than double per cell, the narrower price gap leaves less saving to tempt a switch to untested gas, a weak drag on the odds."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The price claim n17 can be false in two directions (more than or less than double), but the link text treats false as meaning only 'less than double'."
+     },
+     {
+      "id": "I13",
+      "kind": "cause_order",
+      "status": "disputed",
+      "summary": "Getting gas at half the price is treated as a much weaker push toward using the refinery's gas than simply being moored next to its pipe, and a reader might not agree."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, raw refinery gas that is untried against cell fabric can soften the glue binding the seams, moderately raising the chance they split open over the Brack moors. Should it not, gas from the old works has long been carried in cells without harming their glued seams, which moderately lowers the chance of the seams splitting over the moors.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise, multiplied by 2.9525; should it turn out false, they would fall, multiplied by 0.3387.",
+     "template": "Taking “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, raw refinery gas that is untried against cell fabric can soften the glue binding the seams, moderately raising the chance they split open over the Brack moors. Should it not, gas from the old works has long been carried in cells without harming their glued seams, which moderately lowers the chance of the seams splitting over the moors."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "opposed_link_accounts",
+      "status": "unresolved",
+      "summary": "n0 -> n1 and n8 -> n1 assume opposite things about: Whether the Marigold's cell seams are held together by glue or by stitching"
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, heavy sacks pressed against the netting push hard on the forward cells, and as the cells swell in flight that load moderately strains their seams. Should it not, with nothing heavy jammed against the netting, the forward cells can swell freely, which moderately eases the strain on their seams.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise, multiplied by 2.2252; should it turn out false, they would fall, multiplied by 0.4494.",
+     "template": "Taking “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, heavy sacks pressed against the netting push hard on the forward cells, and as the cells swell in flight that load moderately strains their seams. Should it not, with nothing heavy jammed against the netting, the forward cells can swell freely, which moderately eases the strain on their seams."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, ore grit drifting over the berths while she lies there is drawn into her envelope and onto the cells as they are worked, then wears the seam stitching considerably in flight. Should it not, without drifting ore dust, the cell fabric stays clear of grit that would grind at the stitching, which considerably lessens the wear on the seams.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise, multiplied by 4.8; should it turn out false, they would fall, multiplied by 0.2083.",
+     "template": "Taking “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths”: should it turn out true, the odds of “The Marigold's gas cells split along their seams over the Brack moors” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, ore grit drifting over the berths while she lies there is drawn into her envelope and onto the cells as they are worked, then wears the seam stitching considerably in flight. Should it not, without drifting ore dust, the cell fabric stays clear of grit that would grind at the stitching, which considerably lessens the wear on the seams."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "opposed_link_accounts",
+      "status": "unresolved",
+      "summary": "n0 -> n1 and n8 -> n1 assume opposite things about: Whether the Marigold's cell seams are held together by glue or by stitching"
+     },
+     {
+      "id": "I11",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n8 -> n1 needs a fact neither claim states: The Marigold was in a berth while the ore dust was drifting over, and the dust settled on or got into her gas cells."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a berth by the passenger station puts its porters and their mail carts right at the ship's side, a considerable push toward sacks being crammed in against the forward cell netting. Should it not, moored away from the passenger station, the ship is loaded by freight hands who stow mail elsewhere, which considerably cuts the chance of station porters wedging sacks against the netting.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells” would rise, multiplied by 3.6275; should it turn out false, they would fall, multiplied by 0.2757.",
+     "template": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a berth by the passenger station puts its porters and their mail carts right at the ship's side, a considerable push toward sacks being crammed in against the forward cell netting. Should it not, moored away from the passenger station, the ship is loaded by freight hands who stow mail elsewhere, which considerably cuts the chance of station porters wedging sacks against the netting."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a broken north mast winch takes that mast out of service, so the ground crew moors arriving ships at the other masts, a moderate push toward the Marigold riding at the south mast. Should it not, with the north mast winch in working order, that mast stays open to take the Marigold, which moderately lowers the chance of her being moored at the south mast.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise, multiplied by 2.323; should it turn out false, they would fall, multiplied by 0.4305.",
+     "template": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a broken north mast winch takes that mast out of service, so the ground crew moors arriving ships at the other masts, a moderate push toward the Marigold riding at the south mast. Should it not, with the north mast winch in working order, that mast stays open to take the Marigold, which moderately lowers the chance of her being moored at the south mast."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A spare gear in the foundry's stores also suggests the north mast was repaired quickly, which bears on berthing and ore dust, not just on the foundry's casting."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a ship carrying a Board officer as a booked passenger is usually brought to the mast by the passenger station for boarding, a modest push toward the south mast. Should it not, without a booked Board passenger to board, the ship can just as well be moored at a freight mast, which moderately lowers the odds of a south mast berth.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise, multiplied by 2.8296; should it turn out false, they would fall, multiplied by 0.3534.",
+     "template": "Taking “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a ship carrying a Board officer as a booked passenger is usually brought to the mast by the passenger station for boarding, a modest push toward the south mast. Should it not, without a booked Board passenger to board, the ship can just as well be moored at a freight mast, which moderately lowers the odds of a south mast berth."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "The inspector link and the berth claim's starting text disagree about how often a ship like hers uses the passenger mast."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "It is not explained why one inspector booking a seat would change which mast a ship that already carries passengers ties up at."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The harbourmaster at the Marigold's departure field berthed ships of the Marigold's length at the south mast”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a standing practice of sending ships her length to the south mast gives the ground crew a ready berth for her there, a moderate push toward that mooring. Should it not, with no fixed mast for ships her length, masts are given out as they come free, moderately lowering the chance she was moored at the south mast.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The harbourmaster at the Marigold's departure field berthed ships of the Marigold's length at the south mast”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise, multiplied by 2.4657; should it turn out false, they would fall, multiplied by 0.4056.",
+     "template": "Taking “The harbourmaster at the Marigold's departure field berthed ships of the Marigold's length at the south mast”: should it turn out true, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a standing practice of sending ships her length to the south mast gives the ground crew a ready berth for her there, a moderate push toward that mooring. Should it not, with no fixed mast for ships her length, masts are given out as they come free, moderately lowering the chance she was moored at the south mast."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n4",
+   "kind": "causal",
+   "description": "Taking “The gear train of the north mast's mooring winch at the Marigold's departure field was cast in grey iron”: should it turn out true, the odds of “The main gear of the north mast's mooring winch at the Marigold's departure field broke” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, grey iron is brittle under sudden shock loads, so gearing cast from it is mildly more apt to crack when a ship snatches at the winch. Should it not, gearing cast in tougher metals such as steel or bronze gives under a sudden load before it cracks, which mildly lowers the chance of the main gear breaking.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The gear train of the north mast's mooring winch at the Marigold's departure field was cast in grey iron”: should it turn out true, the odds of “The main gear of the north mast's mooring winch at the Marigold's departure field broke” would rise, multiplied by 2.0316; should it turn out false, they would fall, multiplied by 0.4922.",
+     "template": "Taking “The gear train of the north mast's mooring winch at the Marigold's departure field was cast in grey iron”: should it turn out true, the odds of “The main gear of the north mast's mooring winch at the Marigold's departure field broke” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, grey iron is brittle under sudden shock loads, so gearing cast from it is mildly more apt to crack when a ship snatches at the winch. Should it not, gearing cast in tougher metals such as steel or bronze gives under a sudden load before it cracks, which mildly lowers the chance of the main gear breaking."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The Marigold's gas cells split along their seams over the Brack moors”: should it turn out true, the odds of “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, gas cells splitting along their seams bleed lift fast, considerably raising the chance her crew cuts loose her cargo of wool bales bound for the Kessock wool mills over the moors. Should it not, with her cells holding their lift, her crew has considerably less need to cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Marigold's gas cells split along their seams over the Brack moors”: should it turn out true, the odds of “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” would rise, multiplied by 4.4043; should it turn out false, they would fall, multiplied by 0.227.",
+     "template": "Taking “The Marigold's gas cells split along their seams over the Brack moors”: should it turn out true, the odds of “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, gas cells splitting along their seams bleed lift fast, considerably raising the chance her crew cuts loose her cargo of wool bales bound for the Kessock wool mills over the moors. Should it not, with her cells holding their lift, her crew has considerably less need to cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, raw, unproven gas seeping through cell valves fills the envelope spaces where riggers work, a powerful spur to headaches and retching among them. Should it not, cells charged with the old works' long-used gas give off little vapour in the rigging spaces, steeply cutting the chance of riggers falling sick from the cells.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise, multiplied by 5.5996; should it turn out false, they would fall, multiplied by 0.1786.",
+     "template": "Taking “The quartermaster Ines Varr filled the airship Marigold's cells from the new refinery's untested skygas”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, raw, unproven gas seeping through cell valves fills the envelope spaces where riggers work, a powerful spur to headaches and retching among them. Should it not, cells charged with the old works' long-used gas give off little vapour in the rigging spaces, steeply cutting the chance of riggers falling sick from the cells."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "contradiction",
+      "status": "unresolved",
+      "summary": "n6's starting text says rigger sickness does not depend on which gas was loaded, but the n0→n6 link says the gas makes a powerful difference."
+     },
+     {
+      "id": "I16",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The stack draught described in n7 would plausibly also clear vapour from the ship's own cells, which touches a second link that the gate does not control."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n6",
+   "kind": "causal",
+   "description": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, riggers working aloft beside the refinery's feed line breathe whatever vapour escapes its joints and couplings, moderately adding to the chance they fall ill. Should it not, a berth away from the refinery's line keeps the riggers clear of its leaking joints, which moderately reduces the chance of sickness among them.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise, multiplied by 3.1794; should it turn out false, they would fall, multiplied by 0.3145.",
+     "template": "Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, riggers working aloft beside the refinery's feed line breathe whatever vapour escapes its joints and couplings, moderately adding to the chance they fall ill. Should it not, a berth away from the refinery's line keeps the riggers clear of its leaking joints, which moderately reduces the chance of sickness among them."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n6",
+   "kind": "causal",
+   "description": "While “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” holds, the link is weakened. Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” holds, should “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” hold, the stack's steady draught draws most vapour from the feed line's leaking joints away from the riggers aloft, so the berth slightly raises the chance they fall sick. Should it not, a berth away from the feed line spares the riggers little, since the draught would already pull the line's leaked vapour toward the stack, so sickness becomes slightly less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” holds, the link is weakened. Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise, multiplied by 1.1807; should it turn out false, they would fall, multiplied by 0.847.",
+     "template": "While “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” holds, the link is weakened. Taking “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line”: should it turn out true, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” holds, should “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” hold, the stack's steady draught draws most vapour from the feed line's leaking joints away from the riggers aloft, so the berth slightly raises the chance they fall sick. Should it not, a berth away from the feed line spares the riggers little, since the draught would already pull the line's leaked vapour toward the stack, so sickness becomes slightly less likely."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor. Should the cause hold, a north mast whose winch gear has broken cannot haul ore freighters down to unload, which steeply cuts the dust they would shed over the berths. Should it not, a working north mast winch leaves that mast able to haul down any ore freighter that calls to unload, a powerful push toward its dust drifting across the field's berths.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths” would fall, multiplied by 0.1951; should it turn out false, they would rise, multiplied by 5.1269.",
+     "template": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths” would fall by a powerful factor; should it turn out false, they would rise by a powerful factor.",
+     "fuzzy": "Should the cause hold, a north mast whose winch gear has broken cannot haul ore freighters down to unload, which steeply cuts the dust they would shed over the berths. Should it not, a working north mast winch leaves that mast able to haul down any ore freighter that calls to unload, a powerful push toward its dust drifting across the field's berths."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "gate_alone",
+      "status": "unresolved",
+      "summary": "A spare gear in the foundry's stores also suggests the north mast was repaired quickly, which bears on berthing and ore dust, not just on the foundry's casting."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n10",
+   "kind": "causal",
+   "description": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a field whose north mast winch gear has broken needs a replacement cast quickly, moderately raising the chance a foundry sets other work aside to make it. Should it not, with the north mast winch gear whole, the field has no urgent casting to ask for, so a foundry pausing its wheel order for it becomes moderately less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” would rise, multiplied by 2.2279; should it turn out false, they would fall, multiplied by 0.4488.",
+     "template": "Taking “The main gear of the north mast's mooring winch at the Marigold's departure field broke”: should it turn out true, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a field whose north mast winch gear has broken needs a replacement cast quickly, moderately raising the chance a foundry sets other work aside to make it. Should it not, with the north mast winch gear whole, the field has no urgent casting to ask for, so a foundry pausing its wheel order for it becomes moderately less likely."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n10",
+   "kind": "causal",
+   "description": "While “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” holds, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” are unchanged whether or not “The main gear of the north mast's mooring winch at the Marigold's departure field broke” holds. While “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” holds, should “The main gear of the north mast's mooring winch at the Marigold's departure field broke” hold, the broken gear would be replaced from the spare already in the foundry's stores, so no new casting is needed and the outcome's odds stay where they are. Should it not, the field has no gear to replace, and with the spare on hand a break would not have called for casting either, so the outcome's odds stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” holds, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” are unchanged, multiplied by 1, whether or not “The main gear of the north mast's mooring winch at the Marigold's departure field broke” holds.",
+     "template": "While “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” holds, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” are unchanged whether or not “The main gear of the north mast's mooring winch at the Marigold's departure field broke” holds.",
+     "fuzzy": "While “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” holds, should “The main gear of the north mast's mooring winch at the Marigold's departure field broke” hold, the broken gear would be replaced from the spare already in the foundry's stores, so no new casting is needed and the outcome's odds stay where they are. Should it not, the field has no gear to replace, and with the spare on hand a break would not have called for casting either, so the outcome's odds stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors”: should it turn out true, the odds of “The Kessock wool mills kept their looms running on full shifts” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, her cargo of wool bales bound for the Kessock wool mills, cut loose over the Brack moors, never reaches the looms it was ordered to feed, considerably cutting the odds of full shifts. Should it not, her cargo of wool bales bound for the Kessock wool mills stays aboard and arrives as ordered, giving the looms their expected fleece and considerably improving the chance of full shifts.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors”: should it turn out true, the odds of “The Kessock wool mills kept their looms running on full shifts” would fall, multiplied by 0.2734; should it turn out false, they would rise, multiplied by 3.6579.",
+     "template": "Taking “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors”: should it turn out true, the odds of “The Kessock wool mills kept their looms running on full shifts” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, her cargo of wool bales bound for the Kessock wool mills, cut loose over the Brack moors, never reaches the looms it was ordered to feed, considerably cutting the odds of full shifts. Should it not, her cargo of wool bales bound for the Kessock wool mills stays aboard and arrives as ordered, giving the looms their expected fleece and considerably improving the chance of full shifts."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "Losing one airship's wool cargo is given a strong effect on whether the entire Kessock mills ran full shifts, yet nothing says the mills depended on that cargo."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n12",
+   "kind": "causal",
+   "description": "While “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” holds, the odds of “The Kessock wool mills kept their looms running on full shifts” are unchanged whether or not “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” holds. While “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” holds, should “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” hold, her cargo of wool bales bound for the Kessock wool mills is replaced by rail under the contract, so the outcome's odds stay where they are. Should it not, the bales arrive aboard as planned, giving the mills no more fleece than a rail replacement would, so the outcome's odds stay where they are.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” holds, the odds of “The Kessock wool mills kept their looms running on full shifts” are unchanged, multiplied by 1, whether or not “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” holds.",
+     "template": "While “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” holds, the odds of “The Kessock wool mills kept their looms running on full shifts” are unchanged whether or not “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” holds.",
+     "fuzzy": "While “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” holds, should “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” hold, her cargo of wool bales bound for the Kessock wool mills is replaced by rail under the contract, so the outcome's odds stay where they are. Should it not, the bales arrive aboard as planned, giving the mills no more fleece than a rail replacement would, so the outcome's odds stay where they are."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n16",
+   "kind": "causal",
+   "description": "Taking “The Halden colliery company cut the piece rates it paid its coal miners”: should it turn out true, the odds of “The old works paid above its usual price for the retort coal it bought from the Halden collieries” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, miners paid less per ton tend to slow their work or leave the pits, and the shrinking coal output lets the collieries charge the old works noticeably more. Should it not, with piece rates left alone, the miners keep their usual pace and output holds, so the collieries have little room to push retort coal far above its usual price.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Halden colliery company cut the piece rates it paid its coal miners”: should it turn out true, the odds of “The old works paid above its usual price for the retort coal it bought from the Halden collieries” would rise, multiplied by 2.9519; should it turn out false, they would fall, multiplied by 0.3388.",
+     "template": "Taking “The Halden colliery company cut the piece rates it paid its coal miners”: should it turn out true, the odds of “The old works paid above its usual price for the retort coal it bought from the Halden collieries” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, miners paid less per ton tend to slow their work or leave the pits, and the shrinking coal output lets the collieries charge the old works noticeably more. Should it not, with piece rates left alone, the miners keep their usual pace and output holds, so the collieries have little room to push retort coal far above its usual price."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “The old works paid above its usual price for the retort coal it bought from the Halden collieries”: should it turn out true, the odds of “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, dearer retort coal raises what the old works spends on each batch of skygas, and passing that cost on moderately widens its price gap over the refinery. Should it not, with retort coal at its usual cost, the old works has less pressure to mark up its gas, which moderately weakens the chance of a doubled price per cell.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The old works paid above its usual price for the retort coal it bought from the Halden collieries”: should it turn out true, the odds of “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell” would rise, multiplied by 2.2754; should it turn out false, they would fall, multiplied by 0.4395.",
+     "template": "Taking “The old works paid above its usual price for the retort coal it bought from the Halden collieries”: should it turn out true, the odds of “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, dearer retort coal raises what the old works spends on each batch of skygas, and passing that cost on moderately widens its price gap over the refinery. Should it not, with retort coal at its usual cost, the old works has less pressure to mark up its gas, which moderately weakens the chance of a doubled price per cell."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “The bank that lent to the Halden colliery company called in the company's outstanding loans”: should it turn out true, the odds of “The Halden colliery company cut the piece rates it paid its coal miners” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, a colliery that suddenly has to repay its bank looks for cash wherever it can, and cutting what it pays per ton of coal becomes a moderately likelier step. Should it not, with its loans left standing, the company has no sudden repayment to meet, so cutting miners' pay to raise cash becomes moderately less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The bank that lent to the Halden colliery company called in the company's outstanding loans”: should it turn out true, the odds of “The Halden colliery company cut the piece rates it paid its coal miners” would rise, multiplied by 2.868; should it turn out false, they would fall, multiplied by 0.3487.",
+     "template": "Taking “The bank that lent to the Halden colliery company called in the company's outstanding loans”: should it turn out true, the odds of “The Halden colliery company cut the piece rates it paid its coal miners” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, a colliery that suddenly has to repay its bank looks for cash wherever it can, and cutting what it pays per ton of coal becomes a moderately likelier step. Should it not, with its loans left standing, the company has no sudden repayment to meet, so cutting miners' pay to raise cash becomes moderately less likely."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Marigold's gas cells split along their seams over the Brack moors” rise by a substantial factor. Given this, strips edged with emptied stitch holes are what parted seams leave behind, though other damage could shed some such pieces, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Marigold's gas cells split along their seams over the Brack moors” rise, multiplied by 4.0398.",
+     "template": "Given the report on file, the odds of “The Marigold's gas cells split along their seams over the Brack moors” rise by a substantial factor.",
+     "fuzzy": "Given this, strips edged with emptied stitch holes are what parted seams leave behind, though other damage could shed some such pieces, so the claim's odds rise substantially."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gamekeeper's fabric strips are never shown to have come from the Marigold."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells” rise by a substantial factor. Given this, an order sending heavy sacks into the forward cell bay makes it considerably more likely they ended up pressed against the netting there, though the porters could have stowed them elsewhere.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells” rise, multiplied by 3.8684.",
+     "template": "Given the report on file, the odds of “Porters from the field's passenger station wedged heavy mail sacks against the netting that held the Marigold's forward gas cells” rise by a substantial factor.",
+     "fuzzy": "Given this, an order sending heavy sacks into the forward cell bay makes it considerably more likely they ended up pressed against the netting there, though the porters could have stowed them elsewhere."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” rise by a powerful factor. Given this, a dues collector bills each ship for the berth he finds her tied to, and such errors are rare, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” rise, multiplied by 7.2581.",
+     "template": "Given the report on file, the odds of “The Marigold was berthed at the south mast, by the passenger station and beside the new refinery's skygas feed line” rise by a powerful factor.",
+     "fuzzy": "Given this, a dues collector bills each ship for the berth he finds her tied to, and such errors are rare, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The main gear of the north mast's mooring winch at the Marigold's departure field broke” fall by a moderate factor. Given this, a winch still hauling ships down in turn points away from a broken main gear, though a stoppage could have gone unwritten, so the claim's odds fall moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The main gear of the north mast's mooring winch at the Marigold's departure field broke” fall, multiplied by 0.3376.",
+     "template": "Given the report on file, the odds of “The main gear of the north mast's mooring winch at the Marigold's departure field broke” fall by a moderate factor.",
+     "fuzzy": "Given this, a winch still hauling ships down in turn points away from a broken main gear, though a stoppage could have gone unwritten, so the claim's odds fall moderately."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” rise by a moderate factor. Given this, strewn bales away from the ship fit her cargo of wool bales bound for the Kessock wool mills cut loose, though they may have fallen out; odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” rise, multiplied by 2.2664.",
+     "template": "Given the report on file, the odds of “The Marigold's crew cut loose her cargo of wool bales bound for the Kessock wool mills over the Brack moors” rise by a moderate factor.",
+     "fuzzy": "Given this, strewn bales away from the ship fit her cargo of wool bales bound for the Kessock wool mills cut loose, though they may have fallen out; odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Several trade words (hewers, tub, sheepwalk, retort coal) are left unexplained for a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” rise by a substantial factor. Given this, the day book is a dependable third-party record, though a shared bad meal or a night's drinking could send riggers for the same remedies, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” rise, multiplied by 4.9141.",
+     "template": "Given the report on file, the odds of “The Marigold's riggers fell sick with headaches and retching before she cast off” rise by a substantial factor.",
+     "fuzzy": "Given this, the day book is a dependable third-party record, though a shared bad meal or a night's drinking could send riggers for the same remedies, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” rise by a overwhelming factor. Given this, smoke released at the berth traces the moving air directly, and a pull that holds against every wind points to the stack's draught, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” rise, multiplied by 18.6967.",
+     "template": "Given the report on file, the odds of “The furnace draught of the new refinery's outlet stack pulled air steadily away from the south mast's berth toward the stack” rise by a overwhelming factor.",
+     "fuzzy": "Given this, smoke released at the berth traces the moving air directly, and a pull that holds against every wind points to the stack's draught, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths” fall by a substantial factor. Given this, trays standing at the berths would likely catch ore dust drifting over them, so a clean return lowers the claim's odds substantially, though a light drift could pass them by.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths” fall, multiplied by 0.2436.",
+     "template": "Given the report on file, the odds of “Ore dust from freighters unloading at the Marigold's departure field's north mast drifted over the field's berths” fall by a substantial factor.",
+     "fuzzy": "Given this, trays standing at the berths would likely catch ore dust drifting over them, so a clean return lowers the claim's odds substantially, though a light drift could pass them by."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage” rise by a faint factor. Given this, an inspector sent to that field could as well have gone to inspect masts or works on the ground, so the advance raises the claim's odds faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage” rise, multiplied by 1.3368.",
+     "template": "Given the report on file, the odds of “A safety inspector of the Aeronautical Board booked passage on the Marigold's voyage” rise by a faint factor.",
+     "fuzzy": "Given this, an inspector sent to that field could as well have gone to inspect masts or works on the ground, so the advance raises the claim's odds faintly."
+    }
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” rise by a dramatic factor. Given this, a buyer's own book quoting the foundry's stated reason for the delay is very strong support, and the claim's odds rise dramatically, since few other reasons would produce that note.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” rise, multiplied by 12.8534.",
+     "template": "Given the report on file, the odds of “The Brannock foundry held back an order of railway wheel castings to cast a mooring-winch gear for the Marigold's departure field” rise by a dramatic factor.",
+     "fuzzy": "Given this, a buyer's own book quoting the foundry's stated reason for the delay is very strong support, and the claim's odds rise dramatically, since few other reasons would produce that note."
+    }
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” fall by a faint factor. Given this, the schedule lowers the claim's odds only faintly, because a spare main gear for the north mast's winch could easily sit unnamed in the sundry castings line.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” fall, multiplied by 0.7774.",
+     "template": "Given the report on file, the odds of “The Brannock foundry kept a spare main gear for the north mast's mooring winch at the Marigold's departure field in its stores” fall by a faint factor.",
+     "fuzzy": "Given this, the schedule lowers the claim's odds only faintly, because a spare main gear for the north mast's winch could easily sit unnamed in the sundry castings line."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Kessock wool mills kept their looms running on full shifts” rise by a moderate factor. Given this, dues paid at the full-week rate point to full shifts at the looms, though some hands might keep up payments from savings, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Kessock wool mills kept their looms running on full shifts” rise, multiplied by 2.4861.",
+     "template": "Given the report on file, the odds of “The Kessock wool mills kept their looms running on full shifts” rise by a moderate factor.",
+     "fuzzy": "Given this, dues paid at the full-week rate point to full shifts at the looms, though some hands might keep up payments from savings, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” fall by a overwhelming factor. Given this, a notary's sealed copy of the agreement itself, settling losses in money and saying nothing about sending goods by rail, makes the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” fall, multiplied by 0.0431.",
+     "template": "Given the report on file, the odds of “The Kessock wool mills' contract required the Marigold's owners to send replacement bales by rail for any wool bales lost in carriage” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a notary's sealed copy of the agreement itself, settling losses in money and saying nothing about sending goods by rail, makes the claim's odds fall overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The gear train of the north mast's mooring winch at the Marigold's departure field was cast in grey iron” rise by a overwhelming factor. Given this, flake graphite and a dull grey cut face are the marks founders use to tell grey iron, and an assay office seldom misreads them, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The gear train of the north mast's mooring winch at the Marigold's departure field was cast in grey iron” rise, multiplied by 16.7803.",
+     "template": "Given the report on file, the odds of “The gear train of the north mast's mooring winch at the Marigold's departure field was cast in grey iron” rise by a overwhelming factor.",
+     "fuzzy": "Given this, flake graphite and a dull grey cut face are the marks founders use to tell grey iron, and an assay office seldom misreads them, so the claim's odds rise overwhelmingly."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The harbourmaster at the Marigold's departure field berthed ships of the Marigold's length at the south mast” rise by a dramatic factor. Given this, slips from the harbourmaster's own office sending a ship of this length to the south mast every time, while shorter ships go elsewhere, raise the claim's odds dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The harbourmaster at the Marigold's departure field berthed ships of the Marigold's length at the south mast” rise, multiplied by 14.9941.",
+     "template": "Given the report on file, the odds of “The harbourmaster at the Marigold's departure field berthed ships of the Marigold's length at the south mast” rise by a dramatic factor.",
+     "fuzzy": "Given this, slips from the harbourmaster's own office sending a ship of this length to the south mast every time, while shorter ships go elsewhere, raise the claim's odds dramatically."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The old works paid above its usual price for the retort coal it bought from the Halden collieries” rise by a dramatic factor. Given this, a commission worked out at a fixed rate on the sale price goes up per ton when the price paid goes up, so the claim's odds rise dramatically, with a clerk's error the main other explanation.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The old works paid above its usual price for the retort coal it bought from the Halden collieries” rise, multiplied by 10.8444.",
+     "template": "Given the report on file, the odds of “The old works paid above its usual price for the retort coal it bought from the Halden collieries” rise by a dramatic factor.",
+     "fuzzy": "Given this, a commission worked out at a fixed rate on the sale price goes up per ton when the price paid goes up, so the claim's odds rise dramatically, with a clerk's error the main other explanation."
+    }
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell” rise by a moderate factor. Given this, a charge flagged over an allowance drawn from the new refinery's tariff points to old works gas costing more per cell, though not to how much more, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell” rise, multiplied by 2.8219.",
+     "template": "Given the report on file, the odds of “At the Marigold's departure field, the old works' skygas sold for twice the new refinery's price per cell” rise by a moderate factor.",
+     "fuzzy": "Given this, a charge flagged over an allowance drawn from the new refinery's tariff points to old works gas costing more per cell, though not to how much more, so the claim's odds rise moderately."
+    }
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Halden colliery company cut the piece rates it paid its coal miners” rise by a overwhelming factor. Given this, the notes are issued by the company and copied straight from its pay office, with little else to explain a lower printed tub rate, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Halden colliery company cut the piece rates it paid its coal miners” rise, multiplied by 16.9242.",
+     "template": "Given the report on file, the odds of “The Halden colliery company cut the piece rates it paid its coal miners” rise by a overwhelming factor.",
+     "fuzzy": "Given this, the notes are issued by the company and copied straight from its pay office, with little else to explain a lower printed tub rate, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I7",
+      "kind": "report_restates_claim",
+      "status": "unresolved",
+      "summary": "A piece rate for hewers is the sum paid per tub, so a lower sum per tub is the claim's own quantity, not a separate trace of it."
+     },
+     {
+      "id": "I12",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Several trade words (hewers, tub, sheepwalk, retort coal) are left unexplained for a lay reader."
+     },
+     {
+      "id": "I17",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report's explanation adds a detail about the pay office that the record itself never mentions."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The bank that lent to the Halden colliery company called in the company's outstanding loans” rise by a powerful factor. Given this, a bank suing for principal before it falls due is what usually follows a call on loans, and a court register is carefully kept, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The bank that lent to the Halden colliery company called in the company's outstanding loans” rise, multiplied by 6.7989.",
+     "template": "Given the report on file, the odds of “The bank that lent to the Halden colliery company called in the company's outstanding loans” rise by a powerful factor.",
+     "fuzzy": "Given this, a bank suing for principal before it falls due is what usually follows a call on loans, and a court register is carefully kept, so the claim's odds rise powerfully."
+    }
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n9",
+     "n17"
+    ],
+    "baseline": 0.07217695412495491,
+    "weights": {
+     "n3": 4.011695846939934,
+     "n9": -3.8492335555316317,
+     "n17": 2.1248664799788797
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n2",
+     "n8"
+    ],
+    "baseline": 0.37032949192457487,
+    "weights": {
+     "n0": 3.1238949266199,
+     "n2": 2.3078343831653543,
+     "n8": 4.526074445993592
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.48673816774397305,
+    "weights": {
+     "n3": 3.717936605216868
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n9",
+     "n15"
+    ],
+    "baseline": 0.42473774617296006,
+    "weights": {
+     "n4": 2.4320003629261544,
+     "n9": 3.0012180033627183,
+     "n15": 2.6039872222762366
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n14"
+    ],
+    "baseline": 0.42642950046126554,
+    "weights": {
+     "n14": 2.045261473826521
+    }
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1"
+    ],
+    "baseline": 0.4947933381711673,
+    "weights": {
+     "n1": 4.277836184193215
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n3",
+     "n7"
+    ],
+    "baseline": 0.2491517392598862,
+    "weights": {
+     "n0": 4.970628433283684,
+     "n3": 3.3375066052337847,
+     "n7": 0.0
+    },
+    "gates": [
+     {
+      "source": "n7",
+      "modulates": "n3",
+      "weight_when_gated": 0.47926114491738026
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7574250593810291,
+     0.24257494061897092
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4"
+    ],
+    "baseline": 0.2461706017897269,
+    "weights": {
+     "n4": -4.716155403326189
+    }
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5690868235890589,
+     0.43091317641094107
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n11"
+    ],
+    "baseline": 0.48568429377075767,
+    "weights": {
+     "n4": 2.3114189880647764,
+     "n11": 0.0
+    },
+    "gates": [
+     {
+      "source": "n11",
+      "modulates": "n4",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.5782235929362347,
+     0.4217764070637653
+    ]
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n13"
+    ],
+    "baseline": 0.4975082912811687,
+    "weights": {
+     "n5": -3.7420251253586883,
+     "n13": 0.0
+    },
+    "gates": [
+     {
+      "source": "n13",
+      "modulates": "n5",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.883334917712966,
+     0.11666508228703401
+    ]
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8367563078250713,
+     0.16324369217492876
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6309378122884076,
+     0.3690621877115924
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n18"
+    ],
+    "baseline": 0.409226643377888,
+    "weights": {
+     "n18": 3.123265927084876
+    }
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.349386860735481,
+    "weights": {
+     "n16": 2.372185625430203
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n19"
+    ],
+    "baseline": 0.23747908844559568,
+    "weights": {
+     "n19": 3.0401047215969017
+    }
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.6493075063596332,
+     0.3506924936403668
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.754940461543046,
+      0.24505953845695405
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9363367248410711,
+      0.06366327515892886
+     ],
+     [
+      0.7537252904643753,
+      0.2462747095356247
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.8946993760026606,
+      0.10530062399733946
+     ],
+     [
+      0.23571239806817323,
+      0.7642876019318268
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.7740403256640397,
+      0.22595967433596031
+     ],
+     [
+      0.9237086664702663,
+      0.07629133352973375
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.7852827002544576,
+      0.21471729974554243
+     ],
+     [
+      0.5133654994677985,
+      0.4866345005322015
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.8417593111238517,
+      0.1582406888761483
+     ],
+     [
+      0.22238421622977134,
+      0.7776157837702287
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.9470494847752524,
+      0.05295051522474763
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.8461614642372813,
+      0.15383853576271866
+     ],
+     [
+      0.9625304084421548,
+      0.03746959155784522
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.883437704602864,
+      0.11656229539713604
+     ],
+     [
+      0.8441790386803503,
+      0.1558209613196498
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.96757232283537,
+      0.03242767716462998
+     ],
+     [
+      0.583193756619452,
+      0.41680624338054795
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.7229555935440518,
+      0.2770444064559482
+     ],
+     [
+      0.7846158445896242,
+      0.21538415541037578
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.8563232021325677,
+      0.1436767978674323
+     ],
+     [
+      0.6428027432280302,
+      0.3571972567719698
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.8862005484020621,
+      0.1137994515979379
+     ],
+     [
+      0.9950978387668958,
+      0.004902161233104121
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.941002248981482,
+      0.05899775101851805
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.9339739122070231,
+      0.06602608779297696
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.9087088018693652,
+      0.09129119813063484
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.8257460612151144,
+      0.17425393878488554
+     ],
+     [
+      0.5082653340728547,
+      0.49173466592714526
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9415039339323075,
+      0.058496066067692504
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.9138341963488696,
+      0.08616580365113041
+     ],
+     [
+      0.4141699272344249,
+      0.5858300727655751
+     ]
+    ]
+   }
+  }
+ ]
+}

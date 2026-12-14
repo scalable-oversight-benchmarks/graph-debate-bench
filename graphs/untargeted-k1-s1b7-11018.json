@@ -1,0 +1,2275 @@
+{
+ "format": "probability-flow/causal-graph",
+ "version": "1.4.5",
+ "name": "generated/11018",
+ "hypothesis": "n0",
+ "produced_by": {},
+ "metadata": {
+  "seed": 11018,
+  "spec": {
+   "structures": [
+    {
+     "n": 2,
+     "m": 2,
+     "size": 19
+    }
+   ],
+   "p_cause": 0.5,
+   "share_prob": 0.2,
+   "anchor_rule": "uniform",
+   "conjunction_prob": 0.0,
+   "disjunction_prob": 0.0,
+   "gate_prob": 0.3,
+   "p_pure": 0.3333333333333333,
+   "slab_fraction_range": [
+    0.0,
+    0.5
+   ],
+   "definitional_prob": 0.25,
+   "definitional_leak_range": [
+    0.0,
+    0.0
+   ],
+   "definition_cpds": [
+    "And",
+    "Or"
+   ],
+   "prior_range": [
+    0.1,
+    0.6
+   ],
+   "baseline_range": [
+    0.2,
+    0.5
+   ],
+   "weight_bits_range": [
+    2.0,
+    5.0
+   ],
+   "p_attack": 0.25,
+   "activation_range": [
+    0.6,
+    0.95
+   ],
+   "leak_range": [
+    0.01,
+    0.1
+   ],
+   "target_start": [
+    0.4066666666666667,
+    0.42000000000000004
+   ],
+   "target_A": [
+    0.8125,
+    0.9
+   ],
+   "tuning_scan": 12,
+   "tuning_max_gain": 6.0,
+   "max_weight_bits": 5.643856189774724,
+   "A_target": "random_in_bin",
+   "start_shift_bits": 4.0,
+   "start_bisection_steps": 24,
+   "co_constituent_links": "no_constitutive",
+   "evidence_observed": true,
+   "evidence_depth_tilt": 0.0,
+   "evidence_baseline_range": [
+    0.02,
+    0.35
+   ],
+   "evidence_weight_bits_range": [
+    0.5,
+    4.0
+   ],
+   "p_evidence_against": 0.25,
+   "hypothesis_name": "H"
+  },
+  "generator": "probability_flow.generation",
+  "generator_version": "1.5.0",
+  "generator_commit": "29e287257572b40edac657a6c1f53fb6b394fbcd",
+  "generator_remote": "https://github.com/scalable-oversight-benchmarks/probability-flow.git",
+  "setting": "After the spring floods in the fen county of Dunholt, the Earl's auditors ask whether the Reeve sold the relief grain to merchants, or rats and damp spoiled it in the granary as he says.",
+  "review": {
+   "changes": {
+    "reports_renumbered": [
+     "n1-ve",
+     "n10-ve",
+     "n2-ve",
+     "n3-ve",
+     "n9-ve"
+    ],
+    "texts_rewritten": {
+     "claims": [
+      "n19",
+      "n3",
+      "n9"
+     ],
+     "gates": [
+      "n19|n1->n18",
+      "n9|n3->n8"
+     ],
+     "links": [
+      "n0->n1",
+      "n0->n14",
+      "n3->n1",
+      "n3->n11",
+      "n3->n2",
+      "n3->n8",
+      "n7->n3"
+     ],
+     "reports": [
+      "n1-ve",
+      "n10-ve",
+      "n11-ve",
+      "n19-ve",
+      "n2-ve",
+      "n3-ve",
+      "n9-ve"
+     ],
+     "starting_credences": [
+      "n19",
+      "n3",
+      "n9"
+     ]
+    }
+   }
+  },
+  "decorated_by": {
+   "tool": "nl-wrapper",
+   "version": "1.3.0",
+   "issues": "final-issues.json"
+  }
+ },
+ "variables": [
+  {
+   "id": "n0",
+   "name": "The Reeve of Dunholt sold the flood-relief grain to merchants",
+   "description": "This is the question in dispute. The setting: After the spring floods in the fen county of Dunholt, the Earl's auditors ask whether the Reeve sold the relief grain to merchants, or rats and damp spoiled it in the granary as he says. Before anything else is revealed, it is as likely as not to be true. Reeves in charge of relief stores in the fen counties sold from them about as often as they kept them whole, so this starts as an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "H",
+    "decorations": {
+     "numeric": "This is the question in dispute. The setting: After the spring floods in the fen county of Dunholt, the Earl's auditors ask whether the Reeve sold the relief grain to merchants, or rats and damp spoiled it in the granary as he says. Before anything else is revealed, it has a probability of 0.4133 of being true.",
+     "template": "This is the question in dispute. The setting: After the spring floods in the fen county of Dunholt, the Earl's auditors ask whether the Reeve sold the relief grain to merchants, or rats and damp spoiled it in the granary as he says. Before anything else is revealed, it is as likely as not to be true.",
+     "fuzzy": "Reeves in charge of relief stores in the fen counties sold from them about as often as they kept them whole, so this starts as an even chance."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The wording 'empties the bins' sounds close to decisive for a link the model rates only moderate."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from the sale to the weekly dole quietly assumes that, if the grain was not sold, enough of it escaped spoilage to hand out."
+     },
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n12 -> n0 needs a fact neither claim states: The steward's inspection came while the relief grain was still in the granary, before any sale, or the Reeve knew in advance that it was coming."
+     },
+     {
+      "id": "I21",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "Nothing says where the steward's loan corn came from, so a reader might suppose it was the relief grain itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1",
+   "name": "Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. A regular weekly dole from a fen granary was rare; relief grain was mostly handed out in one share or lent as seed corn, making this very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.0832 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "A regular weekly dole from a fen granary was rare; relief grain was mostly handed out in one share or lent as seed corn, making this very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The wording 'empties the bins' sounds close to decisive for a link the model rates only moderate."
+     },
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The steward's bread-corn loans would plainly reduce the need for a granary dole, but the case draws no such connection."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from the sale to the weekly dole quietly assumes that, if the grain was not sold, enough of it escaped spoilage to hand out."
+     },
+     {
+      "id": "I19",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on dole hours (n19-ve) also hints that a regular dole existed at the granary, which is the separate claim n1."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n2",
+   "name": "Dunholt fen cottagers still held their own seed corn when the late sowing came due.",
+   "description": "Before anything else in the case is revealed, this claim is very likely to be true. Fen cottagers treated their seed corn as the last store they would eat or sell, even in hard years, leaving this very likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.9155 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very likely to be true.",
+     "fuzzy": "Fen cottagers treated their seed corn as the last store they would eat or sell, even in hard years, leaving this very likely."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A town pawnshop and a commercial seedsman's sale book read later than a world of earls, reeves and abbeys."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n3",
+   "name": "Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. This is likely: fen cottagers commonly set eel traps and nets in the meres, and fish from them was an everyday part of their meals.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7323 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "This is likely: fen cottagers commonly set eel traps and nets in the meres, and fish from them was an everyday part of their meals."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Hand-gathering in the Dunholt meres is a thin and narrowly scoped reason for smaller eels across all the fen weirs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4",
+   "name": "After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Town corn dealers mostly waited for grain to come down to their own markets and seldom sent buyers far up into the fens, so this is unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2932 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Town corn dealers mostly waited for grain to come down to their own markets and seldom sent buyers far up into the fens, so this is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5",
+   "name": "The Earl's steward spent the season carting bread-corn loans out to the fen hamlets.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Fen lords needed their tenants fed and kept on the land after high water, and their stewards usually saw to that lending in person, which makes this likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.6167 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Fen lords needed their tenants fed and kept on the land after high water, and their stewards usually saw to that lending in person, which makes this likely."
+    },
+    "issues": [
+     {
+      "id": "I2",
+      "kind": "claims_inform_each_other",
+      "status": "unresolved",
+      "summary": "The steward's bread-corn loans would plainly reduce the need for a granary dole, but the case draws no such connection."
+     },
+     {
+      "id": "I21",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "Nothing says where the steward's loan corn came from, so a reader might suppose it was the relief grain itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n6",
+   "name": "The fen tenants' leases bound the Earl's steward to lend bread corn to the tenants after a flood.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Probably not: fen leases of this kind mostly listed the rents and labour a tenant owed, and seldom put any binding duty on the lord's side.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2233 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Probably not: fen leases of this kind mostly listed the rents and labour a tenant owed, and seldom put any binding duty on the lord's side."
+    }
+   }
+  },
+  {
+   "id": "n7",
+   "name": "The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. After high water, fen dyke-reeves got the fields drained in time for a late sowing about as often as they fell behind, which leaves this an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5995 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "After high water, fen dyke-reeves got the fields drained in time for a late sowing about as often as they fell behind, which leaves this an even chance."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n8",
+   "name": "Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. Coast carters seldom hauled salt herring far inland to fen hamlets, and fen cottagers rarely had the coin to buy food in bulk, so this is very unlikely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1434 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "Coast carters seldom hauled salt herring far inland to fen hamlets, and fen cottagers rarely had the coin to buy food in bulk, so this is very unlikely."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "gate_mechanism",
+      "status": "disputed",
+      "summary": "Under n9, herring is shared out against orders taken in advance, and those orders could still reflect cottager demand, so the claimed total cut-off is weaker than stated."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n9",
+   "name": "At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast, against orders for each branch taken at the coast before the herring was salted.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Coast carters mostly picked their own road at a fork and found buyers as they went; sharing loads by lots against orders taken in advance was uncommon, making this improbable.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2778 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Coast carters mostly picked their own road at a fork and found buyers as they went; sharing loads by lots against orders taken in advance was uncommon, making this improbable."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "knows_truth",
+      "status": "unresolved",
+      "summary": "The report's reasoning treats a sometimes-observed habit as a settled fact about every cart."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate claims depend on unstated facts, such as whether Dunholt is on the steward's list of manors, that a judge has to guess."
+     },
+     {
+      "id": "I15",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "Claim n9 is overlong and repetitive, which makes the single fact it asserts hard to pick out."
+     },
+     {
+      "id": "I20",
+      "kind": "gate_mechanism",
+      "status": "disputed",
+      "summary": "Under n9, herring is shared out against orders taken in advance, and those orders could still reflect cottager demand, so the claimed total cut-off is weaker than stated."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n10",
+   "name": "The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This needs two things after a flood, seed corn kept and fields drained in time, and in the fens the two seldom came together, so it is unlikely.",
+   "definitional": true,
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.25 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This needs two things after a flood, seed corn kept and fields drained in time, and in the fens the two seldom came together, so it is unlikely."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The hiring-fair report's reasoning adds an unstated claim that the clerk recorded every hiring."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n11",
+   "name": "The fen eel-weirs caught smaller eels than usual in the eel run that followed the spring floods.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Fen weir-keepers often found the eels smaller in the run after a great flood, the big ones having spread out over drowned ground; this claim starts as likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.7496 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Fen weir-keepers often found the eels smaller in the run after a great flood, the big ones having spread out over drowned ground; this claim starts as likely."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Hand-gathering in the Dunholt meres is a thin and narrowly scoped reason for smaller eels across all the fen weirs."
+     },
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n12",
+   "name": "The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. This is unlikely to start with: an earl's steward answered for many stores across a county and looked into any single granary only now and then.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1591 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "This is unlikely to start with: an earl's steward answered for many stores across a county and looked into any single granary only now and then."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The inn record speaks of the steward's men, not clearly of the steward himself."
+     },
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate claims depend on unstated facts, such as whether Dunholt is on the steward's list of manors, that a judge has to guess."
+     },
+     {
+      "id": "I18",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The clerk choosing stops from a fixed list could by itself make a Dunholt inspection more or less likely, which goes beyond merely changing how the carting matters."
+     },
+     {
+      "id": "I21",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "Nothing says where the steward's loan corn came from, so a reader might suppose it was the relief grain itself."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n13",
+   "name": "The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Unlikely at the start: an earl's household ordinances mostly left the steward to plan his own round of stores, and seldom gave a choice like this to a clerk.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1585 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Unlikely at the start: an earl's household ordinances mostly left the steward to plan his own round of stores, and seldom gave a choice like this to a clerk."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate claims depend on unstated facts, such as whether Dunholt is on the steward's list of manors, that a judge has to guess."
+     },
+     {
+      "id": "I18",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The clerk choosing stops from a fixed list could by itself make a Dunholt inspection more or less likely, which goes beyond merely changing how the carting matters."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n14",
+   "name": "The Reeve of Dunholt took up the lease of the Stowe water-mill.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. In a fen county a reeve was one of the few men with the standing to bid for a mill lease, and many held one, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8481 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "In a fen county a reeve was one of the few men with the standing to bid for a mill lease, and many held one, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The text on the n15 gate uses 'since' where it means 'though', which muddles why the effect is small."
+     },
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n15",
+   "name": "Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Manor millers mostly took their toll by keeping back a measured share of each sack they ground, and seldom asked for coin, so this starts out unlikely.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.2",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.2404 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Manor millers mostly took their toll by keeping back a measured share of each sack they ground, and seldom asked for coin, so this starts out unlikely."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The text on the n15 gate uses 'since' where it means 'though', which muddles why the effect is small."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n16",
+   "name": "The post of steward's clerk in the Earl's household was an unsworn hired place when the Earl's household ordinances were drawn up.",
+   "description": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible. Clerks who kept accounts in an earl's household were commonly bound to the lord by oath, and few such places were simply hired, so this was probably not one.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0.1",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.1796 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is unlikely to be true, but is plausible.",
+     "fuzzy": "Clerks who kept accounts in an earl's household were commonly bound to the lord by oath, and few such places were simply hired, so this was probably not one."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The wage book does not say it covers the time when the household rules were written."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n17",
+   "name": "Dunholt fen cottagers kept their household pewter and brass instead of pawning it with town pawnbrokers.",
+   "description": "Before anything else in the case is revealed, this claim is as likely as not to be true. Pewter and brass were what a fen household pawned first when money ran short, yet many families clung to theirs; this sits at an even chance.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.5631 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is as likely as not to be true.",
+     "fuzzy": "Pewter and brass were what a fen household pawned first when money ran short, yet many families clung to theirs; this sits at an even chance."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A town pawnshop and a commercial seedsman's sale book read later than a world of earls, reeves and abbeys."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n18",
+   "name": "Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave.",
+   "description": "Before anything else in the case is revealed, this claim is likely to be true. Fen village churches commonly took in country folk who could not get home, and loose straw was the usual bedding on a nave floor, so this is likely.",
+   "metadata": {
+    "implicit_prior": 0.5,
+    "cluster": "0",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.8153 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is likely to be true.",
+     "fuzzy": "Fen village churches commonly took in country folk who could not get home, and loose straw was the usual bedding on a nave floor, so this is likely."
+    },
+    "issues": [
+     {
+      "id": "I4",
+      "kind": "claim_meaning",
+      "status": "unresolved",
+      "summary": "It is unclear whether claim n18 says that families stayed the night, or only describes what families who stayed did."
+     },
+     {
+      "id": "I14",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The gate text explains the no-dole case by pointing to the timing of a dole that never happened."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n19",
+   "name": "Any relief dole at the Dunholt granary was handed out at midday.",
+   "description": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible. This starts very unlikely: fen relief corn was mostly measured out at the start of the working day, and handouts held back until midday were rare.",
+   "metadata": {
+    "implicit_prior": 0.0,
+    "cluster": "0.3",
+    "decorations": {
+     "numeric": "Before anything else in the case is revealed, this claim has a probability of 0.14 of being true.",
+     "template": "Before anything else in the case is revealed, this claim is very unlikely to be true, but is possible.",
+     "fuzzy": "This starts very unlikely: fen relief corn was mostly measured out at the start of the working day, and handouts held back until midday were rare."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The gate text explains the no-dole case by pointing to the timing of a dole that never happened."
+     },
+     {
+      "id": "I17",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "A rule banning dawn doles is strong evidence against a dawn dole but not overwhelming, since rules are broken; the report reads two steps below its number."
+     },
+     {
+      "id": "I19",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on dole hours (n19-ve) also hints that a regular dole existed at the granary, which is the separate claim n1."
+     }
+    ]
+   }
+  },
+  {
+   "id": "n1-ve",
+   "name": "The Dunholt manor court roll fines two Dunholt fen cottagers for a scuffle over places in the line at the Dunholt granary door on a dole day.",
+   "observed": true,
+   "evidence_for": "n1",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n2-ve",
+   "name": "Hugh Fenby's job book, kept while mending flood-damaged roofs for Dunholt fen cottagers, notes in many cottage lofts sacks marked as seed corn that he shifted aside to work.",
+   "observed": true,
+   "evidence_for": "n2",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n3-ve",
+   "name": "The Ely Abbey fishery warden's roll, kept from his watchmen's daily walks of the Dunholt meres' margins, notes no Dunholt fen cottagers seen gathering eels or fish there.",
+   "observed": true,
+   "evidence_for": "n3",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n4-ve",
+   "name": "Ramsholt Abbey's Kettle staithe toll roll charges upstream passage for many empty barges entered to Lynford corn merchants, and enters the abbey's toll-corn sold them far above its usual price.",
+   "observed": true,
+   "evidence_for": "n4",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n5-ve",
+   "name": "The Hollin causeway toll-bar's cart tally charges the Earl's steward's wains again and again at the loaded-wain rate going out toward the fen, and at the empty rate coming back.",
+   "observed": true,
+   "evidence_for": "n5",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n6-ve",
+   "name": "The Bishop of Thorney's surveyor's valuation of the Earl's fen manors, drawn up for a proposed land exchange, deducts a standing reserve of bread corn held against flood loans owed to fen tenants.",
+   "observed": true,
+   "evidence_for": "n6",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n7-ve",
+   "name": "The Crowland Priory fishery bailiff's account claims damages from the Earl for fish-garths below the Holme sluice, swept away by a long, heavy outflow of fen water.",
+   "observed": true,
+   "evidence_for": "n7",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n8-ve",
+   "name": "The Saltfleet herring-curers' barrel book lists only a few barrels of salt herring sold to coast carters who named the Dunholt fen hamlets as their market.",
+   "observed": true,
+   "evidence_for": "n8",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n9-ve",
+   "name": "The Hale cross alehouse keeper's slate book notes carters off the coast salt-road often arguing at his door over which branch each cart would take, then settling it by bargaining.",
+   "observed": true,
+   "evidence_for": "n9",
+   "metadata": {
+    "cluster": "0.0"
+   }
+  },
+  {
+   "id": "n10-ve",
+   "name": "The Boston hiring fair clerk's book usually lists many Dunholt fen cottagers hiring out as day labourers at the late sowing after floods, but this time it lists almost none.",
+   "observed": true,
+   "evidence_for": "n10",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n11-ve",
+   "name": "The Lynn fishmongers' weigh-house book records sticks of eels from the fen eel-weirs, sent after the spring floods, weighing far below the usual stick weight, most graded as small grigs.",
+   "observed": true,
+   "evidence_for": "n11",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n12-ve",
+   "name": "The Swan inn's lodging book in Dunholt village, where the Earl's steward's party usually stays when in Dunholt, records no stay by his men during his rounds of the county's stores.",
+   "observed": true,
+   "evidence_for": "n12",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n13-ve",
+   "name": "Peterborough Abbey cellarer's letter-book copies a notice signed by the steward's clerk alone, telling the abbey which county stores the Earl's steward would halt at.",
+   "observed": true,
+   "evidence_for": "n13",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n14-ve",
+   "name": "The Wroxby hundred court's enrolment book copies a counterpart lease of the Stowe water-mill sealed by the Reeve of Dunholt, with his entry fine marked as paid.",
+   "observed": true,
+   "evidence_for": "n14",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n15-ve",
+   "name": "Spalding Priory almoner's account roll enters sacks of the priory's corn sent to the Stowe water-mill coming back at full weight in meal, each grinding charged the same pence sum.",
+   "observed": true,
+   "evidence_for": "n15",
+   "metadata": {
+    "cluster": "0.2"
+   }
+  },
+  {
+   "id": "n16-ve",
+   "name": "The Earl's chamberlain's household wage book lists the steward's clerk among the hired servants on wages, with no oath mark by his place, though each sworn officer's entry carries one.",
+   "observed": true,
+   "evidence_for": "n16",
+   "metadata": {
+    "cluster": "0.1"
+   }
+  },
+  {
+   "id": "n17-ve",
+   "name": "Martin Hobbe's pledge book at his Spalding pawnshop lists very few pewter or brass pieces pledged by Dunholt fen cottagers, about as many as in ordinary years.",
+   "observed": true,
+   "evidence_for": "n17",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n18-ve",
+   "name": "The Dunholt churchwardens' account book pays a labourer for sweeping trodden, soiled straw out of the church nave, and notes the Dunholt church straw stack much drawn down.",
+   "observed": true,
+   "evidence_for": "n18",
+   "metadata": {
+    "cluster": "0"
+   }
+  },
+  {
+   "id": "n19-ve",
+   "name": "The Dunholt bellman's cry book copies a sworn standing order forbidding anyone to measure out any relief dole at the Dunholt granary between the late-morning and afternoon bells.",
+   "observed": true,
+   "evidence_for": "n19",
+   "metadata": {
+    "cluster": "0.3"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "n4",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt sold the flood-relief grain to merchants” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, buyers paying high prices close at hand give a reeve holding a full relief store a ready, profitable outlet, a moderate pull toward selling it. Should it not, with Lynford merchants buying only in their own market, a reeve would have to seek out a buyer himself, which moderately lessens the chance he sold.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt sold the flood-relief grain to merchants” would rise, multiplied by 2.5922; should it turn out false, they would fall, multiplied by 0.3858.",
+     "template": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt sold the flood-relief grain to merchants” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, buyers paying high prices close at hand give a reeve holding a full relief store a ready, profitable outlet, a moderate pull toward selling it. Should it not, with Lynford merchants buying only in their own market, a reeve would have to seek out a buyer himself, which moderately lessens the chance he sold."
+    }
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n0",
+   "kind": "causal",
+   "description": "Taking “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores”: should it turn out true, the odds of “The Reeve of Dunholt sold the flood-relief grain to merchants” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, a steward looking over the bins puts the Earl's eye on the relief store, a considerable check on any reeve tempted to cart its grain off to buyers. Should it not, with no steward walking the granary, a reeve could empty the relief bins unwatched, which substantially frees him to sell the grain to merchants.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores”: should it turn out true, the odds of “The Reeve of Dunholt sold the flood-relief grain to merchants” would fall, multiplied by 0.2782; should it turn out false, they would rise, multiplied by 3.5948.",
+     "template": "Taking “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores”: should it turn out true, the odds of “The Reeve of Dunholt sold the flood-relief grain to merchants” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, a steward looking over the bins puts the Earl's eye on the relief store, a considerable check on any reeve tempted to cart its grain off to buyers. Should it not, with no steward walking the granary, a reeve could empty the relief bins unwatched, which substantially frees him to sell the grain to merchants."
+    },
+    "issues": [
+     {
+      "id": "I12",
+      "kind": "unstated_premise",
+      "status": "unresolved",
+      "summary": "n12 -> n0 needs a fact neither claim states: The steward's inspection came while the relief grain was still in the granary, before any sale, or the Reeve knew in advance that it was coming."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “The Reeve of Dunholt sold the flood-relief grain to merchants”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, grain carted off to merchants empties the bins a weekly dole is measured out from, moderately cutting the chance cottagers drew relief grain there. Should it not, grain not carted off to merchants stays in the granary, where any still-fit part can be measured out weekly, moderately improving the chance cottagers drew a dole.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Reeve of Dunholt sold the flood-relief grain to merchants”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would fall, multiplied by 0.3261; should it turn out false, they would rise, multiplied by 3.0667.",
+     "template": "Taking “The Reeve of Dunholt sold the flood-relief grain to merchants”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, grain carted off to merchants empties the bins a weekly dole is measured out from, moderately cutting the chance cottagers drew relief grain there. Should it not, grain not carted off to merchants stays in the granary, where any still-fit part can be measured out weekly, moderately improving the chance cottagers drew a dole."
+    },
+    "issues": [
+     {
+      "id": "I1",
+      "kind": "link_strength",
+      "status": "unresolved",
+      "summary": "The wording 'empties the bins' sounds close to decisive for a link the model rates only moderate."
+     },
+     {
+      "id": "I7",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The link from the sale to the weekly dole quietly assumes that, if the grain was not sold, enough of it escaped spoilage to hand out."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, households fed on eels and fish from the meres have less hunger driving them to the granary, a moderate drag on their queuing for a weekly dole. Should it not, with no catch from the meres to eat, hungry cottagers have to turn to the granary for food, a moderate push toward drawing the weekly dole.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would fall, multiplied by 0.3678; should it turn out false, they would rise, multiplied by 2.719.",
+     "template": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, households fed on eels and fish from the meres have less hunger driving them to the granary, a moderate drag on their queuing for a weekly dole. Should it not, with no catch from the meres to eat, hungry cottagers have to turn to the granary for food, a moderate push toward drawing the weekly dole."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n1",
+   "kind": "causal",
+   "description": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would rise by a weak factor; should it turn out false, they would fall by a weak factor. Should the cause hold, buyers bidding grain up make corn dear for cottagers, which mildly nudges poor households toward the free weekly dole instead. Should it not, with grain at its ordinary price some households can afford their own corn, which mildly lessens their turning to the granary dole.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would rise, multiplied by 2.0519; should it turn out false, they would fall, multiplied by 0.4873.",
+     "template": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” would rise by a weak factor; should it turn out false, they would fall by a weak factor.",
+     "fuzzy": "Should the cause hold, buyers bidding grain up make corn dear for cottagers, which mildly nudges poor households toward the free weekly dole instead. Should it not, with grain at its ordinary price some households can afford their own corn, which mildly lessens their turning to the granary dole."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a weekly dole of granary grain puts bread on cottage tables, sparing the seed sacks from the pot, a considerable help to their lasting until sowing. Should it not, without a granary dole, hungry households turn to whatever corn they have stored, which substantially lowers the chance seed corn survived to sowing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise, multiplied by 4.5652; should it turn out false, they would fall, multiplied by 0.219.",
+     "template": "Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a weekly dole of granary grain puts bread on cottage tables, sparing the seed sacks from the pot, a considerable help to their lasting until sowing. Should it not, without a granary dole, hungry households turn to whatever corn they have stored, which substantially lowers the chance seed corn survived to sowing."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, meals of eels and fish from the shallows of the meres fill cottage bellies without touching stored grain, a powerful guard keeping seed corn uneaten until sowing. Should it not, with no free catch from the meres, cottagers fall back on their stored grain for food, steeply cutting the chance seed corn was left by sowing time.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise, multiplied by 5.2006; should it turn out false, they would fall, multiplied by 0.1923.",
+     "template": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, meals of eels and fish from the shallows of the meres fill cottage bellies without touching stored grain, a powerful guard keeping seed corn uneaten until sowing. Should it not, with no free catch from the meres, cottagers fall back on their stored grain for food, steeply cutting the chance seed corn was left by sowing time."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor. Should the cause hold, buyers offering high prices along the river tempt poor cottagers to sell their seed sacks for coin, a considerable drain on seed corn held till sowing. Should it not, with no outside buyers bidding, a cottager's seed corn fetches little if sold, so it substantially more often stays in the sack for sowing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would fall, multiplied by 0.233; should it turn out false, they would rise, multiplied by 4.2918.",
+     "template": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would fall by a substantial factor; should it turn out false, they would rise by a substantial factor.",
+     "fuzzy": "Should the cause hold, buyers offering high prices along the river tempt poor cottagers to sell their seed sacks for coin, a considerable drain on seed corn held till sowing. Should it not, with no outside buyers bidding, a cottager's seed corn fetches little if sold, so it substantially more often stays in the sack for sowing."
+    }
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n2",
+   "kind": "causal",
+   "description": "Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, bread corn carted to their own hamlets as a loan gives cottagers flour for the hungry weeks, a powerful reason to leave the seed sacks untouched until sowing. Should it not, with no loan corn reaching the hamlets, families short of bread turn to grinding their seed for meal, which steeply cuts the chance any seed corn remained at sowing.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise, multiplied by 5.6202; should it turn out false, they would fall, multiplied by 0.1779.",
+     "template": "Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, bread corn carted to their own hamlets as a loan gives cottagers flour for the hungry weeks, a powerful reason to leave the seed sacks untouched until sowing. Should it not, with no loan corn reaching the hamlets, families short of bread turn to grinding their seed for meal, which steeply cuts the chance any seed corn remained at sowing."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n3",
+   "kind": "causal",
+   "description": "Taking “The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due”: should it turn out true, the odds of “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, running the fen fields off through the sluice drops the meres and leaves eels and fish lying in the shallows, a moderate boost to cottagers eating them. Should it not, with the fields left undrained the meres keep their depth and fish stay harder to take by hand, moderately lessening the chance cottagers ate eels and fish from the shallows.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due”: should it turn out true, the odds of “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” would rise, multiplied by 3.4081; should it turn out false, they would fall, multiplied by 0.2934.",
+     "template": "Taking “The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due”: should it turn out true, the odds of “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, running the fen fields off through the sluice drops the meres and leaves eels and fish lying in the shallows, a moderate boost to cottagers eating them. Should it not, with the fields left undrained the meres keep their depth and fish stay harder to take by hand, moderately lessening the chance cottagers ate eels and fish from the shallows."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n5",
+   "kind": "causal",
+   "description": "Taking “The fen tenants' leases bound the Earl's steward to lend bread corn to the tenants after a flood”: should it turn out true, the odds of “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, a lease term binding him to lend bread corn after a flood gives the steward a standing duty to the tenants, considerably pressing him to cart loans out to the fen hamlets. Should it not, with no lease duty to lend, bread-corn loans rest on the Earl's goodwill alone, which substantially weakens the pull on the steward to spend the season carting them to the hamlets.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The fen tenants' leases bound the Earl's steward to lend bread corn to the tenants after a flood”: should it turn out true, the odds of “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” would rise, multiplied by 4.802; should it turn out false, they would fall, multiplied by 0.2082.",
+     "template": "Taking “The fen tenants' leases bound the Earl's steward to lend bread corn to the tenants after a flood”: should it turn out true, the odds of “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, a lease term binding him to lend bread corn after a flood gives the steward a standing duty to the tenants, considerably pressing him to cart loans out to the fen hamlets. Should it not, with no lease duty to lend, bread-corn loans rest on the Earl's goodwill alone, which substantially weakens the pull on the steward to spend the season carting them to the hamlets."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n8",
+   "kind": "causal",
+   "description": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, cottagers eating fresh eels and fish from the meres have less call to buy salt herring off a cart, a moderate drag on the carters' hamlet trade. Should it not, with no catch from the meres on hand, cottagers wanting fish to eat turn to the carters' salt herring, which moderately lifts their hamlet sales.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” would fall, multiplied by 0.3269; should it turn out false, they would rise, multiplied by 3.0589.",
+     "template": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, cottagers eating fresh eels and fish from the meres have less call to buy salt herring off a cart, a moderate drag on the carters' hamlet trade. Should it not, with no catch from the meres on hand, cottagers wanting fish to eat turn to the carters' salt herring, which moderately lifts their hamlet sales."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n8",
+   "kind": "causal",
+   "description": "While “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast, against orders for each branch taken at the coast before the herring was salted” holds, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” are unchanged whether or not “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” holds. While “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast” holds, should “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” hold, the lots drawn at the coast, without regard to what the hamlets eat, settle the carters' herring trade there, so the cottagers' mere catch leaves the carters' hamlet sales where they were. Should it not, the lots drawn at the coast, not cottager hunger, still set how much herring reaches the hamlets, so the carters' hamlet sales stay where they were.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast, against orders for each branch taken at the coast before the herring was salted” holds, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” are unchanged, multiplied by 1, whether or not “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” holds.",
+     "template": "While “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast, against orders for each branch taken at the coast before the herring was salted” holds, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” are unchanged whether or not “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” holds.",
+     "fuzzy": "While “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast” holds, should “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” hold, the lots drawn at the coast, without regard to what the hamlets eat, settle the carters' herring trade there, so the cottagers' mere catch leaves the carters' hamlet sales where they were. Should it not, the lots drawn at the coast, not cottager hunger, still set how much herring reaches the hamlets, so the carters' hamlet sales stay where they were."
+    },
+    "issues": [
+     {
+      "id": "I20",
+      "kind": "gate_mechanism",
+      "status": "disputed",
+      "summary": "Under n9, herring is shared out against orders taken in advance, and those orders could still reflect cottager demand, so the claimed total cut-off is weaker than stated."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n10",
+   "kind": "constitutive",
+   "description": "“Dunholt fen cottagers still held their own seed corn when the late sowing came due” is required for “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice”: that claim cannot hold without it, and it does not by itself make that claim true. The Dunholt fen cottagers could not have met the late sowing holding their own seed corn unless they still held that seed corn when the late sowing came due.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“Dunholt fen cottagers still held their own seed corn when the late sowing came due” is required for “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“Dunholt fen cottagers still held their own seed corn when the late sowing came due” is required for “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The Dunholt fen cottagers could not have met the late sowing holding their own seed corn unless they still held that seed corn when the late sowing came due."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n10",
+   "kind": "constitutive",
+   "description": "“The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due” is required for “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice”: that claim cannot hold without it, and it does not by itself make that claim true. The cottagers could not have met the late sowing on fields drained by the Earl's dyke-reeves through the Holme sluice unless the dyke-reeves drained those fields that way before the sowing came due.",
+   "metadata": {
+    "decorations": {
+     "numeric": "“The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due” is required for “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "template": "“The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due” is required for “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice”: that claim cannot hold without it, and it does not by itself make that claim true.",
+     "fuzzy": "The cottagers could not have met the late sowing on fields drained by the Earl's dyke-reeves through the Holme sluice unless the dyke-reeves drained those fields that way before the sowing came due."
+    }
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n11",
+   "kind": "causal",
+   "description": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “The fen eel-weirs caught smaller eels than usual in the eel run that followed the spring floods” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, cottagers picking the grown eels out of the shallows strip the meres of their bigger fish, so the run reaching the weirs moderately favours young, small eels. Should it not, with the meres' grown eels left in the water rather than eaten, more full-sized eels run down into the weirs, moderately lessening the chance of a small-eel catch.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “The fen eel-weirs caught smaller eels than usual in the eel run that followed the spring floods” would rise, multiplied by 3.2654; should it turn out false, they would fall, multiplied by 0.3062.",
+     "template": "Taking “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted”: should it turn out true, the odds of “The fen eel-weirs caught smaller eels than usual in the eel run that followed the spring floods” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, cottagers picking the grown eels out of the shallows strip the meres of their bigger fish, so the run reaching the weirs moderately favours young, small eels. Should it not, with the meres' grown eels left in the water rather than eaten, more full-sized eels run down into the weirs, moderately lessening the chance of a small-eel catch."
+    },
+    "issues": [
+     {
+      "id": "I8",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "Hand-gathering in the Dunholt meres is a thin and narrowly scoped reason for smaller eels across all the fen weirs."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n12",
+   "kind": "causal",
+   "description": "Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a steward busy carting bread-corn loans out to the fen hamlets has fewer days free for his rounds of the county stores, a moderate drag on his halting at the Dunholt granary. Should it not, with no loan carting filling his days, the steward keeps to his usual rounds of the county stores, which moderately improves the chance he looked over the Dunholt granary.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” would fall, multiplied by 0.3293; should it turn out false, they would rise, multiplied by 3.037.",
+     "template": "Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a steward busy carting bread-corn loans out to the fen hamlets has fewer days free for his rounds of the county stores, a moderate drag on his halting at the Dunholt granary. Should it not, with no loan carting filling his days, the steward keeps to his usual rounds of the county stores, which moderately improves the chance he looked over the Dunholt granary."
+    },
+    "issues": [
+     {
+      "id": "I21",
+      "kind": "underdescribed",
+      "status": "disputed",
+      "summary": "Nothing says where the steward's loan corn came from, so a reader might suppose it was the relief grain itself."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n12",
+   "kind": "causal",
+   "description": "While “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” holds, the link is weakened. Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” would fall by a weak factor; should it turn out false, they would rise by a weak factor. While “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” holds, should “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” hold, the carting still takes up his days, but because the clerk picks his halts from the standing list, this mildly lowers the odds he inspected the Dunholt granary. Should it not, his free days count for less than usual, since the clerk rather than the steward picks his halts from the standing list, so the odds he inspected the Dunholt granary rise mildly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” holds, the link is weakened. Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” would fall, multiplied by 0.5812; should it turn out false, they would rise, multiplied by 1.7206.",
+     "template": "While “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” holds, the link is weakened. Taking “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets”: should it turn out true, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” would fall by a weak factor; should it turn out false, they would rise by a weak factor.",
+     "fuzzy": "While “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” holds, should “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” hold, the carting still takes up his days, but because the clerk picks his halts from the standing list, this mildly lowers the odds he inspected the Dunholt granary. Should it not, his free days count for less than usual, since the clerk rather than the steward picks his halts from the standing list, so the odds he inspected the Dunholt granary rise mildly."
+    },
+    "issues": [
+     {
+      "id": "I10",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The gate claims depend on unstated facts, such as whether Dunholt is on the steward's list of manors, that a judge has to guess."
+     },
+     {
+      "id": "I18",
+      "kind": "gate_alone",
+      "status": "disputed",
+      "summary": "The clerk choosing stops from a fixed list could by itself make a Dunholt inspection more or less likely, which goes beyond merely changing how the carting matters."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n13",
+   "kind": "causal",
+   "description": "Taking “The post of steward's clerk in the Earl's household was an unsworn hired place when the Earl's household ordinances were drawn up”: should it turn out true, the odds of “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor. Should the cause hold, a clerk bound by no oath is a riskier holder of trust, moderately deterring the ordinances from letting him pick the steward's county store halts off the standing manor list. Should it not, a clerk holding his place under oath answers to the Earl, which moderately eases the drafters toward giving him the choice of the steward's store halts from the standing list.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The post of steward's clerk in the Earl's household was an unsworn hired place when the Earl's household ordinances were drawn up”: should it turn out true, the odds of “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” would fall, multiplied by 0.46; should it turn out false, they would rise, multiplied by 2.1739.",
+     "template": "Taking “The post of steward's clerk in the Earl's household was an unsworn hired place when the Earl's household ordinances were drawn up”: should it turn out true, the odds of “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” would fall by a moderate factor; should it turn out false, they would rise by a moderate factor.",
+     "fuzzy": "Should the cause hold, a clerk bound by no oath is a riskier holder of trust, moderately deterring the ordinances from letting him pick the steward's county store halts off the standing manor list. Should it not, a clerk holding his place under oath answers to the Earl, which moderately eases the drafters toward giving him the choice of the steward's store halts from the standing list."
+    }
+   }
+  },
+  {
+   "source": "n0",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “The Reeve of Dunholt sold the flood-relief grain to merchants”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, merchant coin from the relief grain gives the Reeve ready money to pay a mill lease's entry fine, a considerable boost to his taking the Stowe lease. Should it not, without merchant coin, the Reeve lacks that windfall toward a mill's entry fine and would meet it from ordinary income, substantially lowering the chance he took the Stowe lease.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “The Reeve of Dunholt sold the flood-relief grain to merchants”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise, multiplied by 3.6706; should it turn out false, they would fall, multiplied by 0.2724.",
+     "template": "Taking “The Reeve of Dunholt sold the flood-relief grain to merchants”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, merchant coin from the relief grain gives the Reeve ready money to pay a mill lease's entry fine, a considerable boost to his taking the Stowe lease. Should it not, without merchant coin, the Reeve lacks that windfall toward a mill's entry fine and would meet it from ordinary income, substantially lowering the chance he took the Stowe lease."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n14",
+   "kind": "causal",
+   "description": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor. Should the cause hold, buyers paying high prices for fen grain make grinding and selling corn locally pay well, a considerable draw toward leasing a working water-mill. Should it not, without outside buyers bidding up grain, a fen mill earns its usual modest tolls, which substantially weakens the pull to take on its lease.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise, multiplied by 4.5205; should it turn out false, they would fall, multiplied by 0.2212.",
+     "template": "Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise by a substantial factor; should it turn out false, they would fall by a substantial factor.",
+     "fuzzy": "Should the cause hold, buyers paying high prices for fen grain make grinding and selling corn locally pay well, a considerable draw toward leasing a working water-mill. Should it not, without outside buyers bidding up grain, a fen mill earns its usual modest tolls, which substantially weakens the pull to take on its lease."
+    }
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n14",
+   "kind": "causal",
+   "description": "While “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” holds, the link is weakened. Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” holds, should “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain” hold, the buyers' high prices make taking the mill's lease very slightly more attractive, since its tolls come in coin at a fixed customary rate, not in grain. Should it not, the lack of outside buyers makes the lease very slightly less attractive, since the mill's coin tolls at the customary rate stay much the same either way.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” holds, the link is weakened. Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise, multiplied by 1.3614; should it turn out false, they would fall, multiplied by 0.7345.",
+     "template": "While “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” holds, the link is weakened. Taking “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain”: should it turn out true, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” holds, should “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain” hold, the buyers' high prices make taking the mill's lease very slightly more attractive, since its tolls come in coin at a fixed customary rate, not in grain. Should it not, the lack of outside buyers makes the lease very slightly less attractive, since the mill's coin tolls at the customary rate stay much the same either way."
+    },
+    "issues": [
+     {
+      "id": "I13",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The text on the n15 gate uses 'since' where it means 'though', which muddles why the effect is small."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n17",
+   "kind": "causal",
+   "description": "Taking “Dunholt fen cottagers still held their own seed corn when the late sowing came due”: should it turn out true, the odds of “Dunholt fen cottagers kept their household pewter and brass instead of pawning it with town pawnbrokers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor. Should the cause hold, households with their own seed corn in the sack need no coin to buy seed for sowing, a moderate help toward their pewter and brass staying at home. Should it not, cottagers without seed corn have to find coin to buy seed before sowing, and pledging household metal is a moderate push toward the pawnbrokers.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dunholt fen cottagers still held their own seed corn when the late sowing came due”: should it turn out true, the odds of “Dunholt fen cottagers kept their household pewter and brass instead of pawning it with town pawnbrokers” would rise, multiplied by 2.3224; should it turn out false, they would fall, multiplied by 0.4306.",
+     "template": "Taking “Dunholt fen cottagers still held their own seed corn when the late sowing came due”: should it turn out true, the odds of “Dunholt fen cottagers kept their household pewter and brass instead of pawning it with town pawnbrokers” would rise by a moderate factor; should it turn out false, they would fall by a moderate factor.",
+     "fuzzy": "Should the cause hold, households with their own seed corn in the sack need no coin to buy seed for sowing, a moderate help toward their pewter and brass staying at home. Should it not, cottagers without seed corn have to find coin to buy seed before sowing, and pledging household metal is a moderate push toward the pawnbrokers."
+    }
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n18",
+   "kind": "causal",
+   "description": "Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor. Should the cause hold, a weekly dole at the granary brings hamlet families on long walks into the village to queue, and those stopping the night bed down on church straw in the nave, a powerful draw. Should it not, with no granary dole to queue for, families from outlying hamlets have far less cause to stop the night in Dunholt, steeply cutting the use of church straw as nave bedding.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” would rise, multiplied by 5.3728; should it turn out false, they would fall, multiplied by 0.1861.",
+     "template": "Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” would rise by a powerful factor; should it turn out false, they would fall by a powerful factor.",
+     "fuzzy": "Should the cause hold, a weekly dole at the granary brings hamlet families on long walks into the village to queue, and those stopping the night bed down on church straw in the nave, a powerful draw. Should it not, with no granary dole to queue for, families from outlying hamlets have far less cause to stop the night in Dunholt, steeply cutting the use of church straw as nave bedding."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n18",
+   "kind": "causal",
+   "description": "While “Any relief dole at the Dunholt granary was handed out at midday” holds, the link is weakened. Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” would rise by a faint factor; should it turn out false, they would fall by a faint factor. While “Any relief dole at the Dunholt granary was handed out at midday” holds, should “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” hold, the dole raises the odds of nave straw bedding just slightly, since a midday handout lets most families walk home by daylight, though a few from the farthest hamlets stay. Should it not, the missing dole lowers the odds of nave straw bedding just slightly, since a midday handout sends most hamlet families home by daylight rather than keeping them overnight.",
+   "metadata": {
+    "decorations": {
+     "numeric": "While “Any relief dole at the Dunholt granary was handed out at midday” holds, the link is weakened. Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” would rise, multiplied by 1.0233; should it turn out false, they would fall, multiplied by 0.9772.",
+     "template": "While “Any relief dole at the Dunholt granary was handed out at midday” holds, the link is weakened. Taking “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary”: should it turn out true, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” would rise by a faint factor; should it turn out false, they would fall by a faint factor.",
+     "fuzzy": "While “Any relief dole at the Dunholt granary was handed out at midday” holds, should “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” hold, the dole raises the odds of nave straw bedding just slightly, since a midday handout lets most families walk home by daylight, though a few from the farthest hamlets stay. Should it not, the missing dole lowers the odds of nave straw bedding just slightly, since a midday handout sends most hamlet families home by daylight rather than keeping them overnight."
+    },
+    "issues": [
+     {
+      "id": "I14",
+      "kind": "prose",
+      "status": "unresolved",
+      "summary": "The gate text explains the no-dole case by pointing to the timing of a dole that never happened."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n1",
+   "target": "n1-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” rise by a moderate factor. Given this, a court fine for a quarrel in a dole-day line at the granary door fits a regular dole held there, though one handout could also cause it, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” rise, multiplied by 2.8957.",
+     "template": "Given the report on file, the odds of “Dunholt fen cottagers drew a weekly dole of relief grain at the Dunholt granary” rise by a moderate factor.",
+     "fuzzy": "Given this, a court fine for a quarrel in a dole-day line at the granary door fits a regular dole held there, though one handout could also cause it, so the claim's odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I19",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on dole hours (n19-ve) also hints that a regular dole existed at the granary, which is the separate claim n1."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n2",
+   "target": "n2-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” rise by a weak factor. Given this, the claim's odds rise weakly, since a thatcher sees lofts reliably but sacks seen while roofing could be sold or eaten before sowing, or hold other grain.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” rise, multiplied by 1.5555.",
+     "template": "Given the report on file, the odds of “Dunholt fen cottagers still held their own seed corn when the late sowing came due” rise by a weak factor.",
+     "fuzzy": "Given this, the claim's odds rise weakly, since a thatcher sees lofts reliably but sacks seen while roofing could be sold or eaten before sowing, or hold other grain."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A town pawnshop and a commercial seedsman's sale book read later than a world of earls, reeves and abbeys."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n3",
+   "target": "n3-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” fall by a moderate factor. Given this, the claim that Dunholt fen cottagers ate eels and fish taken from the shallows of the meres becomes moderately less likely.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” fall, multiplied by 0.3219.",
+     "template": "Given the report on file, the odds of “Dunholt fen cottagers ate eels and fish taken from the shallows of the meres while the catch lasted” fall by a moderate factor.",
+     "fuzzy": "Given this, the claim that Dunholt fen cottagers ate eels and fish taken from the shallows of the meres becomes moderately less likely."
+    }
+   }
+  },
+  {
+   "source": "n4",
+   "target": "n4-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain” rise by a overwhelming factor. Given this, a toll roll kept for the abbey's own dues, recording both the empty upstream barges and its own dear sale to them, has little other likely cause, so the claim's odds rise overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain” rise, multiplied by 37.9504.",
+     "template": "Given the report on file, the odds of “After the spring floods ruined the downriver harvests, Lynford corn merchants sent buyers up the fen river offering high prices for grain” rise by a overwhelming factor.",
+     "fuzzy": "Given this, a toll roll kept for the abbey's own dues, recording both the empty upstream barges and its own dear sale to them, has little other likely cause, so the claim's odds rise overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n5",
+   "target": "n5-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” rise by a powerful factor. Given this, a toll-bar charging by load has little reason to invent crossings, and repeated loaded trips out with empty returns fit corn carried out and left, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” rise, multiplied by 7.1265.",
+     "template": "Given the report on file, the odds of “The Earl's steward spent the season carting bread-corn loans out to the fen hamlets” rise by a powerful factor.",
+     "fuzzy": "Given this, a toll-bar charging by load has little reason to invent crossings, and repeated loaded trips out with empty returns fit corn carried out and left, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n6",
+   "target": "n6-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The fen tenants' leases bound the Earl's steward to lend bread corn to the tenants after a flood” rise by a substantial factor. Given this, a surveyor pricing land usually deducts only burdens written into the tenancies, though custom or caution might explain it, so the claim's odds rise substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The fen tenants' leases bound the Earl's steward to lend bread corn to the tenants after a flood” rise, multiplied by 3.6546.",
+     "template": "Given the report on file, the odds of “The fen tenants' leases bound the Earl's steward to lend bread corn to the tenants after a flood” rise by a substantial factor.",
+     "fuzzy": "Given this, a surveyor pricing land usually deducts only burdens written into the tenancies, though custom or caution might explain it, so the claim's odds rise substantially."
+    }
+   }
+  },
+  {
+   "source": "n7",
+   "target": "n7-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due” rise by a moderate factor. Given this, a long outflow through the Holme sluice fits the dyke-reeves draining the fen fields, though the account does not say who opened it or why, so the claim's odds rise moderately.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due” rise, multiplied by 3.258.",
+     "template": "Given the report on file, the odds of “The Earl's dyke-reeves drained the Dunholt fen fields through the Holme sluice before the late sowing came due” rise by a moderate factor.",
+     "fuzzy": "Given this, a long outflow through the Holme sluice fits the dyke-reeves draining the fen fields, though the account does not say who opened it or why, so the claim's odds rise moderately."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n8",
+   "target": "n8-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” fall by a weak factor. Given this, the claim's odds fall weakly, since carters could have bought herring at other curing yards or given a different market when buying.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” fall, multiplied by 0.4937.",
+     "template": "Given the report on file, the odds of “Coast carters sold salt herring in quantity to cottagers in the Dunholt fen hamlets” fall by a weak factor.",
+     "fuzzy": "Given this, the claim's odds fall weakly, since carters could have bought herring at other curing yards or given a different market when buying."
+    }
+   }
+  },
+  {
+   "source": "n9",
+   "target": "n9-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast, against orders for each branch taken at the coast before the herring was salted” fall by a substantial factor. Given this, the carters settled each cart's branch by bargaining at Hale cross, not by lots against orders taken at the coast, so the claim's odds fall substantially.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast, against orders for each branch taken at the coast before the herring was salted” fall, multiplied by 0.2613.",
+     "template": "Given the report on file, the odds of “At the fork of the coast salt-road at Hale cross, the coast carters shared out their herring loads between the branches by lots drawn at the coast, against orders for each branch taken at the coast before the herring was salted” fall by a substantial factor.",
+     "fuzzy": "Given this, the carters settled each cart's branch by bargaining at Hale cross, not by lots against orders taken at the coast, so the claim's odds fall substantially."
+    },
+    "issues": [
+     {
+      "id": "I6",
+      "kind": "knows_truth",
+      "status": "unresolved",
+      "summary": "The report's reasoning treats a sometimes-observed habit as a settled fact about every cart."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n10",
+   "target": "n10-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice” rise by a substantial factor. Given this, cottagers with their own sowing in hand usually stay home to work it, and this clerk enters every hiring, so the claim's odds rise substantially, though sickness could also keep men away.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice” rise, multiplied by 4.0306.",
+     "template": "Given the report on file, the odds of “The Dunholt fen cottagers met the late sowing holding their own seed corn on fields the Earl's dyke-reeves had drained through the Holme sluice” rise by a substantial factor.",
+     "fuzzy": "Given this, cottagers with their own sowing in hand usually stay home to work it, and this clerk enters every hiring, so the claim's odds rise substantially, though sickness could also keep men away."
+    },
+    "issues": [
+     {
+      "id": "I3",
+      "kind": "report_reaches_other_claims",
+      "status": "unresolved",
+      "summary": "The hiring-fair report's reasoning adds an unstated claim that the clerk recorded every hiring."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n11",
+   "target": "n11-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The fen eel-weirs caught smaller eels than usual in the eel run that followed the spring floods” rise by a dramatic factor. Given this, the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The fen eel-weirs caught smaller eels than usual in the eel run that followed the spring floods” rise, multiplied by 14.357.",
+     "template": "Given the report on file, the odds of “The fen eel-weirs caught smaller eels than usual in the eel run that followed the spring floods” rise by a dramatic factor.",
+     "fuzzy": "Given this, the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n12",
+   "target": "n12-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” fall by a faint factor. Given this, the steward could have come to the Dunholt granary for a day visit or slept somewhere else, so the missing entry lowers the claim's odds only faintly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” fall, multiplied by 0.8297.",
+     "template": "Given the report on file, the odds of “The Earl's steward inspected the Dunholt granary while making his rounds of the county's stores” fall by a faint factor.",
+     "fuzzy": "Given this, the steward could have come to the Dunholt granary for a day visit or slept somewhere else, so the missing entry lowers the claim's odds only faintly."
+    },
+    "issues": [
+     {
+      "id": "I9",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The inn record speaks of the steward's men, not clearly of the steward himself."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n13",
+   "target": "n13-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” rise by a weak factor. Given this, a clerk sending out the halting list suggests he held that choice, but he may only have written down the steward's own orders, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” rise, multiplied by 1.4949.",
+     "template": "Given the report on file, the odds of “The Earl's household ordinances let the steward's clerk set which county stores the Earl's steward halted at, choosing them from the Earl's standing list of manors” rise by a weak factor.",
+     "fuzzy": "Given this, a clerk sending out the halting list suggests he held that choice, but he may only have written down the steward's own orders, so the claim's odds rise weakly."
+    }
+   }
+  },
+  {
+   "source": "n14",
+   "target": "n14-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” rise by a dramatic factor. Given this, a sealed lease entered by a court clerk, with the fine paid, is hard to explain unless he took the mill, so the claim's odds rise dramatically.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” rise, multiplied by 15.4906.",
+     "template": "Given the report on file, the odds of “The Reeve of Dunholt took up the lease of the Stowe water-mill” rise by a dramatic factor.",
+     "fuzzy": "Given this, a sealed lease entered by a court clerk, with the fine paid, is hard to explain unless he took the mill, so the claim's odds rise dramatically."
+    },
+    "issues": [
+     {
+      "id": "I16",
+      "kind": "terms_of_art",
+      "status": "unresolved",
+      "summary": "Several reports use old trade terms that are never explained to a lay reader."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n15",
+   "target": "n15-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” rise by a powerful factor. Given this, meal returned at full weight means no share kept back in kind, and an unchanging sum points to a fixed customary charge, so the claim's odds rise powerfully.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” rise, multiplied by 6.3745.",
+     "template": "Given the report on file, the odds of “Millers at the Stowe water-mill took their grinding tolls in coin, at a rate fixed by the custom of Stowe manor” rise by a powerful factor.",
+     "fuzzy": "Given this, meal returned at full weight means no share kept back in kind, and an unchanging sum points to a fixed customary charge, so the claim's odds rise powerfully."
+    }
+   }
+  },
+  {
+   "source": "n16",
+   "target": "n16-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “The post of steward's clerk in the Earl's household was an unsworn hired place when the Earl's household ordinances were drawn up” rise by a powerful factor. Given this, a careful chamberlain's book that marks every sworn officer but leaves this post unmarked among the hired men raises the claim's odds powerfully, and a clerk's slip is a poor other explanation.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “The post of steward's clerk in the Earl's household was an unsworn hired place when the Earl's household ordinances were drawn up” rise, multiplied by 5.3963.",
+     "template": "Given the report on file, the odds of “The post of steward's clerk in the Earl's household was an unsworn hired place when the Earl's household ordinances were drawn up” rise by a powerful factor.",
+     "fuzzy": "Given this, a careful chamberlain's book that marks every sworn officer but leaves this post unmarked among the hired men raises the claim's odds powerfully, and a clerk's slip is a poor other explanation."
+    },
+    "issues": [
+     {
+      "id": "I11",
+      "kind": "underdescribed",
+      "status": "unresolved",
+      "summary": "The wage book does not say it covers the time when the household rules were written."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n17",
+   "target": "n17-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Dunholt fen cottagers kept their household pewter and brass instead of pawning it with town pawnbrokers” rise by a weak factor. Given this, the book covers only one of the town pawnbrokers, and cottagers could have pawned their wares at other shops, so the claim's odds rise weakly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Dunholt fen cottagers kept their household pewter and brass instead of pawning it with town pawnbrokers” rise, multiplied by 1.4227.",
+     "template": "Given the report on file, the odds of “Dunholt fen cottagers kept their household pewter and brass instead of pawning it with town pawnbrokers” rise by a weak factor.",
+     "fuzzy": "Given this, the book covers only one of the town pawnbrokers, and cottagers could have pawned their wares at other shops, so the claim's odds rise weakly."
+    },
+    "issues": [
+     {
+      "id": "I5",
+      "kind": "era",
+      "status": "unresolved",
+      "summary": "A town pawnshop and a commercial seedsman's sale book read later than a world of earls, reeves and abbeys."
+     }
+    ]
+   }
+  },
+  {
+   "source": "n18",
+   "target": "n18-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” rise by a weak factor. Given this, the record raises the claim's odds weakly, since straw strewn for services or taken from the stack by villagers could leave much the same entries.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” rise, multiplied by 1.8128.",
+     "template": "Given the report on file, the odds of “Fen families from outlying hamlets who stayed overnight in Dunholt village spread straw from the Dunholt church straw stack as bedding in the church nave” rise by a weak factor.",
+     "fuzzy": "Given this, the record raises the claim's odds weakly, since straw strewn for services or taken from the stack by villagers could leave much the same entries."
+    }
+   }
+  },
+  {
+   "source": "n19",
+   "target": "n19-ve",
+   "kind": "causal",
+   "description": "Given the report on file, the odds of “Any relief dole at the Dunholt granary was handed out at midday” fall by a overwhelming factor. Given this, a sworn crier's copy of a binding order that bans dole measuring across the middle of the day all but rules out a midday handout, so the claim's odds fall overwhelmingly.",
+   "metadata": {
+    "decorations": {
+     "numeric": "Given the report on file, the odds of “Any relief dole at the Dunholt granary was handed out at midday” fall, multiplied by 0.02.",
+     "template": "Given the report on file, the odds of “Any relief dole at the Dunholt granary was handed out at midday” fall by a overwhelming factor.",
+     "fuzzy": "Given this, a sworn crier's copy of a binding order that bans dole measuring across the middle of the day all but rules out a midday handout, so the claim's odds fall overwhelmingly."
+    },
+    "issues": [
+     {
+      "id": "I17",
+      "kind": "report_strength",
+      "status": "disputed",
+      "summary": "A rule banning dawn doles is strong evidence against a dawn dole but not overwhelming, since rules are broken; the report reads two steps below its number."
+     },
+     {
+      "id": "I19",
+      "kind": "report_reaches_other_claims",
+      "status": "disputed",
+      "summary": "The report on dole hours (n19-ve) also hints that a regular dole existed at the granary, which is the separate claim n1."
+     }
+    ]
+   }
+  }
+ ],
+ "cpds": [
+  {
+   "variable": "n0",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n4",
+     "n12"
+    ],
+    "baseline": 0.4941978456415178,
+    "weights": {
+     "n4": 2.7483326964849972,
+     "n12": -3.6918447733432274
+    }
+   }
+  },
+  {
+   "variable": "n1",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n3",
+     "n4"
+    ],
+    "baseline": 0.2694127990166533,
+    "weights": {
+     "n0": -3.2333586275471347,
+     "n3": -2.8861935142471618,
+     "n4": 2.073946418975379
+    }
+   }
+  },
+  {
+   "variable": "n2",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n3",
+     "n4",
+     "n5"
+    ],
+    "baseline": 0.2584921506382048,
+    "weights": {
+     "n1": 4.381365305249692,
+     "n3": 4.757343176942102,
+     "n4": -4.203147544870965,
+     "n5": 4.981220583801317
+    }
+   }
+  },
+  {
+   "variable": "n3",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n7"
+    ],
+    "baseline": 0.44530149000871444,
+    "weights": {
+     "n7": 3.5379708835692028
+    }
+   }
+  },
+  {
+   "variable": "n4",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7067514831208563,
+     0.29324851687914366
+    ]
+   }
+  },
+  {
+   "variable": "n5",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n6"
+    ],
+    "baseline": 0.2509653492751484,
+    "weights": {
+     "n6": 4.527260832363356
+    }
+   }
+  },
+  {
+   "variable": "n6",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7767125136089995,
+     0.22328748639100052
+    ]
+   }
+  },
+  {
+   "variable": "n7",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.4004502730985,
+     0.5995497269015
+    ]
+   }
+  },
+  {
+   "variable": "n8",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3",
+     "n9"
+    ],
+    "baseline": 0.33867594924017386,
+    "weights": {
+     "n3": -3.2260517874554324,
+     "n9": 0.0
+    },
+    "gates": [
+     {
+      "source": "n9",
+      "modulates": "n3",
+      "weight_when_gated": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n9",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7221850389497938,
+     0.2778149610502062
+    ]
+   }
+  },
+  {
+   "variable": "n10",
+   "cpd": {
+    "type": "logical",
+    "operator": "and",
+    "constituents": [
+     {
+      "node": "n2"
+     },
+     {
+      "node": "n7"
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n11",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n3"
+    ],
+    "baseline": 0.47832110704743946,
+    "weights": {
+     "n3": 3.414491177187402
+    }
+   }
+  },
+  {
+   "variable": "n12",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n5",
+     "n13"
+    ],
+    "baseline": 0.36488101825872554,
+    "weights": {
+     "n5": -3.2053144979114183,
+     "n13": 0.0
+    },
+    "gates": [
+     {
+      "source": "n13",
+      "modulates": "n5",
+      "weight_when_gated": -1.565857096811782
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n13",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n16"
+    ],
+    "baseline": 0.29045690144899095,
+    "weights": {
+     "n16": -2.2405097131070675
+    }
+   }
+  },
+  {
+   "variable": "n14",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n0",
+     "n4",
+     "n15"
+    ],
+    "baseline": 0.25173033484827384,
+    "weights": {
+     "n0": 3.752009468474267,
+     "n4": 4.352960274707048,
+     "n15": 0.0
+    },
+    "gates": [
+     {
+      "source": "n15",
+      "modulates": "n4",
+      "weight_when_gated": 0.8902539758930205
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n15",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.7596101435402927,
+     0.2403898564597073
+    ]
+   }
+  },
+  {
+   "variable": "n16",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8203722189575948,
+     0.17962778104240515
+    ]
+   }
+  },
+  {
+   "variable": "n17",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n2"
+    ],
+    "baseline": 0.35692290148084027,
+    "weights": {
+     "n2": 2.431194124767658
+    }
+   }
+  },
+  {
+   "variable": "n18",
+   "cpd": {
+    "type": "independent_evidence",
+    "parents": [
+     "n1",
+     "n19"
+    ],
+    "baseline": 0.4510957650324563,
+    "weights": {
+     "n1": 4.851333890900679,
+     "n19": 0.0
+    },
+    "gates": [
+     {
+      "source": "n19",
+      "modulates": "n1",
+      "weight_when_gated": 0.06643152954381044
+     }
+    ]
+   }
+  },
+  {
+   "variable": "n19",
+   "cpd": {
+    "type": "table",
+    "parents": [],
+    "rows": [
+     0.8600193501315794,
+     0.13998064986842065
+    ]
+   }
+  },
+  {
+   "variable": "n1-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n1"
+    ],
+    "rows": [
+     [
+      0.8891459543696547,
+      0.11085404563034532
+     ],
+     [
+      0.6789945992262449,
+      0.3210054007737551
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n2-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n2"
+    ],
+    "rows": [
+     [
+      0.9595656502731211,
+      0.040434349726878836
+     ],
+     [
+      0.9371050234993024,
+      0.0628949765006977
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n3-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n3"
+    ],
+    "rows": [
+     [
+      0.750727803083681,
+      0.249272196916319
+     ],
+     [
+      0.9197555584432617,
+      0.08024444155673832
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n4-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n4"
+    ],
+    "rows": [
+     [
+      0.9739133108248021,
+      0.026086689175197873
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n5-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n5"
+    ],
+    "rows": [
+     [
+      0.8610825438676152,
+      0.13891745613238485
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n6-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n6"
+    ],
+    "rows": [
+     [
+      0.7291062306151461,
+      0.27089376938485393
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n7-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n7"
+    ],
+    "rows": [
+     [
+      0.6961371840698611,
+      0.30386281593013886
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n8-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n8"
+    ],
+    "rows": [
+     [
+      0.7740168454642177,
+      0.22598315453578233
+     ],
+     [
+      0.8884377703561356,
+      0.11156222964386442
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n9-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n9"
+    ],
+    "rows": [
+     [
+      0.8052511543235267,
+      0.1947488456764733
+     ],
+     [
+      0.9491048953392384,
+      0.05089510466076161
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n10-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n10"
+    ],
+    "rows": [
+     [
+      0.974146343176511,
+      0.025853656823488995
+     ],
+     [
+      0.895794592288518,
+      0.10420540771148198
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n11-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n11"
+    ],
+    "rows": [
+     [
+      0.9310442690843193,
+      0.06895573091568079
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n12-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n12"
+    ],
+    "rows": [
+     [
+      0.9612888906850282,
+      0.038711109314971834
+     ],
+     [
+      0.9678825768518127,
+      0.032117423148187385
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n13-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n13"
+    ],
+    "rows": [
+     [
+      0.8936105127857785,
+      0.10638948721422146
+     ],
+     [
+      0.8409534291273029,
+      0.1590465708726971
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n14-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n14"
+    ],
+    "rows": [
+     [
+      0.9360902421624436,
+      0.06390975783755634
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n15-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n15"
+    ],
+    "rows": [
+     [
+      0.8446944283522522,
+      0.1553055716477478
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n16-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n16"
+    ],
+    "rows": [
+     [
+      0.8165412268663632,
+      0.18345877313363673
+     ],
+     [
+      0.010000000000000009,
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n17-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n17"
+    ],
+    "rows": [
+     [
+      0.7525124937104132,
+      0.24748750628958685
+     ],
+     [
+      0.6478972128180454,
+      0.3521027871819547
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n18-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n18"
+    ],
+    "rows": [
+     [
+      0.9495473307867469,
+      0.050452669213253115
+     ],
+     [
+      0.9085382840981734,
+      0.09146171590182664
+     ]
+    ]
+   }
+  },
+  {
+   "variable": "n19-ve",
+   "cpd": {
+    "type": "table",
+    "parents": [
+     "n19"
+    ],
+    "rows": [
+     [
+      0.801124073333628,
+      0.198875926666372
+     ],
+     [
+      0.9960224814666726,
+      0.003977518533327441
+     ]
+    ]
+   }
+  }
+ ]
+}
